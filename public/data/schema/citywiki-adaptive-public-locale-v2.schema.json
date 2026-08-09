@@ -1,0 +1,672 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.landometer.com/citywiki/citywiki-adaptive-public-locale-v2.schema.json",
+  "title": "CityWiki adaptive public locale v2",
+  "description": "A browser-safe, non-active CityWiki locale projection. It contains no internal Locale Insight hypotheses, empty placeholders, raw geometry source material, or automatic publication approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "releaseId",
+    "generatedAt",
+    "locale",
+    "status",
+    "purpose",
+    "boundary",
+    "body",
+    "evidence",
+    "quality"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "citywiki-adaptive-public-locale-v2"
+    },
+    "releaseId": {
+      "$ref": "#/$defs/nonEmptyString"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "locale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank",
+        "localeId",
+        "slug",
+        "name"
+      ],
+      "properties": {
+        "rank": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "localeId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "$ref": "#/$defs/bilingualText"
+        }
+      }
+    },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outputType",
+        "rendererVariant",
+        "editorialReadiness",
+        "sourcePageReady",
+        "sourceStoryReady",
+        "sourcePublicReady",
+        "workpackStage",
+        "activationStatus",
+        "publicationAuthorized",
+        "indexPolicy",
+        "promotionRequired"
+      ],
+      "properties": {
+        "outputType": {
+          "$ref": "#/$defs/outputType"
+        },
+        "rendererVariant": {
+          "$ref": "#/$defs/rendererVariant"
+        },
+        "editorialReadiness": {
+          "$ref": "#/$defs/rendererVariant"
+        },
+        "sourcePageReady": {
+          "type": "boolean"
+        },
+        "sourceStoryReady": {
+          "type": "boolean"
+        },
+        "sourcePublicReady": {
+          "type": "boolean"
+        },
+        "workpackStage": {
+          "const": "adaptive_public_projection"
+        },
+        "activationStatus": {
+          "const": "not_active"
+        },
+        "publicationAuthorized": {
+          "const": false
+        },
+        "indexPolicy": {
+          "const": "noindex"
+        },
+        "promotionRequired": {
+          "const": true
+        }
+      }
+    },
+    "purpose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "productGoalTh",
+        "primaryAudienceTh",
+        "visitorPromiseTh",
+        "editorialPrinciplesTh"
+      ],
+      "properties": {
+        "productGoalTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "primaryAudienceTh": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "visitorPromiseTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "editorialPrinciplesTh": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      }
+    },
+    "boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "geometryPath",
+        "geometrySha256",
+        "geometryType",
+        "labelTh",
+        "labelEn",
+        "sourceSystem",
+        "sourceReleaseId",
+        "sourceReleaseStatus",
+        "sourceGeometryClass",
+        "boundarySemantics",
+        "registryOperationalStatus",
+        "isAdministrativeBoundary",
+        "isCadastralBoundary",
+        "isLegalBoundary",
+        "communityPerceptionMayDiffer",
+        "coordinateReferenceSystem",
+        "crsStatus",
+        "topologyPassed"
+      ],
+      "properties": {
+        "geometryPath": {
+          "type": "string",
+          "pattern": "^\\.\\./boundaries/[0-9a-f-]+\\.geojson$"
+        },
+        "geometrySha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "geometryType": {
+          "enum": [
+            "Polygon",
+            "MultiPolygon"
+          ]
+        },
+        "labelTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "labelEn": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceSystem": {
+          "const": "Locale Insight"
+        },
+        "sourceReleaseId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceReleaseStatus": {
+          "const": "CURRENT"
+        },
+        "sourceGeometryClass": {
+          "const": "actual"
+        },
+        "boundarySemantics": {
+          "const": "locale_insight_locale_boundary"
+        },
+        "registryOperationalStatus": {
+          "enum": [
+            "READY",
+            "READY_WITH_COSMETIC_QA_NOTE",
+            "REGENERATE_REQUIRED"
+          ]
+        },
+        "isAdministrativeBoundary": {
+          "const": false
+        },
+        "isCadastralBoundary": {
+          "const": false
+        },
+        "isLegalBoundary": {
+          "const": false
+        },
+        "communityPerceptionMayDiffer": {
+          "const": true
+        },
+        "coordinateReferenceSystem": {
+          "const": "WGS 84 longitude/latitude"
+        },
+        "crsStatus": {
+          "const": "inferred_owner_accepted_not_generator_declared"
+        },
+        "topologyPassed": {
+          "const": true
+        }
+      }
+    },
+    "body": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/sourceLimitedBody"
+        },
+        {
+          "$ref": "#/$defs/entityResolutionBody"
+        },
+        {
+          "$ref": "#/$defs/fieldVerificationBody"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mappingStatus",
+        "sourceCount",
+        "claimMapCount"
+      ],
+      "properties": {
+        "mappingStatus": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "claimMapCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "claimSourceMap": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/claimMap"
+          }
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hero"
+      ],
+      "properties": {
+        "hero": {
+          "$ref": "#/$defs/heroMedia"
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assessment",
+        "confidence",
+        "strengthsTh",
+        "gaps",
+        "nextActionsTh",
+        "indexedPublicationBlocked"
+      ],
+      "properties": {
+        "assessment": {
+          "const": "needs_editorial_and_evidence_review"
+        },
+        "confidence": {
+          "enum": [
+            "medium",
+            "low"
+          ]
+        },
+        "strengthsTh": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "gaps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/qualityGap"
+          }
+        },
+        "nextActionsTh": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "indexedPublicationBlocked": {
+          "const": true
+        }
+      }
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bilingualText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "th",
+        "en"
+      ],
+      "properties": {
+        "th": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "en": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "outputType": {
+      "enum": [
+        "source_limited_planning_draft",
+        "entity_resolution_pack",
+        "field_verification_pack"
+      ]
+    },
+    "rendererVariant": {
+      "enum": [
+        "source_limited",
+        "entity_resolution",
+        "field_verification"
+      ]
+    },
+    "sourceLimitedBody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "supportedModules",
+        "limitationsTh"
+      ],
+      "properties": {
+        "kind": {
+          "const": "source_limited_planning_draft"
+        },
+        "supportedModules": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "scopeNote": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "identity": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "decision": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "story": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "routeDraft": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "noticingDraft": {
+              "type": "array",
+              "minItems": 1
+            },
+            "localSupportDraft": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "comfortRespectDraft": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "faqDrafts": {
+              "type": "array",
+              "minItems": 1
+            }
+          }
+        },
+        "limitationsTh": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      }
+    },
+    "entityResolutionBody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "publicSeed"
+      ],
+      "properties": {
+        "kind": {
+          "const": "entity_resolution_pack"
+        },
+        "publicSeed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "labelInDatasetTh",
+            "whyResolutionMattersTh",
+            "questionsToResolveTh",
+            "nextActionTh"
+          ],
+          "properties": {
+            "labelInDatasetTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "whyResolutionMattersTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "safeToSayTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "questionsToResolveTh": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            },
+            "nextActionTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            }
+          }
+        }
+      }
+    },
+    "fieldVerificationBody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "publicSeed"
+      ],
+      "properties": {
+        "kind": {
+          "const": "field_verification_pack"
+        },
+        "publicSeed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "knownNowTh",
+            "needsFieldCheckTh",
+            "safeUseNowTh",
+            "nextActionTh"
+          ],
+          "properties": {
+            "knownNowTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "needsFieldCheckTh": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            },
+            "safeUseNowTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "nextActionTh": {
+              "$ref": "#/$defs/nonEmptyString"
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "publisher",
+        "title",
+        "url",
+        "sourceType",
+        "origin"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "publisher": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "title": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sourceType": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "origin": {
+          "enum": [
+            "active_public_page",
+            "curated_editorial_benchmark"
+          ]
+        },
+        "accessed": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "supports": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "claimMap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimId",
+        "claimText",
+        "claimLanguage",
+        "sourceIds",
+        "mappingBasis"
+      ],
+      "properties": {
+        "claimId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "claimText": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "claimLanguage": {
+          "enum": [
+            "th",
+            "en"
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "mappingBasis": {
+          "enum": [
+            "source_supports_statement",
+            "curated_explicit_claim_map"
+          ]
+        }
+      }
+    },
+    "heroMedia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sourceUrl",
+        "credit",
+        "licenseUrl",
+        "usageRightsStatus"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "credit": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "usageRightsStatus": {
+          "const": "confirmed_reusable"
+        }
+      }
+    },
+    "qualityGap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "severity",
+        "status",
+        "descriptionTh",
+        "riskTh",
+        "neededEvidenceTh"
+      ],
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "severity": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "status": {
+          "const": "open"
+        },
+        "descriptionTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "riskTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "neededEvidenceTh": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    }
+  }
+}

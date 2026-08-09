@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "citywiki-adaptive-public-locale-v2",
+  "releaseId": "citywiki-bangkok-top100-adaptive-v2-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "locale": {
+    "rank": 89,
+    "localeId": "a3984617-1191-4de0-b732-44cc41894887",
+    "slug": "rajavithi",
+    "name": {
+      "th": "ราชวิถี",
+      "en": "Rajavithi"
+    }
+  },
+  "status": {
+    "outputType": "entity_resolution_pack",
+    "rendererVariant": "entity_resolution",
+    "editorialReadiness": "entity_resolution",
+    "sourcePageReady": true,
+    "sourceStoryReady": false,
+    "sourcePublicReady": false,
+    "workpackStage": "adaptive_public_projection",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex",
+    "promotionRequired": true
+  },
+  "purpose": {
+    "productGoalTh": "ช่วยให้ผู้อ่านตัดสินใจเกี่ยวกับสถานที่ด้วยความเข้าใจ เตรียมตัว และเคารพพื้นที่ มากกว่าการสะสมรายการจุดเที่ยว",
+    "primaryAudienceTh": [
+      "นักเดินทางอิสระที่สนใจวัฒนธรรมและต้องการบริบทที่ตรวจสอบได้",
+      "คนไทยที่มีเวลาจำกัดและต้องการรู้ว่าเหมาะหรือไม่เหมาะกับตน",
+      "ผู้อ่านที่เดินทางคนเดียว ไม่ใช้รถ หรือให้ความสำคัญกับการเข้าถึงและความเคารพชุมชน"
+    ],
+    "visitorPromiseTh": "บอกสิ่งที่รู้จริง สิ่งที่ยังต้องตรวจ และขอบเขตที่เรื่องเล่ากำลังอ้างถึง โดยไม่ทำสมมติฐานให้ดูเป็นข้อเท็จจริง",
+    "editorialPrinciplesTh": [
+      "CityWiki ต้อง earn the right to write",
+      "เสน่ห์ต้องมาจากรายละเอียดจริงเฉพาะถิ่น ความหมายของมนุษย์ และความยับยั้งชั่งใจ",
+      "boundary ใช้กำกับการค้นคว้าและ containment ไม่ใช้แทนหลักฐานประวัติศาสตร์หรือเขตปกครอง",
+      "โมดูลที่ไม่มีหลักฐานให้ omit แทนการเติมข้อความ placeholder",
+      "ภาพต้องตรงพื้นที่และมีสิทธิ์ใช้ที่ตรวจแล้ว"
+    ]
+  },
+  "boundary": {
+    "geometryPath": "../boundaries/a3984617-1191-4de0-b732-44cc41894887.geojson",
+    "geometrySha256": "b8df30bd040f8d0324ae273422f29f33a74f8cc306e42dbe6681af3a58074781",
+    "geometryType": "MultiPolygon",
+    "labelTh": "ขอบเขตโลเคลอ้างอิงของ CityWiki",
+    "labelEn": "CityWiki reference locale boundary",
+    "sourceSystem": "Locale Insight",
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "sourceReleaseStatus": "CURRENT",
+    "sourceGeometryClass": "actual",
+    "boundarySemantics": "locale_insight_locale_boundary",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "isAdministrativeBoundary": false,
+    "isCadastralBoundary": false,
+    "isLegalBoundary": false,
+    "communityPerceptionMayDiffer": true,
+    "coordinateReferenceSystem": "WGS 84 longitude/latitude",
+    "crsStatus": "inferred_owner_accepted_not_generator_declared",
+    "topologyPassed": true
+  },
+  "body": {
+    "kind": "entity_resolution_pack",
+    "publicSeed": {
+      "labelInDatasetTh": "CityWiki ใช้ชื่อ “ราชวิถี” กับ locale นี้ในชุด Top 100 และเชื่อม boundary ด้วย locale ID โดยตรง",
+      "whyResolutionMattersTh": "ต้องยืนยันก่อนว่าชื่อในผลิตภัณฑ์ตรงกับพื้นที่หรือสถานที่ใดในโลกภายนอก มิฉะนั้นเรื่องเล่า จุดแวะ และคำแนะนำอาจอ้างผิด entity",
+      "questionsToResolveTh": [
+        "ชื่อ “ราชวิถี” ตรงกับจุด ย่าน ช่วงถนน หรือพื้นที่ที่แหล่ง primary/official ใดนิยามไว้อย่างไร",
+        "จุดใดเป็น semantic core จริง และมีพิกัดที่ตรวจแล้วว่าอยู่ใน boundary หรือเป็น spillover ที่ต้องติดป้าย",
+        "คนในพื้นที่และผู้ดูแลสถานที่ใช้ชื่อเดียวกันหรือมีชื่อที่ควรแสดงคู่กัน"
+      ],
+      "nextActionTh": "ทำ entity-resolution ด้วยแหล่ง primary/official และตรวจพิกัดกับ polygon ก่อนเริ่มเขียน destination story"
+    }
+  },
+  "evidence": {
+    "mappingStatus": "source_ledger_only_claim_mapping_incomplete",
+    "sourceCount": 0,
+    "claimMapCount": 0
+  },
+  "quality": {
+    "assessment": "needs_editorial_and_evidence_review",
+    "confidence": "low",
+    "strengthsTh": [
+      "locale ID เชื่อม public content, Locale Insight raw record และ actual boundary ได้ตรงกัน",
+      "output type สะท้อนระดับหลักฐานเดิมและไม่ถูกอัปเกรดเพียงเพราะมี geometry"
+    ],
+    "gaps": [
+      {
+        "code": "claim_source_mapping_incomplete",
+        "severity": "high",
+        "status": "open",
+        "descriptionTh": "ยังไม่มี exact JSON-pointer claim mapping ครบทุก factual และ charm atom ใน public body",
+        "riskTh": "ผู้อ่านหรือ renderer อาจไม่ทราบว่าแหล่งใดรองรับข้อความส่วนใด",
+        "neededEvidenceTh": "claim ledger ที่แยก atom พร้อม source ID, evidence locator, geographic grain และ freshness"
+      },
+      {
+        "code": "human_review_pending",
+        "severity": "high",
+        "status": "open",
+        "descriptionTh": "ยังไม่มี geography, editorial, local-dignity และ visual signoff สำหรับ release นี้",
+        "riskTh": "เนื้อหาอาจถูกต้องเชิงเทคนิคแต่ยังไม่ดีพอหรือไม่เหมาะสมสำหรับสาธารณะ",
+        "neededEvidenceTh": "บันทึกการทบทวนและ signoff โดยผู้รับผิดชอบแต่ละ gate"
+      },
+      {
+        "code": "hero_media_not_ready",
+        "severity": "medium",
+        "status": "open",
+        "descriptionTh": "ยังไม่มี hero ที่ source release ยืนยันสิทธิ์ใช้ซ้ำได้",
+        "riskTh": "prototype ต้องใช้ layout ที่ทำงานได้โดยไม่มีภาพและห้ามยืมภาพ locale อื่น",
+        "neededEvidenceTh": "Commons-first/Openverse search log และ media ledger ที่ยืนยัน location, source page, creator, licence และ visual match"
+      }
+    ],
+    "nextActionsTh": [
+      "resolve external entity และ semantic core",
+      "ทำ anchor containment ledger",
+      "ค่อยเริ่ม research/story หลัง resolution ผ่าน"
+    ],
+    "indexedPublicationBlocked": true
+  }
+}
