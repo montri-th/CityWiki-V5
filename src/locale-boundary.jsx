@@ -1,29 +1,19 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { IconInfoCircle, IconMap2 } from "@tabler/icons-react";
+import "maplibre-gl/dist/maplibre-gl.css";
+import { addBoundaryOverlay, basemapForTheme } from "./basemap";
 import {
   projectLocaleBoundary,
   validateLocaleBoundaryPayload,
 } from "./locale-boundary-client";
 import "./locale-boundary.css";
 
-function qaNote(status, lang) {
-  if (status === "REGENERATE_REQUIRED") {
-    return lang === "th"
-      ? "ระเบียนนี้มีสถานะ REGENERATE_REQUIRED แม้ไฟล์ polygon ผ่าน topology QA ให้ใช้ดูรูปทรงเพื่อทบทวนเท่านั้น และห้ามใช้ยืนยันว่าเรื่องหรือจุดใดอยู่ในขอบเขตจนกว่างาน registry จะปิด"
-      : "This record is REGENERATE_REQUIRED. Although the polygon passes topology QA, use it only for shape review and make no containment claim until the registry issue is closed.";
-  }
-  if (status === "READY_WITH_COSMETIC_QA_NOTE") {
-    return lang === "th"
-      ? "ระเบียนต้นทางมีหมายเหตุ QA ด้านข้อความหรือรูปแบบ; actual polygon ผ่าน topology QA"
-      : "The source record carries a cosmetic content/format note; the actual polygon passes topology QA.";
-  }
-  return null;
-}
-
-export default function LocaleBoundary({ area, lang, resolvePath }) {
+export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
   const localeId = area?.localeId;
   const boundaryPath = area?.boundaryPath;
   const [state, setState] = useState({ status: "loading", payload: null, error: null });
+  const [mapStatus, setMapStatus] = useState("idle");
+  const mapContainerRef = useRef(null);
 
   useEffect(() => {
     if (!boundaryPath || !localeId) {
@@ -60,55 +50,105 @@ export default function LocaleBoundary({ area, lang, resolvePath }) {
     }
   }, [state]);
 
-  const properties = state.payload?.properties;
+  const basemap = basemapForTheme(theme);
   const name = lang === "th" ? area?.nameTh : area?.nameEn;
-  const sourceNameDiffers = lang === "th"
-    && properties?.locale_name_th
-    && properties.locale_name_th !== area?.nameTh;
   const copy = lang === "th"
     ? {
-        badge: "Locale Insight v1.1 · CURRENT",
-        title: "ขอบเขตโลเคลอ้างอิงของ CityWiki",
-        intro: `เส้นนี้แสดงขอบเขตของ${name || "พื้นที่นี้"} ตามชุด Locale Insight ปัจจุบัน และเชื่อมกับหน้านี้ด้วย locale_id`,
-        loading: "กำลังโหลดขอบเขตโลเคล…",
-        error: "ยังแสดงขอบเขตไม่ได้ ระบบจะไม่เดาหรือใช้เส้นอื่นแทน",
-        alt: `รูปทรงขอบเขตโลเคลอ้างอิงของ ${name || "พื้นที่นี้"}`,
-        figureNote: "ภาพนี้แสดงรูปทรงและสัดส่วนของขอบเขต ไม่ใช่แผนที่นำทาง",
-        disclaimer: "นี่คือขอบเขตอ้างอิงของโลเคลใน CityWiki/Locale Insight ไม่ใช่ขอบเขตเขต แขวง ที่ดิน กรรมสิทธิ์ หรือขอบเขตตามกฎหมาย และอาจไม่ตรงกับการรับรู้ขอบเขตของชุมชนทุกกลุ่ม",
-        sourceName: "ชื่อใน Locale Insight",
-        polygonQa: "สถานะ polygon",
-        polygonQaValue: "ผ่าน topology QA",
-        crs: "ระบบพิกัด",
-        crsValue: "GeoJSON ใช้ WGS 84 longitude/latitude ตาม RFC 7946; ต้นทางตีความเป็น EPSG:4326 โดยเจ้าของ release ยอมรับให้ใช้ แม้ผู้สร้างยังไม่ได้ประกาศ CRS โดยตรง",
-        trace: "ข้อมูลอ้างอิงทางเทคนิค",
-        release: "Release",
-        field: "ฟิลด์ขอบเขต",
-        join: "รหัสเชื่อม locale_id",
+        badge: "ขอบเขตที่ใช้เล่าเรื่อง",
+        title: "พื้นที่ที่หน้านี้กำลังพูดถึง",
+        intro: `เส้นบนแผนที่ช่วยให้เห็นพื้นที่ของ${name || "สถานที่นี้"}ที่ CityWiki ใช้ประกอบเรื่องในหน้านี้`,
+        loading: "กำลังโหลดแผนที่ขอบเขต…",
+        error: "ยังแสดงแผนที่ขอบเขตไม่ได้",
+        mapLoading: `กำลังโหลดแผนที่พื้นหลัง ${basemap.label}…`,
+        mapError: "โหลดแผนที่พื้นหลังไม่ได้ จึงแสดงเฉพาะเส้นขอบเขต",
+        alt: `ขอบเขตพื้นที่ที่หน้านี้ใช้สำหรับ ${name || "สถานที่นี้"}`,
+        figureNote: "เส้นนี้ช่วยอ่านพื้นที่โดยรวม ไม่ใช่เส้นทางเดินหรือแผนที่นำทาง",
+        basemap: "แผนที่พื้นหลัง",
+        styleSource: "ที่มาของแบบแผนที่",
+        disclaimer: "ขอบเขตนี้ใช้กำหนดวงเรื่องของ CityWiki ไม่ใช่เส้นเขต แขวง ที่ดิน กรรมสิทธิ์ หรือเส้นตามกฎหมาย และคนในพื้นที่อาจเรียกหรือรับรู้ขอบเขตต่างกัน",
+        caution: "ใช้เส้นนี้เพื่อทำความเข้าใจพื้นที่โดยคร่าวเท่านั้น ยังไม่ควรใช้ตัดสินว่าจุดใดอยู่ภายในหรือใช้แทนข้อมูลหน้างาน",
       }
     : {
-        badge: "Locale Insight v1.1 · CURRENT",
-        title: "CityWiki reference locale boundary",
-        intro: `This line shows the current Locale Insight extent for ${name || "this locale"}, joined to this page by locale_id.`,
-        loading: "Loading the locale boundary…",
-        error: "The boundary cannot be displayed. CityWiki will not infer or substitute another line.",
-        alt: `Reference locale boundary shape for ${name || "this locale"}`,
-        figureNote: "This drawing shows boundary shape and proportion; it is not a navigation map.",
-        disclaimer: "This is a CityWiki/Locale Insight reference locale boundary—not an administrative, cadastral, ownership, or legal boundary. Community understandings of the locale may differ.",
-        sourceName: "Locale Insight name",
-        polygonQa: "Polygon status",
-        polygonQaValue: "Topology QA passed",
-        crs: "Coordinate system",
-        crsValue: "Public GeoJSON uses WGS 84 longitude/latitude under RFC 7946. The source is interpreted as EPSG:4326 and accepted by the release owner, though not yet declared directly by the generator.",
-        trace: "Technical trace",
-        release: "Release",
-        field: "Boundary field",
-        join: "locale_id join key",
+        badge: "Story boundary",
+        title: "The area this page is talking about",
+        intro: `The line on this map shows the area CityWiki uses to frame this story about ${name || "this place"}.`,
+        loading: "Loading the boundary map…",
+        error: "The boundary map is not available right now.",
+        mapLoading: `Loading the ${basemap.label} basemap…`,
+        mapError: "The basemap could not be loaded, so only the boundary line is shown.",
+        alt: `Boundary used by this page for ${name || "this place"}`,
+        figureNote: "This line helps explain the page's overall area; it is not a walking route or navigation map.",
+        basemap: "Basemap",
+        styleSource: "Map style source",
+        disclaimer: "This boundary frames the CityWiki story. It is not an administrative, land, ownership or legal line, and people who know the place may understand its extent differently.",
+        caution: "Use this line only to understand the area broadly. Do not use it to decide whether a point is inside or as a substitute for current on-site information.",
       };
-  const statusNote = qaNote(properties?.registry_operational_status, lang);
+  const boundaryNeedsCaution = state.payload?.properties?.registry_operational_status === "REGENERATE_REQUIRED";
   const titleId = `locale-boundary-title-${localeId}`;
 
+  useEffect(() => {
+    if (state.status !== "ready" || !projected || !mapContainerRef.current) {
+      setMapStatus(state.status === "error" ? "error" : "idle");
+      return undefined;
+    }
+
+    let disposed = false;
+    let styleReady = false;
+    let map;
+    setMapStatus("loading");
+    async function initializeMap() {
+      const { Map: MapLibreMap, NavigationControl } = await import("maplibre-gl");
+      if (disposed) return;
+      map = new MapLibreMap({
+        container: mapContainerRef.current,
+        style: basemap.styleUrl,
+        center: [
+          (projected.bounds[0] + projected.bounds[2]) / 2,
+          (projected.bounds[1] + projected.bounds[3]) / 2,
+        ],
+        zoom: 12,
+        minZoom: 8,
+        maxZoom: 18,
+        maxPitch: 0,
+        dragRotate: false,
+        pitchWithRotate: false,
+        touchPitch: false,
+        cooperativeGestures: true,
+        renderWorldCopies: false,
+        attributionControl: true,
+      });
+      map.addControl(new NavigationControl({ showCompass: false }), "top-right");
+      map.on("error", () => {
+        if (!disposed && !styleReady) setMapStatus("error");
+      });
+      map.once("style.load", () => {
+        if (disposed) return;
+        try {
+          addBoundaryOverlay(map, state.payload, theme);
+          map.fitBounds(
+            [[projected.bounds[0], projected.bounds[1]], [projected.bounds[2], projected.bounds[3]]],
+            { padding: 48, maxZoom: 16, duration: 0 },
+          );
+          map.getCanvas().setAttribute("aria-label", copy.alt);
+          styleReady = true;
+          setMapStatus("ready");
+        } catch {
+          setMapStatus("error");
+        }
+      });
+    }
+    initializeMap().catch(() => {
+      if (!disposed) setMapStatus("error");
+    });
+
+    return () => {
+      disposed = true;
+      map?.remove();
+    };
+  }, [basemap.styleUrl, copy.alt, projected, state.payload, state.status, theme]);
+
   return (
-    <section className={`locale-boundary ${properties?.registry_operational_status === "REGENERATE_REQUIRED" ? "is-regenerate-required" : ""}`} aria-labelledby={titleId} data-locale-boundary="locale-insight-current" data-registry-status={properties?.registry_operational_status || "loading"}>
+    <section className={`locale-boundary ${boundaryNeedsCaution ? "is-regenerate-required" : ""}`} aria-labelledby={titleId} data-locale-boundary="story-boundary">
       <header className="locale-boundary-head">
         <div>
           <span className="locale-boundary-badge">{copy.badge}</span>
@@ -118,17 +158,38 @@ export default function LocaleBoundary({ area, lang, resolvePath }) {
         <IconMap2 size={28} stroke={1.6} aria-hidden="true" />
       </header>
       <div className="locale-boundary-body">
-        <figure className="locale-boundary-figure" aria-live="polite">
-          {state.status === "loading" ? <p>{copy.loading}</p> : null}
+        <figure className="locale-boundary-figure">
+          {state.status === "loading" ? <p role="status">{copy.loading}</p> : null}
           {state.status === "error" || (!projected && state.status === "ready") ? (
-            <p className="locale-boundary-error">{copy.error}</p>
+            <p className="locale-boundary-error" role="alert">{copy.error}</p>
           ) : null}
           {projected ? (
             <>
-              <svg viewBox={projected.viewBox} role="img" aria-label={copy.alt} preserveAspectRatio="xMidYMid meet">
-                <path d={projected.path} fillRule="evenodd" clipRule="evenodd" />
-              </svg>
-              <figcaption>{copy.figureNote}</figcaption>
+              <div className="locale-boundary-map-stage" data-map-status={mapStatus} data-basemap-style={basemap.id}>
+                <div
+                  ref={mapContainerRef}
+                  className={`locale-boundary-map ${mapStatus === "ready" ? "is-ready" : ""}`}
+                  role="region"
+                  aria-label={copy.alt}
+                />
+                {mapStatus !== "ready" ? (
+                  <div className="locale-boundary-map-fallback">
+                    <svg viewBox={projected.viewBox} role="img" aria-label={copy.alt} preserveAspectRatio="xMidYMid meet">
+                      <path d={projected.path} fillRule="evenodd" clipRule="evenodd" />
+                    </svg>
+                    <p className={mapStatus === "error" ? "locale-boundary-error" : ""} role={mapStatus === "error" ? "alert" : "status"}>
+                      {mapStatus === "error" ? copy.mapError : copy.mapLoading}
+                    </p>
+                  </div>
+                ) : null}
+              </div>
+              <figcaption>
+                <span>{copy.figureNote}</span>
+                <span className="locale-boundary-basemap-credit">
+                  {copy.basemap}: <a href={basemap.stylePageUrl} target="_blank" rel="noreferrer">{basemap.label}</a>
+                  {" · "}<a href={basemap.forkedFrom} target="_blank" rel="noreferrer">{copy.styleSource}</a>
+                </span>
+              </figcaption>
             </>
           ) : null}
         </figure>
@@ -137,20 +198,7 @@ export default function LocaleBoundary({ area, lang, resolvePath }) {
             <IconInfoCircle size={22} stroke={1.7} aria-hidden="true" />
             <p>{copy.disclaimer}</p>
           </div>
-          <dl>
-            {sourceNameDiffers ? <div><dt>{copy.sourceName}</dt><dd>{properties.locale_name_th}</dd></div> : null}
-            <div><dt>{copy.polygonQa}</dt><dd>{copy.polygonQaValue}</dd></div>
-            <div><dt>{copy.crs}</dt><dd>{copy.crsValue}</dd></div>
-          </dl>
-          {statusNote ? <p className="locale-boundary-qa-note">{statusNote}</p> : null}
-          <details>
-            <summary>{copy.trace}</summary>
-            <dl>
-              <div><dt>{copy.release}</dt><dd>{properties?.source_release_id || "—"}</dd></div>
-              <div><dt>{copy.field}</dt><dd>{properties?.source_geometry_field || "—"}</dd></div>
-              <div><dt>{copy.join}</dt><dd>{localeId || "—"}</dd></div>
-            </dl>
-          </details>
+          {boundaryNeedsCaution ? <p className="locale-boundary-caution">{copy.caution}</p> : null}
         </div>
       </div>
     </section>

@@ -1,0 +1,108 @@
+const spine = (status, thesis, supportingClaimIds, decisionRationale) => ({ status, thesis, supportingClaimIds, decisionRationale })
+const hook = (status, text, hookClass, supportingClaimIds, decisionRationale) => ({ status, text, class: hookClass, supportingClaimIds, decisionRationale })
+
+export const c6EditorialTrials = Object.freeze({
+  tha: {
+    counterTruth: 'ป้ายสถานีอธิบายการลงได้ละเอียดกว่าที่หลักฐานอธิบายทางเดินหลังพ้นประตูสถานี',
+    localAgency: 'ผู้โดยสาร ผู้สักการะ และผู้ดูแลพื้นที่เป็นผู้กำหนดว่าจุดใดควรหยุด ให้ทาง หรือยังไม่ควรเข้า',
+    storySpines: [
+      spine('selected', 'ท่าพระอ่านได้ชัดที่สุดจากการตัดสินใจบนป้ายห้าทางออก: อุปกรณ์สถานีช่วยเลือกทางลง แต่ยังไม่ตอบว่าพื้นถนนพาไปต่อได้หรือไม่', ['tha-claim-exits', 'tha-claim-facilities', 'tha-claim-decision'], 'เลือกแกนนี้เพราะใช้รายละเอียดเฉพาะของสถานีช่วยตัดสินใจก่อนลง พร้อมวางขอบเขตของหลักฐานไว้ในประโยคเดียวกัน'),
+      spine('publishable_alternate', 'ระยะประมาณห้าร้อยเมตรจากทางออก 1 ถึงวัดท่าพระเป็นจุดเริ่มถามเรื่องธรณีวัด ทางข้าม และผิวทาง ไม่ใช่คำรับรองว่าเดินได้', ['tha-claim-temple-distance', 'tha-claim-facilities'], 'เก็บเป็นทางเลือกเพราะเชื่อมข้อมูลระยะกับข้อจำกัดการเข้าถึงได้ตรง แต่แคบเกินไปสำหรับอธิบายท่าพระทั้งเรื่อง'),
+      spine('publishable_alternate', 'ชื่อวัดในรายชื่อราชการกับข่าวงานหลวงพ่อเกษรวันที่ 15 เมษายน 2565 ทำให้เห็นท่าพระมากกว่าสถานี โดยไม่เปลี่ยนงานครั้งนั้นเป็นตารางพิธีวันนี้', ['tha-claim-police-list', 'tha-claim-luangpho-event', 'tha-claim-decision'], 'เก็บไว้เพราะเปิดมิติเมืองมากกว่าสถานีและคงงานตามวันไว้กับวันที่'),
+      spine('rejected_completionism', 'ลงครบทั้งห้าทางออกเพื่อเก็บทุกชื่อบนป้ายในครั้งเดียว', ['tha-claim-exits', 'tha-claim-decision'], 'ปฏิเสธเพราะจำนวนทางออกไม่ใช่หลักฐานว่าข้ามถนน เดินต่อ และกลับได้ครบทุกฝั่ง'),
+      spine('rejected_archive_as_current', 'ใช้งานนมัสการและแห่ผ้าไตรวันที่ 15 เมษายน 2565 เป็นคำยืนยันว่ามีพิธีเปิดรับผู้มาเยือนทุกวัน', ['tha-claim-luangpho-event', 'tha-claim-police-list'], 'ปฏิเสธเพราะข่าวงานหนึ่งวันไม่ยืนยันการเกิดซ้ำ เวลา หรือสิทธิ์เข้าปัจจุบัน'),
+    ],
+    hookTrials: [
+      hook('selected_publishable', 'ก่อนรู้ว่าจะไปไหนที่ท่าพระ ต้องรู้ว่าจะลงฝั่งไหน—และป้ายสถานียังตอบไม่ถึงพื้นถนน', 'tha_decision_before_destination', ['tha-claim-exits', 'tha-claim-facilities'], 'เลือกเพราะเปิดด้วยการตัดสินใจที่ผู้อ่านต้องทำจริง และไม่ซ่อนช่องว่างหลังออกจากสถานี'),
+      hook('publishable_alternate', 'ห้าทางออกไม่ได้เพิ่มแค่ตัวเลือก แต่เพิ่มห้าชุดคำถามเรื่องฝั่งถนนและทางกลับ', 'tha_junction_tradeoff', ['tha-claim-exits', 'tha-claim-decision'], 'น่าสนใจตรงเปลี่ยนจำนวนทางออกเป็นภาระการตัดสินใจ ไม่ใช่รายการสะสม'),
+      hook('publishable_alternate', 'คำว่า “ประมาณห้าร้อยเมตร” พาเราไปได้ถึงหน้าข้อมูลผู้ให้บริการ แต่ยังพาเราข้ามแยกถัดไปไม่ได้', 'tha_distance_cap', ['tha-claim-facilities', 'tha-claim-temple-distance'], 'เก็บไว้เพราะทำให้ขอบเขตของตัวเลขระยะทางเข้าใจง่ายโดยไม่รับรองสภาพทาง'),
+      hook('publishable_alternate', 'ลิฟต์และทางลาดตอบวิธีออกจากสถานี แต่ยังไม่ตอบวิธีไปต่อในเขตรับผิดชอบท่าพระ', 'tha_equipment_path_gap', ['tha-claim-facilities', 'tha-claim-police-list'], 'มีประโยชน์ต่อผู้อ่านที่ต้องแยกอุปกรณ์สถานีออกจากทางต่อเนื่องบนถนน'),
+      hook('publishable_alternate', 'เมื่อสถานีกับข่าวงานหลวงพ่อเกษรบอกคนละวัน ท่าพระจึงต้องแยกป้ายปัจจุบันออกจากพิธีปี 2565', 'tha_civic_name_grain', ['tha-claim-police-list', 'tha-claim-luangpho-event'], 'เก็บเพราะชี้ความต่างของแหล่งราชการคนละเวลาโดยไม่รวมเป็นตารางเดียว'),
+      hook('publishable_alternate', 'ข่าวงานหลวงพ่อเกษรทำให้เห็นพิธีหนึ่งวัน แต่วันที่ 15 เมษายน 2565 ทำให้มันไม่ใช่คำสัญญาสำหรับวันนี้', 'tha_archive_currentness', ['tha-claim-luangpho-event', 'tha-claim-decision'], 'ประโยคนี้รักษาบริบทของพิธีไว้พร้อมกันการแปลงอดีตเป็นตารางปัจจุบัน'),
+      hook('publishable_alternate', 'สิ่งที่ป้ายสถานีบอกกับสิ่งที่ข่าวงานหนึ่งวันบอก เป็นข้อมูลคนละจังหวะของท่าพระ', 'tha_sign_vs_city', ['tha-claim-exits', 'tha-claim-luangpho-event'], 'เก็บเป็นทางเลือกเชิงเวลาโดยยังยึดกับรายละเอียดเฉพาะพื้นที่'),
+      hook('publishable_alternate', 'ท่าพระอาจเหมาะกับการเลือกหนึ่งฝั่ง มากกว่าการพิสูจน์ว่าเราเดินได้ครบทุกฝั่ง', 'tha_one_side_fit', ['tha-claim-temple-distance', 'tha-claim-decision'], 'เหมาะกับการตัดสินใจบนหน้าจอแรก เพราะบอกความเหมาะชัดโดยไม่แต่งเส้นทางที่หลักฐานยังไม่รองรับ'),
+      hook('rejected_completionism', 'ท่าพระในหนึ่งวัน: เก็บครบห้าทางออก วัด ตลาด และพิธี', 'tha_completeness_lure', ['tha-claim-exits', 'tha-claim-temple-distance'], 'ปฏิเสธเพราะคำว่า “ครบ” ข้ามช่องว่างเรื่องทางข้าม เวลา และทางกลับ'),
+      hook('rejected_false_ease', 'จากลิฟต์ถึงวัดท่าพระห้าร้อยเมตรแบบไร้ขั้นตลอดทาง', 'tha_false_ease', ['tha-claim-facilities', 'tha-claim-decision'], 'ปฏิเสธเพราะอุปกรณ์สถานีและข้อสรุปเชิงเรื่องไม่ยืนยันผิวทางต่อเนื่อง'),
+      hook('rejected_totalising_image', 'ภาพสถานีภาพเดียวเล่าท่าพระและชุมชนริมคลองได้ทั้งหมด', 'tha_image_totalisation', ['tha-claim-police-list', 'tha-claim-decision'], 'ปฏิเสธเพราะรายชื่อสถานที่ไม่อนุญาตให้ภาพเดียวแทนคน สถาบัน และพื้นที่หลายฝั่ง'),
+      hook('rejected_archive_operation_leap', 'ข่าวแห่ผ้าไตรปี 2565 คือคำเชิญให้เข้าไปชมพิธีวันนี้', 'tha_archive_operation_leap', ['tha-claim-temple-distance', 'tha-claim-luangpho-event'], 'ปฏิเสธเพราะข่าวงานตามวันไม่มีตารางปัจจุบันหรือสิทธิ์เข้า'),
+    ],
+  },
+
+  btt: {
+    counterTruth: 'ความนิยมของบรรทัดทองมองเห็นได้ง่ายกว่างานจัดทางเท้า ต้นทุน และการหมุนเวียนร้านที่ทำให้ถนนใช้งานได้',
+    localAgency: 'คนทำร้าน คนส่งของ คนเดินเท้า ผู้เช่า และผู้ดูแลถนนมีสิทธิ์กำหนดจังหวะก่อนคิวหรือกล้องของผู้มาเยือน',
+    storySpines: [
+      spine('selected', 'บรรทัดทองน่าอ่านเมื่อความอยากกิน งานจัดทางเท้า การสร้างแบรนด์ และแรงกดดันผู้ประกอบการถูกวางไว้บนถนนเดียวกันโดยไม่กลบเสียงกัน', ['btt-claim-enforcement', 'btt-claim-branding', 'btt-claim-operators', 'btt-claim-synthesis'], 'เลือกเพราะทำให้ความคึกคักมีเจ้าของเสียงและต้นทุนที่ตรวจย้อนกลับได้ ไม่ย่อพื้นที่เหลือเพียงรายชื่อร้าน'),
+      spine('publishable_alternate', 'หนึ่งมื้อที่ตั้งใจอาจเล่าแรงกดดันของผู้เช่าและข้อจำกัดของรายชื่ออาหารได้ซื่อตรงกว่าการตามเก็บร้านดัง', ['btt-claim-rent', 'btt-claim-food-signals'], 'เก็บเป็นแกนตัดสินใจสำหรับผู้อ่าน แต่ต้องรอหน้าร้านปัจจุบันก่อนตั้งชื่อจุดจริง'),
+      spine('publishable_alternate', 'ทางเท้าบรรทัดทองคือพื้นที่ทำงานของเมือง: คำสั่งจัดระเบียบกับข่าวการหมุนเวียนร้านเผยให้เห็นงานที่ความนิยมสร้างขึ้น', ['btt-claim-enforcement', 'btt-claim-turnover', 'btt-claim-operators'], 'เก็บเพราะชี้ผลต่อการใช้ถนนโดยตรง แต่ไม่ใช้เอกสารตามวันที่แทนสภาพทางเท้าวันนี้'),
+      spine('rejected_marketing_triumph', 'Place branding พิสูจน์ว่าบรรทัดทองประสบความสำเร็จและทุกฝ่ายได้ประโยชน์', ['btt-claim-branding', 'btt-claim-synthesis'], 'ปฏิเสธเพราะกิจกรรมเจ้าของพื้นที่ไม่ใช่หลักฐานอิสระเรื่องการกระจายประโยชน์'),
+      spine('rejected_decline_verdict', 'ข่าวปิดร้านและแรงกดดันค่าเช่าพิสูจน์ว่าบรรทัดทองหมดเสน่ห์แล้ว', ['btt-claim-turnover', 'btt-claim-rent', 'btt-claim-operators'], 'ปฏิเสธเพราะหลักฐานเป็นเสียงและช่วงเวลาหลายแบบ ไม่ใช่ทะเบียนธุรกิจครบถ้วนหรือคำตัดสินทั้งถนน'),
+    ],
+    hookTrials: [
+      hook('selected_publishable', 'ก่อนถามว่าบรรทัดทองกินอะไร ลองถามว่าใครกำลังทำให้ถนนเส้นนี้เดินและทำงานได้', 'btt_appetite_meets_city_work', ['btt-claim-enforcement', 'btt-claim-branding', 'btt-claim-synthesis'], 'เลือกเพราะพาผู้อ่านจากความอยากกินไปเห็นงานเมืองและหลายเสียงตั้งแต่บรรทัดแรก'),
+      hook('publishable_alternate', 'หนึ่งมื้อบนบรรทัดทองมีเรื่องค่าเช่าและข้อจำกัดของลิสต์ร้านอยู่ข้างโต๊ะเดียวกัน', 'btt_one_meal_tenant_pressure', ['btt-claim-rent', 'btt-claim-food-signals'], 'เก็บเพราะช่วยจำกัดภารกิจของผู้อ่านและไม่เปลี่ยนบทสัมภาษณ์เป็นคำตัดสินทุกกิจการ'),
+      hook('publishable_alternate', 'ทางเท้าบรรทัดทองไม่ใช่ฉากว่างระหว่างร้าน แต่เป็นพื้นที่ที่เขตต้องจัดการซ้ำ', 'btt_pavement_management', ['btt-claim-enforcement', 'btt-claim-operators'], 'เฉพาะพื้นที่และมีประโยชน์ต่อมารยาท แต่ต้องย้ำว่าเอกสารไม่บอกสภาพทุกช่วงในวันนี้'),
+      hook('publishable_alternate', 'ความคึกคักกับการปิดร้านอยู่ในข่าวชุดเดียวกัน เพราะบรรทัดทองไม่มีเสียงเดียว', 'btt_turnover_countervoice', ['btt-claim-operators', 'btt-claim-turnover'], 'เก็บเพราะเปิดความขัดแย้งอย่างซื่อตรงโดยไม่ทำให้ข่าวช่วงหนึ่งกลายเป็นแนวโน้มถาวร'),
+      hook('publishable_alternate', 'Place branding บอกว่าเจ้าของพื้นที่อยากสร้างอะไร; เสียงผู้เช่าบอกว่าต้นทุนตกอยู่ตรงไหน', 'btt_owner_tenant_contrast', ['btt-claim-branding', 'btt-claim-rent'], 'ความต่างของแหล่งทำให้ประโยคเปิดนี้มีแรง แต่ต้องระบุที่มาของแต่ละเสียงไว้ตลอดเรื่อง'),
+      hook('publishable_alternate', 'รายชื่ออาหารช่วยเริ่มค้นหา ทว่าข่าวหมุนเวียนร้านห้ามเราใช้ลิสต์เก่าเป็นแผนวันนี้', 'btt_list_currentness', ['btt-claim-turnover', 'btt-claim-food-signals'], 'เก็บเป็นคำเตือนที่ใช้ได้จริง เพราะผูกแหล่งสำหรับเริ่มค้นหากับหลักฐานการเปลี่ยนแปลงตามวันที่'),
+      hook('publishable_alternate', 'ยิ่งบรรทัดทองดัง งานรักษาทางเดิน น้ำเสีย และหน้าร้านยิ่งไม่ควรหายจากเรื่อง', 'btt_popularity_maintenance', ['btt-claim-enforcement', 'btt-claim-synthesis'], 'เก็บเพราะทำให้งานธรรมดามองเห็นได้จากหลักฐานเขตและข้อสังเคราะห์หลายเสียง'),
+      hook('publishable_alternate', 'เสน่ห์ของบรรทัดทองอาจอยู่ที่การเลือกอย่างพอดี ไม่ใช่ชนะจำนวนร้าน', 'btt_restraint_over_collection', ['btt-claim-rent', 'btt-claim-synthesis'], 'เหมาะกับกลุ่มผู้อ่านเป้าหมายที่ต้องตัดสินใจ แต่ยังไม่ตั้งชื่อร้านจนกว่าจะยืนยันการเปิดและทางกลับ'),
+      hook('rejected_marketing_totality', 'กิจกรรม place branding คือหลักฐานว่าบรรทัดทองดีต่อทุกคน', 'btt_marketing_totality', ['btt-claim-branding', 'btt-claim-synthesis'], 'ปฏิเสธเพราะมุมเจ้าของพื้นที่ไม่สามารถแทนผู้เช่า คนทำงาน หรือผู้อยู่อาศัยทั้งหมด'),
+      hook('rejected_decline_totality', 'ร้านที่ปิดในข่าวหมายความว่าบรรทัดทองกำลังล่มสลายทั้งถนน', 'btt_decline_totality', ['btt-claim-turnover', 'btt-claim-synthesis'], 'ปฏิเสธเพราะข่าวตามช่วงเวลาไม่มีฐานทะเบียนครบพอสำหรับคำตัดสินระดับถนน'),
+      hook('rejected_food_conquest', 'ตามเก็บร้านดังบรรทัดทองให้ครบ แล้วจะเข้าใจย่านนี้ทั้งหมด', 'btt_food_conquest', ['btt-claim-food-signals', 'btt-claim-synthesis'], 'ปฏิเสธเพราะลิสต์อาหารไม่อธิบายทางเท้า ต้นทุนธุรกิจ หรือการใช้ชีวิตร่วมกัน'),
+      hook('rejected_frictionless_street', 'บรรทัดทองเดินสบายทุกช่วง เพราะเขตเคยจัดระเบียบทางเท้าแล้ว', 'btt_frictionless_street', ['btt-claim-enforcement', 'btt-claim-rent'], 'ปฏิเสธเพราะคำสั่งตามวันที่ไม่ใช่ผลสำรวจทางเดิน คิว กลิ่น หรือจุดส่งของในปัจจุบัน'),
+    ],
+  },
+
+  wat: {
+    counterTruth: 'ความใกล้กันของสถานี วัด ร้านเครื่องพิธี และลานแสดง ไม่ได้ให้สิทธิ์ผู้มาเยือนแบบเดียวกัน',
+    localAgency: 'ผู้สักการะ คนทำงาน ผู้ดูแลวัด และผู้จัดพื้นที่เป็นผู้กำหนดว่าเมื่อใดควรผ่าน หยุด หรือวางกล้อง',
+    storySpines: [
+      spine('selected', 'วัดมังกรอ่านได้จากรอยต่อของทางออกสถานี การสักการะ และงานเครื่องพิธี โดยแต่ละส่วนมีหน้าที่และสิทธิ์ต่างกัน', ['wat-claim-exits', 'wat-claim-temple-identity', 'wat-claim-ritual-goods', 'wat-claim-synthesis'], 'เลือกเพราะเชื่อมสามสถาบันเฉพาะพื้นที่และทำให้ความเคารพเป็นโครงเรื่อง ไม่ใช่กล่องมารยาทท้ายหน้า'),
+      spine('publishable_alternate', 'พื้นที่หน้าสถานีเปลี่ยนความหมายตามวันที่: การจองแสดง เทศกาล และสัญญาณฝูงชนต้องไม่ถูกตรึงเป็นบรรยากาศถาวร', ['wat-claim-performance', 'wat-claim-event', 'wat-claim-crowd'], 'เก็บเพราะอธิบายความผันผวนได้ดี แต่ไม่ควรขึ้นเป็นแกนหลักเหนือสถานที่สักการะและงานประจำวัน'),
+      spine('publishable_alternate', 'บทความ ศมส. วันที่ 31 มีนาคม 2565 ทำให้เห็นว่างานเครื่องกระดาษและของไหว้เจ้าเป็นงานเมือง ไม่ใช่ของประกอบฉาก โดยยังไม่ตอบสถานะร้านปัจจุบัน', ['wat-claim-temple-identity', 'wat-claim-ritual-goods'], 'เก็บเป็นแกนงานธรรมดาเพราะมีรายละเอียดเฉพาะและคงวันที่ของบทความไว้'),
+      spine('rejected_food_route', 'ใช้สามทางออกของวัดมังกรเป็นโครงเดินกินเที่ยวครบสถานี วัด และเยาวราช', ['wat-claim-exits', 'wat-claim-synthesis'], 'ปฏิเสธเพราะป้ายทิศทางไม่ยืนยันทางข้าม เวลาเปิด ฝูงชน หรือร้านปัจจุบัน'),
+      spine('rejected_festival_everyday', 'เล่าวัดมังกรผ่านภาพตรุษจีนราวกับพิธี การแสดง และความหนาแน่นเกิดทุกวัน', ['wat-claim-event', 'wat-claim-performance', 'wat-claim-crowd'], 'ปฏิเสธเพราะแหล่งงานเทศกาลและประสบการณ์ผู้ใช้มีวันที่และส่งสัญญาณที่ต่างกัน'),
+    ],
+    hookTrials: [
+      hook('selected_publishable', 'ออกจากสถานีวัดมังกรได้สามทิศ แต่สิทธิ์ในการผ่าน สักการะ และถ่ายภาพไม่ได้แยกง่ายเหมือนป้าย', 'wat_permissions_at_arrival', ['wat-claim-exits', 'wat-claim-temple-identity', 'wat-claim-ritual-goods', 'wat-claim-synthesis'], 'เลือกเพราะเริ่มจากรายละเอียดสถานีแล้วพาเข้าสู่คำถามเรื่องสิทธิ์ที่กำหนดทั้งเรื่อง'),
+      hook('publishable_alternate', 'ทางออกวัดมังกรบอกทิศทาง ไม่ได้บอกว่าธรณีวัดหรือฝูงชนจะรับเราอย่างไร', 'wat_exit_not_route', ['wat-claim-exits', 'wat-claim-synthesis'], 'เก็บเพราะช่วยผู้อ่านแยกการบอกทิศออกจากการเข้าถึงโดยไม่แต่งสภาพหน้างาน'),
+      hook('publishable_alternate', 'ที่วัดมังกร เครื่องประกอบพิธีคือสินค้าของคนทำงานก่อนจะเป็นรายละเอียดสวยในภาพ', 'wat_ritual_goods_as_work', ['wat-claim-temple-identity', 'wat-claim-ritual-goods'], 'เก็บเพราะทำให้งานธรรมดาและมารยาทอยู่กลางเรื่องจากหลักฐานเจริญไชย'),
+      hook('publishable_alternate', 'ลานหน้าสถานีอาจมีการแสดงได้ แต่วันที่จองกับวันที่เราไปไม่ใช่วันเดียวกันโดยอัตโนมัติ', 'wat_managed_space_time', ['wat-claim-performance', 'wat-claim-event'], 'มีประโยชน์ต่อการคุมคำสัญญาเรื่องกิจกรรมและแยกแพลตฟอร์มจองออกจากตารางจริง'),
+      hook('publishable_alternate', 'ภาพตรุษจีนของวัดมังกรมีวันที่—และวันธรรมดาก็ไม่จำเป็นต้องเงียบ', 'wat_festival_crowd_date', ['wat-claim-event', 'wat-claim-crowd'], 'เก็บเพราะวางหลักฐานเทศกาลคู่กับสัญญาณแย้ง โดยไม่สรุปความหนาแน่นถาวร'),
+      hook('publishable_alternate', 'ร้านเครื่องพิธีกับสถานที่สักการะอยู่ใกล้กัน แต่คนทำงานและผู้สักการะไม่ได้เป็นฉากเดียวกัน', 'wat_work_worship_boundary', ['wat-claim-ritual-goods', 'wat-claim-synthesis'], 'เก็บเป็นประโยคเปิดที่นำด้วยความเคารพ เพราะเชื่อมงานกับขอบเขตการมองของผู้มาเยือน'),
+      hook('publishable_alternate', 'คำถามสำคัญของวัดมังกรไม่ใช่ “คนเยอะไหม” แต่คือหลักฐานชิ้นไหนกำลังพูดถึงวันใด', 'wat_crowd_evidence_date', ['wat-claim-temple-identity', 'wat-claim-crowd'], 'ช่วยให้ผู้อ่านอ่านความผันผวนโดยไม่เลือกเฉพาะรีวิวที่เข้ากับภาพจำ'),
+      hook('publishable_alternate', 'พื้นที่แสดงที่มีผู้ดูแลทำให้หน้าสถานีเป็นพื้นที่ใช้งาน ไม่ใช่จุดแสดงที่เปิดรออยู่ตลอดเวลา', 'wat_governed_frontage', ['wat-claim-performance', 'wat-claim-synthesis'], 'เก็บเพราะแสดงบทบาทผู้ดูแลพื้นที่และกันคำสัญญาว่าจะมีการแสดง'),
+      hook('rejected_route_from_sign', 'สามทางออกของวัดมังกรคือเส้นกินเที่ยวพร้อมใช้สามช่วง', 'wat_route_from_sign', ['wat-claim-exits', 'wat-claim-performance'], 'ปฏิเสธเพราะป้ายกับพื้นที่จองไม่ยืนยันการเดินต่อ ร้าน หรือทางกลับ'),
+      hook('rejected_festival_default', 'วัดมังกรมีบรรยากาศตรุษจีนและการแสดงทุกวันที่ไป', 'wat_festival_default', ['wat-claim-event', 'wat-claim-synthesis'], 'ปฏิเสธเพราะข่าวเทศกาลตามวันที่ไม่ใช่สภาพพื้นฐานของทุกวัน'),
+      hook('rejected_photography_entitlement', 'เมื่อวัดอยู่ในข้อมูลท่องเที่ยว ผู้มาเยือนจึงถ่ายพิธีได้ตามต้องการ', 'wat_photography_entitlement', ['wat-claim-temple-identity', 'wat-claim-event'], 'ปฏิเสธเพราะตัวตนสถาบันไม่ใช่การอนุญาตถ่ายภาพหรือการรับรองเวลาเข้าชม'),
+      hook('rejected_community_scenery', 'เจริญไชยเป็นฉากเครื่องพิธีที่คงเดิมและเงียบเสมอ', 'wat_community_scenery', ['wat-claim-ritual-goods', 'wat-claim-crowd'], 'ปฏิเสธเพราะบทความปี 2565 และสัญญาณฝูงชนตามวันไม่รองรับภาพชุมชนตายตัว'),
+    ],
+  },
+
+  sri: {
+    counterTruth: 'การอยู่ในกรอบแผนที่เดียวกันของสถานี วัด และ Central Bangna ไม่ได้พิสูจน์ว่ามีทางเชื่อมที่ใช้ได้',
+    localAgency: 'ผู้โดยสาร ผู้สักการะ คนทำงาน และผู้ดูแลระบบกำหนดสิทธิ์การใช้พื้นที่; ศูนย์ซ่อมบำรุงไม่ใช่สถานที่ของผู้มาเยือน',
+    storySpines: [
+      spine('selected', 'ศรีเอี่ยมควรเริ่มจากการเลือกหนึ่งจุดประสงค์ เพราะการต่อรถ ขอบวัด และ Central Bangna ต้องใช้หลักฐานคนละชุดและยังไม่เป็นทริปเดินเดียว', ['sri-claim-parkride', 'sri-claim-temple-name', 'sri-claim-central', 'sri-claim-synthesis'], 'เลือกเพราะช่วยตัดสินใจได้ทันทีและผูกสามงานเฉพาะพื้นที่เข้ากับข้อจำกัดการเชื่อมโดยไม่แต่งทางเดิน'),
+      spine('publishable_alternate', 'สถานีกับอาคารจอดแล้วจรเล่าโครงสร้างการต่อรถได้ดี ตราบใดที่ไม่เปลี่ยนศูนย์ซ่อมบำรุงเป็นจุดชมและไม่ตรึงตารางเวลา', ['sri-claim-parkride', 'sri-claim-depot', 'sri-claim-transit-cap'], 'เก็บเป็นแกนโครงสร้างพื้นฐานเพราะหลักฐานผู้ให้บริการตรง แต่แคบเกินไปสำหรับตัวตนศรีเอี่ยมทั้งหมด'),
+      spine('publishable_alternate', 'ชื่อเก่าของวัดกับรายการบรรเทาน้ำท่วมเป็นหลักฐานผังเมืองคนละวันที่ ไม่ใช่คำบอกเวลาเปิดหรือสภาพฝนวันนี้', ['sri-claim-temple-name', 'sri-claim-flood-cap'], 'เก็บเพราะทำให้การอ่านเอกสารเมืองมีวินัยและช่วยตัดสินใจหยุดเมื่อข้อมูลสดไม่พอ'),
+      spine('rejected_shuttle_bridge', 'ใช้โพสต์รถรับส่งที่ปีไม่ชัดเป็นสะพานรับรองจากสถานีศรีเอี่ยมไป Central Bangna', ['sri-claim-central', 'sri-claim-synthesis'], 'ปฏิเสธเพราะหลักฐานไม่ยืนยันปี สถานะ ตาราง หรือทางกลับในวันที่ผู้อ่านไป'),
+      spine('rejected_weather_certainty', 'ใช้รายการบรรเทาน้ำท่วมพิสูจน์ว่าหน้าวัดศรีเอี่ยมปลอดภัยจากฝนและน้ำท่วมแล้ว', ['sri-claim-flood-cap', 'sri-claim-transit-cap'], 'ปฏิเสธเพราะเอกสารมาตรการตามวันที่ไม่ใช่รายงานสภาพหรือพยากรณ์ปัจจุบัน'),
+    ],
+    hookTrials: [
+      hook('selected_publishable', 'ศรีเอี่ยมอยู่ในเรื่องเดียวกันได้ แต่การต่อรถ การสักการะ และการค้าไม่ควรถูกบังคับให้เป็นทางเดินเดียว', 'sri_three_purposes_one_frame', ['sri-claim-parkride', 'sri-claim-temple-name', 'sri-claim-central', 'sri-claim-synthesis'], 'เลือกเพราะบอกตัวตนและขอบเขตของแผนได้พร้อมกัน โดยไม่สัญญาการเชื่อมที่ยังไม่มีหลักฐาน'),
+      hook('publishable_alternate', 'อาคารจอดแล้วจรศรีเอี่ยมมีตัวเลขชัดกว่าคำตอบว่าออกจากสถานีแล้วควรไปต่ออย่างไร', 'sri_structure_vs_onward_use', ['sri-claim-parkride', 'sri-claim-transit-cap'], 'เก็บเพราะตัดกันระหว่างข้อเท็จจริงโครงสร้างกับข้อมูลเดินทางสดที่ยังขาด'),
+      hook('publishable_alternate', 'ใกล้สถานีศรีเอี่ยมมีทั้งอาคารจอดรถและศูนย์ซ่อมบำรุง—แต่มีเพียงอย่างแรกที่เป็นส่วนของการเดินทางสาธารณะ', 'sri_public_nonpublic_infrastructure', ['sri-claim-parkride', 'sri-claim-depot'], 'มีประโยชน์ต่อความเคารพและความปลอดภัย เพราะแยกโครงสร้างที่เห็นออกจากสิทธิ์เข้าถึง'),
+      hook('publishable_alternate', 'ชื่อเก่าของวัดศรีเอี่ยมกับรายการน้ำท่วมเล่าอดีตเอกสาร ไม่ได้เล่าสภาพหน้าวัดวันนี้', 'sri_dated_planning_layers', ['sri-claim-temple-name', 'sri-claim-flood-cap'], 'เก็บเพราะช่วยอ่านหลักฐานผังเมืองโดยไม่ใช้วันที่เก่าแทนเวลาเปิดหรือสภาพอากาศ'),
+      hook('publishable_alternate', 'Central Bangna มีตัวตนชัด แต่สะพานข้อมูลจากสถานีศรีเอี่ยมยังขาดปีและสถานะของรถรับส่ง', 'sri_commercial_link_gap', ['sri-claim-central', 'sri-claim-synthesis'], 'เก็บเพราะบอกทั้งสิ่งที่ยืนยันได้และช่องว่างที่เปลี่ยนการตัดสินใจในประโยคเดียว'),
+      hook('publishable_alternate', 'ตารางรถไฟเปลี่ยนได้ และโพสต์รถรับส่งก็ยังไม่ชัด—การต่อที่ศรีเอี่ยมจึงต้องตรวจสองชั้น', 'sri_two_live_transfer_checks', ['sri-claim-transit-cap', 'sri-claim-central'], 'เหมาะกับผู้อ่านไม่ใช้รถเพราะระบุจุดตรวจสดสองประเภทโดยไม่สร้างตารางขึ้นเอง'),
+      hook('publishable_alternate', 'ตัวเลข 2,828 ช่องจอดอธิบายขนาดระบบ ไม่ได้พิสูจน์ว่าสามจุดประสงค์เชื่อมกันด้วยการเดิน', 'sri_scale_not_walkability', ['sri-claim-parkride', 'sri-claim-synthesis'], 'เก็บเพราะใช้รายละเอียดจำง่ายเพื่อต้านข้อสรุปเรื่องความสามารถในการเดินเชื่อมที่หลักฐานไม่รองรับ'),
+      hook('publishable_alternate', 'ขอบวัดศรีเอี่ยมต้องดูป้ายและพิธีของวันนี้ ไม่ใช่อาศัยรายงานผังเมืองเพียงอย่างเดียว', 'sri_temple_current_permission', ['sri-claim-temple-name', 'sri-claim-synthesis'], 'เก็บเพราะให้ความเคารพเป็นแกน และแยกเอกสารชื่อสถานที่ออกจากสิทธิ์เข้าปัจจุบัน'),
+      hook('rejected_shuttle_promise', 'รถรับส่งเชื่อมศรีเอี่ยมกับ Central Bangna ฟรีและพร้อมเสมอ', 'sri_shuttle_promise', ['sri-claim-transit-cap', 'sri-claim-central'], 'ปฏิเสธเพราะหลักฐานรถรับส่งไม่มีปีและสถานะปัจจุบันที่ชัด'),
+      hook('rejected_flood_certainty', 'รายการบรรเทาน้ำท่วมยืนยันว่าวัดศรีเอี่ยมปลอดภัยทุกครั้งที่ฝนตก', 'sri_flood_certainty', ['sri-claim-flood-cap', 'sri-claim-synthesis'], 'ปฏิเสธเพราะรายการมาตรการไม่ใช่สภาพปัจจุบันหรือการรับรองความปลอดภัย'),
+      hook('rejected_depot_visit', 'ศูนย์ซ่อมบำรุงใกล้สถานีคือจุดชมระบบรถไฟของศรีเอี่ยม', 'sri_depot_visit', ['sri-claim-depot', 'sri-claim-synthesis'], 'ปฏิเสธเพราะข้อมูลตำแหน่งไม่ได้เปลี่ยนพื้นที่ปฏิบัติงานเป็นสถานที่สาธารณะ'),
+      hook('rejected_single_walk', 'จากอาคารจอดแล้วจรไปวัดและ Central Bangna เป็นวงเดินสบายครบในครั้งเดียว', 'sri_single_walk', ['sri-claim-parkride', 'sri-claim-central'], 'ปฏิเสธเพราะทางข้าม ร่มเงา รถรับส่ง และทางกลับยังไม่มีหลักฐานครบ'),
+    ],
+  },
+})

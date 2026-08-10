@@ -17,7 +17,7 @@
   background: #9a4f1e;
 }
 
-.locale-boundary.is-regenerate-required .locale-boundary-qa-note {
+.locale-boundary.is-regenerate-required .locale-boundary-caution {
   border-left-color: #b86c2c;
   background: color-mix(in srgb, #b86c2c 12%, var(--surface));
 }
@@ -76,29 +76,54 @@ html[lang="en"] .locale-boundary-head h2 {
 }
 
 .locale-boundary-figure {
-  display: grid;
   min-height: 400px;
+  margin: 0;
+  overflow: hidden;
+  border-right: 1px solid var(--hairline);
+  background: var(--surface-soft);
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.locale-boundary-map-stage {
+  position: relative;
+  min-height: 400px;
+}
+
+.locale-boundary-map {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.locale-boundary-map.is-ready {
+  opacity: 1;
+}
+
+.locale-boundary-map-fallback {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: grid;
   place-items: center;
   align-content: center;
   gap: 8px;
-  margin: 0;
   padding: 24px;
-  border-right: 1px solid var(--hairline);
   background:
     linear-gradient(color-mix(in srgb, var(--accent) 8%, transparent) 1px, transparent 1px),
     linear-gradient(90deg, color-mix(in srgb, var(--accent) 8%, transparent) 1px, transparent 1px),
     var(--surface-soft);
   background-size: 28px 28px;
-  color: var(--ink-soft);
-  text-align: center;
 }
 
-.locale-boundary-figure svg {
+.locale-boundary-map-fallback svg {
   width: 100%;
   max-height: 430px;
 }
 
-.locale-boundary-figure path {
+.locale-boundary-map-fallback path {
   fill: color-mix(in srgb, var(--accent) 25%, transparent);
   stroke: var(--accent);
   stroke-linejoin: round;
@@ -106,9 +131,9 @@ html[lang="en"] .locale-boundary-head h2 {
   vector-effect: non-scaling-stroke;
 }
 
-.locale-boundary-figure > p {
+.locale-boundary-figure > p,
+.locale-boundary-map-fallback > p {
   max-width: 420px;
-  margin: 0;
   padding: 18px;
   border-radius: 10px;
   background: color-mix(in srgb, var(--surface) 88%, transparent);
@@ -116,10 +141,67 @@ html[lang="en"] .locale-boundary-head h2 {
   font-weight: 600;
 }
 
+.locale-boundary-figure > p {
+  margin: 146px auto;
+}
+
+.locale-boundary-map-fallback > p {
+  margin: 0;
+}
+
 .locale-boundary-figure figcaption {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px 18px;
+  padding: 9px 12px;
+  border-top: 1px solid var(--hairline);
+  background: var(--surface);
   color: var(--ink-faint);
   font-size: 11px;
   font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.locale-boundary-basemap-credit {
+  flex: 0 0 auto;
+}
+
+.locale-boundary-basemap-credit a {
+  color: var(--accent);
+  text-underline-offset: 2px;
+}
+
+.locale-boundary-map .maplibregl-ctrl-top-right {
+  top: 7px;
+  right: 7px;
+}
+
+.locale-boundary-map .maplibregl-ctrl-group {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+  border-radius: 9px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.14);
+}
+
+.locale-boundary-map .maplibregl-ctrl-group button {
+  width: 36px;
+  height: 36px;
+}
+
+.locale-boundary-map .maplibregl-ctrl-attrib {
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.locale-boundary-map .maplibregl-ctrl-attrib a {
+  color: #1f3f4a;
+}
+
+:root[data-theme="dark"] .locale-boundary-map .maplibregl-ctrl-attrib a {
+  color: #152f38;
 }
 
 .locale-boundary-error {
@@ -145,56 +227,18 @@ html[lang="en"] .locale-boundary-head h2 {
 }
 
 .locale-boundary-disclaimer p,
-.locale-boundary-qa-note {
+.locale-boundary-caution {
   margin: 0;
   font-size: 12px;
   font-weight: 600;
   line-height: 1.65;
 }
 
-.locale-boundary-context dl {
-  margin: 18px 0 0;
-}
-
-.locale-boundary-context dl > div {
-  padding: 12px 0;
-  border-top: 1px solid var(--hairline);
-}
-
-.locale-boundary-context dt {
-  color: var(--ink-faint);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.locale-boundary-context dd {
-  margin: 3px 0 0;
-  overflow-wrap: anywhere;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.55;
-}
-
-.locale-boundary-qa-note {
+.locale-boundary-caution {
   margin-top: 16px;
   padding: 13px 14px;
   border-left: 3px solid var(--accent);
   background: color-mix(in srgb, var(--accent-soft) 60%, transparent);
-}
-
-.locale-boundary-context details {
-  margin-top: 18px;
-  border-top: 1px solid var(--hairline);
-  padding-top: 14px;
-}
-
-.locale-boundary-context summary {
-  cursor: pointer;
-  color: var(--accent);
-  font-size: 12px;
-  font-weight: 700;
 }
 
 @media (max-width: 760px) {
@@ -214,9 +258,28 @@ html[lang="en"] .locale-boundary-head h2 {
 
   .locale-boundary-figure {
     min-height: 300px;
-    padding: 14px;
     border-right: 0;
     border-bottom: 1px solid var(--hairline);
+  }
+
+  .locale-boundary-map-stage {
+    min-height: 300px;
+  }
+
+  .locale-boundary-map-fallback {
+    padding: 14px;
+  }
+
+  .locale-boundary-figure > p {
+    margin: 96px auto;
+  }
+
+  .locale-boundary-figure figcaption {
+    display: grid;
+  }
+
+  .locale-boundary-basemap-credit {
+    flex: initial;
   }
 
   .locale-boundary-context {

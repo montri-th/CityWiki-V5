@@ -13,14 +13,14 @@ const claimCopyTh = Object.freeze({
     'tha-claim-facilities': 'BEM ระบุบันไดเลื่อนที่ทางออก 1, 2B, 3 และ 4 และระบุลิฟต์กับทางลาดที่ทางออก 1, 3 และ 4 รายการนี้ครอบคลุมอุปกรณ์ในสถานี ส่วนทางเท้าหลังประตูต้องดูแยกต่างหาก',
     'tha-claim-temple-distance': 'หน้าสถานที่ยอดนิยมของ BEM วางวัดท่าพระไว้ห่างทางออก 1 ประมาณ 500 เมตร ระยะนี้ไม่ได้บอกผิวทาง ทางข้าม เวลาเปิด หรือมารยาทการถ่ายภาพพิธี',
     'tha-claim-police-list': 'หน้าสถานีตำรวจนครบาลท่าพระลงวันที่บริบทประชากรเดือนเมษายน 2568 และเรียก MRT ท่าพระ วัดท่าพระ และวัดประดู่ฉิมพลีว่าเป็นสถานที่สำคัญในเขตรับผิดชอบ รายชื่อนี้ไม่ใช่เส้นทางท่องเที่ยว',
-    'tha-claim-museum': 'ระเบียนพิพิธภัณฑ์ของ ศมส. กล่าวถึงขบวนแห่ผ้าห่มหลวงพ่อเกสร ประเพณีบางกอกใหญ่ และคลองบางกอกใหญ่หรือบางหลวง ระเบียนเก่าไม่ได้บอกว่าพิพิธภัณฑ์เปิดวันนี้',
+    'tha-claim-luangpho-event': 'ข่าวสำนักงานเขตบางกอกใหญ่วันที่ 15 เมษายน 2565 บันทึกงานนมัสการ ปิดทอง และแห่ผ้าไตรถวายหลวงพ่อเกษรตามวันนั้น เหตุการณ์ชิ้นนี้ไม่ใช่ตารางพิธีประจำวันหรือสิทธิ์เข้าวัด',
     'tha-claim-decision': 'ท่าพระจึงเหมาะกับการเลือกหนึ่งฝั่งก่อนลง มากกว่าการพยายามเก็บตลาด วัด สำนักงานเขต และศูนย์การค้าในคราวเดียว',
   },
   '9d4e1da3-399c-4be3-a49e-60291297a750': {
     'btt-claim-enforcement': 'สำนักงานเขตปทุมวันเคยสั่งให้ร้านอยู่ในแนวอาคาร ไม่กีดขวางการเดิน และจัดการรถจักรยานยนต์ สิ่งของบนทางเท้า รวมถึงน้ำเสีย คำสั่งตามวันนั้นไม่ได้บอกว่าทุกช่วงถนนโล่งวันนี้',
     'btt-claim-branding': 'จุฬาฯ ระบุว่าเมื่อ 9 กรกฎาคม 2568 ทีมจุฬาฯ และ PMCU ทำงานกับพันธมิตรธุรกิจอาหารและผู้เช่าเรื่อง place branding นี่เป็นมุมของเจ้าของโครงการและผู้ร่วมกิจกรรม ไม่ได้บอกว่าผลประโยชน์กระจายเท่ากัน',
     'btt-claim-operators': 'บันทึกการประชุมของกระทรวงพาณิชย์เดือนสิงหาคม 2568 ระบุข้อกังวลของผู้ประกอบการเรื่องกำลังซื้อและต้นทุน ตัวเลขในหน้าเป็นข้อมูลที่ผู้เข้าร่วมรายงาน ไม่ใช่ยอดคนเดินที่หน่วยงานอิสระสำรวจ',
-    'btt-claim-food-signals': 'Michelin และ Wongnai แสดงให้เห็นว่าบรรทัดทองมักถูกเล่าผ่านอาหารและรายชื่อร้าน แต่ไม่ได้บอกเวลาเปิด คุณภาพปัจจุบัน ทางเดิน หรือว่าผู้อ่านควรตามเก็บทุกร้าน',
+    'btt-claim-food-signals': 'Thai PBS และ Wongnai แสดงให้เห็นว่าบรรทัดทองมักถูกเล่าผ่านอาหารและรายชื่อร้าน ขณะที่รายการ Thai PBS ปี 2567 ย้ำว่ายังมีชุมชนเก่าและกิจการอื่นอยู่ด้วย แหล่งเหล่านี้ไม่ได้บอกเวลาเปิด คุณภาพปัจจุบัน ทางเดิน หรือว่าผู้อ่านควรตามเก็บทุกร้าน',
     'btt-claim-synthesis': 'เมื่ออ่านมุมของเขต เจ้าของพื้นที่ ผู้ประกอบการ และสำนักข่าวร่วมกัน ความคึกคักของบรรทัดทองก็มาพร้อมงานจัดทางเท้า ต้นทุนธุรกิจ และความเห็นที่ไม่เป็นเสียงเดียว',
   },
   'b96bc794-3afb-46fe-aa5c-55e6a6e67be9': {
@@ -29,7 +29,7 @@ const claimCopyTh = Object.freeze({
   },
   'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': {
     'wat-claim-exits': 'ข้อมูลสถานีแยกทางออกวัดมังกรเป็นสามทิศ: ทางออก 1 ไปถนนเจริญกรุง ทางออก 2 ไปวัดกันมาตุยาราม และทางออก 3 ไปวัดมังกรกมลาวาส รายชื่อนี้ไม่ได้บอกทางเดินต่อเนื่องหรือความหนาแน่น',
-    'wat-claim-ritual-goods': 'ระเบียนเก่าของ ศมส. กล่าวถึงชุมชนเจริญไชยในฐานะชุมชนร้านเครื่องประกอบพิธีและบันทึกความยากของงานอนุรักษ์กับการประสานหลายเขต ระเบียนนี้ไม่ได้บอกเสียงชุมชนหรือการเปิดพิพิธภัณฑ์วันนี้',
+    'wat-claim-ritual-goods': 'บทความ ศมส. วันที่ 31 มีนาคม 2565 เล่าชุมชนเจริญไชยผ่านงานเครื่องกระดาษและของไหว้เจ้า และเล่าว่ากลุ่มอนุรักษ์ใช้บ้านเก่าเล่าเรื่องเป็นพื้นที่ทำกิจกรรมฟื้นฟูวัฒนธรรม งานช่างฝีมือ และประเพณี เนื้อหาตามวันนี้ไม่ได้บอกว่าร้านหรือพื้นที่กิจกรรมเปิดอยู่ในปัจจุบัน',
     'wat-claim-performance': 'กรุงเทพมหานครเปิดพื้นที่หน้าสถานีวัดมังกรให้จองช่วงแสดงดนตรีตามเงื่อนไขของแพลตฟอร์ม พื้นที่จึงมีระบบจัดการ แต่การจองไม่ได้แปลว่าจะมีการแสดงเมื่อผู้อ่านไปถึง',
     'wat-claim-crowd': 'รีวิวและวิดีโอตามวันที่มีทั้งช่วงคนหนาแน่นและวันธรรมดาที่เงียบกว่า ประสบการณ์ตามวันเหล่านี้ไม่ได้บอกว่าวัดมังกรแน่นหรือเงียบเสมอ',
     'wat-claim-synthesis': 'วัดมังกรอยู่ตรงรอยต่อของสถานี สถานที่สักการะ งานเครื่องประกอบพิธี และพื้นที่แสดงที่มีผู้ดูแล โดยแต่ละส่วนมีจังหวะและสิทธิ์ต่างกัน ไม่ใช่เส้นกินเที่ยวเดียว',
@@ -46,7 +46,7 @@ const paragraphClaims = Object.freeze({
   'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': [
     ['tha-claim-exits', 'tha-claim-facilities'],
     ['tha-claim-temple-distance', 'tha-claim-police-list'],
-    ['tha-claim-museum', 'tha-claim-decision'],
+    ['tha-claim-luangpho-event', 'tha-claim-decision'],
   ],
   '9d4e1da3-399c-4be3-a49e-60291297a750': [
     ['btt-claim-enforcement', 'btt-claim-synthesis'],
@@ -96,7 +96,7 @@ const honestNoteClaims = Object.freeze({
   'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': [
     'tha-claim-facilities',
     'tha-claim-temple-distance',
-    'tha-claim-museum',
+    'tha-claim-luangpho-event',
   ],
   '9d4e1da3-399c-4be3-a49e-60291297a750': [
     'btt-claim-enforcement',
@@ -119,6 +119,13 @@ const honestNoteClaims = Object.freeze({
     'sri-claim-central',
     'sri-claim-synthesis',
   ],
+})
+
+const aftertasteClaims = Object.freeze({
+  'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': ['tha-claim-exits', 'tha-claim-decision'],
+  '9d4e1da3-399c-4be3-a49e-60291297a750': ['btt-claim-operators', 'btt-claim-rent', 'btt-claim-synthesis'],
+  'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': ['wat-claim-temple-identity', 'wat-claim-ritual-goods', 'wat-claim-synthesis'],
+  '7430567c-5878-422e-97ba-2dbad5f0d9fe': ['sri-claim-parkride', 'sri-claim-temple-name', 'sri-claim-central', 'sri-claim-synthesis'],
 })
 
 const bangYiQuestionClaims = Object.freeze([
@@ -203,7 +210,7 @@ const watMediaAsset = Object.freeze({
   creator: 'Deepak-nsk',
   licenseName: 'CC0 1.0',
   licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
-  requiredAttributionText: 'Deepak-nsk, CC0 1.0; centred responsive crop only',
+  requiredAttributionText: 'Deepak-nsk, CC0 1.0',
   usageRightsStatus: 'confirmed_reusable',
   rightsEvidence: 'The exact Commons page and 4096 x 3072 original were reopened on 2026-08-10; Commons identifies Deepak-nsk, own work and CC0.',
   pixelDimensions: { width: 4096, height: 3072 },
@@ -211,29 +218,53 @@ const watMediaAsset = Object.freeze({
   originalByteLength: 6741598,
   originalSha256: 'e177dc1454d09030e3773a7593a551b7855ab7dd7577ff2554291f00297877bb',
   captureDate: '2025-05-26',
+  cameraCoordinates: { lat: 13.743430, lon: 100.509542, source: 'Wikimedia Commons exact-file metadata' },
+  spatialVerification: {
+    method: 'ring_aware_point_in_polygon_with_holes_v1',
+    boundarySha256: '08ddf1b8e707f093ec1bdf75b35cbc63ba8ca3ae9daed9ff5241924178dd6d74',
+    contained: true,
+    distanceToBoundaryM: 74.22,
+  },
   locationEvidence: 'Commons camera point 13.743430, 100.509542; a ring-aware point-in-MultiPolygon check against the packaged boundary returned inside.',
   boundaryRelation: 'inside_reference_boundary_exact_coordinates',
   locationMatch: 'inside_reference_boundary_exact_coordinates_checked',
   privacyRisk: 'pass_no_recognisable_people; religious portraits at frame edges require respectful crop treatment',
-  cropEditRecord: 'Use a centred responsive crop that retains the facade, incense vessel and threshold while excluding the side portrait banners; disclose crop and do not imply the portraits were absent from the original setting.',
+  cropEditRecord: 'FAIL: the actual 4096×3072 original has revered portrait banners at both side edges. The current 50% 50% CSS cover keeps the full source width at 1440×470, 1024×470 and the independently reviewed 760×540 slot, so both banners remain visible; only the 390×540 mobile slot excludes them.',
+  responsiveCropReview: {
+    objectFit: 'cover',
+    objectPosition: { xPercent: 50, yPercent: 50 },
+    sourcePixelDimensions: { width: 4096, height: 3072 },
+    representativeSlots: [
+      { slotId: 'desktop_1440x470', width: 1440, height: 470 },
+      { slotId: 'tablet_1024x470', width: 1024, height: 470 },
+      { slotId: 'independent_760x540', width: 760, height: 540 },
+      { slotId: 'mobile_390x540', width: 390, height: 540 },
+    ],
+    sensitiveRegions: [
+      { regionId: 'left_revered_portrait_banner', x: 0, y: 850, width: 650, height: 1300 },
+      { regionId: 'right_revered_portrait_banner', x: 3400, y: 850, width: 696, height: 1300 },
+    ],
+    requiredOutcome: 'exclude_all_sensitive_regions_at_every_representative_slot',
+    observedOutcome: 'fail_1440x470_1024x470_and_760x540_retain_both_portrait_banners',
+  },
   currentnessRisk: 'low_recent_static_exterior_not_used_to_prove_current_hours_ceremony_access_or_crowding',
   storyFit: 'pass_threshold_and_ritual_objects_support_the_story_of_arrival_worship_and_different_spatial_rights',
-  contentSafety: 'pass_for_internal_prototype_with_stated_crop_and_context_limits',
+  contentSafety: 'withheld_dignity_safe_crop_not_enforced_by_actual_reader_rendering',
   caption: 'ธรณีและอาคารด้านหน้าวัดมังกรกมลาวาสในภาพวันที่ 26 พฤษภาคม 2025; ภาพนี้ไม่ได้บอกเวลาเปิด พิธี การอนุญาตถ่ายภาพ หรือความหนาแน่นปัจจุบัน',
   altText: 'ด้านหน้าวัดมังกรกมลาวาส มีหลังคาประดับสีสัน กระถางธูปกลางลาน และไม่มีบุคคลในภาพ',
   liveReopenedAt: '2026-08-10',
   sourcePageOpenStatus: 'opened_exact_canonical_page',
   directImageHealth: 'opened_exact_original',
-  displayPermission: 'approved_internal_prototype_display',
-  status: 'selected_hero_internal',
+  displayPermission: 'withheld_crop_and_dignity',
+  status: 'withheld_after_revalidation',
 })
 
 const watSelectionReview = Object.freeze({
-  publicProjectionIncludesMedia: true,
-  heroStatus: 'selected_after_live_revalidation',
-  priorHeroDisposition: 'selected_after_live_revalidation',
-  failedGates: [],
-  note: 'The exact page, original, camera coordinate and boundary passed. A documented centred crop avoids using revered portraits as visual decoration while preserving the threshold/ritual story.',
+  publicProjectionIncludesMedia: false,
+  heroStatus: 'withheld_after_revalidation',
+  priorHeroDisposition: 'withheld_after_revalidation',
+  failedGates: ['crop', 'dignity'],
+  note: 'The exact page, original, camera coordinate and boundary passed. Actual 50% 50% CSS-cover geometry at 1440×470, 1024×470 and the independently reviewed 760×540 slot retains the full original width and exposes both revered portrait banners, so the hero is withheld; the ledger cannot substitute for rendered behavior.',
   requiredPasses: ['exact_file', 'rights', 'direct_original', 'pixel_dimensions', 'camera_coordinate_or_exact_named_anchor', 'boundary_containment', 'crop', 'privacy', 'dignity', 'currentness', 'story_fit'],
 })
 
@@ -283,25 +314,7 @@ const watMediaAttempt = Object.freeze({
     receiptOrigin: 'live_direct_open',
     verifiedAt: '2026-08-10',
   }],
-  outcome: 'The exact Commons page and original passed rights, dimensions, camera-coordinate containment, crop, privacy, dignity, currentness and story-fit review for the internal hero.',
-})
-
-const watPublicHero = Object.freeze({
-  hero: {
-    url: watMediaAsset.directImageUrl,
-    sourceUrl: watMediaAsset.sourcePageUrl,
-    credit: watMediaAsset.requiredAttributionText,
-    licenseUrl: watMediaAsset.licenseUrl,
-    usageRightsStatus: watMediaAsset.usageRightsStatus,
-    alt: {
-      th: watMediaAsset.altText,
-      en: 'The front of Wat Mangkon Kamalawat, with a colourful roof, an incense burner in the courtyard and no people visible.',
-    },
-    caption: {
-      th: watMediaAsset.caption,
-      en: 'The threshold and front facade of Wat Mangkon Kamalawat, photographed 26 May 2025; the image does not state current opening, ceremonies, photography permission or crowding.',
-    },
-  },
+  outcome: 'The exact Commons page and original passed rights, dimensions, camera-coordinate containment, privacy, currentness and subject fit, but actual 1440×470, 1024×470 and independently reviewed 760×540 CSS-cover rendering retains both revered portrait banners. Crop and dignity gates fail, so the image is withheld.',
 })
 
 const withheldMedia = Object.freeze({
@@ -454,15 +467,19 @@ export function applyC6QualityMaxSpec(spec) {
     modules.routeDraft.mapNote = ''
     modules.routeDraft.steps = []
     delete modules.routeDraft.mapNoteCitationPlacement
+    for (const mapName of ['claimRefs', 'sourceRefs', 'evidenceStatus']) {
+      delete modules.routeDraft[mapName]?.mapNote
+    }
     bindField(modules.story, 'honestNote', honestNoteClaims[localeId], 'editorial_limit_from_bound_claims')
+    bindField(modules.story, 'aftertaste', aftertasteClaims[localeId], 'editorial_synthesis_from_bound_claims')
     if (localeId === 'd60c3fef-11aa-4fc6-9c30-137ba2493bfe') {
       modules.story.paragraphs[0].text += ' การตัดสินใจเริ่มที่ป้าย'
-      modules.story.honestNote = 'อุปกรณ์ในสถานีจบที่ประตู ส่วนทางข้าม ผิวทาง ทางลาดนอกสถานี เวลาเปิดวัดและพิพิธภัณฑ์ ที่นั่ง ห้องน้ำ และทางกลับยังไม่ทราบ'
+      modules.story.honestNote = 'อุปกรณ์ในสถานีจบที่ประตู ส่วนทางข้าม ผิวทาง ทางลาดนอกสถานี เวลาเปิดวัดและพิธีปัจจุบัน ที่นั่ง ห้องน้ำ และทางกลับยังไม่ทราบ'
       modules.faqDrafts[2].a = 'ทางข้าม ผิวทาง และทางกลับปัจจุบันยังไม่ทราบ หน้านี้จึงไม่ให้เส้นทาง'
       modules.faqDrafts[3].q = 'ควรเลือกกี่ฝั่งในครั้งเดียว?'
       modules.faqDrafts[3].a = 'เลือกหนึ่งฝั่งหลังดูทางข้ามและทางกลับ จะรักษาพลังและไม่เปลี่ยนรายชื่อบนป้ายให้เป็นภารกิจเก็บครบ'
       spec.public.limitationsTh[1] = 'ลิฟต์ ทางลาด และบันไดเลื่อนที่ระบุอยู่ในสถานี ส่วนทางไร้ขั้นหลังประตูยังไม่ทราบ'
-      spec.public.quality.strengthsTh[1] = 'แยกสถานี วัด เขตตำรวจ พิพิธภัณฑ์ และศูนย์การค้าตามหน้าที่ของแต่ละแห่ง'
+      spec.public.quality.strengthsTh[1] = 'แยกสถานี วัด เขตตำรวจ ข่าวงานตามวัน และศูนย์การค้าตามหน้าที่ของแต่ละแหล่ง'
     }
     if (localeId === '9d4e1da3-399c-4be3-a49e-60291297a750') {
       modules.scopeNote = 'ฉบับนี้อ่านถนนบรรทัดทองผ่านงานทางเท้า มุมของเจ้าของพื้นที่ เสียงผู้ประกอบการ และรายชื่ออาหารที่มีวันที่ โดยไม่ถือว่าร้านทั้งถนนอยู่ในสภาพเดียวกัน'
@@ -492,17 +509,16 @@ export function applyC6QualityMaxSpec(spec) {
     }
     for (const attempt of spec.attempts) {
       if (/media gap remains/iu.test(attempt.outcome || '')) {
-        attempt.outcome = 'That exact station-building file remains withheld; a separately revalidated facade file supplies the internal hero.'
+        attempt.outcome = 'That exact station-building file remains withheld; the separately revalidated facade file also remains withheld because actual landscape, tablet and independently reviewed 760×540 CSS-cover rendering fails the crop and dignity gates.'
       }
     }
     spec.media = [structuredClone(watMediaAsset)]
     spec.mediaSelectionReview = structuredClone(watSelectionReview)
-    spec.public.media = structuredClone(watPublicHero)
-    spec.failedGateCodes = spec.failedGateCodes.filter((code) => code !== 'MEDIA_GAP')
-    spec.documentedDowngrades = spec.documentedDowngrades.filter((row) => row !== 'no hero')
-    spec.unresolvedGaps = spec.unresolvedGaps.filter((row) => !/image|media|direct-original/iu.test(row))
-    spec.mediaNote = 'The exact Commons page, original, rights, dimensions, camera coordinate, boundary relation, crop, privacy, dignity, currentness and story fit passed for the internal hero; it makes no current operational claim.'
-    spec.public.quality.gaps = spec.public.quality.gaps.filter((gap) => gap.code !== 'media')
+    delete spec.public.media
+    spec.failedGateCodes = [...new Set([...spec.failedGateCodes, 'MEDIA_GAP', 'MEDIA_CROP_DIGNITY_FAILED'])]
+    spec.documentedDowngrades = [...new Set([...spec.documentedDowngrades, 'no hero'])]
+    spec.unresolvedGaps = [...new Set([...spec.unresolvedGaps, 'dignity-safe media whose crop is enforced at every reader ratio'])]
+    spec.mediaNote = 'The exact Commons page, original, rights, dimensions and camera coordinate passed, but actual 50% 50% CSS-cover geometry at 1440×470, 1024×470 and the independently reviewed 760×540 slot retains both revered portrait banners. Crop and dignity gates fail, so the hero is withheld.'
   } else if (withheldMedia[localeId]) {
     spec.media = [structuredClone(withheldMedia[localeId].asset)]
     spec.mediaSelectionReview = withheldSelectionReview(withheldMedia[localeId])
@@ -516,14 +532,14 @@ const claimCopyEn = Object.freeze({
     'tha-claim-facilities': 'BEM lists escalators at Exits 1, 2B, 3 and 4, and lifts and ramps at Exits 1, 3 and 4. The list covers station equipment; the pavement beyond each door is a separate question.',
     'tha-claim-temple-distance': 'BEM’s popular-place page places Wat Tha Phra (วัดท่าพระ) approximately 500 metres from Exit 1. That distance does not describe the surface, crossings, current opening or permission to photograph rites.',
     'tha-claim-police-list': 'A Tha Phra Metropolitan Police Station page dates its population context to April 2025 and lists MRT Tha Phra, Wat Tha Phra and Wat Pradu Chimphli as important places in its jurisdiction. The list is not a tourism route.',
-    'tha-claim-museum': 'An SAC museum record mentions the Luang Pho Kesorn robe procession, Bangkok Yai traditions and Khlong Bangkok Yai or Bang Luang. The older record does not state that the museum is open today.',
+    'tha-claim-luangpho-event': 'A Bangkok Yai District Office item dated 15 April 2022 records worship, gold-leaf and a robe procession for Luang Pho Kesorn. That one event is not an everyday ceremony schedule or permission to enter a temple.',
     'tha-claim-decision': 'Tha Phra is therefore better read by choosing one side before descending than by trying to collect a market, temples, the district office and a shopping centre in one outing.',
   },
   '9d4e1da3-399c-4be3-a49e-60291297a750': {
     'btt-claim-enforcement': 'Pathum Wan District previously instructed shops to stay within building lines, keep walking space clear, manage motorcycles and pavement objects, and control wastewater. That dated instruction does not say every block is clear today.',
     'btt-claim-branding': 'Chulalongkorn University says that on 9 July 2025 its team and PMCU worked with food-business partners and tenants on place branding. This is the owner and participant view; it does not say that benefits were evenly shared.',
     'btt-claim-operators': 'A Ministry of Commerce meeting record from August 2025 records operator concerns about spending power and costs. Figures on the page were reported by participants, not measured in an independent footfall survey.',
-    'btt-claim-food-signals': 'Michelin and Wongnai show that Banthat Thong is often framed through food and restaurant lists, but they do not state current hours, current quality, a usable path or a duty to collect every restaurant.',
+    'btt-claim-food-signals': 'Thai PBS and Wongnai show that Banthat Thong is often framed through food and restaurant lists, while the dated 2024 Thai PBS programme also points to older community life and non-food businesses. These sources do not state current hours, current quality, a usable path or a duty to collect every restaurant.',
     'btt-claim-synthesis': 'Read together, the district, owner, operator and newsroom accounts place Banthat Thong’s liveliness beside pavement management, business costs and views that do not speak with one voice.',
   },
   'b96bc794-3afb-46fe-aa5c-55e6a6e67be9': {
@@ -532,7 +548,7 @@ const claimCopyEn = Object.freeze({
   },
   'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': {
     'wat-claim-exits': 'Station information separates Wat Mangkon into three directions: Exit 1 for Charoen Krung Road, Exit 2 for Wat Kanmatuyaram (วัดกันมาตุยาราม) and Exit 3 for Wat Mangkon Kamalawat (วัดมังกรกมลาวาส). Those names do not describe a continuous path or crowd level.',
-    'wat-claim-ritual-goods': 'An older SAC record describes Charoen Chai (เจริญไชย) as a ritual-goods shop community and records conservation and cross-district coordination difficulties. It does not state today’s community view or museum opening.',
+    'wat-claim-ritual-goods': 'A SAC article dated 31 March 2022 describes ritual paper and offering-goods work in Charoen Chai (เจริญไชย) and says the conservation group used Ban Kao Lao Rueang for cultural, craft and tradition activities. The article does not state that shops or the activity space are open today.',
     'wat-claim-performance': 'Bangkok offers bookable music-performance windows in front of Wat Mangkon station under platform conditions. The space is managed, but a booking system does not mean a performance will be present.',
     'wat-claim-crowd': 'Dated reviews and videos include both crowded periods and quieter weekday experiences. Those dated experiences do not mean Wat Mangkon is always busy or always quiet.',
     'wat-claim-synthesis': 'Wat Mangkon sits at the seam of station infrastructure, worship, ritual-goods work and managed performance space. Each has a different rhythm and permission; together they are not one food-and-sightseeing route.',
@@ -555,19 +571,19 @@ const firstEnglishPlaceStatement = Object.freeze({
 const englishAftertaste = Object.freeze({
   'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': {
     text: 'Tha Phra stays memorable through a choice that fits, not by forcing every side into one outing.',
-    claimIds: ['tha-claim-exits', 'tha-claim-decision'],
+    claimIds: aftertasteClaims['d60c3fef-11aa-4fc6-9c30-137ba2493bfe'],
   },
   '9d4e1da3-399c-4be3-a49e-60291297a750': {
     text: 'A good meal on Banthat Thong may begin by ordering less and noticing more about who is working around the table.',
-    claimIds: ['btt-claim-operators', 'btt-claim-rent', 'btt-claim-synthesis'],
+    claimIds: aftertasteClaims['9d4e1da3-399c-4be3-a49e-60291297a750'],
   },
   'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': {
     text: 'When work and worship can be seen without stepping into their way, Wat Mangkon carries more weight than collecting every photograph or restaurant.',
-    claimIds: ['wat-claim-temple-identity', 'wat-claim-ritual-goods', 'wat-claim-synthesis'],
+    claimIds: aftertasteClaims['b216747d-9d0c-4e7d-a30f-bcfcaa3b4663'],
   },
   '7430567c-5878-422e-97ba-2dbad5f0d9fe': {
     text: 'Sometimes understanding the city means seeing that nearby places require different kinds of care.',
-    claimIds: ['sri-claim-parkride', 'sri-claim-temple-name', 'sri-claim-central', 'sri-claim-synthesis'],
+    claimIds: aftertasteClaims['7430567c-5878-422e-97ba-2dbad5f0d9fe'],
   },
 })
 
@@ -614,7 +630,7 @@ export function applyC6QualityMaxEnglishEntries(entries) {
         definition.reader.limitations = [
           'No route or duration: current crossings and onward paths are unknown.',
           'Station lifts and ramps do not describe the pavement beyond each exit.',
-          'Temple and museum opening can change with the day.',
+          'A 15 April 2022 ceremony item does not supply today’s temple opening or programme.',
         ]
         definition.reader.honestNoteClaimIds = [...honestNoteClaims[localeId]]
         definition.reader.faqs[2][1] = 'Current crossings, surfaces and a return are still unknown, so this page offers no route.'

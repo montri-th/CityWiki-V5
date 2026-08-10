@@ -9,14 +9,18 @@ CityWiki V5 is a **noindex review prototype** for evaluating how CityWiki can he
 - Source-limited pages show only supported modules. Entity-resolution and field-verification records remain status packs, not visitor guides.
 - Internal research context, generated Locale Insight soul/persona/daypart material, raw WKT, Drive identifiers, and source hashes must never be included in the deployed artifact.
 - Locale geometry is the current Locale Insight reference boundary for CityWiki; it is not an administrative, cadastral, or legal boundary.
+- Locale geometry is drawn as a separate reviewed overlay on OpenFreeMap's Positron (light) or Dark (dark) MapLibre basemap. The initial theme follows the reader's system setting; using the existing theme control creates a persistent user override.
+- If the external basemap cannot load, the reader falls back to the validated boundary shape instead of substituting another line or map provider.
 
 ## Local verification
 
 ```sh
 npm ci
-CITYWIKI_BASE_PATH=/CityWiki-V5/ npm test
+npm test
 CITYWIKI_BASE_PATH=/CityWiki-V5/ CITYWIKI_SITE_ORIGIN=https://montri-th.github.io npm run build
 ```
+
+`npm test` (also available as `npm run test:release`) is the clean-checkout gate used by GitHub Pages. `npm run test:research` additionally checks the local governed research workspace under `working/`; that workspace contains generated/internal evidence, stays untracked, and is not part of the deployable repository.
 
 The deployable artifact is `dist/client`. The Pages workflow also rejects a build unless it contains exactly 100 adaptive-v2 locale JSON files, every rendered HTML page is `noindex`, and the public projection contains no empty placeholders or internal Locale Insight fields.
 

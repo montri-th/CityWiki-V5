@@ -5,6 +5,10 @@
 
 import { buildEvidenceBoundReaderItems } from './wave-c1-c2-noticing-respect-bindings.mjs'
 import { applyC1QualityMaxEnglishEntries } from './wave-c1-quality-max-remediation.mjs'
+import {
+  applyEditorialRouteWithholding,
+  editorialRouteWithholdingLimitations,
+} from './wave-c1-c2-editorial-route-withholding.mjs'
 
 const entries = {
   'ace339cf-74c1-430e-919e-480934a78c6f': {
@@ -189,14 +193,14 @@ const entries = {
 
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': {
     claims: {
-      'satu-claim-sidewalk': 'A Bangkok dashboard records a Sathu Pradit Road pavement project from Ratchadaphisek Road to Rama III Road; project status is not a test of today’s surface, ramps or crossings.',
+      'satu-claim-sidewalk': 'Bangkok’s FY 2567 (2024) expenditure-budget document records a Sathu Pradit Road pavement project from Ratchadaphisek Road to Rama III Road with a budget of 18,846,000 baht. This budget record establishes only the project entry, named road stretch and amount; it does not establish completion or current surfaces, ramps, crossings or access.',
       'satu-claim-maintenance': 'A Bangkok report from October 2568 (2025) mentions improvement work from Sathu Pradit Soi 12 to Ratchadaphisek Road.',
       'satu-claim-learning': 'The Bangkok Learning City page checked on 10 August 2569 (2026) uses the name Wat Dokmai Recreation Centre (ศูนย์นันทนาการวัดดอกไม้), gives the address Sathu Pradit 58, and lists an indoor multipurpose hall and 11 courses.',
       'satu-claim-brt-current': 'Bangkok’s project tracker, updated 21 July 2569 (2026), says the BRT system is operating under contract.',
       'satu-claim-brt-timetable': 'The BTS BRT timetable page explicitly says the displayed timetable took effect on 1 November 2564 (2021).',
       'satu-claim-brt-station': 'The operator’s BRT guide names Wat Dokmai station on the Sathorn–Ratchaphruek route.',
       'satu-claim-wat': 'Wikidata item Q16004169 places Wat Dokmai (วัดดอกไม้) in Bang Phongphang and provides a point sourced from the Geographic Names Server.',
-      'satu-claim-synthesis': 'The Wat Dokmai loop has three separate evidence anchors: the BRT guide names Wat Dokmai station, the city page names a recreation centre at Sathu Pradit 58, and Wikidata supplies the temple name and point; opening, temple rules and the connecting walk still require live checks.',
+      'satu-claim-synthesis': 'Wat Dokmai has three separately sourced layers: a BRT guide names Wat Dokmai station, a city page describes the recreation centre on Sathu Pradit 58, and a place record names Wat Dokmai with a reference point. These sources do not establish a connecting path, current hours, rules or permission to enter.',
     },
     reader: {
       scopeNote: 'This edition narrows long Sathu Pradit Road to a short Wat Dokmai verification loop. A northern project section and an approximate market pin are not stops.',
@@ -211,7 +215,7 @@ const entries = {
       paragraphs: [
         { claimIds: ['satu-claim-learning'], lead: 'The indoor hall and 11 listed courses make the centre a concrete, ordinary learning anchor rather than a generic stop.' },
         { claimIds: ['satu-claim-brt-current', 'satu-claim-brt-timetable'], lead: 'System operation and a dated timetable are different kinds of evidence; recheck the live journey and return.' },
-        { claimIds: ['satu-claim-brt-station', 'satu-claim-learning', 'satu-claim-wat'], lead: 'The station, centre and temple are named separately. No source here proves a continuous path between them.' },
+        { claimIds: ['satu-claim-brt-station', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'], lead: 'The station, centre and temple are named separately. No source here proves a continuous path between them.' },
       ],
       chapters: [
         { chapterId: 'satu-scene-brt', title: 'Separate system operation from a 2021 timetable', kicker: 'Current signal, dated interface', claimIds: ['satu-claim-brt-current', 'satu-claim-brt-timetable'] },
@@ -268,9 +272,8 @@ const entries = {
       'somanas-claim-murals': 'The SAC art database records ten types of asubha meditation murals on the walls between the windows inside the ubosot.',
       'somanas-claim-mural-method': 'The same database says the murals use anatomical realism and Western-influenced technique to communicate monastic practice amid new ideas in the reign of King Rama IV (รัชกาลที่ 4).',
       'somanas-claim-viharn': 'A Chulalongkorn University thesis studies the royal viharn at Wat Somanas (วัดโสมนัส) as a design linking the principal Buddha image, architecture and Dhammayut (ธรรมยุต) thought.',
-      'somanas-claim-working-temple': 'A Sangha Supreme Council resolution uses the name Wat Somanas Wihan (วัดโสมนัสวิหาร), locates it in Pom Prap Sattru Phai (เขตป้อมปราบศัตรูพ่าย) and provides Dhammayut (ธรรมยุต) context; this dated record does not establish present opening, ceremonies or operation.',
-      'somanas-claim-bus-53': 'A Bangkok Mass Transit Authority publication from February 2565 (2022) lists Wat Somanas on bus route 53; it is only a dated no-car arrival and return lead, so the route, stop and service must be rechecked.',
-      'somanas-claim-reference-map-scope': 'All four planned anchor points are inside the reference line used by this page. This point-level calculation grants no interior access; current signs, ceremonies and stewards decide whether entry is appropriate.',
+      'somanas-claim-dated-institution': 'A Sangha Supreme Council resolution uses the name Wat Somanas Wihan (วัดโสมนัสวิหาร), locates it in Pom Prap Sattru Phai (เขตป้อมปราบศัตรูพ่าย) and provides Dhammayut (ธรรมยุต) context; current operation, ceremonies, opening and access remain unknown.',
+      'somanas-claim-reference-map-scope': 'All four studied place reference points are inside the line used by this page. This point-level calculation grants no interior access; current signs, ceremonies and stewards decide whether entry is appropriate.',
     },
     reader: {
       scopeNote: 'This is a learning circuit around Wat Somanas, not a legal land or subdistrict boundary; being within the reference line never means a building is open.',
@@ -283,7 +286,7 @@ const entries = {
       headline: 'A name becomes a space of memory',
       pullLine: 'Here remembrance is not only written: it is organised through buildings, images and the conduct they ask of a visitor.',
       paragraphs: [
-        { claimIds: ['somanas-claim-memory', 'somanas-claim-working-temple'], lead: 'Begin with the memorial name. The dated sangha record adds the temple name, address and Dhammayut context; current opening and ceremonies remain live conditions.' },
+        { claimIds: ['somanas-claim-memory', 'somanas-claim-dated-institution'], lead: 'Begin with the memorial name. The dated sangha record adds the temple name, address and Dhammayut context; current operation, ceremonies, opening and access remain unknown.' },
         { claimIds: ['somanas-claim-ubosot-architecture', 'somanas-claim-murals', 'somanas-claim-mural-method'], lead: 'If the ubosot is open and no ceremony is under way, read the building and what the images are for rather than treating them as shock material.' },
         { claimIds: ['somanas-claim-viharn'], lead: 'The royal viharn shifts attention from collecting objects to the relationship between image, canopy, proportion and doctrine.' },
       ],
@@ -295,9 +298,9 @@ const entries = {
       route: {
         title: 'From the name and gate to buildings that make an idea visible',
         mapNote: 'All four planned anchor points are inside the reference line used by this page. This point-level calculation grants no interior access; current signs, ceremonies and stewards decide whether entry is appropriate.',
-        arrival: 'Use route 53 only as a 2022 lead, then recheck the route, stop, return and connection to the gate.',
+        arrival: 'The reference points on this page do not establish arrival, an alighting point, the onward connection or return. No bus route is offered; check a current operator source and the path to the gate.',
         timing: 'Check current temple guidance before departure and choose the exterior circuit whenever a ceremony or closure makes entry inappropriate.',
-        friction: 'Surfaces, steps, entrances, ceremonies, dress, photography and the walk from the bus stop have not been continuously field-checked.',
+        friction: 'Surfaces, steps, entrances, ceremonies, dress, photography, arrival and return have not been continuously field-checked.',
         stops: {
           'somanas-cand-main-gate': ['Wat Somanas Ratchaworawihan gate edge', 'Read the name and current notices before choosing an interior or exterior circuit.'],
           'somanas-cand-ubosot': ['Ubosot', 'Read the architecture and mural cycle only when the space is open and not in ceremonial use.'],
@@ -305,14 +308,13 @@ const entries = {
           'somanas-cand-viharn': ['Royal viharn', 'Look at the principal image, canopy and proportions as one relationship.'],
         },
       },
-      limitations: ['Current opening, ceremonies, dress and photography require a temple or on-site check.', 'Surfaces, steps, ramps, entrances and toilets have not been checked continuously on site.', 'Art interpretation must remain attributed and must not speak for every believer.', 'Recheck route 53, its stop and the stop-to-gate path close to travel.'],
+      limitations: ['Current opening, ceremonies, dress and photography require a temple or on-site check.', 'Surfaces, steps, ramps, entrances and toilets have not been checked continuously on site.', 'Art interpretation must remain attributed and must not speak for every believer.', 'No current operator source retained here establishes a bus route, alighting point, onward path or return.'],
       respect: ['Ceremonies override the route.', 'Keep sensitive mural content in its Buddhist-practice context.', 'Do not use monastic space as a shortcut.'],
       faqs: [
-        ['Can I enter the ubosot and viharn?', 'Check signs, ceremonies and current temple guidance; the exterior circuit is complete on its own.', ['somanas-claim-working-temple', 'somanas-claim-murals', 'somanas-claim-viharn']],
+        ['Can I enter the ubosot and viharn?', 'That is not established here. Check current signs and temple guidance; remaining outside is the supported fallback.', ['somanas-claim-dated-institution', 'somanas-claim-murals', 'somanas-claim-viharn']],
         ['May I photograph the murals?', 'Only when current rules allow it, never during worship or when signs are unclear.', ['somanas-claim-murals']],
         ['How should I approach the asubha murals?', 'Read them as religious-practice and art-historical material, not as horror imagery.', ['somanas-claim-murals', 'somanas-claim-mural-method']],
-        ['Can I arrive without a private car?', 'Route 53 is a dated 2022 option; recheck the route, stop, return and access before travel.', ['somanas-claim-bus-53']],
-        ['Is the whole circuit step-free?', 'Choose the gate-side or exterior fallback unless current temple and transport information covers every surface, entrance and return.', ['somanas-claim-working-temple', 'somanas-claim-bus-53']],
+        ['Is the whole circuit step-free?', 'No continuous path is established; remain at the supported exterior context unless current temple and transport information covers every surface, entrance and return.', ['somanas-claim-dated-institution', 'somanas-claim-murals', 'somanas-claim-reference-map-scope']],
       ],
     },
   },
@@ -516,7 +518,7 @@ const englishReaderOverlays = {
     roles: { 'ratch-cand-chitlom': 'Transfer gateway and level choice', 'ratch-cand-gaysorn': 'Sign-led wayfinding decision', 'ratch-cand-overlook': 'Network-reading edge on the walkway', 'ratch-cand-erawan': 'Worship and work threshold', 'ratch-cand-wat': 'Temple edge requiring a live check' },
   },
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': {
-    headline: 'An indoor hall and eleven courses on a road whose links still need checking',
+    headline: 'An indoor hall, eleven courses and a budget line that is not a path test',
     pullLine: 'The city names the centre, Sathu Pradit 58, an indoor multipurpose hall and eleven courses—ordinary detail that is more useful than inventing a whole-road rhythm.',
     paragraphLead: 'An indoor hall and a count of eleven courses make the recreation centre specific without promising that a particular class is open to a visitor.',
     aftertaste: 'One named station, one recreation centre, an indoor hall and eleven listed courses are enough to hold the short story; the connecting path and institution thresholds still belong to the day itself.',
@@ -548,7 +550,6 @@ const englishReaderOverlays = {
       { title: 'Principal image and building are read together', detail: 'The academic interpretation joins canopy, proportion and image.' },
       { title: 'The official sangha record has a date', detail: 'It gives the name, address and Dhammayut context; current opening still comes from the temple.' },
       { title: 'An exterior circuit still has meaning', detail: 'Not entering during a ceremony or unclear signage is part of understanding the place.' },
-      { title: 'Route 53 is a dated 2022 lead', detail: 'Recheck the route, stop and return before relying on it.' },
     ],
     respect: [
       { title: 'Ceremony comes before the route', note: 'Shorten or cancel the interior circuit whenever worship is underway.' },
@@ -654,7 +655,9 @@ const buildNormalLocalization = (localeId, definition, thaiBody, claimRows) => {
     respectNote: row.respectNote || null,
   }))
   const thaiStops = thaiModules.routeDraft?.stops || []
-  const translatedStopIds = Object.keys(definition.reader.route.stops).sort()
+  const translatedStopIds = thaiModules.routeDraft?.routeWithheld === true
+    ? []
+    : Object.keys(definition.reader.route.stops).sort()
   const thaiStopIds = thaiStops.map((stop) => stop.candidateId).sort()
   if (JSON.stringify(translatedStopIds) !== JSON.stringify(thaiStopIds)) {
     throw new Error(`English route-stop parity mismatch: ${JSON.stringify({ translatedStopIds, thaiStopIds })}`)
@@ -799,9 +802,21 @@ export function buildC1C2EnglishLocalization({ localeId, thaiBody, mappedClaims 
       sourceIds: row.sourceIds || row.support?.map((support) => support.sourceId) || [],
     })),
   )
-  return thaiBody.kind === 'source_limited_planning_draft'
-    ? buildNormalLocalization(localeId, definition, thaiBody, claimRows)
-    : buildPackLocalization(definition, claimRows)
+  if (thaiBody.kind !== 'source_limited_planning_draft') {
+    return buildPackLocalization(definition, claimRows)
+  }
+  const localization = buildNormalLocalization(localeId, definition, thaiBody, claimRows)
+  applyEditorialRouteWithholding({
+    localeId,
+    language: 'en',
+    modules: localization.supportedModules,
+  })
+  localization.limitations = editorialRouteWithholdingLimitations({
+    localeId,
+    language: 'en',
+    fallback: localization.limitations,
+  })
+  return localization
 }
 
 export const c1C2EnglishLocaleIds = Object.freeze(Object.keys(entries))

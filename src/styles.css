@@ -388,10 +388,14 @@ html[lang="en"] .hero-alias {
   font-weight: 600;
 }
 
-.hero-meta span {
+.hero-meta > span {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+}
+
+.hero-meta > span > .inline-citations {
+  margin: 0 0 0 2px;
 }
 
 .hero-credit {
@@ -405,6 +409,12 @@ html[lang="en"] .hero-alias {
   color: rgba(255, 255, 255, 0.72);
   font-size: 10px;
   text-decoration: none;
+}
+
+.hero-caption {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: inherit;
 }
 
 .hero-credit a {
@@ -459,6 +469,23 @@ html[lang="en"] .text-hero h1 {
   text-shadow: none;
 }
 
+.text-hero .inline-citations {
+  max-width: 900px;
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.text-hero .inline-citations a {
+  border-color: rgba(255, 255, 255, 0.34);
+  color: #fff;
+}
+
+.text-hero .inline-citations a:hover,
+.text-hero .inline-citations a:focus-visible {
+  border-color: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.12);
+}
+
 .quick-section {
   position: relative;
   z-index: 5;
@@ -478,6 +505,10 @@ html[lang="en"] .text-hero h1 {
   border-bottom: 1px solid var(--hairline);
 }
 
+.quick-answer.is-scope {
+  background: var(--surface-soft);
+}
+
 .eyebrow {
   color: var(--accent);
   font-size: 12px;
@@ -493,6 +524,14 @@ html[lang="en"] .text-hero h1 {
   font-size: 18px;
   font-weight: 500;
   line-height: 1.7;
+}
+
+.quick-answer-content {
+  min-width: 0;
+}
+
+.quick-answer-content > .inline-citations {
+  margin-top: 10px;
 }
 
 .facet-grid {
@@ -569,6 +608,20 @@ html[lang="en"] .text-hero h1 {
   line-height: 1.6;
 }
 
+.facet .inline-citations {
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.facet .inline-citations > span {
+  flex-basis: 100%;
+}
+
+.facet .inline-citations a {
+  padding: 3px 5px;
+  font-size: 9px;
+}
+
 .story-main {
   width: min(1240px, calc(100% - 96px));
   margin: 0 auto;
@@ -616,6 +669,21 @@ html[lang="en"] .text-hero h1 {
   margin: 10px 0 0;
 }
 
+.evidence-item-list {
+  display: grid;
+  gap: 14px;
+  margin: 14px 0 0;
+  padding-left: 20px;
+}
+
+.evidence-item-list li {
+  color: var(--ink-soft);
+}
+
+.evidence-item-list p {
+  margin: 0;
+}
+
 .evidence-pack {
   margin-bottom: 54px;
 }
@@ -628,7 +696,8 @@ html[lang="en"] .text-hero h1 {
   background: var(--surface-soft);
 }
 
-.evidence-questions ol {
+.evidence-questions ol,
+.evidence-questions .evidence-item-list {
   display: grid;
   gap: 12px;
   margin: 16px 0 0;
@@ -877,6 +946,46 @@ html[lang="en"] .sources-section > h2 {
   color: var(--ink);
   font-size: 19px;
   font-weight: 500;
+}
+
+.opening-paragraph {
+  margin-bottom: 24px;
+}
+
+.opening-paragraph > p {
+  margin-bottom: 8px;
+}
+
+.inline-citations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  color: var(--ink-faint);
+  font-family: var(--font-en-display);
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.inline-citations a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.inline-citations a:hover,
+.inline-citations a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.faq-list details > .inline-citations {
+  margin: -10px 8px 20px;
 }
 
 .map-card {
@@ -1272,6 +1381,12 @@ html[lang="en"] .aftertaste {
   font-family: var(--font-en-display);
 }
 
+.aftertaste-block > .inline-citations {
+  justify-content: center;
+  max-width: 860px;
+  margin: 12px auto 0;
+}
+
 .practical-section {
   display: grid;
   grid-template-columns: minmax(250px, 0.7fr) minmax(0, 1.3fr);
@@ -1314,6 +1429,10 @@ html[lang="en"] .aftertaste {
 .trip-steps p {
   margin: 0;
   color: var(--ink-soft);
+}
+
+.trip-step-copy > .inline-citations {
+  margin-top: 8px;
 }
 
 .friction-note {

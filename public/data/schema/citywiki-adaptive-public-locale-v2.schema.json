@@ -149,19 +149,10 @@
         "geometryType",
         "labelTh",
         "labelEn",
-        "sourceSystem",
-        "sourceReleaseId",
-        "sourceReleaseStatus",
-        "sourceGeometryClass",
-        "boundarySemantics",
-        "registryOperationalStatus",
         "isAdministrativeBoundary",
         "isCadastralBoundary",
         "isLegalBoundary",
-        "communityPerceptionMayDiffer",
-        "coordinateReferenceSystem",
-        "crsStatus",
-        "topologyPassed"
+        "communityPerceptionMayDiffer"
       ],
       "properties": {
         "geometryPath": {
@@ -359,6 +350,59 @@
         }
       }
     },
+    "readerEvidenceRow": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "claimIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "evidenceStatus": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "guidanceStatus": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "readerEvidenceValue": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        {
+          "$ref": "#/$defs/readerEvidenceRow"
+        }
+      ]
+    },
+    "readerEvidenceCollection": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/readerEvidenceValue"
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/readerEvidenceValue"
+          }
+        }
+      ]
+    },
     "outputType": {
       "enum": [
         "source_limited_planning_draft",
@@ -458,23 +502,23 @@
           ],
           "properties": {
             "labelInDatasetTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceValue"
             },
             "whyResolutionMattersTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceValue"
             },
             "safeToSayTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceCollection"
             },
             "questionsToResolveTh": {
               "type": "array",
               "minItems": 1,
               "items": {
-                "$ref": "#/$defs/nonEmptyString"
+                "$ref": "#/$defs/readerEvidenceValue"
               }
             },
             "nextActionTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceValue"
             }
           }
         }
@@ -502,20 +546,20 @@
           ],
           "properties": {
             "knownNowTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceCollection"
             },
             "needsFieldCheckTh": {
               "type": "array",
               "minItems": 1,
               "items": {
-                "$ref": "#/$defs/nonEmptyString"
+                "$ref": "#/$defs/readerEvidenceValue"
               }
             },
             "safeUseNowTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceCollection"
             },
             "nextActionTh": {
-              "$ref": "#/$defs/nonEmptyString"
+              "$ref": "#/$defs/readerEvidenceValue"
             }
           }
         }
@@ -559,7 +603,14 @@
           "$ref": "#/$defs/nonEmptyString"
         },
         "supports": {
-          "$ref": "#/$defs/nonEmptyString"
+          "oneOf": [
+            {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            {
+              "$ref": "#/$defs/bilingualText"
+            }
+          ]
         }
       }
     },
@@ -622,6 +673,12 @@
         },
         "credit": {
           "$ref": "#/$defs/nonEmptyString"
+        },
+        "alt": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "caption": {
+          "$ref": "#/$defs/bilingualText"
         },
         "licenseUrl": {
           "type": "string",

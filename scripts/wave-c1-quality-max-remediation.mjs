@@ -1,4 +1,8 @@
 import { c1C6ReaderSourceCardIds } from './wave-c1-c6-source-notes.mjs'
+import {
+  applyEditorialRouteWithholding,
+  isEditorialRouteWithheldLocale,
+} from './wave-c1-c2-editorial-route-withholding.mjs'
 
 export const waveC1QualityMaxLocaleIds = Object.freeze([
   'ace339cf-74c1-430e-919e-480934a78c6f',
@@ -27,7 +31,7 @@ const claimCopyTh = Object.freeze({
   },
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': {
     'satu-claim-learning': 'ณ วันที่ 10 สิงหาคม 2569 หน้า Bangkok Learning City ใช้ชื่อ ศูนย์นันทนาการวัดดอกไม้ ระบุที่อยู่ถนนสาธุประดิษฐ์ 58 ลานอเนกประสงค์ในร่ม และคอร์ส 11 รายการ',
-    'satu-claim-synthesis': 'วงวัดดอกไม้มีรายละเอียดสามชั้นที่ควรอ่านแยกกัน: คู่มือ BRT ใช้ชื่อสถานีวัดดอกไม้ หน้าเมืองบอกถึงศูนย์นันทนาการที่สาธุประดิษฐ์ 58 และระเบียนสถานที่ใช้ชื่อวัดดอกไม้พร้อมจุดอ้างอิง ส่วนเวลา กติกาวัด และทางต่อให้ดูในวันไป',
+    'satu-claim-synthesis': 'ข้อมูลวัดดอกไม้มีสามชั้นที่ควรอ่านแยกกัน: คู่มือ BRT ใช้ชื่อสถานีวัดดอกไม้ หน้าเมืองระบุศูนย์นันทนาการที่สาธุประดิษฐ์ 58 และระเบียนสถานที่ใช้ชื่อวัดดอกไม้พร้อมจุดอ้างอิง; แหล่งเหล่านี้ยังไม่ระบุทางเดินเชื่อม เวลา กติกา หรือสิทธิ์เข้า',
   },
 })
 
@@ -50,7 +54,7 @@ const paragraphClaims = Object.freeze({
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': [
     ['satu-claim-learning'],
     ['satu-claim-brt-current', 'satu-claim-brt-timetable'],
-    ['satu-claim-brt-station', 'satu-claim-synthesis'],
+    ['satu-claim-brt-station', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'],
   ],
 })
 
@@ -103,7 +107,7 @@ const faqClaims = Object.freeze({
     ['satu-claim-brt-current'],
     ['satu-claim-brt-timetable'],
     ['satu-claim-learning'],
-    ['satu-claim-learning'],
+    ['satu-claim-brt-station', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'],
     ['satu-claim-wat', 'satu-claim-synthesis'],
   ],
 })
@@ -123,14 +127,16 @@ const faqClaimsEn = Object.freeze({
   ],
   '228edb69-6e1a-42f7-8001-f3eed7ee016d': [
     ['ratch-claim-network', 'ratch-claim-access'],
+    ['ratch-claim-network'],
     ['ratch-claim-shrine-walk'],
     ['ratch-claim-erawan'],
-    ['ratch-claim-temple'],
+    ['ratch-claim-network', 'ratch-claim-access'],
   ],
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': [
     ['satu-claim-brt-current'],
     ['satu-claim-brt-timetable'],
     ['satu-claim-learning'],
+    ['satu-claim-brt-station', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'],
     ['satu-claim-wat', 'satu-claim-synthesis'],
   ],
 })
@@ -144,24 +150,12 @@ const scopeClaims = Object.freeze({
 
 const honestNoteClaims = Object.freeze({
   'ace339cf-74c1-430e-919e-480934a78c6f': ['wang-claim-arrival', 'wang-claim-friction', 'wang-claim-museums', 'wang-claim-temple'],
-  'b3221f7e-f41c-43b0-b8b9-24e9ba4884de': ['sam-claim-access', 'sam-claim-park-hours-conflict', 'sam-claim-museum'],
-  '228edb69-6e1a-42f7-8001-f3eed7ee016d': ['ratch-claim-network', 'ratch-claim-access', 'ratch-claim-temple'],
-  'd4b7a040-2175-4948-85ee-7a312e4c43c4': ['satu-claim-brt-timetable', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'],
+  'b3221f7e-f41c-43b0-b8b9-24e9ba4884de': ['sam-claim-access', 'sam-claim-park', 'sam-claim-park-hours-conflict', 'sam-claim-museum'],
+  '228edb69-6e1a-42f7-8001-f3eed7ee016d': ['ratch-claim-network', 'ratch-claim-access', 'ratch-claim-shrine-walk', 'ratch-claim-temple'],
+  'd4b7a040-2175-4948-85ee-7a312e4c43c4': ['satu-claim-brt-current', 'satu-claim-brt-timetable', 'satu-claim-sidewalk', 'satu-claim-learning', 'satu-claim-wat', 'satu-claim-synthesis'],
 })
 
-const honestNoteClaimsEn = Object.freeze({
-  'ace339cf-74c1-430e-919e-480934a78c6f': ['wang-claim-arrival', 'wang-claim-friction', 'wang-claim-museums'],
-  'b3221f7e-f41c-43b0-b8b9-24e9ba4884de': ['sam-claim-access', 'sam-claim-park', 'sam-claim-park-hours-conflict'],
-  '228edb69-6e1a-42f7-8001-f3eed7ee016d': ['ratch-claim-access', 'ratch-claim-shrine-walk', 'ratch-claim-temple'],
-  'd4b7a040-2175-4948-85ee-7a312e4c43c4': [
-    'satu-claim-brt-current',
-    'satu-claim-brt-timetable',
-    'satu-claim-sidewalk',
-    'satu-claim-learning',
-    'satu-claim-wat',
-    'satu-claim-synthesis',
-  ],
-})
+const honestNoteClaimsEn = honestNoteClaims
 
 const quickAnswerClaims = Object.freeze({
   'ace339cf-74c1-430e-919e-480934a78c6f': [
@@ -265,6 +259,7 @@ const applyC1ReaderCopy = (spec) => {
   if (spec.id === 'ace339cf-74c1-430e-919e-480934a78c6f') {
     modules.decision.recommendedDuration = 'เผื่อ 2–3 ชั่วโมงสำหรับวงสั้นและพิพิธภัณฑ์หนึ่งแห่ง รวมทางมาและทางกลับ แต่ยังไม่ได้จับเวลาตลอดวง; ย่อวงได้เมื่อเรือ ทาง หรือพิพิธภัณฑ์ไม่เหมาะ',
     modules.decision.lessIdealFor = 'ไม่เหมาะกับคนที่ต้องการรายชื่อร้านครบ เที่ยวเรือที่รู้เงื่อนไขล่วงหน้า หรือพิพิธภัณฑ์ทุกแห่งในครั้งเดียว'
+    modules.story.honestNote = 'ตรวจเที่ยวเรือหรือรถสำหรับทางกลับ สภาพตรอกตามวันที่รีวิว เวลาและการเข้าถึงพิพิธภัณฑ์ และกติกาขอบวัดใกล้วันไป'
     modules.routeDraft.friction = 'รีวิววันที่ 18 สิงหาคม 2568 เป็นสัญญาณเรื่องทางแคบในวันหนึ่ง เมื่อทางไม่เอื้อให้ข้ามจุดหรือกลับทางเดิม'
     const pier = modules.routeDraft.stops.find((row) => row.candidateId === 'wang-cand-pier')
     if (pier) pier.detail = 'เริ่มตรงนี้เมื่อเห็นเที่ยวเรือไปและกลับของวันนั้น แล้วรักษาทางขึ้นลงให้โล่ง'
@@ -279,6 +274,7 @@ const applyC1ReaderCopy = (spec) => {
     modules.identity.truthStatement = 'ชื่อ “ลานหน้าประตูคุกเก่า” ยังอยู่ในสวนรมณีนาถ ส่วนวัตถุพิพิธภัณฑ์ราชทัณฑ์ย้ายไปนนทบุรีแล้ว'
     modules.decision.lessIdealFor = 'ไม่เหมาะกับคนที่ต้องการเข้าพิพิธภัณฑ์ราชทัณฑ์ในสวน หรือคาดว่าลิฟต์ในสถานีจะพาไปได้ตลอดวง'
     modules.decision.mainFriction = 'ลิฟต์ทางออก 2 จบหน้าที่ที่สถานี และหน้าเมืองสองหน้าให้เวลาเปิดสวนต่างกัน ดูทางไป–กลับกับประกาศสวนก่อนเลือกทิศ'
+    modules.story.honestNote = 'ลิฟต์กับทางลาดจบที่อุปกรณ์สถานี เวลาเปิดสวนในหน้าเมืองยังต่างกัน และวัตถุพิพิธภัณฑ์ราชทัณฑ์ย้ายออกจากสวนแล้ว; ตรวจทางข้าม ประตู และปลายทางจริงแยกกัน'
     modules.routeDraft.friction = 'องค์ประกอบสถานีจบหน้าที่ที่ประตู ส่วนเวลาเปิดสวนในหน้าเมืองสองหน้าไม่ตรงกัน กลับทางเดิมเมื่อทางหรือประตูต่างจากแผน'
     modules.routeDraft.mapNote = ''
     const station = modules.routeDraft.stops.find((row) => row.candidateId === 'sam-cand-station')
@@ -292,7 +288,7 @@ const applyC1ReaderCopy = (spec) => {
     modules.decision.recommendedDuration = 'เผื่อ 2–3 ชั่วโมงสำหรับหนึ่งระดับ หนึ่งขอบพื้นที่สักการะ และเวลาย้อนกลับเมื่อประตูหรือลิฟต์ไม่ตรงแผน; ทั้งวงยังไม่จับเวลา'
     modules.decision.lessIdealFor = 'ไม่เหมาะกับคนที่ต้องการทางเชื่อมต่อเนื่องตลอดวง หรือตั้งใจตามเส้นทางแปดศาลจากปี 2560 ให้ครบ'
     modules.story.paragraphs[0] = `${spec.claims.find((row) => row.id === 'ratch-claim-network').text} ${spec.claims.find((row) => row.id === 'ratch-claim-access').text} ตัวเลขบอกขนาดเครือข่าย ส่วนรายละเอียดบนพื้นบอกให้เลือกทางลง ลิฟต์ และจุดข้ามทีละช่วง`
-    modules.story.honestNote = 'ดูสถานะลิฟต์ ประตู ทางข้าม และทางกลับในวันไป เพราะรายละเอียดระดับเครือข่ายไม่ได้บอกสภาพทุกช่วง'
+    modules.story.honestNote = 'เครือข่ายทางเชื่อมไม่ได้บอกสภาพลิฟต์กับจุดข้ามทุกช่วง เส้นแปดศาลเป็นข้อมูลปี 2560 และประตูวัดยังต้องตรวจในวันไป'
     modules.routeDraft.friction = 'ทางเชื่อม ลิฟต์ และทางเท้าไม่ได้ต่อกันเป็นคำตอบเดียว เมื่อป้ายหรือประตูไม่ชัดให้กลับจุดเดิม'
     const gaysorn = modules.routeDraft.stops.find((row) => row.candidateId === 'ratch-cand-gaysorn')
     if (gaysorn) gaysorn.detail = 'อ่านป้ายจริงก่อนเลือกทิศ เพราะรีวิวหนึ่งชิ้นเล่าความสับสนระหว่างชื่อเกษรวิลเลจกับเกษรอัมรินทร์'
@@ -311,7 +307,7 @@ const applyC1ReaderCopy = (spec) => {
     modules.identity.truthStatement = 'สถานีวัดดอกไม้ ศูนย์นันทนาการที่สาธุประดิษฐ์ 58 และวัดดอกไม้เป็นสามจุดที่มีหน้าที่ต่างกันในวงสั้นเดียว'
     modules.story.pullLine = 'ลงที่สถานีวัดดอกไม้ แล้วแยกชื่อสถานี ลานในร่มกับคอร์ส 11 รายการ และขอบวัดออกจากกันก่อนเลือกว่าจะหยุดตรงไหน'
     modules.story.paragraphs[2] = `${spec.claims.find((row) => row.id === 'satu-claim-brt-station').text} จากสถานีไปศูนย์และขอบวัดให้ดูพื้น จุดข้าม และประตูทีละช่วง ถ้าทางไม่เอื้อ ให้ย่อวงและกลับสถานีจากทางเดิม`
-    modules.story.honestNote = 'ตารางที่หน้า BTS แสดงเริ่มใช้ในปี 2564 ส่วนพื้น จุดข้าม ทางเข้า และกติกาวัดเปลี่ยนได้ ดูแต่ละอย่างใกล้วันไป'
+    modules.story.honestNote = 'ระบบ BRT มีบันทึกว่าเดินรถในปี 2569 แต่ตารางที่แสดงเริ่มใช้ปี 2564; พื้น จุดข้าม ทางเข้าศูนย์ และกติกาขอบวัดต้องตรวจแยกกันใกล้วันไป'
     modules.routeDraft.friction = 'ตารางที่เปิดอยู่เริ่มใช้ในปี 2564 ส่วนพื้น จุดข้าม และประตูสถาบันต้องดูในวันไป จุดที่ไปต่อไม่ได้คือจุดกลับ'
     modules.routeDraft.mapNote = ''
     const marketFaq = modules.faqDrafts.find((row) => /ตลาดรุ่งเจริญ/u.test(row.q))
@@ -330,6 +326,11 @@ export function applyC1QualityMaxSpec(spec) {
     const previousText = claim.text
     claim.text = nextText
     replaceDeepString(spec.public, previousText, nextText)
+  }
+  if (spec.id === 'd4b7a040-2175-4948-85ee-7a312e4c43c4') {
+    const synthesisClaim = spec.claims.find((row) => row.id === 'satu-claim-synthesis')
+    if (!synthesisClaim) throw new Error(`${spec.slug}: missing Sathu synthesis claim pointer`)
+    synthesisClaim.jsonPointers = ['/body/supportedModules/identity/truthStatement']
   }
   spec.public.readerSourceCardIds = [...c1C6ReaderSourceCardIds[spec.id]]
   applyC1ReaderCopy(spec)
@@ -374,13 +375,17 @@ export function buildC1QualityMaxThaiModules({ spec, mappedClaims }) {
   bindField(modules.identity, 'quickAnswer', quickAnswerClaims[spec.id], 'editorial_synthesis_from_bound_claims')
   bindField(modules.decision, 'goodFor', goodForClaims[spec.id], 'editorial_synthesis_from_bound_claims')
   bindField(modules.story, 'honestNote', honestNoteClaims[spec.id], 'editorial_limit_from_bound_claims')
-  bindField(modules.routeDraft, 'title', routeTitleClaims[spec.id], 'editorial_synthesis_from_bound_claims')
+  if (!isEditorialRouteWithheldLocale(spec.id)) {
+    bindField(modules.routeDraft, 'title', routeTitleClaims[spec.id], 'editorial_synthesis_from_bound_claims')
+  }
   modules.story.paragraphs = bindRows(modules.story.paragraphs, paragraphClaims[spec.id], 'opening paragraph')
   modules.story.chapters = bindRows(modules.story.chapters, chapterClaims[spec.id], 'chapter')
   modules.faqDrafts = bindRows(modules.faqDrafts, faqClaims[spec.id], 'FAQ')
-  modules.routeDraft.mapNote = ''
-  delete modules.routeDraft.mapNoteCitationPlacement
-  return modules
+  if (!isEditorialRouteWithheldLocale(spec.id)) {
+    modules.routeDraft.mapNote = ''
+    delete modules.routeDraft.mapNoteCitationPlacement
+  }
+  return applyEditorialRouteWithholding({ localeId: spec.id, language: 'th', modules })
 }
 
 export function buildC1QualityMaxPublicSeed({ spec, mappedClaims }) {
@@ -434,7 +439,7 @@ const claimCopyEn = Object.freeze({
   },
   'd4b7a040-2175-4948-85ee-7a312e4c43c4': {
     'satu-claim-learning': 'On 10 August 2026, the Bangkok Learning City page used the name Wat Dokmai Recreation Centre (ศูนย์นันทนาการวัดดอกไม้), gave the address Sathu Pradit 58, and listed an indoor multipurpose hall and 11 courses.',
-    'satu-claim-synthesis': 'The Wat Dokmai circle has three layers to read separately: a BRT guide names Wat Dokmai station, a city page describes the recreation centre on Sathu Pradit 58, and a place record names Wat Dokmai with a reference point. Check current hours, temple rules and onward paths close to travel.',
+    'satu-claim-synthesis': 'Wat Dokmai has three separately sourced layers: a BRT guide names Wat Dokmai station, a city page describes the recreation centre on Sathu Pradit 58, and a place record names Wat Dokmai with a reference point. These sources do not establish a connecting path, current hours, rules or permission to enter.',
   },
 })
 
@@ -471,6 +476,7 @@ export function applyC1QualityMaxEnglishEntries(entries) {
           'Recheck the return boat or bus close to travel.',
           'One dated 2025 account describes a narrow lane on that day.',
           'Choose a museum only when its current hours, subject matter and access suit.',
+          'Let current Wat Rakhang notices and worship conditions decide whether the temple edge is suitable.',
         ]
       }
       if (localeId === 'b3221f7e-f41c-43b0-b8b9-24e9ba4884de') {
@@ -481,14 +487,24 @@ export function applyC1QualityMaxEnglishEntries(entries) {
           'The lift and ramp end with station equipment; pavements, crossings and destination entrances require separate decisions.',
           'Read the current park notice because two Bangkok pages list different opening times.',
           'This short outing stays with station access and Rommaninat Park; current crossings, gates and hours decide how far it goes.',
+          'The former Corrections Museum objects moved to Nonthaburi; do not plan an interior museum visit in the park.',
         ]
       }
       if (localeId === '228edb69-6e1a-42f7-8001-f3eed7ee016d') {
         definition.reader.duration = 'Allow 2–3 hours for one chosen level, one worship edge and enough time to turn back when a gate or lift differs from the plan; the whole outing has not been timed end to end.'
         definition.reader.paragraphs[2].lead = 'The eight-shrine walk dates to 2017. Let current Wat Pathumwanaram notices decide hours, ceremonies, visitor rules and entrances.'
         definition.reader.route.friction = 'Tactile paving appears on only some documented sections, current lift status can change, and similar Gaysorn names can misdirect.'
-        definition.reader.limitations[1] = 'The eight-shrine route dates to 2017; do not use it as a current itinerary.'
+        definition.reader.limitations = [
+          'The documented network does not establish current lift, tactile-route or crossing continuity on every section.',
+          'The eight-shrine route dates to 2017; do not use it as a current itinerary.',
+          'Wat Pathumwanaram hours, ceremonies and access remain live checks.',
+        ]
         definition.reader.faqs[2][0] = 'What happens at Erawan Shrine beyond passing through?'
+        definition.reader.faqs.push([
+          'Does this page provide a visit route?',
+          'No. Current lift, crossing, tactile-guidance, sign and section-to-section evidence is not complete enough.',
+          faqClaimsEn[localeId][4],
+        ])
       }
       if (localeId === 'd4b7a040-2175-4948-85ee-7a312e4c43c4') {
         definition.reader.scopeNote = 'This page stays with the short Wat Dokmai loop: the named BRT stop, recreation centre and temple edge. Crossings, surfaces and the return decide where it ends.'
@@ -504,8 +520,13 @@ export function applyC1QualityMaxEnglishEntries(entries) {
         definition.reader.faqs[3] = [
           'Why can the temple edge end the loop?',
           'Wat Dokmai is a separately named place with its own threshold. End outside whenever current signs, ceremonies or the connecting path do not invite you onward.',
-          ['satu-claim-wat', 'satu-claim-synthesis'],
+          faqClaimsEn[localeId][3],
         ]
+        definition.reader.faqs.push([
+          'Does the temple name and point establish permission to enter?',
+          'No. The place record supports the name and reference point, not current notices, ceremonies or permission to enter.',
+          faqClaimsEn[localeId][4],
+        ])
       }
       definition.reader.honestNoteClaimIds = [...honestNoteClaimsEn[localeId]]
     }

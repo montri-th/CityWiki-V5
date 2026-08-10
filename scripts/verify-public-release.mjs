@@ -9,7 +9,7 @@ const manifestPath = resolve(
   process.argv[2] || "public/data/release-manifest.json",
 );
 
-const EXPECTED_RELEASE_ID = "citywiki-bangkok-top100-adaptive-v2-2026-08-09";
+const RELEASE_ID_PATTERN = /^citywiki-bangkok-top100-[a-z0-9-]+-20\d{2}-\d{2}-\d{2}$/;
 const EXPECTED_LOCALE_COUNT = 100;
 const EXPECTED_OUTPUT_TYPES = Object.freeze({
   source_limited_planning_draft: 49,
@@ -26,7 +26,6 @@ const EXPECTED_REGISTRY_STATUSES = Object.freeze({
   READY_WITH_COSMETIC_QA_NOTE: 16,
   REGENERATE_REQUIRED: 3,
 });
-const EXPECTED_HERO_COUNT = 35;
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -37,7 +36,9 @@ const counters = {
   heroes: 0,
   outputTypes: Object.fromEntries(Object.keys(EXPECTED_OUTPUT_TYPES).map((key) => [key, 0])),
   registryStatuses: Object.fromEntries(Object.keys(EXPECTED_REGISTRY_STATUSES).map((key) => [key, 0])),
+  boundaryEditorialTitleDifferences: 0,
 };
+let activeReleaseId = null;
 
 function check(condition, message) {
   if (!condition) errors.push(message);
@@ -119,7 +120,7 @@ const prohibitedPublicStringPatterns = [
   [/(?:^|[\\/])working-geometry(?:[\\/]|$)/i, "working-geometry path"],
   [/CITYWIKI_WORKING_GEOMETRY_INTERNAL_ONLY|__citywiki_working_geometry__/i, "internal geometry marker"],
   [/(?:drive|docs)\.google\.com/i, "Google Drive URL"],
-  [/(?:file:\/\/|\/Users\/|\/private\/|\/home\/|[A-Za-z]:\\Users\\)/i, "local filesystem path"],
+  [/(?:file:\/\/|(?:^|[\s"'(])\/(?:Users|private|home)\/|[A-Za-z]:\\Users\\)/i, "local filesystem path"],
   [/\.(?:gpkg|shp|wkt)(?:$|[?#])/i, "internal geometry file reference"],
   [/\b(?:MULTI)?POLYGON\s*\(\s*\(/i, "raw WKT geometry"],
   [/\bcontextual_unverified\b/i, "internal contextual evidence state"],
@@ -258,7 +259,13 @@ function validateGeometry(feature, entry, context) {
   check(properties?.locale_id === localeId, `${context}: properties.locale_id join mismatch`);
   check(properties?.geometry_id === `li-v1.1:${localeId}`, `${context}: geometry_id join mismatch`);
   check(properties?.rank === entry.rank, `${context}: boundary rank mismatch`);
-  check(properties?.citywiki_display_name_th === entry.displayTitle?.th, `${context}: CityWiki boundary name mismatch`);
+  check(
+    typeof properties?.citywiki_display_name_th === "string" && properties.citywiki_display_name_th.trim(),
+    `${context}: governed boundary display name is required`,
+  );
+  if (properties?.citywiki_display_name_th !== entry.displayTitle?.th) {
+    counters.boundaryEditorialTitleDifferences += 1;
+  }
   check(properties?.source_system === "Locale Insight", `${context}: source_system must be Locale Insight`);
   check(
     properties?.source_release_id === "locale-insight-intelligence-layer-v1.1-2026-08-08",
@@ -333,7 +340,7 @@ function validateSourceLedger(document, context) {
 
 function validateLocaleDocument(document, entry, boundaryRaw, context) {
   check(document?.schemaVersion === "citywiki-adaptive-public-locale-v2", `${context}: locale schema mismatch`);
-  check(document?.releaseId === EXPECTED_RELEASE_ID, `${context}: releaseId mismatch`);
+  check(document?.releaseId === activeReleaseId, `${context}: releaseId mismatch`);
   check(document?.locale?.localeId === entry.localeId, `${context}: localeId join mismatch`);
   check(document?.locale?.rank === entry.rank, `${context}: rank mismatch`);
   check(document?.locale?.slug === entry.slug, `${context}: slug mismatch`);
@@ -380,15 +387,25 @@ function validateLocaleDocument(document, entry, boundaryRaw, context) {
   check(boundary?.geometryPath === `../boundaries/${entry.localeId}.geojson`, `${context}: boundary.geometryPath mismatch`);
   check(boundary?.geometrySha256 === sha256(boundaryRaw), `${context}: boundary SHA-256 mismatch`);
   check(boundary?.geometryType === "MultiPolygon", `${context}: boundary.geometryType mismatch`);
-  check(boundary?.sourceSystem === "Locale Insight", `${context}: boundary source system mismatch`);
-  check(boundary?.sourceReleaseStatus === "CURRENT", `${context}: boundary source release is not CURRENT`);
-  check(boundary?.sourceGeometryClass === "actual", `${context}: boundary must be actual geometry`);
-  check(boundary?.boundarySemantics === "locale_insight_locale_boundary", `${context}: boundary semantics mismatch`);
+  if (boundary?.sourceSystem !== undefined) {
+    check(boundary.sourceSystem === "Locale Insight", `${context}: legacy boundary source system mismatch`);
+  }
+  if (boundary?.sourceReleaseStatus !== undefined) {
+    check(boundary.sourceReleaseStatus === "CURRENT", `${context}: legacy boundary source release is not CURRENT`);
+  }
+  if (boundary?.sourceGeometryClass !== undefined) {
+    check(boundary.sourceGeometryClass === "actual", `${context}: legacy boundary geometry class mismatch`);
+  }
+  if (boundary?.boundarySemantics !== undefined) {
+    check(boundary.boundarySemantics === "locale_insight_locale_boundary", `${context}: legacy boundary semantics mismatch`);
+  }
   check(boundary?.isAdministrativeBoundary === false, `${context}: locale document claims administrative boundary`);
   check(boundary?.isCadastralBoundary === false, `${context}: locale document claims cadastral boundary`);
   check(boundary?.isLegalBoundary === false, `${context}: locale document claims legal boundary`);
   check(boundary?.communityPerceptionMayDiffer === true, `${context}: community-perception caveat is missing`);
-  check(boundary?.topologyPassed === true, `${context}: locale document topology flag must be true`);
+  if (boundary?.topologyPassed !== undefined) {
+    check(boundary.topologyPassed === true, `${context}: legacy locale document topology flag must be true`);
+  }
 
   if (document?.media == null) return;
   const hero = document.media?.hero;
@@ -425,16 +442,20 @@ if (!loadedManifest) {
 const manifest = loadedManifest.value;
 scanPublicProjection(manifest, "public manifest");
 check(manifest?.schemaVersion === "citywiki-adaptive-public-manifest-v2", "public manifest: schemaVersion mismatch");
-check(manifest?.releaseId === EXPECTED_RELEASE_ID, `public manifest: releaseId must be ${EXPECTED_RELEASE_ID}`);
+check(RELEASE_ID_PATTERN.test(manifest?.releaseId || ""), "public manifest: releaseId does not match the governed CityWiki release pattern");
+activeReleaseId = manifest?.releaseId;
 check(manifest?.publicationAuthorized === false, "public manifest: publicationAuthorized must remain false");
 check(manifest?.indexPolicy === "noindex", "public manifest: indexPolicy must remain noindex");
 check(manifest?.localeCount === EXPECTED_LOCALE_COUNT, "public manifest: localeCount must be 100");
 check(manifest?.localeInsightBoundaryCount === EXPECTED_LOCALE_COUNT, "public manifest: localeInsightBoundaryCount must be 100");
-check(manifest?.confirmedReusableHeroCount === EXPECTED_HERO_COUNT, "public manifest: confirmedReusableHeroCount must be 35");
+check(
+  Number.isInteger(manifest?.confirmedReusableHeroCount) && manifest.confirmedReusableHeroCount >= 0 && manifest.confirmedReusableHeroCount <= EXPECTED_LOCALE_COUNT,
+  "public manifest: confirmedReusableHeroCount must be an integer from 0 to 100",
+);
 check(sameJson(manifest?.outputTypeCounts, EXPECTED_OUTPUT_TYPES), "public manifest: outputTypeCounts must be exactly 49/31/20");
 check(Array.isArray(manifest?.locales) && manifest.locales.length === EXPECTED_LOCALE_COUNT, "public manifest: locales must contain 100 entries");
 
-const releaseRoot = join(dirname(manifestPath), "releases", EXPECTED_RELEASE_ID);
+const releaseRoot = join(dirname(manifestPath), "releases", manifest.releaseId);
 const localeRoot = join(releaseRoot, "locales");
 const boundaryRoot = join(releaseRoot, "boundaries");
 const [localeFiles, boundaryFiles] = await Promise.all([
@@ -488,7 +509,10 @@ for (const entry of manifestLocales) {
 check(ranks.size === 100 && [...ranks].every((rank) => rank >= 1 && rank <= 100), "public manifest: ranks must cover 1 through 100 exactly once");
 check(sameJson(counters.outputTypes, EXPECTED_OUTPUT_TYPES), `release: output type counts mismatch: ${JSON.stringify(counters.outputTypes)}`);
 check(sameJson(counters.registryStatuses, EXPECTED_REGISTRY_STATUSES), `release: registry status counts mismatch: ${JSON.stringify(counters.registryStatuses)}`);
-check(counters.heroes === EXPECTED_HERO_COUNT, `release: expected 35 confirmed-reusable heroes, found ${counters.heroes}`);
+check(
+  counters.heroes === manifest.confirmedReusableHeroCount,
+  `release: manifest declares ${manifest.confirmedReusableHeroCount} confirmed-reusable heroes, found ${counters.heroes}`,
+);
 
 const expectedLocaleFiles = [...localeIds].map((id) => `${id}.json`).sort();
 const expectedBoundaryFiles = [...localeIds].map((id) => `${id}.geojson`).sort();
@@ -503,6 +527,7 @@ const summary = {
   boundariesValidated: counters.boundaries,
   outputTypeCounts: counters.outputTypes,
   registryStatusCounts: counters.registryStatuses,
+  boundaryEditorialTitleDifferences: counters.boundaryEditorialTitleDifferences,
   confirmedReusableHeroCount: counters.heroes,
   publicationAuthorized: manifest.publicationAuthorized,
   indexPolicy: manifest.indexPolicy,

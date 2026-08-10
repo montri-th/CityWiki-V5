@@ -52,11 +52,11 @@ const expectedMediaByLocale = {
   },
   'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': {
     assetCount: 1,
-    selectedHeroCount: 1,
-    publicProjectionIncludesMedia: true,
+    selectedHeroCount: 0,
+    publicProjectionIncludesMedia: false,
     mediaAssetId: 'root-wat-mangkon-prior-hero-revalidation',
-    status: 'selected_hero_internal',
-    displayPermission: 'approved_internal_prototype_display',
+    status: 'withheld_after_revalidation',
+    displayPermission: 'withheld_crop_and_dignity',
   },
   '7430567c-5878-422e-97ba-2dbad5f0d9fe': {
     assetCount: 1,
@@ -70,7 +70,7 @@ const expectedMediaByLocale = {
 
 const expectedEnglishStoryOverrides = {
   'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': {
-    honestNote: ['tha-claim-facilities', 'tha-claim-temple-distance', 'tha-claim-museum'],
+    honestNote: ['tha-claim-facilities', 'tha-claim-temple-distance', 'tha-claim-luangpho-event'],
     aftertaste: ['tha-claim-exits', 'tha-claim-decision'],
   },
   '9d4e1da3-399c-4be3-a49e-60291297a750': {
@@ -159,6 +159,13 @@ test('four C6 source drafts publish no route stops, duration or invented arrival
     assert.equal(english.routeDraft.routeWithheld, true)
     assert.deepEqual(thai.routeDraft.stops, [])
     assert.deepEqual(english.routeDraft.stops, [])
+    assert.equal(thai.routeDraft.mapNote, '')
+    assert.equal(english.routeDraft.mapNote, '')
+    for (const modules of [thai, english]) {
+      for (const mapName of ['claimRefs', 'sourceRefs', 'evidenceStatus']) {
+        assert.equal(Object.hasOwn(modules.routeDraft[mapName], 'mapNote'), false)
+      }
+    }
     assert.equal(thai.decision.recommendedDuration, null)
     assert.equal(english.decision.recommendedDuration, null)
     assert.equal(prewriting.routeSpine.routeWithheld, true)
@@ -257,7 +264,7 @@ test('C6 source pages expose natural bilingual noticing, specific respect headin
       for (const field of ['truthStatement', 'quickAnswer']) assertBinding(modules, 'identity', field)
       for (const field of ['goodFor', 'lessIdealFor', 'mainFriction']) assertBinding(modules, 'decision', field)
       for (const field of ['headline', 'pullLine', 'aftertaste']) assertBinding(modules, 'story', field)
-      for (const field of ['title', 'mapNote', 'arrival', 'timing', 'friction']) assertBinding(modules, 'routeDraft', field)
+      for (const field of ['title', 'arrival', 'timing', 'friction']) assertBinding(modules, 'routeDraft', field)
       for (const moduleName of ['identity', 'decision']) {
         for (const field of ['truthStatementEvidence', 'quickAnswerEvidence', 'goodForEvidence', 'lessIdealForEvidence', 'recommendedDurationEvidence', 'mainFrictionEvidence']) {
           assert.equal(field in modules[moduleName], false)
@@ -319,7 +326,7 @@ test('C6 source pages expose natural bilingual noticing, specific respect headin
 
 test('C6 editorial trials are distinct, locally anchored and free of template scoring', async () => {
   const localMarkers = {
-    'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': /ท่าพระ|ทางออก|สถานี|วัด|บางหลวง|บางกอกใหญ่|ป้าย|ลิฟต์|พิพิธภัณฑ์|500/iu,
+    'd60c3fef-11aa-4fc6-9c30-137ba2493bfe': /ท่าพระ|ทางออก|สถานี|วัด|บางกอกใหญ่|ป้าย|ลิฟต์|หลวงพ่อเกษร|พิธี|15 เมษายน 2565|ห้าร้อย/iu,
     '9d4e1da3-399c-4be3-a49e-60291297a750': /บรรทัดทอง|ร้าน|ทางเท้า|ผู้เช่า|place branding|ความคึกคัก|ลิสต์อาหาร|น้ำเสีย|ค่าเช่า/iu,
     'b216747d-9d0c-4e7d-a30f-bcfcaa3b4663': /วัดมังกร|เจริญไชย|เครื่องพิธี|สถานี|ตรุษจีน|ทางออก|วัด|พิธี|ลาน/iu,
     '7430567c-5878-422e-97ba-2dbad5f0d9fe': /ศรีเอี่ยม|central|วัด|อาคารจอด|ศูนย์ซ่อม|รถรับส่ง|สถานี|น้ำท่วม|สายสีเหลือง/iu,

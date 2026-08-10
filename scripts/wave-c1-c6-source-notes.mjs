@@ -31,8 +31,8 @@ const cards = Object.freeze({
       'A dated 15 March 2024 pavement-food inspection around Yaek Ban Kaek (แยกบ้านแขก)',
     ],
     'yak-src-tat-mosque': [
-      'มารยาทการแต่งกายและการสอบถามล่วงหน้ารอบวันสำคัญทางศาสนา',
-      'Dress and advance-enquiry etiquette around important religious dates',
+      'คู่มือ Mosque Tour ของ ททท. ปี 2567 เรื่องการแต่งกายสุภาพ ความสงบ และการสอบถามล่วงหน้าเมื่อชนเทศกาลหรือวันสำคัญทางศาสนา',
+      'TAT’s 2024 Mosque Tour guide on modest dress, quiet conduct and enquiring ahead when a visit coincides with a festival or religious holiday',
     ],
     'yak-src-bsru-stereotype': [
       'งานศึกษาที่บันทึกผลเสียของการเหมารวมความกลัวต่อคนมุสลิมในชุมชนบ้านสมเด็จ',
@@ -101,8 +101,8 @@ const cards = Object.freeze({
       'Wat Dokmai station (สถานีวัดดอกไม้) in the Sathorn–Ratchaphruek BRT guide',
     ],
     'satu-src-sidewalk': [
-      'ช่วงโครงการทางเท้าถนนสาธุประดิษฐ์จากรัชดาภิเษกถึงพระรามที่ 3',
-      'The Sathu Pradit Road (ถนนสาธุประดิษฐ์) pavement-project section from Ratchadaphisek to Rama III',
+      'เอกสารงบประมาณกรุงเทพมหานครปี 2567 บันทึกชื่อโครงการทางเท้า ช่วงรัชดาภิเษก–พระราม 3 และวงเงิน 18,846,000 บาทเท่านั้น ไม่ได้บอกการแล้วเสร็จหรือสภาพทางปัจจุบัน',
+      'Bangkok’s FY 2567 (2024) budget records the Sathu Pradit Road (ถนนสาธุประดิษฐ์) pavement-project entry, the road stretch from Ratchadaphisek Road to Rama III Road, and the 18,846,000-baht amount only; it does not establish completion or current path conditions',
     ],
     'satu-src-wikidata-wat': [
       'ชื่อวัดดอกไม้ แขวงบางโพงพาง และจุดอ้างอิงจากระเบียนสถานที่',
@@ -122,9 +122,9 @@ const cards = Object.freeze({
       'MRT ท่าพระ วัดท่าพระ และวัดประดู่ฉิมพลีในรายชื่อสถานที่สำคัญระดับเขตรับผิดชอบ',
       'MRT Tha Phra (MRT ท่าพระ), Wat Tha Phra (วัดท่าพระ) and Wat Pradu Chimphli (วัดประดู่ฉิมพลี) in a jurisdiction-level place list',
     ],
-    'tha-src-sac-museum': [
-      'ขบวนแห่ผ้าห่มหลวงพ่อเกสร ประเพณีบางกอกใหญ่ และคลองบางกอกใหญ่หรือบางหลวงในระเบียนพิพิธภัณฑ์',
-      'The Luang Pho Kesorn robe procession, Bangkok Yai traditions and Khlong Bangkok Yai or Bang Luang in a museum record',
+    'tha-src-bma-luangpho-event': [
+      'ข่าวสำนักงานเขตวันที่ 15 เมษายน 2565 เรื่องนมัสการ ปิดทอง และแห่ผ้าไตรถวายหลวงพ่อเกษร',
+      'A Bangkok Yai District Office item dated 15 April 2022 on worship, gold leaf and a robe procession for Luang Pho Kesorn',
     ],
   },
   '9d4e1da3-399c-4be3-a49e-60291297a750': {
@@ -181,8 +181,8 @@ const cards = Object.freeze({
       'Wat Mangkon Kamalawat (วัดมังกรกมลาวาส) within Thailand’s Chinese Buddhist order',
     ],
     'wat-src-sac': [
-      'ชุมชนเจริญไชยผ่านร้านเครื่องประกอบพิธีและโจทย์งานอนุรักษ์ในระเบียนตามช่วงเวลา',
-      'Charoen Chai (เจริญไชย) through ritual-goods shops and conservation work in a dated community record',
+      'บทความ ศมส. วันที่ 31 มีนาคม 2565 ว่าด้วยงานเครื่องกระดาษ ของไหว้เจ้า และพื้นที่กิจกรรมของกลุ่มอนุรักษ์ในเจริญไชย',
+      'A 31 March 2022 SAC article on ritual paper goods, offerings and the conservation group’s activity space in Charoen Chai (เจริญไชย)',
     ],
     'wat-src-publicspace': [
       'พื้นที่แสดงดนตรีหน้าสถานีวัดมังกรที่เปิดให้จองเป็นช่วงตามกติกาของเมือง',

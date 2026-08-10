@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "citywiki-adaptive-public-locale-v2",
+  "releaseId": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
+  "generatedAt": "2026-08-10",
+  "locale": {
+    "rank": 58,
+    "slug": "surawong",
+    "name": {
+      "th": "สุรวงศ์",
+      "en": "Surawong"
+    },
+    "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+    "availableLanguages": [
+      "th",
+      "en"
+    ]
+  },
+  "status": {
+    "outputType": "entity_resolution_pack",
+    "rendererVariant": "entity_resolution",
+    "editorialReadiness": "entity_resolution",
+    "sourcePageReady": true,
+    "sourceStoryReady": false,
+    "sourcePublicReady": false,
+    "workpackStage": "adaptive_public_projection",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex",
+    "promotionRequired": true
+  },
+  "purpose": {
+    "productGoalTh": "ช่วยให้ผู้อ่านเข้าใจสถานที่มากพอที่จะตัดสินใจ เตรียมตัว และเข้าไปอย่างเคารพ มากกว่าการสะสมรายชื่อจุดเที่ยว",
+    "visitorPromiseTh": "บอกสิ่งที่รู้จริง วางความไม่แน่นอนไว้ข้างข้อมูลที่เปลี่ยนแผนได้ และไม่ทำให้ชีวิต งาน หรือความเชื่อของคนในพื้นที่กลายเป็นฉาก",
+    "editorialPrinciplesTh": [
+      "เริ่มจากความอยากรู้ แล้วช่วยให้ตัดสินใจได้จริง",
+      "เฉพาะเจาะจงก่อนกวี และอบอุ่นก่อนเล่นคำ",
+      "ทุกข้อเท็จจริงที่มีผลต่อการตัดสินใจต้องย้อนกลับไปหาแหล่งที่เปิดตรวจแล้วได้",
+      "ขอบเขตบนแผนที่ช่วยกำกับการค้นและตรวจจุด แต่ไม่ใช่เขตปกครอง กรรมสิทธิ์ ขอบเขตกฎหมาย หรือความเห็นร่วมของชุมชน",
+      "ให้ความสำคัญกับพระ ผู้สักการะ คนทำงาน และผู้อยู่อาศัยก่อนความสะดวกของผู้มาเยือน"
+    ],
+    "primaryAudienceTh": [
+      "ผู้อ่านที่ต้องแยกชื่อ จุดหมาย และขนาดของพื้นที่ให้ชัดก่อนวางแผน",
+      "คนมีเวลาหรือข้อจำกัดการเดินที่ควรได้รับคำเตือนตรง ๆ แทนคำแนะนำที่เดาจากชื่อคล้ายกัน"
+    ]
+  },
+  "boundary": {
+    "geometryPath": "../boundaries/b1d3a414-359c-487c-9ff1-a383ce6e6d75.geojson",
+    "geometrySha256": "115005bbaafd38ddc25b871e5b4a56521266872f2962b37be4748f079efcb05c",
+    "geometryType": "MultiPolygon",
+    "labelTh": "ขอบเขตอ้างอิงของเรื่องนี้",
+    "labelEn": "Reference boundary for this story",
+    "isAdministrativeBoundary": false,
+    "isCadastralBoundary": false,
+    "isLegalBoundary": false,
+    "communityPerceptionMayDiffer": true
+  },
+  "body": {
+    "kind": "entity_resolution_pack",
+    "publicSeed": {
+      "labelInDatasetTh": {
+        "text": "สุรวงศ์เป็นชื่อที่พบทั้งบนถนน ในรูปสะกดหลายแบบ ในกรอบ “สีลม–สุรวงศ์” และในที่อยู่ของอาคารแต่ละแห่ง",
+        "claimIds": [
+          "sw-claim-road-name",
+          "sw-claim-study-frame",
+          "sw-claim-current-address"
+        ],
+        "sourceIds": [
+          "sw-src-bma-road",
+          "sw-src-chula-thesis",
+          "sw-src-ihg",
+          "sw-src-bk-aiden",
+          "sw-src-sai"
+        ]
+      },
+      "whyResolutionMattersTh": {
+        "text": "ถ้าไม่แยกขนาดของชื่อ จุดนัดเดียวกันอาจหมายถึงคนละช่วงถนน คนละอาคาร หรือกรอบพื้นที่ที่แต่ละฝ่ายใช้ไม่เหมือนกัน",
+        "claimIds": [
+          "sw-claim-unresolved"
+        ],
+        "sourceIds": [
+          "sw-src-bma-road",
+          "sw-src-chula-thesis",
+          "sw-src-sai"
+        ]
+      },
+      "safeToSayTh": [
+        {
+          "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-1",
+          "title": "สามรูปสะกดอยู่ในหน้าเดียวกัน",
+          "text": "หน้าเขตบางรักแสดงชื่อเรื่องว่า “ถนนสุริวงศ์หรือสุริยวงศ์” แต่ในเนื้อหาใช้ “ถนนสุรวงศ์” และระบุชัดว่าอาศัยแหล่งรอง หน้านี้จึงช่วยเห็นรูปสะกดหลายแบบ แต่ไม่ได้กำหนดเขตย่านปัจจุบัน",
+          "claimIds": [
+            "sw-claim-road-name"
+          ],
+          "sourceIds": [
+            "sw-src-bma-road"
+          ],
+          "evidenceStatus": "source_bound"
+        },
+        {
+          "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-2",
+          "title": "ถนนขนานกันไม่เท่ากับย่านเดียวกัน",
+          "text": "หน้าเดียวกันวางถนนสุรวงศ์ขนานกับสีลมและสี่พระยา ความสัมพันธ์นี้อธิบายแนวถนนได้ แต่ไม่ได้รวมถนนทั้งสามเป็นชุมชนเดียว",
+          "claimIds": [
+            "sw-claim-road-layer"
+          ],
+          "sourceIds": [
+            "sw-src-bma-road"
+          ],
+          "evidenceStatus": "source_bound"
+        },
+        {
+          "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-3",
+          "title": "สีลม–สุรวงศ์เคยเป็นกรอบศึกษา",
+          "text": "วิทยานิพนธ์ปี 2532 ใช้คำว่า “บริเวณสีลม-สุรวงศ์” เป็นกรอบศึกษาเรื่องเอกลักษณ์สภาพแวดล้อม นี่คือกรอบวิชาการในเวลาหนึ่ง ไม่ใช่ขอบเขตย่านสำหรับใช้แทนพื้นที่วันนี้",
+          "claimIds": [
+            "sw-claim-study-frame"
+          ],
+          "sourceIds": [
+            "sw-src-chula-thesis"
+          ],
+          "evidenceStatus": "source_bound_with_date_limit"
+        },
+        {
+          "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-4",
+          "title": "ที่อยู่รายอาคารไม่ใช่ขอบเขตย่าน",
+          "text": "ในปี 2569 ผู้ประกอบการและบทความเกี่ยวกับโรงแรมยังใช้ชื่อสุรวงศ์กับอาคารบนถนนสายนี้ การใช้ชื่อกับที่อยู่ช่วยระบุอาคารแต่ละแห่ง แต่ไม่ได้บอกว่าทั้งพื้นที่มีขอบเขตหรือบุคลิกร่วมกัน",
+          "claimIds": [
+            "sw-claim-current-address"
+          ],
+          "sourceIds": [
+            "sw-src-ihg",
+            "sw-src-bk-aiden",
+            "sw-src-sai"
+          ],
+          "evidenceStatus": "source_bound_with_date_limit"
+        },
+        {
+          "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-5",
+          "title": "ชื่อกว้างต้องตามด้วยที่อยู่เต็ม",
+          "text": "“สุรวงศ์” อาจหมายถึงถนน ช่วงถนน กรอบสีลม–สุรวงศ์ หรือพื้นที่รอบอาคารที่ใช้ชื่อนี้ จุดนัดที่แม่นจึงควรมีชื่ออาคาร เลขที่ ถนน แขวง และเขตครบ โดยไม่สมมติว่าชื่อกว้างคำเดียวคือปลายทางเดียว",
+          "claimIds": [
+            "sw-claim-unresolved"
+          ],
+          "sourceIds": [
+            "sw-src-bma-road",
+            "sw-src-chula-thesis",
+            "sw-src-sai"
+          ],
+          "evidenceStatus": "source_bound"
+        }
+      ],
+      "questionsToResolveTh": [
+        {
+          "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-1",
+          "text": "ปลายทางคือถนนทั้งเส้น ช่วงระหว่างแยกใด หรืออาคารใด?",
+          "claimIds": [
+            "sw-claim-road-layer",
+            "sw-claim-unresolved"
+          ],
+          "sourceIds": [
+            "sw-src-bma-road",
+            "sw-src-chula-thesis",
+            "sw-src-sai"
+          ],
+          "guidanceStatus": "reader_guidance_from_bound_evidence"
+        },
+        {
+          "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-2",
+          "text": "ที่อยู่เต็มระบุเลขที่ ถนน แขวง และเขตว่าอย่างไร?",
+          "claimIds": [
+            "sw-claim-current-address",
+            "sw-claim-unresolved"
+          ],
+          "sourceIds": [
+            "sw-src-ihg",
+            "sw-src-bk-aiden",
+            "sw-src-sai",
+            "sw-src-bma-road",
+            "sw-src-chula-thesis"
+          ],
+          "guidanceStatus": "reader_guidance_from_bound_evidence"
+        },
+        {
+          "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-3",
+          "text": "ผู้ใช้คำว่า “สุรวงศ์” ตั้งใจอ้างถึงถนน กรอบสีลม–สุรวงศ์ หรือพื้นที่รอบธุรกิจ?",
+          "claimIds": [
+            "sw-claim-study-frame",
+            "sw-claim-current-address",
+            "sw-claim-unresolved"
+          ],
+          "sourceIds": [
+            "sw-src-chula-thesis",
+            "sw-src-ihg",
+            "sw-src-bk-aiden",
+            "sw-src-sai",
+            "sw-src-bma-road"
+          ],
+          "guidanceStatus": "reader_guidance_from_bound_evidence"
+        },
+        {
+          "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-4",
+          "text": "ทางเข้า จุดข้าม และทางกลับของอาคารนั้นถูกเช็กในวันใช้งานแล้วหรือยัง?",
+          "claimIds": [
+            "sw-claim-unresolved"
+          ],
+          "sourceIds": [
+            "sw-src-bma-road",
+            "sw-src-chula-thesis",
+            "sw-src-sai"
+          ],
+          "guidanceStatus": "reader_guidance_from_bound_evidence"
+        }
+      ],
+      "nextActionTh": {
+        "text": "ตอนนี้ใช้เรื่องรูปสะกด ความสัมพันธ์ของถนน กรอบศึกษาเก่า และที่อยู่รายอาคารแยกจากกันได้ สำหรับจุดนัด ให้ยึดชื่ออาคาร เลขที่ ถนน แขวง และเขตเต็มแทนชื่อสุรวงศ์คำเดียว",
+        "claimIds": [
+          "sw-claim-current-address",
+          "sw-claim-unresolved"
+        ],
+        "sourceIds": [
+          "sw-src-ihg",
+          "sw-src-bk-aiden",
+          "sw-src-sai",
+          "sw-src-bma-road",
+          "sw-src-chula-thesis"
+        ]
+      }
+    },
+    "localizedContent": {
+      "en": {
+        "schemaVersion": "citywiki-reader-localization-v1",
+        "language": "en",
+        "claimTranslations": [
+          {
+            "claimId": "sw-claim-road-name",
+            "text": "The Bang Rak District page is titled “Suriwong or Suriyawong Road” in Thai, while its body uses “Surawong Road” and explicitly credits a secondary reference. It can show that several spellings circulate, but it cannot certify the boundary of a present-day district.",
+            "sourceIds": [
+              "sw-src-bma-road"
+            ]
+          },
+          {
+            "claimId": "sw-claim-road-layer",
+            "text": "The same page places Surawong Road parallel to Silom and Si Phraya roads. That relationship helps explain the street pattern, but it does not turn all three roads into one community.",
+            "sourceIds": [
+              "sw-src-bma-road"
+            ]
+          },
+          {
+            "claimId": "sw-claim-study-frame",
+            "text": "A 1989 thesis used “the Silom–Surawong area” as a study frame for environmental identity. It records an academic frame from one period, not a certified neighbourhood boundary for today.",
+            "sourceIds": [
+              "sw-src-chula-thesis"
+            ]
+          },
+          {
+            "claimId": "sw-claim-current-address",
+            "text": "In 2026, operators and hotel coverage still used Surawong in the addresses of individual buildings on the road. Those addresses identify particular buildings; they do not prove that a wider area shares one boundary or character.",
+            "sourceIds": [
+              "sw-src-ihg",
+              "sw-src-bk-aiden",
+              "sw-src-sai"
+            ]
+          },
+          {
+            "claimId": "sw-claim-unresolved",
+            "text": "“Surawong” may mean the road, a section of it, a Silom–Surawong study frame, or the surroundings of a building that uses the name. A precise meeting point therefore needs the building, street number, road, khwaeng and district rather than one broad name.",
+            "sourceIds": [
+              "sw-src-bma-road",
+              "sw-src-chula-thesis",
+              "sw-src-sai"
+            ]
+          }
+        ],
+        "publicSeed": {
+          "label": {
+            "text": "Surawong appears as a road name, in several spellings, in the phrase “Silom–Surawong,” and in the addresses of individual buildings.",
+            "claimIds": [
+              "sw-claim-road-name",
+              "sw-claim-study-frame",
+              "sw-claim-current-address"
+            ],
+            "sourceIds": [
+              "sw-src-bma-road",
+              "sw-src-chula-thesis",
+              "sw-src-ihg",
+              "sw-src-bk-aiden",
+              "sw-src-sai"
+            ]
+          },
+          "reason": {
+            "text": "Unless the scale is stated, the same meeting name can point to a different road section, building or area frame used differently by each source.",
+            "claimIds": [
+              "sw-claim-unresolved"
+            ],
+            "sourceIds": [
+              "sw-src-bma-road",
+              "sw-src-chula-thesis",
+              "sw-src-sai"
+            ]
+          },
+          "knownTitle": "Keep the spellings, street pattern, old study frame and building addresses separate",
+          "questionTitle": "Name the exact Surawong destination",
+          "safeTitle": "What can be planned now",
+          "known": [
+            {
+              "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-1",
+              "title": "Three spellings appear on one page",
+              "text": "The Bang Rak District page is titled “Suriwong or Suriyawong Road” in Thai, while its body uses “Surawong Road” and explicitly credits a secondary reference. It can show that several spellings circulate, but it cannot certify the boundary of a present-day district.",
+              "claimIds": [
+                "sw-claim-road-name"
+              ],
+              "sourceIds": [
+                "sw-src-bma-road"
+              ],
+              "evidenceStatus": "source_bound"
+            },
+            {
+              "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-2",
+              "title": "Parallel roads are not one neighbourhood",
+              "text": "The same page places Surawong Road parallel to Silom and Si Phraya roads. That relationship helps explain the street pattern, but it does not turn all three roads into one community.",
+              "claimIds": [
+                "sw-claim-road-layer"
+              ],
+              "sourceIds": [
+                "sw-src-bma-road"
+              ],
+              "evidenceStatus": "source_bound"
+            },
+            {
+              "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-3",
+              "title": "Silom–Surawong was once a study frame",
+              "text": "A 1989 thesis used “the Silom–Surawong area” as a study frame for environmental identity. It records an academic frame from one period, not a certified neighbourhood boundary for today.",
+              "claimIds": [
+                "sw-claim-study-frame"
+              ],
+              "sourceIds": [
+                "sw-src-chula-thesis"
+              ],
+              "evidenceStatus": "source_bound_with_date_limit"
+            },
+            {
+              "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-4",
+              "title": "One building address is not a district boundary",
+              "text": "In 2026, operators and hotel coverage still used Surawong in the addresses of individual buildings on the road. Those addresses identify particular buildings; they do not prove that a wider area shares one boundary or character.",
+              "claimIds": [
+                "sw-claim-current-address"
+              ],
+              "sourceIds": [
+                "sw-src-ihg",
+                "sw-src-bk-aiden",
+                "sw-src-sai"
+              ],
+              "evidenceStatus": "source_bound_with_date_limit"
+            },
+            {
+              "noticingId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-noticing-5",
+              "title": "A broad name needs a full address",
+              "text": "“Surawong” may mean the road, a section of it, a Silom–Surawong study frame, or the surroundings of a building that uses the name. A precise meeting point therefore needs the building, street number, road, khwaeng and district rather than one broad name.",
+              "claimIds": [
+                "sw-claim-unresolved"
+              ],
+              "sourceIds": [
+                "sw-src-bma-road",
+                "sw-src-chula-thesis",
+                "sw-src-sai"
+              ],
+              "evidenceStatus": "source_bound"
+            }
+          ],
+          "questions": [
+            {
+              "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-1",
+              "text": "Is the destination the whole road, a section between named junctions, or a particular building?",
+              "claimIds": [
+                "sw-claim-road-layer",
+                "sw-claim-unresolved"
+              ],
+              "sourceIds": [
+                "sw-src-bma-road",
+                "sw-src-chula-thesis",
+                "sw-src-sai"
+              ],
+              "guidanceStatus": "reader_guidance_from_bound_evidence"
+            },
+            {
+              "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-2",
+              "text": "What street number, road, khwaeng and district appear in the full address?",
+              "claimIds": [
+                "sw-claim-current-address",
+                "sw-claim-unresolved"
+              ],
+              "sourceIds": [
+                "sw-src-ihg",
+                "sw-src-bk-aiden",
+                "sw-src-sai",
+                "sw-src-bma-road",
+                "sw-src-chula-thesis"
+              ],
+              "guidanceStatus": "reader_guidance_from_bound_evidence"
+            },
+            {
+              "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-3",
+              "text": "Does “Surawong” mean the road, the Silom–Surawong frame, or the surroundings of a particular business?",
+              "claimIds": [
+                "sw-claim-study-frame",
+                "sw-claim-current-address",
+                "sw-claim-unresolved"
+              ],
+              "sourceIds": [
+                "sw-src-chula-thesis",
+                "sw-src-ihg",
+                "sw-src-bk-aiden",
+                "sw-src-sai",
+                "sw-src-bma-road"
+              ],
+              "guidanceStatus": "reader_guidance_from_bound_evidence"
+            },
+            {
+              "respectId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75-respect-4",
+              "text": "Have the entrance, crossing and return for that building been checked for the day of use?",
+              "claimIds": [
+                "sw-claim-unresolved"
+              ],
+              "sourceIds": [
+                "sw-src-bma-road",
+                "sw-src-chula-thesis",
+                "sw-src-sai"
+              ],
+              "guidanceStatus": "reader_guidance_from_bound_evidence"
+            }
+          ],
+          "safeUse": "The spelling variants, relationship between roads, old study frame and individual addresses can be kept separate; no route, stop or duration is provided.",
+          "nextAction": {
+            "text": "A reliable meeting description uses the full building name, street number, road, khwaeng and district instead of Surawong alone.",
+            "claimIds": [
+              "sw-claim-current-address",
+              "sw-claim-unresolved"
+            ],
+            "sourceIds": [
+              "sw-src-ihg",
+              "sw-src-bk-aiden",
+              "sw-src-sai",
+              "sw-src-bma-road",
+              "sw-src-chula-thesis"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evidence": {
+    "mappingStatus": "complete_atomic_claim_projection",
+    "sourceCount": 5,
+    "claimMapCount": 5,
+    "sources": [
+      {
+        "id": "sw-src-bma-road",
+        "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+        "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+        "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+        "sourceType": "grade_C__official_web__opened_canonical",
+        "origin": "active_public_page",
+        "accessed": "2026-08-10",
+        "supports": {
+          "th": "หน้าสำนักงานเขตบางรักแสดงรูปสะกดภาษาไทยหลายแบบ และอธิบายถนนสุรวงศ์ว่าอยู่ขนานกับสีลมและสี่พระยา",
+          "en": "municipal page displays multiple Thai spellings; road described parallel to Silom and Si Phraya"
+        }
+      },
+      {
+        "id": "sw-src-chula-thesis",
+        "publisher": "Chulalongkorn University Theses and Dissertations",
+        "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+        "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+        "sourceType": "grade_B__academic_archive__opened_canonical",
+        "origin": "active_public_page",
+        "accessed": "2026-08-10",
+        "supports": {
+          "th": "วิทยานิพนธ์ปี 2532 ใช้ “สีลม–สุรวงศ์” เป็นกรอบศึกษาหนึ่งกรอบในช่วงเวลานั้น",
+          "en": "Silom–Surawong used as one academic study frame in 1989"
+        }
+      },
+      {
+        "id": "sw-src-ihg",
+        "publisher": "IHG Hotels & Resorts",
+        "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+        "sourceType": "grade_B__operator_or_owner__opened_canonical",
+        "origin": "active_public_page",
+        "accessed": "2026-08-10",
+        "supports": {
+          "th": "หน้าผู้ประกอบการใช้ชื่อสุรวงศ์กับอาคารหนึ่งแห่งในปัจจุบัน",
+          "en": "current business use of Surawong name"
+        }
+      },
+      {
+        "id": "sw-src-bk-aiden",
+        "publisher": "BK Magazine x BWH Hotels",
+        "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+        "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+        "sourceType": "grade_C__reputable_editorial__opened_canonical",
+        "origin": "active_public_page",
+        "accessed": "2026-08-10",
+        "supports": {
+          "th": "บทความเปิดตัวโรงแรมระบุชื่อและที่อยู่รายอาคารบนถนนสุรวงศ์",
+          "en": "one current property uses Surawong Road/name"
+        }
+      },
+      {
+        "id": "sw-src-sai",
+        "publisher": "Baan Suriyasai",
+        "title": "BAAN SURIYASAI",
+        "url": "https://baansuriyasai.com/home",
+        "sourceType": "grade_B__operator_or_owner__opened_canonical",
+        "origin": "active_public_page",
+        "accessed": "2026-08-10",
+        "supports": {
+          "th": "หน้าสถานประกอบการแสดงชื่อถนนสุรวงศ์และแขวงสุริยวงศ์ในที่อยู่เต็มเดียวกัน",
+          "en": "one establishment uses Surawong Road and Suriyawong in its full address"
+        }
+      }
+    ],
+    "claimSourceMap": [
+      {
+        "claimId": "sw-claim-road-name",
+        "claimText": "หน้าเขตบางรักแสดงชื่อเรื่องว่า “ถนนสุริวงศ์หรือสุริยวงศ์” แต่ในเนื้อหาใช้ “ถนนสุรวงศ์” และระบุชัดว่าอาศัยแหล่งรอง หน้านี้จึงช่วยเห็นรูปสะกดหลายแบบ แต่ไม่ได้กำหนดเขตย่านปัจจุบัน",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "sw-src-bma-road"
+        ],
+        "mappingBasis": "source_supports_statement"
+      },
+      {
+        "claimId": "sw-claim-road-layer",
+        "claimText": "หน้าเดียวกันวางถนนสุรวงศ์ขนานกับสีลมและสี่พระยา ความสัมพันธ์นี้อธิบายแนวถนนได้ แต่ไม่ได้รวมถนนทั้งสามเป็นชุมชนเดียว",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "sw-src-bma-road"
+        ],
+        "mappingBasis": "source_supports_statement"
+      },
+      {
+        "claimId": "sw-claim-study-frame",
+        "claimText": "วิทยานิพนธ์ปี 2532 ใช้คำว่า “บริเวณสีลม-สุรวงศ์” เป็นกรอบศึกษาเรื่องเอกลักษณ์สภาพแวดล้อม นี่คือกรอบวิชาการในเวลาหนึ่ง ไม่ใช่ขอบเขตย่านสำหรับใช้แทนพื้นที่วันนี้",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "sw-src-chula-thesis"
+        ],
+        "mappingBasis": "source_supports_statement"
+      },
+      {
+        "claimId": "sw-claim-current-address",
+        "claimText": "ในปี 2569 ผู้ประกอบการและบทความเกี่ยวกับโรงแรมยังใช้ชื่อสุรวงศ์กับอาคารบนถนนสายนี้ การใช้ชื่อกับที่อยู่ช่วยระบุอาคารแต่ละแห่ง แต่ไม่ได้บอกว่าทั้งพื้นที่มีขอบเขตหรือบุคลิกร่วมกัน",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "sw-src-ihg",
+          "sw-src-bk-aiden",
+          "sw-src-sai"
+        ],
+        "mappingBasis": "source_supports_statement"
+      },
+      {
+        "claimId": "sw-claim-unresolved",
+        "claimText": "“สุรวงศ์” อาจหมายถึงถนน ช่วงถนน กรอบสีลม–สุรวงศ์ หรือพื้นที่รอบอาคารที่ใช้ชื่อนี้ จุดนัดที่แม่นจึงควรมีชื่ออาคาร เลขที่ ถนน แขวง และเขตครบ โดยไม่สมมติว่าชื่อกว้างคำเดียวคือปลายทางเดียว",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "sw-src-bma-road",
+          "sw-src-chula-thesis",
+          "sw-src-sai"
+        ],
+        "mappingBasis": "source_supports_statement"
+      }
+    ]
+  },
+  "quality": {
+    "assessment": "needs_editorial_and_evidence_review",
+    "confidence": "low",
+    "strengthsTh": [
+      "แยกสิ่งที่หลักฐานยืนยันออกจากสิ่งที่ยังต้องตรวจสดอย่างชัดเจน",
+      "ข้อเขียนภาษาไทยและอังกฤษผูกกับแหล่งและตำแหน่งหลักฐานเดียวกัน",
+      "งดเส้นทาง ระยะเวลา เวลาเปิด หรือภาพหลักทุกครั้งที่หลักฐานยังไม่พอ"
+    ],
+    "gaps": [
+      {
+        "code": "c11_gap_1",
+        "severity": "high",
+        "status": "open",
+        "descriptionTh": "ที่มาของชื่อและขนาดพื้นที่ที่คำว่าสุรวงศ์ตั้งใจหมายถึง",
+        "riskTh": "อาจทำให้ผู้อ่านตัดสินใจผิดหรือรบกวนการใช้พื้นที่จริง",
+        "neededEvidenceTh": "คำยืนยันปัจจุบันจากเจ้าของข้อมูลหรือการสำรวจตรงที่มีวันที่และวิธีตรวจ"
+      },
+      {
+        "code": "c11_gap_2",
+        "severity": "high",
+        "status": "open",
+        "descriptionTh": "จุดข้าม สภาพพื้น และทางกลับที่ตรวจครบในวันใช้งาน",
+        "riskTh": "อาจทำให้ผู้อ่านตัดสินใจผิดหรือรบกวนการใช้พื้นที่จริง",
+        "neededEvidenceTh": "คำยืนยันปัจจุบันจากเจ้าของข้อมูลหรือการสำรวจตรงที่มีวันที่และวิธีตรวจ"
+      },
+      {
+        "code": "c11_gap_3",
+        "severity": "high",
+        "status": "open",
+        "descriptionTh": "ไฟล์ภาพต้นฉบับที่ตรงกับหน่วยและเรื่องที่ตั้งใจเล่า",
+        "riskTh": "อาจทำให้ผู้อ่านตัดสินใจผิดหรือรบกวนการใช้พื้นที่จริง",
+        "neededEvidenceTh": "คำยืนยันปัจจุบันจากเจ้าของข้อมูลหรือการสำรวจตรงที่มีวันที่และวิธีตรวจ"
+      }
+    ],
+    "nextActionsTh": [
+      "ตรวจต่อ: ที่มาของชื่อและขนาดพื้นที่ที่คำว่าสุรวงศ์ตั้งใจหมายถึง",
+      "ตรวจต่อ: จุดข้าม สภาพพื้น และทางกลับที่ตรวจครบในวันใช้งาน",
+      "ตรวจต่อ: ไฟล์ภาพต้นฉบับที่ตรงกับหน่วยและเรื่องที่ตั้งใจเล่า"
+    ],
+    "indexedPublicationBlocked": true
+  }
+}

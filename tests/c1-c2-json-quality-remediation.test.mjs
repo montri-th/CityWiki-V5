@@ -35,6 +35,7 @@ const normalIds = [
 ]
 const packIds = [ids.yak, ids.klong, ids.deves]
 const allIds = [...normalIds, ...packIds]
+const routeWithheldIds = new Set([ids.ratchaprasong, ids.sathu, ids.somanas])
 
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'))
 const loadPage = (id) => readJson(join(releaseRoot, 'locales', `${id}.json`))
@@ -79,11 +80,16 @@ test('all seven planning drafts implement the canonical bilingual evidence-bindi
     'editorial_allowance_from_supported_scope_not_field_timed',
     'withheld',
   ])
-  const required = {
+  const activeRouteRequired = {
     identity: ['truthStatement', 'quickAnswer'],
     decision: ['goodFor', 'lessIdealFor', 'recommendedDuration', 'mainFriction'],
     story: ['headline', 'pullLine', 'aftertaste'],
     routeDraft: ['arrival', 'timing', 'friction'],
+  }
+  const withheldRouteRequired = {
+    identity: ['truthStatement', 'quickAnswer'],
+    decision: ['goodFor', 'lessIdealFor', 'mainFriction'],
+    story: ['headline', 'pullLine', 'aftertaste'],
   }
 
   for (const id of normalIds) {
@@ -96,10 +102,11 @@ test('all seven planning drafts implement the canonical bilingual evidence-bindi
     const publicSources = new Set(page.evidence.sources.map((row) => row.id))
     const th = page.body.supportedModules
     const en = page.body.localizedContent.en.supportedModules
+    const routeWithheld = routeWithheldIds.has(id)
 
     assert.equal(th.evidenceBindingContractVersion, 'citywiki-reader-evidence-binding-v1')
     assert.equal(en.evidenceBindingContractVersion, th.evidenceBindingContractVersion)
-    for (const [moduleName, fields] of Object.entries(required)) {
+    for (const [moduleName, fields] of Object.entries(routeWithheld ? withheldRouteRequired : activeRouteRequired)) {
       for (const field of fields) {
         for (const modules of [th, en]) {
           assert.ok(modules[moduleName].claimRefs[field]?.length, `${page.locale.slug}:${moduleName}.${field}: claims`)
@@ -110,6 +117,20 @@ test('all seven planning drafts implement the canonical bilingual evidence-bindi
         }
         assert.deepEqual(asSet(en[moduleName].claimRefs[field]), asSet(th[moduleName].claimRefs[field]))
         assert.deepEqual(asSet(en[moduleName].sourceRefs[field]), asSet(th[moduleName].sourceRefs[field]))
+      }
+    }
+
+    if (routeWithheld) {
+      for (const modules of [th, en]) {
+        assert.deepEqual(modules.routeDraft, { routeWithheld: true, stops: [] }, `${page.locale.slug}: exact withheld route`)
+        assert.equal(modules.decision.recommendedDuration, null, `${page.locale.slug}: null duration`)
+        for (const mapName of ['claimRefs', 'sourceRefs', 'evidenceStatus']) {
+          assert.equal(
+            Object.hasOwn(modules.decision[mapName], 'recommendedDuration'),
+            false,
+            `${page.locale.slug}:${mapName}: no null-duration binding shell`,
+          )
+        }
       }
     }
 
@@ -131,13 +152,10 @@ test('all seven planning drafts implement the canonical bilingual evidence-bindi
   }
 })
 
-test('duration choices preserve route scope, caveats and Thai-English numeric parity', async () => {
+test('active-route duration choices preserve scope, caveats and Thai-English numeric parity', async () => {
   const expectations = new Map([
     [ids.wang, { range: /2–3/, th: /พิพิธภัณฑ์หนึ่งแห่ง.*ทางมาและทางกลับ.*ยังไม่ได้จับเวลา/su, en: /one museum.*outward and return.*not been timed end to end/su }],
     [ids.sam, { range: /2–3/, th: /ทางออก.*พักในสวน.*ยังไม่จับเวลา/su, en: /choose an exit.*rest in the park.*not been timed end to end/su }],
-    [ids.ratchaprasong, { range: /2–3/, th: /ย้อนกลับ.*ประตูหรือลิฟต์.*ยังไม่จับเวลา/su, en: /turn back.*gate or lift.*not been timed end to end/su }],
-    [ids.sathu, { range: /1\.5–2/, th: /วงวัดดอกไม้.*ยังไม่จับเวลา/su, en: /Wat Dokmai loop.*not been timed end to end/su }],
-    [ids.somanas, { range: /2–3/, th: /วงภายนอก.*ไม่ควรรอพิธีจบ/su, en: /exterior-only.*not been field-timed.*(?:not|no reason to).*wait for a ceremony/su }],
     [ids.kasetsart, { range: /3–4/, th: /หอสมุดหรือพิพิธภัณฑ์เพียงหนึ่ง.*ตัดจุดในอาคารออกได้ทั้งหมด/su, en: /library or one museum.*Skip every indoor stop.*not been field-timed/su }],
     [ids.ratchayothin, { range: /2–3/, th: /ตัดจุดสำนักงาน.*ทางข้าม.*สภาพอากาศ.*ไม่เอื้อ/su, en: /drop the office edge.*checked crossing.*weather.*not been field-timed/su }],
   ])

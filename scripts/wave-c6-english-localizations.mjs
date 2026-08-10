@@ -13,7 +13,7 @@ const entries = {
       'tha-claim-facilities': 'BEM lists escalators at Exits 1, 2B, 3 and 4, and lifts and ramps at Exits 1, 3 and 4; this evidence ends with station equipment and does not establish a continuous pavement beyond it.',
       'tha-claim-temple-distance': 'BEM’s popular-place page describes Wat Tha Phra as approximately 500 metres from Exit 1, but it does not establish the surface, crossings, current opening or permission to photograph rites.',
       'tha-claim-police-list': 'A Tha Phra Metropolitan Police Station page dates its population context to April 2025 and calls MRT Tha Phra, Wat Tha Phra and Wat Pradu Chimphli important places in its jurisdiction; that is not a tourism-route endorsement.',
-      'tha-claim-museum': 'An SAC museum record mentions the Luang Pho Kesorn robe procession, Bangkok Yai traditions and Khlong Bangkok Yai or Bang Luang, but an old record does not show that the museum is open today.',
+      'tha-claim-luangpho-event': 'A Bangkok Yai District Office item dated 15 April 2022 records worship, gold-leaf and a robe procession for Luang Pho Kesorn. That one event is not an everyday ceremony schedule or permission to enter a temple.',
       'tha-claim-decision': 'The opened evidence supports reading Tha Phra as a place to choose a side before descending, rather than an invitation to collect a market, temples, the district office and a shopping centre in one outing.',
     },
     reader: {
@@ -28,12 +28,12 @@ const entries = {
       paragraphs: [
         { lead: 'Tha Phra becomes interesting while you are still in front of the wayfinding board.', claimIds: ['tha-claim-exits', 'tha-claim-facilities'] },
         { lead: 'The temple side carries one precise distance and several practical unknowns.', claimIds: ['tha-claim-temple-distance', 'tha-claim-police-list'] },
-        { lead: 'A memory record adds depth only when it keeps its date and does not become an opening promise.', claimIds: ['tha-claim-museum', 'tha-claim-decision'] },
+        { lead: 'One dated ceremony adds context without becoming an everyday programme.', claimIds: ['tha-claim-luangpho-event', 'tha-claim-decision'] },
       ],
       chapters: [
         { chapterId: 'tha-scene-sign', kicker: 'The sign before the street', title: 'Five exits are five decisions', claimIds: ['tha-claim-exits', 'tha-claim-facilities'], respectNote: 'Read without blocking passengers or the lift and stair approaches.' },
         { chapterId: 'tha-scene-temple', kicker: 'Distance is not a path', title: 'Five hundred metres still contains questions', claimIds: ['tha-claim-temple-distance', 'tha-claim-police-list'], respectNote: 'Let current notices, worship and stewards set the visitor’s distance.' },
-        { chapterId: 'tha-scene-memory', kicker: 'An old record is not an opening hour', title: 'Local memory needs a present steward', claimIds: ['tha-claim-museum', 'tha-claim-decision'] },
+        { chapterId: 'tha-scene-memory', kicker: 'A ceremony date is not every day', title: 'Keep the event with its date', claimIds: ['tha-claim-luangpho-event', 'tha-claim-decision'] },
       ],
       route: {
         mapNote: 'Map points show relationships only; they do not certify a path or right of entry.',
@@ -41,7 +41,7 @@ const entries = {
         timing: 'No duration is offered while opening, surface and crossing conditions remain unresolved.',
         friction: 'The missing checks cover crossings, kerbs, shade, seating, toilets, temple and market access, and the return.',
       },
-      limitations: ['No route or duration: crossings and onward paths are unverified.', 'Station equipment does not prove continuous step-free access.', 'Market, temple and museum opening is unverified.'],
+      limitations: ['No route or duration: crossings and onward paths are still unknown.', 'Station equipment does not show a continuous step-free path.', 'A 15 April 2022 ceremony item does not supply today’s temple opening or programme.'],
       respect: ['Keep station circulation clear.', 'Worship takes priority over photographs.', 'A name on a sign is not permission to enter.'],
       faqs: [['Which exits have lifts?', 'BEM lists lifts and ramps at Exits 1, 3 and 4; recheck their status and the onward path.'], ['Can I simply walk from Exit 1 to Wat Tha Phra?', 'BEM gives an approximate 500-metre lead, but the crossings, surface, opening and worship access are unresolved.'], ['Why is there no route?', 'Station evidence does not yet establish a usable path from start to return.'], ['Is there a usable image?', 'The file has creator, licence, date and dimensions, but direct-original, camera location, privacy and story fit are incomplete.']],
     },
@@ -54,7 +54,7 @@ const entries = {
       'btt-claim-operators': 'A Ministry of Commerce meeting record from August 2025 records operator concerns about spending power and costs; figures on the page were reported by participants and are not independently audited footfall.',
       'btt-claim-turnover': 'Thai PBS reported business turnover and closures in 2025 together with differing views of the area’s management model; it is a time-bounded report, not a register of businesses open today.',
       'btt-claim-rent': 'Thairath Money interviews retain named accounts of rent and tenant pressure, so they should be read as dated experiences rather than the condition of every operator.',
-      'btt-claim-food-signals': 'Michelin and Wongnai show that Banthat Thong is often framed through food and restaurant lists, but they do not establish current hours, current quality, a usable path or a duty to collect every restaurant.',
+      'btt-claim-food-signals': 'Thai PBS and Wongnai show that Banthat Thong is often framed through food and restaurant lists, while the dated 2024 Thai PBS programme also points to older community life and non-food businesses. These sources do not establish current hours, current quality, a usable path or a duty to collect every restaurant.',
       'btt-claim-synthesis': 'Read together, the district, owner, operator and newsroom evidence places Banthat Thong’s liveliness beside pavement management, business costs and views that do not speak with one voice.',
     },
     reader: {
@@ -82,7 +82,7 @@ const entries = {
         timing: 'No duration is offered without current restaurants and observed conditions for the chosen time.',
         friction: 'Pavements, crossings, queues, scent, noise and current business status can all change the decision.',
       },
-      limitations: ['No route or duration: current street and venue evidence is incomplete.', 'Business and enforcement evidence is time-bounded.', 'Michelin, Wongnai and Reddit are discovery or perception signals, not operating or quality guarantees.', 'The 2020 pre-dawn image cannot represent the current evening.'],
+      limitations: ['No route or duration: current street and venue evidence is incomplete.', 'Business and enforcement evidence is time-bounded.', 'Thai PBS, Wongnai and Reddit provide dated framing, discovery or perception signals—not operating or quality guarantees.', 'The 2020 pre-dawn image cannot represent the current evening.'],
       respect: ['Keep pavements, shop entrances and service points clear.', 'Do not photograph workers closely without consent.', 'Choose from current owner information, not an old list.'],
       faqs: [['Which restaurant is best?', 'This evidence does not support a ranking; current owner information, the queue and your actual needs should govern the choice.'], ['Can I walk the entire road?', 'Not responsibly from this evidence; pavement and crossing conditions are not verified along the full length.'], ['Why discuss rent and wastewater on a food page?', 'Popularity affects workers, residents and city services, so a responsible choice has to see those costs.'], ['Is there a current evening image?', 'No. The inspected 2020 file is pre-dawn, has no camera coordinate and is a poor fit for today’s evening story.']],
     },
@@ -113,7 +113,7 @@ const entries = {
     claims: {
       'wat-claim-exits': 'Station information separates Wat Mangkon into three directions: Exit 1 for Charoen Krung Road, Exit 2 for Wat Kanmatuyaram and Exit 3 for Wat Mangkon Kamalawat; those names do not establish a continuous path or a crowd level.',
       'wat-claim-temple-identity': 'Thailand Tourism Directory identifies Wat Mangkon Kamalawat with the Chinese Buddhist order in Thailand, but current opening, ceremonies and photography etiquette require a live temple check.',
-      'wat-claim-ritual-goods': 'An older SAC record describes Charoen Chai as a ritual-goods shop community and records conservation and cross-district coordination difficulties; it does not establish today’s community voice or museum opening.',
+      'wat-claim-ritual-goods': 'A SAC article dated 31 March 2022 describes ritual paper and offering-goods work in Charoen Chai and says the conservation group used Ban Kao Lao Rueang for cultural, craft and tradition activities. The article does not state that shops or the activity space are open today.',
       'wat-claim-performance': 'Bangkok exposes bookable music-performance windows in front of Wat Mangkon station under platform conditions; this establishes managed space, not a promise that a performance will be present.',
       'wat-claim-event': 'A Government Public Relations Department item from January 2025 provides dated Chinese New Year and ceremony context, so its festival scene must not stand in for an ordinary day.',
       'wat-claim-crowd': 'The opened reviews and video include both crowd-pressure signals and quieter weekday experiences, but they are dated user experiences rather than current proof that Wat Mangkon is always busy or always quiet.',

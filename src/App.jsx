@@ -17,7 +17,12 @@ import {
   IconX,
 } from "@tabler/icons-react";
 import { ui } from "./content";
-import { hasReaderValue, orderAreasForReader, outputDocumentToStory } from "./reader-data";
+import {
+  hasReaderValue,
+  orderAreasForReader,
+  outputDocumentToStory,
+  readerLayoutForStory,
+} from "./reader-data";
 import {
   isAreaReadable,
   isEvidenceOnlyVariant,
@@ -30,6 +35,12 @@ import {
   siteAreaHref,
   siteCollectionHref,
 } from "./site-paths";
+import {
+  nextThemeOverride,
+  normalizeThemePreference,
+  resolveTheme,
+  THEME_PREFERENCE_STORAGE_KEY,
+} from "./theme-preference";
 import LocaleBoundary from "./locale-boundary";
 
 const sitePath = (value) => resolveSitePath(value, import.meta.env.BASE_URL);
@@ -89,14 +100,14 @@ function readInitialState() {
   let storedTheme = null;
   try {
     storedLang = window.localStorage.getItem("citywiki-lang");
-    storedTheme = window.localStorage.getItem("citywiki-theme");
+    storedTheme = window.localStorage.getItem(THEME_PREFERENCE_STORAGE_KEY);
   } catch {
     // Storage can be unavailable in private or local-file contexts.
   }
   return {
     slug: params.get("area") || routeSlug || "sao-chingcha",
     lang: params.get("lang") || (routeSlug ? "th" : storedLang) || "th",
-    theme: storedTheme || "light",
+    themePreference: normalizeThemePreference(storedTheme),
   };
 }
 
@@ -308,7 +319,7 @@ function HeroMetadata({ story, lang }) {
     <div className="hero-meta" aria-label={ui[lang].tripShape}>
       {story.heroMeta.map((item, index) => {
         const MetaIcon = iconSet[item.icon] || IconCheck;
-        return <span key={`${item.icon}-${text(item.label, "en")}-${index}`}><MetaIcon size={21} stroke={1.7} aria-hidden="true" />{text(item.label, lang)}</span>;
+        return <span key={`${item.icon}-${text(item.label, "en")}-${index}`}><MetaIcon size={21} stroke={1.7} aria-hidden="true" />{text(item.label, lang)}<CitationLinks refs={item.sourceRefs} lang={lang} /></span>;
       })}
     </div>
   );
@@ -334,9 +345,11 @@ function Hero({ story, lang }) {
         <h1 id="page-title" tabIndex={-1}>{text(story.name, lang)}</h1>
         <HeroAlias story={story} lang={lang} />
         {hasReaderValue(text(story.thesis, lang)) ? <p className="hero-thesis">{text(story.thesis, lang)}</p> : null}
+        <CitationLinks refs={story.heroSourceRefs} lang={lang} />
         <HeroMetadata story={story} lang={lang} />
       </div>
       <span className="hero-credit">
+        {hasReaderValue(text(story.hero.caption, lang)) ? <span className="hero-caption">{text(story.hero.caption, lang)}</span> : null}
         <a href={story.hero.pageUrl} target="_blank" rel="noreferrer">
           {text(story.hero.credit, lang)} <IconExternalLink size={12} stroke={1.8} />
         </a>
@@ -354,13 +367,14 @@ function TextHero({ story, lang }) {
         <h1 id="page-title" tabIndex={-1}>{text(story.name, lang)}</h1>
         <HeroAlias story={story} lang={lang} />
         {hasReaderValue(text(story.thesis, lang)) ? <p className="hero-thesis">{text(story.thesis, lang)}</p> : null}
+        <CitationLinks refs={story.heroSourceRefs} lang={lang} />
         <HeroMetadata story={story} lang={lang} />
       </div>
     </section>
   );
 }
 
-function QuickAnswer({ story, lang }) {
+function QuickAnswer({ story, lang, showScope = false }) {
   const estimates = [
     { value: story.meta?.estimatedTime, label: lang === "th" ? "เวลาที่ประเมินจากเส้นทาง" : "Route-based time estimate" },
     { value: story.meta?.estimatedBudget, label: lang === "th" ? "งบประมาณที่ประเมินได้" : "Evidence-based budget estimate" },
@@ -371,9 +385,16 @@ function QuickAnswer({ story, lang }) {
   ].filter((group) => group.data?.roles?.some(hasReaderValue));
   return (
     <section className="quick-section" aria-label={ui[lang].quickLabel}>
+      {showScope && hasReaderValue(story.review?.scopeNote) ? <div className="quick-answer is-scope">
+        <span className="eyebrow">{lang === "th" ? `หน้านี้หมายถึง “${text(story.name, lang)}” อย่างไร` : `What this page means by ${text(story.name, lang)}`}</span>
+        <p>{story.review.scopeNote}</p>
+      </div> : null}
       {hasReaderValue(text(story.quickAnswer, lang)) ? <div className="quick-answer">
         <span className="eyebrow">{ui[lang].quickLabel}</span>
-        <p>{text(story.quickAnswer, lang)}</p>
+        <div className="quick-answer-content">
+          <p>{text(story.quickAnswer, lang)}</p>
+          <CitationLinks refs={story.quickAnswerSourceRefs} lang={lang} />
+        </div>
       </div> : null}
       {story.facets.length ? <div className="facet-grid">
         {story.facets.map((facet) => {
@@ -384,6 +405,7 @@ function QuickAnswer({ story, lang }) {
               <div>
                 <h2>{text(facet.title, lang)}</h2>
                 <p>{text(facet.body, lang)}</p>
+                <CitationLinks refs={facet.sourceRefs} lang={lang} />
               </div>
             </article>
           );
@@ -394,7 +416,7 @@ function QuickAnswer({ story, lang }) {
           {story.keyHighlights.map((item, index) => {
             const HighlightIcon = iconSet[item.icon] || IconCheck;
             return hasReaderValue(item.text) ? (
-              <li key={`${item.icon}-${item.text}-${index}`}><HighlightIcon size={17} stroke={1.7} aria-hidden="true" />{item.text}</li>
+              <li key={`${item.icon}-${item.text}-${index}`}><HighlightIcon size={17} stroke={1.7} aria-hidden="true" />{item.text}<CitationLinks refs={item.sourceRefs} lang={lang} /></li>
             ) : null;
           })}
         </ul>
@@ -489,6 +511,7 @@ function ReaderModules({ story, lang }) {
                 <ReaderImage src={item.image} alt={item.title} lang={lang} />
                 {hasReaderValue(item.title) ? <h2>{item.title}</h2> : null}
                 {hasReaderValue(item.detail) ? <p>{item.detail}</p> : null}
+                <CitationLinks refs={item.sourceRefs} lang={lang} />
               </article>
             ))}
           </div>
@@ -583,13 +606,14 @@ function ReaderModules({ story, lang }) {
               <details key={item.q}>
                 <summary>{item.q}</summary>
                 <p>{item.a}</p>
+                <CitationLinks refs={item.sourceRefs} lang={lang} />
               </details>
             ))}
           </div>
         </section>
       ) : null}
 
-      {story.aftertaste ? <p className="aftertaste">{story.aftertaste}</p> : null}
+      {story.aftertaste ? <div className="aftertaste-block"><p className="aftertaste">{story.aftertaste}</p><CitationLinks refs={story.aftertasteSourceRefs} lang={lang} /></div> : null}
     </>
   );
 }
@@ -630,74 +654,68 @@ function SourceEvidence({ story, lang }) {
   );
 }
 
-function ReviewDisclosure({ story, lang }) {
+function CitationLinks({ refs = [], lang }) {
+  const seen = new Set();
+  const linked = refs
+    .map((source) => ({ ...source, href: safeExternalUrl(source.url) }))
+    .filter((source) => {
+      if (!source.href || seen.has(source.href)) return false;
+      seen.add(source.href);
+      return true;
+    });
+  if (!linked.length) return null;
+  return (
+    <span className="inline-citations" aria-label={lang === "th" ? "แหล่งอ้างอิงของข้อความนี้" : "Sources for this passage"}>
+      <span>{lang === "th" ? "ตรวจจาก" : "Sources"}</span>
+      {linked.map((source) => (
+        <a key={source.id || source.href} href={source.href} target="_blank" rel="noreferrer">
+          {text(source.title, lang) || text(source.publisher, lang) || source.id}
+          <IconExternalLink size={13} stroke={1.8} aria-hidden="true" />
+        </a>
+      ))}
+    </span>
+  );
+}
+
+function EvidenceItemList({ items = [], lang }) {
+  if (!items.length) return null;
+  return (
+    <ul className="evidence-item-list">
+      {items.map((item, index) => (
+        <li key={`${item.text}-${index}`}>
+          <p>{item.text}</p>
+          <CitationLinks refs={item.sourceRefs} lang={lang} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function ReviewDisclosure({ story, lang, hideScope = false }) {
   const review = story.review;
+  const scopeNote = hideScope ? null : review?.scopeNote;
   if (!review || !hasReaderValue([
-    review.scopeNote,
+    scopeNote,
     review.limitations,
-    review.strengths,
-    review.gaps,
-    review.claimSourceMap,
   ])) return null;
 
   const th = lang === "th";
   return (
-    <section className="review-disclosure" aria-label={th ? "ความพร้อมของข้อมูล" : "Evidence readiness"}>
+    <section className="review-disclosure" aria-label={th ? "ข้อควรรู้ก่อนใช้ข้อมูล" : "Before using this page"}>
       <div className="review-disclosure-head">
         <div>
-          <span className="eyebrow">{th ? "ความพร้อมของข้อมูล" : "Evidence readiness"}</span>
-          <h2>{th ? "บอกทั้งสิ่งที่รู้ และสิ่งที่ยังไม่รู้" : "Showing both what is known and what is not"}</h2>
+          <span className="eyebrow">{th ? "ก่อนวางแผน" : "Before you plan"}</span>
+          <h2>{th ? "ข้อจำกัดที่อาจเปลี่ยนการตัดสินใจ" : "Limits that may change your decision"}</h2>
         </div>
-        <dl className="review-counts">
-          <div><dt>{review.sourceCount}</dt><dd>{th ? "แหล่งใน ledger" : "ledger sources"}</dd></div>
-          <div><dt>{review.claimMapCount}</dt><dd>{th ? "claim maps" : "claim maps"}</dd></div>
-        </dl>
       </div>
 
-      {hasReaderValue(review.scopeNote) ? <p className="review-scope"><IconAlertCircle size={19} stroke={1.7} aria-hidden="true" />{review.scopeNote}</p> : null}
+      {hasReaderValue(scopeNote) ? <p className="review-scope"><IconAlertCircle size={19} stroke={1.7} aria-hidden="true" />{scopeNote}</p> : null}
 
       {review.limitations?.length ? (
         <div className="review-limitations">
           <h3>{th ? "ข้อจำกัดของฉบับนี้" : "Limits of this edition"}</h3>
           <ul>{review.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
         </div>
-      ) : null}
-
-      <div className="review-details-grid">
-        {review.strengths?.length ? (
-          <details>
-            <summary>{th ? "ฐานข้อมูลที่มีอยู่แล้ว" : "What is already in place"}</summary>
-            <ul>{review.strengths.map((item) => <li key={item}>{item}</li>)}</ul>
-          </details>
-        ) : null}
-        {review.gaps?.length ? (
-          <details open>
-            <summary>{th ? `งานที่ยังต้องปิด (${review.gaps.length})` : `Open quality gaps (${review.gaps.length})`}</summary>
-            <div className="review-gap-list">
-              {review.gaps.map((gap) => (
-                <article key={gap.code}>
-                  <strong>{gap.descriptionTh}</strong>
-                  {hasReaderValue(gap.riskTh) ? <p>{gap.riskTh}</p> : null}
-                  {hasReaderValue(gap.neededEvidenceTh) ? <small>{th ? "ต้องหา: " : "Needed: "}{gap.neededEvidenceTh}</small> : null}
-                </article>
-              ))}
-            </div>
-          </details>
-        ) : null}
-      </div>
-
-      {review.claimSourceMap?.length ? (
-        <details className="claim-map-details">
-          <summary>{th ? `ข้อความที่มีการจับคู่แหล่งแบบ explicit แล้ว (${review.claimSourceMap.length})` : `Explicitly mapped claims (${review.claimSourceMap.length})`}</summary>
-          <ol>
-            {review.claimSourceMap.map((claim) => (
-              <li key={claim.claimId}>
-                <p>{claim.claimText}</p>
-                <small>{th ? "แหล่งอ้างอิง: " : "Sources: "}{(claim.sourceTitles || []).join(" · ")}</small>
-              </li>
-            ))}
-          </ol>
-        </details>
       ) : null}
     </section>
   );
@@ -711,17 +729,17 @@ function EvidenceOnlyBody({ story, lang }) {
     <main id="story" className="story-main evidence-only-main">
       <section className="evidence-pack" aria-label={copy.unresolvedEvidence}>
         <div className="evidence-status-grid">
-          {hasReaderValue(pack.knownTh) ? <article><span className="eyebrow">{pack.knownTitleTh}</span><p>{pack.knownTh}</p></article> : null}
-          {hasReaderValue(pack.reasonTh) ? <article><span className="eyebrow">{pack.reasonTitleTh}</span><p>{pack.reasonTh}</p></article> : null}
-          {hasReaderValue(pack.safeTh) ? <article><span className="eyebrow">{pack.safeTitleTh}</span><p>{pack.safeTh}</p></article> : null}
+          {pack.knownItems?.length ? <article><span className="eyebrow">{pack.knownTitle}</span><EvidenceItemList items={pack.knownItems} lang={lang} /></article> : null}
+          {pack.reasonItems?.length ? <article><span className="eyebrow">{pack.reasonTitle}</span><EvidenceItemList items={pack.reasonItems} lang={lang} /></article> : null}
+          {pack.safeItems?.length ? <article><span className="eyebrow">{pack.safeTitle}</span><EvidenceItemList items={pack.safeItems} lang={lang} /></article> : null}
         </div>
-        {pack.questionsTh?.length ? (
+        {pack.questionItems?.length ? (
           <div className="evidence-questions">
-            <span className="eyebrow">{pack.questionsTitleTh}</span>
-            <ol>{pack.questionsTh.map((question) => <li key={question}>{question}</li>)}</ol>
+            <span className="eyebrow">{pack.questionsTitle}</span>
+            <EvidenceItemList items={pack.questionItems} lang={lang} />
           </div>
         ) : null}
-        {hasReaderValue(pack.nextTh) ? <p className="evidence-next"><IconArrowRight size={21} stroke={1.7} aria-hidden="true" /><span><strong>{pack.nextTitleTh}</strong>{pack.nextTh}</span></p> : null}
+        {pack.nextItems?.length ? <div className="evidence-next"><IconArrowRight size={21} stroke={1.7} aria-hidden="true" /><span><strong>{pack.nextTitle}</strong><EvidenceItemList items={pack.nextItems} lang={lang} /></span></div> : null}
       </section>
       <ReviewDisclosure story={story} lang={lang} />
       {hasEvidence ? <SourceEvidence story={story} lang={lang} /> : (
@@ -735,10 +753,10 @@ function EvidenceOnlyBody({ story, lang }) {
   );
 }
 
-function StoryBody({ story, lang, theme }) {
+export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
   const copy = ui[lang];
   const routeInfo = [
-    { label: lang === "th" ? "ขอบเขตของร่างการเดิน" : "Draft visit scope", value: story.routeGuide?.mapNote },
+    { label: lang === "th" ? "พื้นที่ที่หน้านี้ครอบคลุม" : "Area covered by this page", value: story.routeGuide?.mapNote },
     { label: lang === "th" ? "ข้อความสำหรับคนขับ" : "For a driver", value: story.routeGuide?.driverText },
     { label: lang === "th" ? "เรื่องที่จอดรถ" : "Parking", value: story.routeGuide?.parkingNote },
   ].filter((item) => hasReaderValue(item.value));
@@ -754,8 +772,13 @@ function StoryBody({ story, lang, theme }) {
       <div className={`opening-grid ${story.map ? "" : "has-no-map"}`}>
         <article className="opening-copy">
           <span className="eyebrow">{copy.story}</span>
-          {hasReaderValue(text(story.opening.heading, lang)) ? <h2>{text(story.opening.heading, lang)}</h2> : null}
-          {(story.opening.paragraphs[lang] || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {hasReaderValue(text(story.opening.heading, lang)) ? <><h2>{text(story.opening.heading, lang)}</h2><CitationLinks refs={story.opening.headingSourceRefs} lang={lang} /></> : null}
+          {(story.opening.paragraphs[lang] || []).map((paragraph, index) => (
+            <div className="opening-paragraph" key={`${paragraph.text}-${index}`}>
+              <p>{paragraph.text}</p>
+              <CitationLinks refs={paragraph.sourceRefs} lang={lang} />
+            </div>
+          ))}
           {hasReaderValue(story.opening.honestNote) ? <aside className="honest-note"><IconAlertCircle size={20} stroke={1.7} aria-hidden="true" /><p>{story.opening.honestNote}</p></aside> : null}
           {hasReaderValue(story.opening.sourcesLine) ? <p className="story-sources-line">{story.opening.sourcesLine}</p> : null}
         </article>
@@ -788,7 +811,7 @@ function StoryBody({ story, lang, theme }) {
                   {hasReaderValue(chapter.price) ? <div><dt>{lang === "th" ? "ราคา" : "Price"}</dt><dd>{chapter.price}{chapter.searchType === "price" ? <small>{lang === "th" ? "ตรวจราคาล่าสุดก่อนเดินทาง" : "Recheck the live price"}</small> : null}</dd></div> : null}
                 </dl>
               ) : null}
-              {hasReaderValue(chapter.sourceNote) ? <p className="chapter-note"><strong>{lang === "th" ? "หลักฐานที่รองรับ" : "What supports this"}</strong>{chapter.sourceNote}</p> : null}
+              {chapter.sourceRefs?.length ? <div className="chapter-note"><strong>{lang === "th" ? "หลักฐานที่รองรับ" : "What supports this"}</strong><CitationLinks refs={chapter.sourceRefs} lang={lang} /></div> : null}
               {hasReaderValue(chapter.respectNote) ? <p className="chapter-note is-respect"><IconHeart size={17} stroke={1.7} aria-hidden="true" />{chapter.respectNote}</p> : null}
             </div>
           </article>
@@ -797,15 +820,15 @@ function StoryBody({ story, lang, theme }) {
 
       {showPractical ? <section className="practical-section">
         <div className="practical-head">
-          <span className="eyebrow">{lang === "th" ? "ร่างที่ยังไม่ยืนยัน" : "Unverified draft"}</span>
-          <h2>{lang === "th" ? "รูปแบบการเดินที่ต้องตรวจอีกครั้ง" : "A visit shape that still needs checking"}</h2>
-          {hasReaderValue(story.routeGuide?.intro) ? <p>{story.routeGuide.intro}</p> : null}
+          <span className="eyebrow">{lang === "th" ? "วางแผนแบบยืดหยุ่น" : "Plan with room to adapt"}</span>
+          <h2>{lang === "th" ? "ลำดับที่ปรับตามสภาพจริงได้" : "A visit outline you can adapt on the day"}</h2>
+          {hasReaderValue(story.routeGuide?.intro) ? <p className="route-intro">{story.routeGuide.intro}<CitationLinks refs={story.routeGuide.introSourceRefs} lang={lang} /></p> : null}
           <p className="route-evidence-note">{copy.routeEvidenceNote}</p>
         </div>
         <div className="practical-body">
           {tripSteps.length ? <ol className="trip-steps">
             {tripSteps.map((step, index) => (
-              <li key={step}><span>{index + 1}</span><p>{step}</p></li>
+              <li key={step.id || step.text || step}><span>{index + 1}</span><div className="trip-step-copy"><p>{typeof step === "string" ? step : step.text}</p><CitationLinks refs={step.sourceRefs} lang={lang} /></div></li>
             ))}
           </ol> : null}
           {routeInfo.length ? <dl className="route-info-list">
@@ -818,12 +841,13 @@ function StoryBody({ story, lang, theme }) {
               {hasReaderValue(option.kicker) ? <span>{option.kicker}</span> : null}
               {hasReaderValue(option.title) ? <h3>{option.title}</h3> : null}
               {hasReaderValue(option.note) ? <p>{option.note}</p> : null}
+              <CitationLinks refs={option.sourceRefs} lang={lang} />
             </article>
           ))}
         </div> : null}
         {hasReaderValue(text(story.trip.friction, lang)) ? <div className="friction-note">
           <IconAlertCircle size={25} stroke={1.6} aria-hidden="true" />
-          <div><h3>{copy.friction}</h3><p>{text(story.trip.friction, lang)}</p></div>
+          <div><h3>{copy.friction}</h3><p>{text(story.trip.friction, lang)}</p><CitationLinks refs={story.trip.frictionSourceRefs} lang={lang} /></div>
         </div> : null}
       </section> : null}
 
@@ -836,6 +860,7 @@ function StoryBody({ story, lang, theme }) {
               <IconHeart size={21} stroke={1.6} aria-hidden="true" />
               {hasReaderValue(text(item.title, lang)) ? <h3>{text(item.title, lang)}</h3> : null}
               {hasReaderValue(text(item.body, lang)) ? <p>{text(item.body, lang)}</p> : null}
+              <CitationLinks refs={item.sourceRefs} lang={lang} />
             </article>
           ))}
         </div>
@@ -843,7 +868,7 @@ function StoryBody({ story, lang, theme }) {
 
       <ReaderModules story={story} lang={lang} />
 
-      <ReviewDisclosure story={story} lang={lang} />
+      <ReviewDisclosure story={story} lang={lang} hideScope={scopePresentedEarly} />
 
       <SourceEvidence story={story} lang={lang} />
     </main>
@@ -1023,7 +1048,9 @@ export default function App({ bootstrap = null }) {
       })
     : null;
   const [lang, setLang] = useState(initial.lang === "en" ? "en" : "th");
-  const [theme, setTheme] = useState(initial.theme === "dark" ? "dark" : "light");
+  const [themePreference, setThemePreference] = useState(initial.themePreference);
+  const [prefersDark, setPrefersDark] = useState(() => window.matchMedia?.("(prefers-color-scheme: dark)").matches || false);
+  const theme = resolveTheme(themePreference, prefersDark);
   const [activeSlug, setActiveSlug] = useState(initial.slug);
   const [areas, setAreas] = useState(initialAreas);
   const [manifest, setManifest] = useState(initialManifest);
@@ -1039,6 +1066,15 @@ export default function App({ bootstrap = null }) {
   if (initialStory && !storyCacheRef.current.size) {
     storyCacheRef.current.set(`${initialArea.localeId}:th`, initialStory);
   }
+
+  useEffect(() => {
+    const media = window.matchMedia?.("(prefers-color-scheme: dark)");
+    if (!media) return undefined;
+    const onChange = (event) => setPrefersDark(event.matches);
+    setPrefersDark(media.matches);
+    media.addEventListener?.("change", onChange);
+    return () => media.removeEventListener?.("change", onChange);
+  }, []);
 
   useEffect(() => {
     if (initialManifest) return undefined;
@@ -1142,13 +1178,17 @@ export default function App({ bootstrap = null }) {
     document.documentElement.dataset.theme = theme;
     document.documentElement.lang = lang;
     try {
-      window.localStorage.setItem("citywiki-theme", theme);
+      if (themePreference === "system") {
+        window.localStorage.removeItem(THEME_PREFERENCE_STORAGE_KEY);
+      } else {
+        window.localStorage.setItem(THEME_PREFERENCE_STORAGE_KEY, themePreference);
+      }
       window.localStorage.setItem("citywiki-lang", lang);
     } catch {
       // The reader still works when browser storage is unavailable.
     }
     updateAddress(activeSlug, lang);
-  }, [activeSlug, lang, theme]);
+  }, [activeSlug, lang, theme, themePreference]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -1175,8 +1215,9 @@ export default function App({ bootstrap = null }) {
   const languageUnavailable = Boolean(activeArea.documents?.th || activeArea.documents?.en)
     && !isAreaReadable(activeArea, lang);
   const localeBoundary = activeArea.boundaryPath
-    ? <LocaleBoundary key={activeArea.localeId} area={activeArea} lang={lang} resolvePath={sitePath} />
+    ? <LocaleBoundary key={activeArea.localeId} area={activeArea} lang={lang} theme={theme} resolvePath={sitePath} />
     : null;
+  const readerLayout = readerLayoutForStory(story);
 
   useEffect(() => {
     syncDiscoveryMetadata(activeArea, story, lang);
@@ -1200,6 +1241,10 @@ export default function App({ bootstrap = null }) {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function toggleTheme() {
+    setThemePreference(nextThemeOverride(theme));
+  }
+
   return (
     <div className="app-shell">
       <a className="skip-link" href="#story">{ui[lang].skipToStory}</a>
@@ -1209,7 +1254,7 @@ export default function App({ bootstrap = null }) {
         areasOpen={drawerOpen}
         areaButtonRef={areaButtonRef}
         onLanguage={setLang}
-        onTheme={() => setTheme((value) => (value === "dark" ? "light" : "dark"))}
+        onTheme={toggleTheme}
         onOpenAreas={() => setDrawerOpen(true)}
       />
       <GlobalPrototypeBanner lang={lang} />
@@ -1222,25 +1267,28 @@ export default function App({ bootstrap = null }) {
       ) : languageUnavailable ? (
         <>
           <PrototypeStatusBanner area={activeArea} lang={lang} />
-          {localeBoundary}
           <LanguageUnavailablePage
             area={activeArea}
             lang={lang}
             onThai={() => setLang("th")}
             onOpenAreas={() => setDrawerOpen(true)}
           />
+          {localeBoundary}
         </>
       ) : story ? (
         <>
           <PrototypeStatusBanner area={activeArea} lang={lang} />
           {story.hero ? <Hero story={story} lang={lang} /> : <TextHero story={story} lang={lang} />}
-          {localeBoundary}
           {isEvidenceOnlyVariant(activeArea.rendererVariant) ? (
-            <EvidenceOnlyBody story={story} lang={lang} />
+            <>
+              <EvidenceOnlyBody story={story} lang={lang} />
+              {localeBoundary}
+            </>
           ) : (
             <>
-              <QuickAnswer story={story} lang={lang} />
-              <StoryBody story={story} lang={lang} theme={theme} />
+              <QuickAnswer story={story} lang={lang} showScope={readerLayout.scopeBeforeQuickAnswer} />
+              <StoryBody story={story} lang={lang} theme={theme} scopePresentedEarly={readerLayout.scopeBeforeQuickAnswer} />
+              {localeBoundary}
             </>
           )}
         </>
@@ -1254,7 +1302,7 @@ export default function App({ bootstrap = null }) {
         activeSlug={activeSlug}
         lang={lang}
         theme={theme}
-        onTheme={() => setTheme((value) => (value === "dark" ? "light" : "dark"))}
+        onTheme={toggleTheme}
         onClose={() => setDrawerOpen(false)}
         onSelect={selectArea}
       />

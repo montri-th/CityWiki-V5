@@ -1,30 +1,30 @@
 const englishStatus = {
   source_limited: {
-    label: "Source-limited review draft",
-    message: "A useful reading draft is available, but claim mapping and human review are not complete. Treat routes and live details as items to recheck.",
+    label: "Read the limits before planning",
+    message: "This edition separates lasting context from details that can change. Recheck current hours, entrances, crossings and the return before travel.",
   },
   entity_resolution: {
-    label: "Resolving which place this name means",
-    message: "The reference boundary is available. Story and travel advice stay withheld until external names and places are proven to refer to this locale.",
+    label: "Choose the exact place first",
+    message: "The shared name can refer to different places. Choose the full destination before checking its entrance, current conditions and return.",
   },
   field_verification: {
-    label: "Waiting for field verification",
-    message: "The reference boundary is available. Entrances, paths, access and on-site conditions still need field checks.",
+    label: "Name the exact place first",
+    message: "The supplied name does not yet identify one usable trip. Specify the exact place, then check crossings, current conditions and the return.",
   },
 };
 
 const thaiStatus = {
   source_limited: {
-    label: "ต้นฉบับทบทวนจากแหล่งที่มีจำกัด",
-    message: "มีเรื่องให้อ่านเพื่อช่วยตัดสินใจ แต่ claim mapping และการทบทวนโดยมนุษย์ยังไม่ครบ เส้นทางและข้อมูลที่เปลี่ยนได้ต้องตรวจซ้ำ",
+    label: "อ่านข้อจำกัดก่อนวางแผน",
+    message: "ฉบับนี้แยกบริบทที่คงอยู่จากรายละเอียดที่เปลี่ยนได้ เวลา ทางเข้า จุดข้าม และทางกลับควรเช็กอีกครั้งก่อนออก",
   },
   entity_resolution: {
-    label: "กำลังยืนยันว่าชื่อนี้หมายถึงที่ไหน",
-    message: "มีขอบเขตอ้างอิงแล้ว แต่ยังไม่แสดงเรื่องหรือคำแนะนำการเดินทางจนกว่าจะยืนยันว่าชื่อและสถานที่ภายนอกหมายถึง locale เดียวกัน",
+    label: "เลือกสถานที่ให้ชัดก่อน",
+    message: "ชื่อเดียวกันอาจหมายถึงคนละสถานที่ ควรระบุชื่อปลายทางให้ครบก่อนเช็กทางเข้า สภาพปัจจุบัน และทางกลับ",
   },
   field_verification: {
-    label: "รอตรวจพื้นที่จริง",
-    message: "มีขอบเขตอ้างอิงแล้ว แต่ทางเข้า ทางเดิน การเข้าถึง และสภาพหน้างานยังต้องตรวจภาคสนาม",
+    label: "ระบุสถานที่ให้ชัดก่อน",
+    message: "ชื่อที่ให้มายังไม่บอกการเดินทางที่ใช้ได้ครบ ควรระบุสถานที่ให้ชัด แล้วเช็กจุดข้าม สภาพปัจจุบัน และทางกลับ",
   },
 };
 
@@ -42,6 +42,10 @@ export function releaseBoundaryPath(releaseId, boundaryPath) {
 
 export function normalizeReleaseLocale(locale, releaseId) {
   const title = locale.displayTitle || {};
+  const availableLanguages = Array.isArray(locale.availableLanguages)
+    ? locale.availableLanguages
+    : ["th"];
+  const contentPath = releaseContentPath(releaseId, locale.contentPath);
   return {
     localeId: locale.localeId,
     geometryJoinValue: locale.localeId,
@@ -60,8 +64,8 @@ export function normalizeReleaseLocale(locale, releaseId) {
     boundaryStatus: "current",
     boundaryPath: releaseBoundaryPath(releaseId, locale.boundaryPath),
     documents: {
-      th: releaseContentPath(releaseId, locale.contentPath),
-      en: null,
+      th: availableLanguages.includes("th") ? contentPath : null,
+      en: availableLanguages.includes("en") ? contentPath : null,
     },
     mapPath: null,
   };

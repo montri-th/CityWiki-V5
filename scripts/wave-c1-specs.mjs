@@ -10,6 +10,11 @@ import {
 } from './wave-b3-specs.mjs'
 import { buildEvidenceBoundReaderItems } from './wave-c1-c2-noticing-respect-bindings.mjs'
 import { applyC1QualityMaxSpec } from './wave-c1-quality-max-remediation.mjs'
+import {
+  applyEditorialRouteWithholding,
+  editorialRouteWithholdingLimitations,
+  editorialRouteWithholdingPrimaryAudienceTh,
+} from './wave-c1-c2-editorial-route-withholding.mjs'
 
 const storyTrials = (key, claims, selected, alternates) =>
   makeSpines(key, [
@@ -510,19 +515,20 @@ const yak = {
     ),
     s(
       'yak-src-tat-mosque',
-      'https://tourismproduct.tourismthailand.org/wp-content/uploads/2024/06/Mosque-Tour-Ebook-TH_Vers_FINAL.pdf',
+      'https://tourismproduct.tourismthailand.org/en/database/ebook/mosque-tour',
       'Mosque Tour Bangkok',
       'การท่องเที่ยวแห่งประเทศไทย',
       'official_web',
-      'B',
-      'dated official tourism itinerary and stated mosque-visit etiquette',
-      'PDF pages 15–16: guided route beginning at Tonsun Mosque and visit guidance including advance inquiry on religious dates',
-      'wider Wang Doem route including Tonsun Mosque',
-      'published 2024; itinerary and access must be reconfirmed and it lies beyond the core intersection walk',
+      'A',
+      'current official canonical e-book page and its live English download, limited to the guide’s dated mosque-visit etiquette',
+      'canonical page lists the 2567 MOSQUE TOUR e-book; current English download https://api-tourismproduct.tourismthailand.org/uploads/2025/10/ebook/Mosque_Tour_Ebook_EN_Vers_FINA/file/4adf0fed-018f-428e-b5e2-66c9da95b476.pdf, pages 32–33, gives dress, quiet-conduct and advance-enquiry guidance',
+      'Bangkok-wide mosque guide; not a Ban Khaek route or permission for a specific institution',
+      'published 2024; canonical page and download returned live on 2026-08-10, while institution access remains day-specific',
       'tat_mosque_tour_2024',
-      ['dated_guided_route', 'visit_etiquette'],
-      ['Tonsun appears in a guided route with explicit conduct guidance'],
-      ['not blanket self-guided permission; personal contacts are excluded from projection'],
+      ['dated_mosque_visit_etiquette'],
+      ['modest dress, quiet conduct and advance enquiry when a visit coincides with a festival or religious holiday'],
+      ['not a Ban Khaek itinerary, current opening, booking confirmation or blanket permission to enter any mosque'],
+      { publishedDate: '2024', retrievedAt: '2026-08-10', lastVerifiedAt: '2026-08-10' },
     ),
     s(
       'yak-src-sarakadee',
@@ -1021,7 +1027,7 @@ const ratch = {
 }
 
 const satuClaims = {
-  sidewalk: 'แดชบอร์ดโครงการของกรุงเทพมหานครบันทึกงานปรับปรุงทางเท้าถนนสาธุประดิษฐ์ช่วงถนนรัชดาภิเษกถึงถนนพระรามที่ 3 แต่สถานะโครงการหรือร้อยละความก้าวหน้าไม่ใช่หลักฐานว่าวันนี้พื้น ทางลาด และจุดข้ามต่อเนื่องตลอดช่วง',
+  sidewalk: 'เอกสารงบประมาณรายจ่ายกรุงเทพมหานครประจำปีงบประมาณ 2567 บันทึกโครงการปรับปรุงทางเท้าถนนสาธุประดิษฐ์ช่วงถนนรัชดาภิเษกถึงถนนพระรามที่ 3 ด้วยงบ 18,846,000 บาท; ระเบียนงบประมาณนี้ระบุเพียงชื่อโครงการ ช่วงถนน และวงเงิน ไม่ได้บอกการแล้วเสร็จหรือสภาพพื้น ทางลาด จุดข้าม และการเข้าถึงปัจจุบัน',
   maintenance: 'รายงานติดตามของกรุงเทพมหานครเดือนตุลาคม 2568 กล่าวถึงงานปรับปรุงช่วงซอยสาธุประดิษฐ์ 12 ถึงถนนรัชดาภิเษกพร้อมองค์ประกอบที่มุ่งรองรับการใช้ที่หลากหลาย เป็นหลักฐานกิจกรรมของเมืองตามวัน ไม่ใช่ใบรับรองการเข้าถึงหลังงาน',
   learning: 'หน้า Bangkok Learning City ระบุศูนย์สร้างสุขทุกวัยวัดดอกไม้เป็นแหล่งเรียนรู้และนันทนาการของเมืองใกล้วัดดอกไม้ จึงเป็นสถาบันใช้งานจริงที่ต้องตรวจตาราง กิจกรรม และสิทธิ์เข้าจากผู้ดูแล ไม่ใช่จุดพักที่เปิดรอผู้มาเยือนเสมอ',
   brtCurrent: 'BTS มีหน้าตารางเวลา BRT อย่างเป็นทางการ แต่ยังต้องตรวจบริการ ค่าโดยสาร ทางขึ้นลง และเที่ยวกลับในวันไปจากช่องทางผู้ให้บริการ',
@@ -1053,7 +1059,23 @@ const satu = {
     YouTube: { results: 11, opened: 2, gained: 0, outcome: 'Opened BRT and corridor video leads; no creator claim was promoted over operator and city records.' },
   }),
   sources: [
-    s('satu-src-sidewalk', 'https://monitor.bangkok.go.th/plans70/frontend/web/index.php?ID=4136&r=site%2Fprojectviewun', 'โครงการปรับปรุงทางเท้าถนนสาธุประดิษฐ์', 'กรุงเทพมหานคร', 'official_web', 'A', 'official project record for sidewalk works between Ratchadaphisek and Rama III', 'opened canonical project dashboard: named road segment, project and budget context', 'Sathu Pradit between Ratchadaphisek and Rama III', 'dated project dashboard; status and completion do not prove current field condition', 'bma_project_monitor', ['named_sidewalk_project', 'project_segment'], ['city recorded a sidewalk-improvement project on the named segment'], ['does not prove present surfaces, ramps, crossings, maintenance or end-to-end accessibility']),
+    s('satu-src-sidewalk', 'https://budget.bangkok.go.th/main/upload/2566/10/67005.pdf', 'สาระสำคัญของงบประมาณรายจ่ายประจำปีงบประมาณ พ.ศ. 2567', 'สำนักงบประมาณกรุงเทพมหานคร', 'official_web', 'A', 'official FY 2567 BMA budget record naming the Sathu Pradit sidewalk project, segment and 18,846,000-baht allocation', 'opened official PDF 2026-08-10; printed pages 60 and 75 (extracted PDF page 59 lines 1723–1725 and page 74 lines 2601–2604) name the project from Ratchadaphisek Road to Rama III Road and record 18,846,000 baht', 'Sathu Pradit Road from Ratchadaphisek Road to Rama III Road, Yan Nawa district', 'FY 2567 (2024) budget record only; not a progress, completion or current-condition report', 'bma_budget_fy2567', ['dated_budget_project_existence', 'named_project_segment', 'budget_allocation_18846000_baht'], ['the FY 2567 budget document records the named sidewalk project, road segment and 18,846,000-baht amount'], ['does not establish completion, current surfaces, ramps, crossings, maintenance or accessibility'], {
+      retrievedAt: '2026-08-10',
+      lastVerifiedAt: '2026-08-10',
+      publicAccessed: '2026-08-10',
+      liveOpenReceipt: {
+        verifiedAt: '2026-08-10',
+        httpStatus: 200,
+        finalUrl: 'https://budget.bangkok.go.th/main/upload/2566/10/67005.pdf',
+        contentType: 'application/pdf',
+        bodyBytes: 7034049,
+        bodySha256: 'ba84b651af71b15e953ed638db4e2535e80ccbb2c85bcea3bd8b4ac218d4c83e',
+        pageCount: 131,
+        pdfMagicPresent: true,
+        contentCheckOutcome: 'material_claim_specific_pdf',
+        supportingPages: [60, 75],
+      },
+    }),
     s('satu-src-maintenance', 'https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=61658&r=site%2Fprojectview', 'ปรับปรุงภูมิทัศน์ถนนสาธุประดิษฐ์', 'กรุงเทพมหานคร', 'official_web', 'A', 'dated city monitoring report describing work and intended inclusive elements', 'opened canonical report: October 2025 activity between Soi 12 and Ratchadaphisek, with universal-design-oriented elements', 'northern Sathu Pradit segment', 'October 2025 report; work intent is not a post-completion access audit', 'bma_policy_monitor', ['dated_maintenance_activity', 'stated_design_intent'], ['city reported work on the named segment and stated intended elements'], ['does not prove current completion, quality or access continuity']),
     s('satu-src-learning', 'https://learning.bangkok.go.th/location/loca_0031/', 'ศูนย์สร้างสุขทุกวัยวัดดอกไม้', 'Bangkok Learning City กรุงเทพมหานคร', 'operator_or_owner', 'A', 'city operator page for a named learning and recreation institution', 'opened canonical place page: Wat Dokmai recreation centre identity and city-learning role', 'Wat Dokmai cluster', 'current city page reopened 2026-08-09; schedules and access remain live-check items', 'bma_learning_city', ['institution_identity', 'learning_recreation_role'], ['named current institution near Wat Dokmai'], ['does not guarantee same-day activities, entry, capacity or accessibility']),
     s('satu-src-brt', 'https://www.bts.co.th/ENG/brt/timetable-brt.html', 'BRT timetable', 'บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)', 'operator_or_owner', 'A', 'current operator timetable entry point for BRT', 'opened canonical operator timetable page; service information requires same-day verification', 'Bangkok BRT network serving Sathu Pradit corridor', 'current operator page reopened 2026-08-09; operations, fares and equipment are volatile', 'bts_brt_operator', ['operator_timetable_channel', 'current_service_check_path'], ['official channel exists for checking BRT'], ['does not by itself prove same-day service or station accessibility']),
@@ -1089,14 +1111,14 @@ const satu = {
     cd('satu-cand-corporate-edge', 'ขอบสถาบันธุรกิจใกล้วัดดอกไม้', 'working_corporate_edge', 'ordinary_work', ['satu-src-icc'], 13.6819, 100.5274, 'corporate report relation and boundary-relative point', false, 'show that worship and work share a cluster without entering a workplace', 'no visitor stop', ['private working premises']),
   ],
   conflicts: [
-    cf('satu-conflict-sidewalk', 'project completion versus field condition', ['BMA dashboards document sidewalk projects and progress.', 'No opened source audits continuous surfaces, kerbs, crossings and maintenance after the work.'], 'resolved_for_public_wording', 'Publish the project as a dated civic action and keep all route-access claims pending field verification.', 'Administrative completion cannot establish user experience.', 'โครงการทางเท้ายืนยันว่ามีงานของเมือง ไม่ได้รับรองว่าทางต่อเนื่องในวันนี้', 'Walk the segment with wheelchair users, blind pedestrians, older adults and vendors at multiple times.'),
+    cf('satu-conflict-sidewalk', 'budget record versus field condition', ['The BMA FY 2567 budget document records the project name, Ratchadaphisek–Rama III segment and 18,846,000-baht amount.', 'No opened source establishes completion or audits current surfaces, ramps, crossings and access.'], 'resolved_for_public_wording', 'Use the budget row only as a dated project, segment and amount record; keep completion and every current-condition or access question open.', 'A budget entry does not establish completion or present user conditions.', 'ระเบียนงบประมาณบอกเพียงชื่อโครงการ ช่วงถนน และวงเงิน ไม่ได้บอกการแล้วเสร็จหรือสภาพทางปัจจุบัน', 'Walk the segment with wheelchair users, blind pedestrians, older adults and vendors at multiple times.'),
     cf('satu-conflict-market', 'dated vendor figures versus current market', ['A January 2026 report names the market as an event location.', 'A May 2024 release relays 152 vendors and 14:00–22:00 from BMA.', 'One user described an unnamed cart.'], 'resolved_for_public_wording', 'Name the market and the dates, but do not promise count, hours, vendor identity or food quality.', 'Different dated grains cannot be fused into a current schedule.', 'ตลาดมีหลักฐานหลายวัน แต่จำนวนผู้ค้าและเวลาวันนี้ยังต้องดูหน้างาน', 'Verify market operator, permitted frontage, vendor consent and multiple dayparts.'),
     cf('satu-conflict-scale', 'long corridor versus walkable destination', ['Project records span substantial road segments.', 'Wat Dokmai institutions form a distinct southern cluster.', 'The market signal sits farther north.'], 'resolved', 'Offer two selectable micro-loops and transit between them, not a single continuous walking promise.', 'A long named road is not automatically one visitor-scale neighbourhood walk.', 'สาธุประดิษฐ์ควรเลือกเป็นช่วง ไม่ควรบังคับเดินให้ครบถนน', 'Time and access-test each cluster plus the transfer between them.'),
     cf('satu-conflict-memory', 'archival name versus road-name etymology', ['A closed museum record includes Nai Tuan Sathu among local figures.', 'No primary source opened establishes the road-name origin.'], 'open_but_contained', 'Use only as a question for further archival work and exclude etymology from public fact.', 'A displayed name is not an etymological record.', 'ชื่อในฐานข้อมูลเก่าชวนให้ค้นต่อ แต่ยังอธิบายที่มาชื่อถนนไม่ได้', 'Locate primary municipal naming records and family/community review.'),
   ],
   prewriting: prewriting('satu', {
     claimIds: ['satu-claim-sidewalk', 'satu-claim-maintenance', 'satu-claim-learning', 'satu-claim-brt-current', 'satu-claim-brt-station', 'satu-claim-market', 'satu-claim-ugc', 'satu-claim-memory'],
-    readerContract: { primaryReader: 'นักเดินทางอิสระที่อยากเข้าใจถนนยาวผ่านช่วงใช้งานจริง ไม่ใช่เก็บหมุดให้ครบ', secondaryReader: 'คนกรุงเทพฯ ที่เลือกได้ระหว่างช่วงตลาดกับกลุ่มวัดดอกไม้', mainJob: 'เลือกไมโครลูปหนึ่งช่วงและเตรียมการเดินทางกลับโดยไม่เชื่อสถานะโครงการแทนพื้นจริง', mainAnxiety: 'ถนนยาว ทางเท้าไม่ต่อเนื่อง และข้อมูลตลาดกับ BRT เปลี่ยนตามวัน', mainDecision: 'จะเลือกช่วงตลาดหรือช่วงวัดดอกไม้ และจะเชื่อมสองช่วงด้วยระบบใด', mainActionAfterReading: 'ตรวจบริการและพื้นที่จริง เลือกเพียงช่วงเดียวเมื่อข้อมูลไม่พอ' },
+    readerContract: { primaryReader: 'นักเดินทางอิสระที่อยากเข้าใจถนนยาวผ่านช่วงใช้งานจริง ไม่ใช่เก็บหมุดให้ครบ', secondaryReader: 'คนกรุงเทพฯ ที่เลือกได้ระหว่างช่วงตลาดกับกลุ่มวัดดอกไม้', mainJob: 'เลือกไมโครลูปหนึ่งช่วงและเตรียมการเดินทางกลับโดยไม่ใช้บรรทัดงบประมาณแทนผลตรวจพื้นและการเข้าถึงจริง', mainAnxiety: 'ถนนยาว ทางเท้าไม่ต่อเนื่อง และข้อมูลตลาดกับ BRT เปลี่ยนตามวัน', mainDecision: 'จะเลือกช่วงตลาดหรือช่วงวัดดอกไม้ และจะเชื่อมสองช่วงด้วยระบบใด', mainActionAfterReading: 'ตรวจบริการและพื้นที่จริง เลือกเพียงช่วงเดียวเมื่อข้อมูลไม่พอ' },
     placeTruth: { literalIdentity: 'ถนนยาวที่มีโครงการเมือง ตลาด การเดินทาง สถาบันเรียนรู้ วัด และคลองอยู่คนละช่วง', visitorExpectation: 'ย่านเดียวที่เดินต่อเนื่องและมีตลาดช่วงเย็น', expectationCorrection: 'หลักฐานชี้เป็นหลายช่วงและหลายวัน ไม่มีสิทธิ์รวมเป็นทางเดินเดียว', deepestLocalSystem: 'การบำรุงเมือง การค้า การเดินทาง การเรียนรู้ และศรัทธาเกิดในสเกลและเวลาต่างกัน', strongestHumanDetail: 'ผู้ค้า ผู้ใช้ศูนย์ ผู้โดยสาร และผู้สักการะต้องใช้พื้นที่ก่อนผู้มาเยือน', strongestSpatialDetail: 'ตลาดช่วงซอย 33 กับกลุ่มวัดดอกไม้อยู่ไกลพอให้เลือกไมโครลูป', honestDrawback: 'จุดข้าม ทางเท้า และบริการ BRT ยังไม่ยืนยัน', localAgencyOrDignity: 'ไม่ตามหารถเข็นไม่มีชื่อหรือทำผู้ค้าเป็นของค้นพบ', mustNotDefineThePlace: ['continuous heritage walk', 'street-food paradise', 'completed accessible corridor'] },
     selectedSpine: 'ถนนยาวควรถูกอ่านเป็นช่วง: เลือกตลาดหรือวัดดอกไม้ แล้วให้โครงการเมืองเป็นคำถามภาคสนาม ไม่ใช่คำรับรอง',
     alternateSpines: ['เดินสาธุประดิษฐ์จากต้นจนจบ', 'ตามหาร้านสะเต๊ะไม่มีชื่อ', 'เรื่องที่มาชื่อถนนจากบุคคลเดียว', 'BRT พาเข้าถึงทุกจุด'],
@@ -1145,14 +1167,14 @@ const satu = {
         aftertaste: 'สาธุประดิษฐ์จะไม่เหลือเพียงชื่อถนนยาว แต่เป็นบทเรียนว่าหลักฐานต่างวันและต่างช่วงต้องวางให้คนเลือกได้โดยไม่หลอกว่าต่อกันหมด',
       },
       routeDraft: { title: 'เลือกหนึ่งในสองไมโครลูป ไม่บังคับเดินทั้งถนน', mapNote: 'จุดเลือกอยู่ในขอบเขตอ้างอิงระดับจุด แต่จุดตลาดยังเป็นพิกัดประมาณและห้ามใช้แทนทางเข้า; จุดจากสองช่วงไม่ใช่ลำดับเดินต่อเนื่อง', arrival: 'ช่วงตลาดเริ่มจากจุดถนนที่ตรวจแล้ว; ช่วงวัดดอกไม้เริ่ม BRT เมื่อบริการและเที่ยวกลับยืนยัน', timing: 'เผื่อ 1–1.5 ชั่วโมงต่อช่วงและไม่เชื่อมสองช่วงด้วยการเดินจนกว่าจะสำรวจ', friction: 'พื้น จุดข้าม ระยะ และข้อมูลปฏิบัติการยังไม่ยืนยัน', stops: [
-        { candidateId: 'satu-cand-north-road', role: 'field_condition_check', name: 'ขอบถนนช่วงซอย 12–รัชดาภิเษก', detail: 'เปรียบภาษาของโครงการกับพื้นและจุดข้ามจริง', sourceIds: ['satu-src-maintenance', 'satu-src-sidewalk'], sourceNote: 'สถานะโครงการไม่ใช่ผลทดสอบการเข้าถึง' },
+        { candidateId: 'satu-cand-north-road', role: 'field_condition_check', name: 'ขอบถนนช่วงซอย 12–รัชดาภิเษก', detail: 'แยกระเบียนงบประมาณกับรายงานงานคนละวัน แล้วตรวจพื้น ทางลาด และจุดข้ามที่มีอยู่จริง', sourceIds: ['satu-src-maintenance', 'satu-src-sidewalk'], sourceNote: 'บรรทัดงบประมาณระบุเพียงชื่อโครงการ ช่วงถนน และวงเงิน ไม่ได้บอกการแล้วเสร็จหรือการเข้าถึงปัจจุบัน' },
         { candidateId: 'satu-cand-market', role: 'working_market_edge', name: 'ขอบตลาดรุ่งเจริญ สาธุประดิษฐ์ 33', detail: 'ดูสิ่งที่มีจริงและให้การค้ามาก่อนการหยุด', sourceIds: ['satu-src-market-news', 'satu-src-thaipr', 'satu-src-wongnai'], sourceNote: 'พิกัดทางเข้ากับเวลายังต้องยืนยัน' },
         { candidateId: 'satu-cand-brt', role: 'southern_arrival', name: 'สถานี BRT วัดดอกไม้', detail: 'ตรวจบริการ ค่าโดยสาร และเที่ยวกลับก่อนเริ่มวงใต้', sourceIds: ['satu-src-brt', 'satu-src-brt-booklet'], sourceNote: 'คู่มือเก่าไม่ใช่ตารางวันนี้' },
         { candidateId: 'satu-cand-learning', role: 'working_learning', name: 'ศูนย์สร้างสุขทุกวัยวัดดอกไม้', detail: 'เข้าเฉพาะเมื่อผู้ดูแลยืนยันกิจกรรมและสิทธิ์เข้าถึง', sourceIds: ['satu-src-learning'], sourceNote: 'สถาบันมีตารางใช้งานของตน' },
         { candidateId: 'satu-cand-wat', role: 'worship_threshold', name: 'ขอบวัดดอกไม้', detail: 'จบจากพื้นที่ที่อนุญาตและถอยเมื่อมีพิธี', sourceIds: ['satu-src-learning', 'satu-src-icc'], sourceNote: 'รายงานบริษัทเป็นเพียงเสียงหนึ่งของสถาบันข้างเคียง' },
       ] },
       noticingDraft: ['โครงการทางเท้าครอบคลุมช่วงถนนยาวแต่ไม่ใช่ผลตรวจพื้น', 'งานปี 2568 ระบุช่วงซอย 12 ถึงรัชดาภิเษก', 'ตลาดรุ่งเจริญปรากฏในข่าวเดือนมกราคม 2569', 'ตัวเลขผู้ค้า 152 รายมาจากข่าวปี 2567 ไม่ใช่วันนี้', 'BRT มีช่องทางผู้ให้บริการสำหรับตรวจสด', 'ศูนย์สร้างสุขทุกวัยวัดดอกไม้เป็นสถาบันใช้งานจริง', 'พิพิธภัณฑ์ท้องถิ่นในฐานข้อมูลเก่าปิดถาวรแล้ว'],
-      respectDraft: ['ไม่ตามหาผู้ค้าหรือรถเข็นไม่มีชื่อจากรีวิว และถามก่อนถ่ายใกล้', 'ไม่ใช้สถานะโครงการกดทับประสบการณ์ของผู้ใช้ทางและผู้ค้า', 'ให้ผู้โดยสาร ผู้ใช้ศูนย์ และผู้สักการะมาก่อนผู้มาเยือน'],
+      respectDraft: ['ไม่ตามหาผู้ค้าหรือรถเข็นไม่มีชื่อจากรีวิว และถามก่อนถ่ายใกล้', 'ไม่ใช้บรรทัดงบประมาณกดทับประสบการณ์ของผู้ใช้ทางและผู้ค้า', 'ให้ผู้โดยสาร ผู้ใช้ศูนย์ และผู้สักการะมาก่อนผู้มาเยือน'],
       faqDrafts: [
         { q: 'เดินสาธุประดิษฐ์ทั้งเส้นได้ไหม?', a: 'หน้านี้ยังไม่แนะนำ ถนนยาวและทางต่อยังไม่ผ่านการสำรวจ ให้เลือกไมโครลูปหนึ่งช่วง' },
         { q: 'ตลาดรุ่งเจริญมีผู้ค้า 152 รายถึงสี่ทุ่มหรือไม่?', a: 'ตัวเลขและช่วงเวลามาจากข่าวเดือนพฤษภาคม 2567 ต้องตรวจสถานะปัจจุบันใหม่' },
@@ -1481,7 +1503,7 @@ const wangR = {
         { q: 'สถานีธนบุรีอยู่ในวงนี้ไหม?', a: 'ไม่อยู่ วิดีโอการรถไฟช่วยแยกสถานีปัจจุบันออกจากพื้นที่สถานีเดิมข้างพิพิธภัณฑ์เท่านั้น' },
       ],
     },
-    limitationsTh: ['ตรวจเที่ยวเรือ รถโดยสาร เวลา บัตร และประกาศสถาบันใกล้วันใช้', 'ยังไม่มีผลสำรวจพื้น จุดข้าม ทางลาด และทางกลับตลอดวง', 'รีวิวและรายการโทรทัศน์คงวันที่และผู้เล่าไว้ ไม่ใช้แทนคนทั้งพื้นที่'],
+    limitationsTh: ['ตรวจเที่ยวเรือ รถโดยสาร เวลา บัตร และประกาศสถาบันใกล้วันใช้', 'ยังไม่มีผลสำรวจพื้น จุดข้าม ทางลาด และทางกลับตลอดวง', 'รีวิวและรายการโทรทัศน์คงวันที่และผู้เล่าไว้ ไม่ใช้แทนคนทั้งพื้นที่', 'ให้ประกาศและสภาพการสักการะปัจจุบันของวัดระฆังเป็นตัวตัดสินว่าขอบวัดเหมาะจะรวมในวันนั้นหรือไม่'],
     strengthsTh: ['ให้สองทางเข้าตลาดเปลี่ยนวิธีวางแผนจริง', 'มีทางมาแบบไม่ใช้รถสองแบบพร้อมคำเตือนของเจ้าของข้อมูล', 'คนทำงานและสถาบันการแพทย์มาก่อนการสะสมร้าน'],
     gaps: wang.public.gaps,
     nextActionsTh: ['ทดสอบสองทางเข้ากับผู้ใช้หลายแบบ', 'ตรวจเรือ รถเมล์ และทางกลับในวันจริง', 'ขอพิพิธภัณฑ์และวัดทบทวนรายละเอียดที่เปลี่ยนได้'],
@@ -1721,7 +1743,7 @@ const samR = {
         { q: 'กลับอย่างไรเมื่อเดินไม่ไหว?', a: 'กลับสถานีจากทางที่ตรวจแล้ว อย่าพึ่งทางลัดผ่านอาคารหรือประตูที่สถานะไม่ชัด' },
       ],
     },
-    limitationsTh: ['ยังไม่ทดสอบทางเท้า จุดข้าม และทางกลับตลอดวงกับผู้ใช้หลายแบบ', 'ตรวจลิฟต์ ประตูสวน และการเปิดพื้นที่อาคารใกล้วันใช้', 'ข้อมูลพิพิธภัณฑ์ใหม่ที่นนทบุรีใช้แก้สถานะจุดเดิม ไม่ใช่ชวนออกนอกย่าน'],
+    limitationsTh: ['ยังไม่ทดสอบทางเท้า จุดข้าม และทางกลับตลอดวงกับผู้ใช้หลายแบบ', 'ตรวจลิฟต์ ประตูสวน และการเปิดพื้นที่อาคารใกล้วันใช้', 'ข้อมูลพิพิธภัณฑ์ใหม่ที่นนทบุรีใช้แก้สถานะจุดเดิม ไม่ใช่ชวนออกนอกย่าน', 'วงสั้นนี้อยู่กับทางออกสถานีและสวนรมณีนาถ; จุดข้าม ประตู และเวลาในวันจริงเป็นตัวกำหนดว่าจะไปได้ไกลแค่ไหน'],
     strengthsTh: ['เลือกทางออกจากคำถามของผู้อ่านจริง', 'แทน anchor ที่ผิดด้วยลานชื่อเฉพาะจากเจ้าของสวน', 'แยกสถานีที่ออกแบบย้อนยุค สวน และพิพิธภัณฑ์ที่ย้ายแล้วชัดเจน'],
     gaps: samyot.public.gaps,
     nextActionsTh: ['ทดสอบทางออก–พื้นที่ค้า–สวนกับผู้ใช้หลายแบบ', 'ยืนยันประตูสวนและพื้นที่อาคารเดิมที่เปิด', 'ตรวจสถานะลิฟต์และทางกลับใกล้วันใช้'],
@@ -1889,7 +1911,7 @@ const satuSourcesR = patchSources(
 )
 
 const satuClaimsR = withPublicClaimPointers([
-  c1Claim('satu-claim-sidewalk', 'แดชบอร์ดกรุงเทพมหานครบันทึกโครงการทางเท้าถนนสาธุประดิษฐ์ช่วงถนนรัชดาภิเษกถึงถนนพระรามที่ 3 โดยสถานะโครงการไม่ใช่ผลทดสอบพื้น ทางลาด หรือจุดข้ามวันนี้', ['satu-src-sidewalk'], 'ใช้กำหนดช่วงถนนและคำถามตรวจ ไม่รับรองการเข้าถึง', { freshness: 'dated_project_record', risk: 'high' }),
+  c1Claim('satu-claim-sidewalk', 'เอกสารงบประมาณรายจ่ายกรุงเทพมหานครประจำปีงบประมาณ 2567 บันทึกโครงการปรับปรุงทางเท้าถนนสาธุประดิษฐ์ช่วงถนนรัชดาภิเษกถึงถนนพระรามที่ 3 ด้วยงบ 18,846,000 บาท; ระเบียนงบประมาณนี้ระบุเพียงชื่อโครงการ ช่วงถนน และวงเงิน ไม่ได้บอกการแล้วเสร็จหรือสภาพพื้น ทางลาด จุดข้าม และการเข้าถึงปัจจุบัน', ['satu-src-sidewalk'], 'ระบุเฉพาะการมีชื่อโครงการ ช่วงถนน และวงเงิน 18,846,000 บาทในเอกสารงบประมาณปี 2567; ไม่ระบุการแล้วเสร็จหรือสภาพพื้น ทางลาด จุดข้าม และการเข้าถึงปัจจุบัน', { freshness: 'dated_fy2567_budget_record', risk: 'high' }),
   c1Claim('satu-claim-maintenance', 'รายงานกรุงเทพมหานครเดือนตุลาคม 2568 กล่าวถึงงานปรับปรุงช่วงซอยสาธุประดิษฐ์ 12 ถึงถนนรัชดาภิเษก', ['satu-src-maintenance'], 'เป็นกิจกรรมเมืองตามเดือน ไม่ใช่ใบรับรองสภาพหลังงาน', { freshnessDate: '2025-10', datePrecision: 'month', risk: 'high' }),
   c1Claim('satu-claim-learning', 'หน้า Bangkok Learning City ที่ตรวจเมื่อ 10 สิงหาคม 2569 ใช้ชื่อ ศูนย์นันทนาการวัดดอกไม้ ระบุที่อยู่ถนนสาธุประดิษฐ์ 58 ลานอเนกประสงค์ในร่ม และคอร์ส 11 รายการ', ['satu-src-learning'], 'ใช้ชื่อ ที่อยู่ และรายการที่เห็นบนหน้า ณ วันตรวจ; เวลาและรอบเรียนต้องตรวจใหม่', { freshness: 'current_to_verification', freshnessDate: '2026-08-10', risk: 'medium' }),
   c1Claim('satu-claim-brt-current', 'หน้าติดตามโครงการของกรุงเทพมหานครอัปเดตวันที่ 21 กรกฎาคม 2569 ว่าระบบ BRT กำลังให้บริการเดินรถตามสัญญา', ['satu-src-bma-brt-2026'], 'ยืนยันการดำเนินบริการระดับระบบ ณ วันที่อัปเดต ไม่รับรองตาราง ค่าโดยสาร หรือสถานีรายจุด', { freshness: 'current_to_source_update', freshnessDate: '2026-07-21', risk: 'high' }),
@@ -1997,9 +2019,9 @@ const satuR = {
       ],
     },
     limitationsTh: ['ตรวจตาราง ค่าโดยสาร ทางขึ้นลง และเที่ยวกลับ BRT ใกล้วันใช้', 'ยังไม่ทดสอบจุดข้าม พื้น ประตูศูนย์ ขอบวัด และทางกลับกับผู้ใช้หลายแบบ', 'จุดตลาดโดยประมาณและช่วงเหนือที่อยู่นอกพื้นที่อ้างอิงไม่อยู่ในเส้นทาง'],
-    strengthsTh: ['เปลี่ยนเรื่องจากถนนยาวเป็นวงวัดดอกไม้ที่เฉพาะและมีมนุษย์', 'ใช้ชื่อศูนย์ปัจจุบันและหมุดจากหน้า BMA โดยตรง', 'แยกบริการ BRT ปี 2569 ออกจากตารางปี 2564 อย่างชัดเจน'],
-    gaps: [gap('satu_field_loop', 'high', 'ยังไม่ทดสอบวงสี่จุดกับผู้ใช้หลายแบบ', 'จุดข้ามหรือพื้นอาจทำให้ไปต่อไม่ได้', 'สำรวจสถานี–ศูนย์–ขอบวัด–ทางกลับอย่างน้อยสองช่วงเวลา'), gap('satu_brt_live', 'high', 'ยังไม่มีตารางและสถานะรายสถานีที่สดพอ', 'อาจพลาดเที่ยวหรือทางขึ้นลง', 'ตรวจผู้ให้บริการและสถานีในวันใช้'), gap('satu_institutions', 'medium', 'รอบศูนย์และกติกาวัดเปลี่ยนได้', 'อาจรบกวนกิจกรรมหรือพิธี', 'ขอศูนย์และวัดทบทวนรายละเอียดก่อนเปิดใช้')],
-    nextActionsTh: ['ทดสอบวงวัดดอกไม้กับผู้ใช้หลายแบบ', 'ตรวจ BRT จากช่องทางปัจจุบันและสถานีจริง', 'ขอศูนย์กับวัดทบทวนประตู กติกา และคำอธิบาย', 'คงตลาดเป็นคำถามภาคสนามจนได้หมุดทางเข้าสาธารณะ'],
+    strengthsTh: ['แยกชื่อสถานี ศูนย์นันทนาการ และวัดออกเป็นข้อเท็จจริงคนละชุด', 'ใช้ชื่อศูนย์ปัจจุบันและหมุดจากหน้า BMA โดยตรง', 'แยกบริการ BRT ปี 2569 ออกจากตารางปี 2564 อย่างชัดเจน'],
+    gaps: [gap('satu_connection_field_check', 'high', 'ยังไม่สำรวจจุดข้าม พื้น ทางเข้า และทางกลับระหว่างสถานที่กับผู้ใช้หลายแบบ', 'จุดข้ามหรือพื้นอาจทำให้การเชื่อมต่อใช้ไม่ได้', 'สำรวจจุดข้าม พื้น ทางเข้า และทางกลับอย่างน้อยสองช่วงเวลา'), gap('satu_brt_live', 'high', 'ยังไม่มีตารางและสถานะรายสถานีที่สดพอ', 'อาจพลาดเที่ยวหรือทางขึ้นลง', 'ตรวจผู้ให้บริการและสถานีในวันใช้'), gap('satu_institutions', 'medium', 'รอบศูนย์และกติกาวัดเปลี่ยนได้', 'อาจรบกวนกิจกรรมหรือพิธี', 'ขอศูนย์และวัดทบทวนรายละเอียดก่อนเปิดใช้')],
+    nextActionsTh: ['สำรวจจุดข้าม พื้น ทางเข้า และทางกลับระหว่างสถานที่กับผู้ใช้หลายแบบ', 'ตรวจ BRT จากช่องทางปัจจุบันและสถานีจริง', 'ขอศูนย์กับวัดทบทวนประตู กติกา และคำอธิบาย', 'คงตลาดเป็นคำถามภาคสนามจนได้หมุดทางเข้าสาธารณะ'],
   },
 }
 
@@ -2453,5 +2475,18 @@ for (const spec of [wangR, yakR, samR, ratchR, satuR]) {
 }
 
 for (const spec of [wangR, yakR, samR, ratchR, satuR]) applyC1QualityMaxSpec(spec)
+
+for (const spec of [ratchR, satuR]) {
+  applyEditorialRouteWithholding({ localeId: spec.id, language: 'th', modules: spec.public.modules })
+  spec.public.limitationsTh = editorialRouteWithholdingLimitations({
+    localeId: spec.id,
+    language: 'th',
+    fallback: spec.public.limitationsTh,
+  })
+  spec.public.primaryAudienceTh = editorialRouteWithholdingPrimaryAudienceTh(
+    spec.id,
+    spec.public.primaryAudienceTh,
+  )
+}
 
 export const specs = [wangR, yakR, samR, ratchR, satuR]
