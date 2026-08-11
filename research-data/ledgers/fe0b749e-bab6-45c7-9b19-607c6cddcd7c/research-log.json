@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 32,
+    "attemptedCount": 32,
+    "openedAttemptCount": 8,
+    "zeroResultAttemptCount": 19,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 8,
+    "openedResultRecordCount": 8,
+    "linkedSourceCount": 6,
+    "sourceLedgerCount": 6,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The structured-input pass yielded no additional claim-ready place evidence with public provenance; the locale label and boundary remain contextual search controls only.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "news",
+          "query": "https://www.dmc.tv/temple/14723",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-03",
+              "resultUrl": "https://www.dmc.tv/temple/14723",
+              "finalUrl": "https://www.dmc.tv/temple/14723",
+              "disposition": "selected_source",
+              "sourceId": "wbn-src-dmc-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "wbn-claim-living"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "wbn-claim-living"
+              ],
+              "title": "กฐินวัดบางขุนเทียนนอก พ.ศ. 2568",
+              "publisher": "DMC.tv",
+              "evidenceLocator": "event listing gives 12 October 2025 at 09:00 and an update date of 13 November 2025",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "news",
+          "query": "https://www.matichon.co.th/local/arts-culture/news_179623",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-06",
+              "resultUrl": "https://www.matichon.co.th/local/arts-culture/news_179623",
+              "finalUrl": "https://www.matichon.co.th/local/arts-culture/news_179623",
+              "disposition": "retained_counter_signal",
+              "sourceId": "wbn-src-matichon",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "บทความภาพสิบสองภาษาวัดบางขุนเทียนนอก",
+              "publisher": "มติชน",
+              "evidenceLocator": "arts-and-culture article using sensational discovery framing around the historical paintings",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Direct governance and currentness could not be validated in the research environment; search snippets were excluded.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" additional official record",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonically readable official page expanded the retained authority scope.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" official Facebook admin access",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The governance and current-access check could not be completed through the dynamic/login surface; snippets were excluded.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed operator or owner page with current threshold, hours and worship conditions was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" ข่าว 2568 2569",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated news page was retained for an operational, access or recurring-activity claim.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "academic_archive",
+          "query": "https://sure.su.ac.th/xmlui/handle/123456789/1521",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-01",
+              "resultUrl": "https://sure.su.ac.th/xmlui/handle/123456789/1521",
+              "finalUrl": "https://sure.su.ac.th/xmlui/handle/123456789/1521",
+              "disposition": "selected_source",
+              "sourceId": "wbn-src-thesis-abstract",
+              "candidateIds": [
+                "wat-bang-khun-thian-nok-primitive-01",
+                "wat-bang-khun-thian-nok-primitive-02",
+                "wat-bang-khun-thian-nok-primitive-03",
+                "wat-bang-khun-thian-nok-primitive-04",
+                "wat-bang-khun-thian-nok-primitive-06",
+                "wat-bang-khun-thian-nok-primitive-07",
+                "wat-bang-khun-thian-nok-primitive-08",
+                "wat-bang-khun-thian-nok-primitive-09",
+                "wat-bang-khun-thian-nok-primitive-10",
+                "wat-bang-khun-thian-nok-primitive-12"
+              ],
+              "claimIds": [
+                "wbn-claim-study",
+                "wbn-claim-count",
+                "wbn-claim-condition",
+                "wbn-claim-relation"
+              ],
+              "createdCandidateIds": [
+                "wat-bang-khun-thian-nok-primitive-01",
+                "wat-bang-khun-thian-nok-primitive-02",
+                "wat-bang-khun-thian-nok-primitive-03",
+                "wat-bang-khun-thian-nok-primitive-04",
+                "wat-bang-khun-thian-nok-primitive-06",
+                "wat-bang-khun-thian-nok-primitive-07",
+                "wat-bang-khun-thian-nok-primitive-08",
+                "wat-bang-khun-thian-nok-primitive-09",
+                "wat-bang-khun-thian-nok-primitive-10",
+                "wat-bang-khun-thian-nok-primitive-12"
+              ],
+              "createdClaimIds": [
+                "wbn-claim-study",
+                "wbn-claim-count",
+                "wbn-claim-condition",
+                "wbn-claim-relation"
+              ],
+              "title": "ภาพสิบสองภาษาที่บานหน้าต่างอุโบสถวัดบางขุนเทียนนอก",
+              "publisher": "มหาวิทยาลัยศิลปากร",
+              "evidenceLocator": "official SURE record reopened as 200 HTML on 2026-08-10: abstract records paired figures, study-time condition, 22 identified peoples plus one unidentified, and a probable Wat Pho/Rama III relation",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 4 atomic claim row(s) and 10 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 10,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 10,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "academic_archive",
+          "query": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/1521/Fulltext.pdf?isAllowed=y&sequence=1",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-02",
+              "resultUrl": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/1521/Fulltext.pdf?isAllowed=y&sequence=1",
+              "finalUrl": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/1521/Fulltext.pdf?isAllowed=y&sequence=1",
+              "disposition": "selected_source",
+              "sourceId": "wbn-src-thesis-ch2",
+              "candidateIds": [
+                "wat-bang-khun-thian-nok-primitive-05",
+                "wat-bang-khun-thian-nok-primitive-11"
+              ],
+              "claimIds": [
+                "wbn-claim-chronology"
+              ],
+              "createdCandidateIds": [
+                "wat-bang-khun-thian-nok-primitive-05",
+                "wat-bang-khun-thian-nok-primitive-11"
+              ],
+              "createdClaimIds": [
+                "wbn-claim-chronology"
+              ],
+              "title": "ภาพสิบสองภาษาที่บานหน้าต่างอุโบสถวัดบางขุนเทียนนอก — วิทยานิพนธ์ฉบับเต็ม",
+              "publisher": "มหาวิทยาลัยศิลปากร",
+              "evidenceLocator": "112-page official SURE fulltext reopened as 200 application/pdf on 2026-08-10; 9,153,517 bytes; SHA-256 f1dbd28056ea3afcb25900b7116483be9fe660e9c56e80ff55605424b434b6de; chapter 2 describes Soi Chom Thong 19, unclear temple history, probable late-Ayutthaya form and Rama III-period additions",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "community_web",
+          "query": "https://books.classstart.org/thai-buddhist-temples/02/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81.html",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-04",
+              "resultUrl": "https://books.classstart.org/thai-buddhist-temples/02/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81.html",
+              "finalUrl": "https://books.classstart.org/thai-buddhist-temples/02/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81.html",
+              "disposition": "retained_counter_signal",
+              "sourceId": "wbn-src-classstart",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "วัดบางขุนเทียนนอก",
+              "publisher": "ClassStart Books",
+              "evidenceLocator": "temple identity and compiled historical description",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "reputable_editorial",
+          "query": "https://www.voicetv.co.th/read/312996",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-source-result-05",
+              "resultUrl": "https://www.voicetv.co.th/read/312996",
+              "finalUrl": "https://www.voicetv.co.th/read/312996",
+              "disposition": "retained_counter_signal",
+              "sourceId": "wbn-src-voicetv",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "ภาพสิบสองภาษาที่วัดบางขุนเทียนนอก",
+              "publisher": "Voice TV",
+              "evidenceLocator": "article discussing the painted figures and twelve-language label",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" site:ac.th OR site:tci-thaijo.org",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonically readable academic record added a distinct claim beyond the opened dossier sources.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" long-form editorial",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable editorial page with sufficient evidence locators was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable community account with verifiable scope and date was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "retired NRCT abstract download for SU.the.2006.178",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-gate-result-24-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://doi.nrct.go.th/ListDoi/Download/329446?Resolve_DOI=10.14457%2FSU.the.2006.178",
+              "finalUrl": "https://doi.nrct.go.th/ListDoi/Download/329446?Resolve_DOI=10.14457%2FSU.the.2006.178",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "The formerly selected NRCT download now resolves to a 404 HTML response and cannot serve the abstract.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "Retired from selected sources; the live official Silpakorn SURE item record now supplies the abstract.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "retired NRCT chapter download for SU.the.2006.178",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "wat-bang-khun-thian-nok-gate-result-25-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://doi.nrct.go.th/ListDoi/Download/329450?Resolve_DOI=10.14457%2FSU.the.2006.178",
+              "finalUrl": "https://doi.nrct.go.th/ListDoi/Download/329450?Resolve_DOI=10.14457%2FSU.the.2006.178",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "The formerly selected NRCT download now resolves to a 404 HTML response and cannot serve chapter 2.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "Retired from selected sources; the full thesis linked by the live official Silpakorn SURE record now supplies the chapter.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The platform attempt did not yield a stable canonically readable result; no review, hour, coordinate, accessibility or route claim is reconstructed.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonically readable result was retained for factual support.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for a factual place, quality or operation claim was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Instagram",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable exact result suitable for factual support was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" TikTok",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable exact result suitable for factual support was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" YouTube",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable result was retained as factual support; snippets and dated videos were excluded.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map result was promoted into a coordinate, route, entrance or accessibility assertion.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Tripadvisor review",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review-platform result was retained as factual support for quality, hours or access.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The public-social surface did not yield a canonically readable, governable result; snippets were excluded.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Vimeo recent",
+          "channel": "video_ugc",
+          "platform": "Vimeo",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact, dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" alternate Thai spelling",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Alias expansion returned no additional canonical origin suitable for the evidence ledger.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" address district owner",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The address-and-owner expansion did not resolve any remaining threshold or entity question.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" current entrance crossing toilet",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The practical-access expansion produced no direct, current source for entrance, crossing, toilet, seating or return conditions.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "https://pantip.com/topic/44136870",
+          "channel": "public_social_ugc",
+          "platform": "Pantip",
+          "accessOutcome": "network_or_tool_failure",
+          "resultRecords": [],
+          "outcome": "A recent search result could not be opened canonically; its comments about access were excluded.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-bang-khun-thian-nok-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"วัดบางขุนเทียนนอก Wat Bang Khun Thian Nok\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file, pixel, camera-location, boundary, privacy, dignity, crop and story-fit review together.",
+          "localeId": "fe0b749e-bab6-45c7-9b19-607c6cddcd7c",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 32,
+    "executedQueryAttempts": 32,
+    "broadCandidateAttempts": 32,
+    "openedCanonicalSources": 6,
+    "independentOriginGroups": 5,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 6,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no current-condition claim",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "current condition and conservation authority",
+      "opening and sacred-zone threshold",
+      "current temple/operator source",
+      "crossings and return",
+      "media rights/location/dignity review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_source_limited_draft",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

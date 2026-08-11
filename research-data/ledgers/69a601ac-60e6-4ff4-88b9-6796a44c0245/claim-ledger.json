@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+  "claims": [
+    {
+      "claimId": "bb5-claim-khwaeng",
+      "atomicClaim": "สำนักงานเขตบางบอนแยกพื้นที่ปกครองเป็นสี่แขวง รวมทั้งบางบอนเหนือและบางบอนใต้ แต่รายชื่อนี้ไม่มีหน่วยชื่อ “บางบอน 5-ใต้” ถนนกับแขวงจึงยังเป็นคนละระดับของชื่อ",
+      "publicWording": "สำนักงานเขตบางบอนแยกพื้นที่ปกครองเป็นสี่แขวง รวมทั้งบางบอนเหนือและบางบอนใต้ แต่รายชื่อนี้ไม่มีหน่วยชื่อ “บางบอน 5-ใต้” ถนนกับแขวงจึงยังเป็นคนละระดับของชื่อ",
+      "claimType": "official_khwaeng_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bb5-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "four-khwaeng list"
+        }
+      ],
+      "geographicGrain": "district and khwaeng",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "official khwaeng names only; no road-side equivalence",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bb5-claim-address",
+      "atomicClaim": "บัญชีกรมการจัดหางานวันที่ 6 กรกฎาคม 2569 ใช้ที่อยู่ “ซอยบางบอน 5 ซอย 5” ในแขวงบางบอนเหนือ ที่อยู่หนึ่งแห่งบอกชื่อถนนและแขวง แต่ยังบอกไม่ได้ว่าคำว่า “ใต้” ตั้งใจหมายถึงช่วงใด",
+      "publicWording": "บัญชีกรมการจัดหางานวันที่ 6 กรกฎาคม 2569 ใช้ที่อยู่ “ซอยบางบอน 5 ซอย 5” ในแขวงบางบอนเหนือ ที่อยู่หนึ่งแห่งบอกชื่อถนนและแขวง แต่ยังบอกไม่ได้ว่าคำว่า “ใต้” ตั้งใจหมายถึงช่วงใด",
+      "claimType": "dated_address_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bb5-src-doe",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "page 25 row 149 address wording; personal details excluded"
+        }
+      ],
+      "geographicGrain": "single address",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "address wording only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bb5-claim-project",
+      "atomicClaim": "กรุงเทพมหานครมีโครงการชื่อ “ปรับปรุงถนนบางบอน 5 ซอย 5” และรายงานงานวันที่ 27 พฤษภาคม 2569 แต่ขอบเขตโครงการหนึ่งช่วงไม่ได้บอกสภาพทางวันนี้หรือกำหนดความหมายของพื้นที่ฝั่งใต้",
+      "publicWording": "กรุงเทพมหานครมีโครงการชื่อ “ปรับปรุงถนนบางบอน 5 ซอย 5” และรายงานงานวันที่ 27 พฤษภาคม 2569 แต่ขอบเขตโครงการหนึ่งช่วงไม่ได้บอกสภาพทางวันนี้หรือกำหนดความหมายของพื้นที่ฝั่งใต้",
+      "claimType": "dated_project_scope",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bb5-src-bma-soi5",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project title and 27 May 2026 report"
+        }
+      ],
+      "geographicGrain": "one civil-works segment",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated project scope only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bb5-claim-corridor",
+      "atomicClaim": "อีกโครงการของกรุงเทพมหานครเรียกมาเจริญ–บางบอน 5 ว่าเป็นโครงข่ายถนนแนวเหนือ–ใต้และระบุสะพานข้ามคลองภาษีเจริญ คำอธิบายทิศทางของถนนกับชื่อสะพานยังไม่ทำให้ “บางบอน 5-ใต้” เป็นชื่อย่าน",
+      "publicWording": "อีกโครงการของกรุงเทพมหานครเรียกมาเจริญ–บางบอน 5 ว่าเป็นโครงข่ายถนนแนวเหนือ–ใต้และระบุสะพานข้ามคลองภาษีเจริญ คำอธิบายทิศทางของถนนกับชื่อสะพานยังไม่ทำให้ “บางบอน 5-ใต้” เป็นชื่อย่าน",
+      "claimType": "road_network_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bb5-src-bma-bridge",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "corridor and bridge naming"
+        }
+      ],
+      "geographicGrain": "one road-and-bridge project",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "network relationship only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bb5-claim-unresolved",
+      "atomicClaim": "“บางบอน 5-ใต้” อาจหมายถึงช่วงถนนด้านหนึ่ง พื้นที่ในแขวงบางบอนใต้ หรือชื่อที่ผู้สร้างข้อมูลใช้เอง—ก่อนนัดหมายจึงควรระบุเลขซอย แขวง และจุดหมายเต็ม และยังไม่ควรใช้ชื่อนี้แทนชุมชน",
+      "publicWording": "“บางบอน 5-ใต้” อาจหมายถึงช่วงถนนด้านหนึ่ง พื้นที่ในแขวงบางบอนใต้ หรือชื่อที่ผู้สร้างข้อมูลใช้เอง—ก่อนนัดหมายจึงควรระบุเลขซอย แขวง และจุดหมายเต็ม และยังไม่ควรใช้ชื่อนี้แทนชุมชน",
+      "claimType": "unresolved_directional_label",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bb5-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official khwaeng names"
+        },
+        {
+          "sourceId": "bb5-src-doe",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Bang Bon 5 Soi 5 address in Bang Bon Nuea"
+        },
+        {
+          "sourceId": "bb5-src-bma-soi5",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Soi 5 project grain"
+        },
+        {
+          "sourceId": "bb5-src-bma-bridge",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road-network grain"
+        }
+      ],
+      "geographicGrain": "cross-source synthesis across administrative, address and project grains",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution conclusion; no official-name or community-consensus claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 2
+    }
+  ]
+}

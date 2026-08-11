@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+  "locale": {
+    "rank": 83,
+    "slug": "ban-pitsanulok",
+    "preferredNameTh": "บ้านพิษณุโลก",
+    "preferredNameEn": "Ban Pitsanulok"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บ้านพิษณุโลก",
+    "preferredNameEn": "Ban Pitsanulok",
+    "aliases": [
+      "บ้านบรรทมสินธุ์",
+      "Ban Banthom Sin",
+      "Phitsanulok Mansion"
+    ],
+    "semanticFeature": "Ban Pitsanulok government compound and the public-street relationship toward the documented Nang Loeng market/cinema cluster within the supplied reference boundary",
+    "sameNameConfusions": [
+      "The name refers to a restricted government compound, not a generally open house museum.",
+      "Nang Loeng is a wider community/market name whose institutional extent does not equal the supplied reference boundary."
+    ],
+    "status": "resolved_for_product_scope_with_access_cap",
+    "evidenceSourceIds": [
+      "ban-src-gov",
+      "ban-src-sac",
+      "ban-src-fapot-info"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+    "geometryPath": "../../boundaries/3849d312-d297-4d07-b469-6b7a0e926a10.geojson",
+    "geometrySha256": "c28aca92382a12ec98290b9aeed7fafb9a486fcc8ef493a2bd6871411b02639d",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.512139,
+      13.756628,
+      100.523001,
+      13.763319
+    ],
+    "bboxWSEN": [
+      100.512139,
+      13.756628,
+      100.523001,
+      13.763319
+    ],
+    "centroid": {
+      "lon": 100.517279,
+      "lat": 13.75957,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference polygon contains the selected public-edge story anchors but does not grant access to the government compound or define Nang Loeng as a community boundary."
+  ]
+}

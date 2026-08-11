@@ -1,0 +1,2240 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 38,
+    "attemptedCount": 38,
+    "openedAttemptCount": 8,
+    "zeroResultAttemptCount": 25,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 20,
+    "openedResultRecordCount": 20,
+    "linkedSourceCount": 6,
+    "sourceLedgerCount": 6,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 7,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klong-mon-klong-jek-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klong-mon-klong-jek-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=59754&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-01",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=59754&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=59754&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-mon-2026",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-02",
+                "klong-mon-klong-jek-primitive-11"
+              ],
+              "claimIds": [
+                "kmj-claim-2026"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-02",
+                "klong-mon-klong-jek-primitive-11"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-2026"
+              ],
+              "title": "ขุดลอกคลองมอญ (สะพานสูง) จากถนนกรุงเทพกรีฑาถึงทางหลวงพิเศษหมายเลข 7",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 59754; report dated 21 May 2026 says contract work was handed over on 2 April 2026",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=9215&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-02",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=9215&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=9215&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-jek-branch",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-03"
+              ],
+              "claimIds": [
+                "kmj-claim-branch"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-03"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-branch"
+              ],
+              "title": "ขุดลอกลำรางแยกคลองเจ๊ก",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 9215 identifies a branch channel of Khlong Jek as a separate dredging item",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/99/ITA/2568/Action_Plan_2568.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-03",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/99/ITA/2568/Action_Plan_2568.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/99/ITA/2568/Action_Plan_2568.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-action-plan",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-01",
+                "klong-mon-klong-jek-primitive-08",
+                "klong-mon-klong-jek-primitive-09",
+                "klong-mon-klong-jek-primitive-12"
+              ],
+              "claimIds": [
+                "kmj-claim-separate",
+                "kmj-claim-unresolved"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-01",
+                "klong-mon-klong-jek-primitive-08",
+                "klong-mon-klong-jek-primitive-09",
+                "klong-mon-klong-jek-primitive-12"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-separate",
+                "kmj-claim-unresolved"
+              ],
+              "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2568 สำนักงานเขตสะพานสูง",
+              "publisher": "สำนักงานเขตสะพานสูง กรุงเทพมหานคร",
+              "evidenceLocator": "canal tables separately list Khlong Mon and the branch of Khlong Jek with different endpoints and dimensions",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 4 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%8A.%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%201980%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%20%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%2050%20%E0%B9%80%E0%B8%82%E0%B8%95%20%282%29.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-04",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%8A.%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%201980%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%20%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%2050%20%E0%B9%80%E0%B8%82%E0%B8%95%20%282%29.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%8A.%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%201980%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%20%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%2050%20%E0%B9%80%E0%B8%82%E0%B8%95%20%282%29.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-canal-inventory",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-04",
+                "klong-mon-klong-jek-primitive-07"
+              ],
+              "claimIds": [
+                "kmj-claim-inventory"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-04",
+                "klong-mon-klong-jek-primitive-07"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-inventory"
+              ],
+              "title": "บัญชีคลอง ลำราง ลำกระโดงในกรุงเทพมหานคร",
+              "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+              "evidenceLocator": "Saphan Sung rows separately name Khlong Mon, Khlong Jek and a branch of Khlong Jek",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "news",
+          "query": "https://www.thairath.co.th/news/local/bangkok/1068239",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-05",
+              "resultUrl": "https://www.thairath.co.th/news/local/bangkok/1068239",
+              "finalUrl": "https://www.thairath.co.th/news/local/bangkok/1068239",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-thairath-road",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-05",
+                "klong-mon-klong-jek-primitive-10"
+              ],
+              "claimIds": [
+                "kmj-claim-road"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-05",
+                "klong-mon-klong-jek-primitive-10"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-road"
+              ],
+              "title": "ข่าวโครงการถนนทับยาวช่วงคลองมอญ–คลองเจ๊ก",
+              "publisher": "ไทยรัฐ",
+              "evidenceLocator": "2017 report uses Khlong Mon and Khlong Jek as two corridor endpoints",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-source-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/culture/page/sub/12424",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-source-result-06",
+              "resultUrl": "https://webportal.bangkok.go.th/public/culture/page/sub/12424",
+              "finalUrl": "https://webportal.bangkok.go.th/public/culture/page/sub/12424",
+              "disposition": "selected_source",
+              "sourceId": "kmj-src-culture-suthaphoch",
+              "candidateIds": [
+                "klong-mon-klong-jek-primitive-06"
+              ],
+              "claimIds": [
+                "kmj-claim-suthaphoch"
+              ],
+              "createdCandidateIds": [
+                "klong-mon-klong-jek-primitive-06"
+              ],
+              "createdClaimIds": [
+                "kmj-claim-suthaphoch"
+              ],
+              "title": "มรดกภูมิปัญญาทางวัฒนธรรมในพื้นที่กรุงเทพมหานคร: ประเพณีตักบาตรพระร้อยทางเรือวัดสุทธาโภชน์",
+              "publisher": "ส่วนวัฒนธรรม กรุงเทพมหานคร",
+              "evidenceLocator": "profile places Wat Suthaphoch at the northern mouth of Khlong Mon on the east bank of Khlong Lam Pla Thio and separately names the Khlong Mon-side community",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" exact public entity",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\"",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-27",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" official social recent reusable photo",
+          "channel": "official_social",
+          "platform": "Facebook/Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klong-mon-klong-jek-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" long-form local editorial history",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" local webboard resident worker account",
+          "channel": "community_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Thai National Library archive",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Internet Archive historic page",
+          "channel": "community_web",
+          "platform": "Internet Archive",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klong-mon-klong-jek-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Google Street View latest",
+          "channel": "map_platform",
+          "platform": "Google Street View",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Apple Maps exact place",
+          "channel": "map_platform",
+          "platform": "Apple Maps",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Tripadvisor",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review result was retained for quality, hours, access or shared place character.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" TikTok recent",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated video suitable for a factual claim was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" YouTube recent",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" current entrance crossing toilet seating return",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" current opening access official",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-28",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" commercial neighbourhood guide",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-30",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Google Maps Klong Mon Klong Jek Bangkok",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-gate-result-30-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.google.com/maps",
+              "finalUrl": "https://www.google.com/maps",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "No stable canonical combined-place object with owner and public threshold could be inspected.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No entity, coordinate or route was reconstructed.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-31",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:wongnai.com \"คลองมอญ\" \"คลองเจ๊ก\"",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact review result resolved the combined label or supplied a safe public destination.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-32",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "OpenStreetMap Overpass geometry-ring POI discovery for คลองมอญ คลองเจ๊ก / Klong Mon Klong Jek; exact MultiPolygon containment, holes/components and 300m near-edge spillover; locale-index SHA-256 a5cb6acdf17c93b050c77e726d5b856a86a9230e58851d0d3c767ef6ad22dc90",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap via Overpass API",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/4828089322",
+              "finalUrl": "https://www.openstreetmap.org/node/4828089322",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดสุทธาโภชน์",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/4828089322; representative coordinate 13.7411847,100.7956898; relation inside_polygon; nearest edge 68.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:node/4828089322",
+              "keywordSeeds": [
+                "วัดสุทธาโภชน์",
+                "Wat Suttapot",
+                "วัดสุทธาวาส",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 68.7,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-02",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/116846616",
+              "finalUrl": "https://www.openstreetmap.org/way/116846616",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คลองลำปลาทิว",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/116846616; representative coordinate 13.7410905,100.795057; relation inside_polygon; nearest edge 6.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/116846616",
+              "keywordSeeds": [
+                "คลองลำปลาทิว",
+                "Khlong Lam Pla Thio",
+                "waterway",
+                "river"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 6.4,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-03",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1259424403",
+              "finalUrl": "https://www.openstreetmap.org/way/1259424403",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คลองเจ๊ก",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1259424403; representative coordinate 13.7485676,100.8126024; relation outside_near_edge; nearest edge 11.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/1259424403",
+              "keywordSeeds": [
+                "คลองเจ๊ก",
+                "Khlong Chek",
+                "waterway",
+                "river"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 11.7,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-04",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/485268505",
+              "finalUrl": "https://www.openstreetmap.org/way/485268505",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ทางรถไฟสายตะวันออก",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/485268505; representative coordinate 13.7230151,100.8389597; relation outside_near_edge; nearest edge 137.6 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/485268505",
+              "keywordSeeds": [
+                "ทางรถไฟสายตะวันออก",
+                "การรถไฟแห่งประเทศไทย",
+                "public_transport",
+                "rail",
+                "ตะวันออก"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 137.6,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-05",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/485268488",
+              "finalUrl": "https://www.openstreetmap.org/way/485268488",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คลองมอญ",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/485268488; representative coordinate 13.7321796,100.8167764; relation outside_near_edge; nearest edge 41.5 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/485268488",
+              "keywordSeeds": [
+                "คลองมอญ",
+                "waterway",
+                "canal"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 41.5,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-06",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1253183566",
+              "finalUrl": "https://www.openstreetmap.org/way/1253183566",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดอุทัยธรรมาราม",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1253183566; representative coordinate 13.7471489,100.8184959; relation outside_near_edge; nearest edge 94.5 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/1253183566",
+              "keywordSeeds": [
+                "วัดอุทัยธรรมาราม",
+                "Wat Uthai Thammaram",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 94.5,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-07",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/521714308",
+              "finalUrl": "https://www.openstreetmap.org/way/521714308",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คลองทับยาว",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/521714308; representative coordinate 13.7327703,100.8387615; relation outside_near_edge; nearest edge 67.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/521714308",
+              "keywordSeeds": [
+                "คลองทับยาว",
+                "Khlong Thap Yao",
+                "waterway",
+                "river"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 67.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-08",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1254685549",
+              "finalUrl": "https://www.openstreetmap.org/way/1254685549",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คันดินแดง",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1254685549; representative coordinate 13.732428,100.8281266; relation inside_polygon; nearest edge 413.5 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/1254685549",
+              "keywordSeeds": [
+                "คันดินแดง",
+                "road_or_path",
+                "track"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 413.5,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-09",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/521714319",
+              "finalUrl": "https://www.openstreetmap.org/way/521714319",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ชุมชนวัดสุทธาโภชน์ 3",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/521714319; representative coordinate 13.7411574,100.8235781; relation inside_polygon; nearest edge 330.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/521714319",
+              "keywordSeeds": [
+                "ชุมชนวัดสุทธาโภชน์ 3",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 330.7,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-10",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1254685548",
+              "finalUrl": "https://www.openstreetmap.org/way/1254685548",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยคนบุญ",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1254685548; representative coordinate 13.7387212,100.8299981; relation inside_polygon; nearest edge 327 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/1254685548",
+              "keywordSeeds": [
+                "ซอยคนบุญ",
+                "Soi Khon Bun",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 327,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-11",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/615443926",
+              "finalUrl": "https://www.openstreetmap.org/way/615443926",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยจ่าตุ๊",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/615443926; representative coordinate 13.7332893,100.8254027; relation inside_polygon; nearest edge 395.6 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/615443926",
+              "keywordSeeds": [
+                "ซอยจ่าตุ๊",
+                "Soi Chatu",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 395.6,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-12",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/116846611",
+              "finalUrl": "https://www.openstreetmap.org/way/116846611",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยฉลองกรุง 22",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/116846611; representative coordinate 13.7477437,100.8010912; relation inside_polygon; nearest edge 502.2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/116846611",
+              "keywordSeeds": [
+                "ซอยฉลองกรุง 22",
+                "Soi Chalong Krung 22",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 502.2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "klong-mon-klong-jek-geometry-poi-result-13",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/615432620",
+              "finalUrl": "https://www.openstreetmap.org/way/615432620",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยวัดอุทัยธรรมาราม",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/615432620; representative coordinate 13.7453326,100.8209044; relation outside_near_edge; nearest edge 2.2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+              "discoveryCandidateId": "osm:way/615432620",
+              "keywordSeeds": [
+                "ซอยวัดอุทัยธรรมาราม",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 2.2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            }
+          ],
+          "outcome": "Geometry-ring POI discovery opened 13 exact OSM element records after bbox enumeration and exact representative-point MultiPolygon classification. Names, operators, addresses and categories were retained only as follow-up keyword seeds; zero source, claim, public anchor, route, hour or access fact was promoted. Full locale index: working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 13,
+          "openedCount": 13,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 13,
+              "openedCount": 13,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klong-mon-klong-jek-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"คลองมอญ–คลองเจ๊ก Khlong Mon–Khlong Jek\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klong-mon-klong-jek-gate-29",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:openverse.org \"Khlong Mon–Khlong Jek\" Bangkok exact reusable photo",
+          "channel": "media_repository",
+          "platform": "Openverse",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The exact-name repository search returned no result; no file, rights, coordinate or story-fit claim was created.",
+          "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 38,
+    "executedQueryAttempts": 38,
+    "broadCandidateAttempts": 38,
+    "openedCanonicalSources": 6,
+    "independentOriginGroups": 6,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 7,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit instruction",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "owner and intended grain of Klong Mon Klong Jek label",
+      "public right-of-way on each bank and bridge",
+      "current field condition and return",
+      "plural local naming validation",
+      "media exact-coordinate privacy and access review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_entity_resolution_pack",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

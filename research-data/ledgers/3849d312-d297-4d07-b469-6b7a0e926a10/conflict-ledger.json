@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+  "conflicts": [
+    {
+      "conflictId": "ban-conflict-style",
+      "topic": "overall compound style versus main-building style",
+      "positions": [
+        {
+          "sourceIds": [
+            "ban-src-gov"
+          ],
+          "statement": "the government page discusses an overall Italian Baroque context and calls the main building Venetian Gothic Revival"
+        }
+      ],
+      "resolution": "Attribute Venetian Gothic Revival only to the main building and do not flatten the whole compound into one label.",
+      "status": "resolved_by_grain"
+    },
+    {
+      "conflictId": "ban-conflict-market-date",
+      "topic": "conflicting exact market founding year across institutional summaries",
+      "positions": [
+        {
+          "sourceIds": [
+            "ban-src-dit",
+            "ban-src-sac"
+          ],
+          "statement": "institutional summaries do not align cleanly on one exact founding year"
+        }
+      ],
+      "resolution": "Omit the contested exact year; keep identity, road and urban relationship.",
+      "status": "resolved_by_omission"
+    },
+    {
+      "conflictId": "ban-conflict-sala-access",
+      "topic": "restored heritage building versus public access",
+      "positions": [
+        {
+          "sourceIds": [
+            "ban-src-fapot-info"
+          ],
+          "statement": "restored and conserved building"
+        },
+        {
+          "sourceIds": [
+            "ban-src-fapot-2025",
+            "ban-src-thaipbs-2025",
+            "ban-src-thaipbs-2026"
+          ],
+          "statement": "documented interior use appears as dated events"
+        }
+      ],
+      "resolution": "Exterior is the default; interior only under a current operator-posted programme.",
+      "status": "resolved_by_date_and_access_cap"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "57ffb878-d940-4f19-a80d-8ea42546f2d2",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "mechanically_verified",
+      "evidence": "li-v1.1:57ffb878-d940-4f19-a80d-8ea42546f2d2; promoted bytes copied exactly; raw geometry deep-equal; {\"type\":\"MultiPolygon\",\"componentCount\":1,\"ringCount\":1,\"holeCount\":0,\"coordinateCount\":31}"
+    },
+    {
+      "checkId": "receipt_integrity",
+      "status": "mechanically_verified",
+      "evidence": "38 attempts; 20 result records; 6/6 sources linked; counts derived from result records"
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "mechanically_verified",
+      "evidence": "6 canonical opened source pages; snippets excluded"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "mechanically_verified",
+      "evidence": "7 atomic Thai claims with English equivalents and adjacent claim/source bindings"
+    },
+    {
+      "checkId": "route_duration_media",
+      "status": "withheld_as_required",
+      "evidence": "12 non-spatial planning primitives; zero selected anchors, zero stops, null duration and no automatically carried hero"
+    },
+    {
+      "checkId": "saturation",
+      "status": "not_claimed",
+      "evidence": "Unresolved owner/field/media work remains; all-accessible-channel exhaustion is false."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "fail_closed",
+      "evidence": "not_active, noindex and publicationAuthorized false"
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 38,
+    "broadCandidateAttempts": 38,
+    "openedCanonicalSources": 6,
+    "independentOriginGroups": 6,
+    "candidates": 12,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 7,
+    "publishableClaims": 7,
+    "atomicClaimMappingRate": 1,
+    "storySpineCount": 4,
+    "charmAttempts": 12,
+    "smallTrueThingCount": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "field_verification_pack",
+  "destinationReadinessAfterSignoff": "not_destination_ready_until_named_gaps_are_resolved",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "field_verification_pack",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex"
+  },
+  "failedGateCodes": [
+    "DIRECTIONAL_SPLIT_UNVERIFIED",
+    "END_TO_END_PATH_UNVERIFIED",
+    "CURRENT_ACCESS_UNVERIFIED",
+    "MEDIA_GAP"
+  ],
+  "reviewNotes": [
+    "Internal working draft only.",
+    "No independent editorial PASS is claimed.",
+    "Reference geometry is not an administrative, cadastral, legal, ownership, sacred-zone or community-consensus boundary.",
+    "Current access, thresholds, crossings and media remain withheld where not verified."
+  ]
+}

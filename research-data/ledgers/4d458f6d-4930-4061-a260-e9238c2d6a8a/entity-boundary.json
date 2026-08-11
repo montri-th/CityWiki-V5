@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "4d458f6d-4930-4061-a260-e9238c2d6a8a",
+  "locale": {
+    "rank": 17,
+    "slug": "yak-ban-kaek",
+    "preferredNameTh": "แยกบ้านแขก",
+    "preferredNameEn": "Yak Ban Kaek"
+  },
+  "entityResolution": {
+    "preferredNameTh": "แยกบ้านแขก",
+    "preferredNameEn": "Yak Ban Kaek",
+    "aliases": [
+      "แยกบ้านแขก",
+      "สี่แยกบ้านแขก",
+      "บ้านแขก",
+      "Ban Khaek Intersection",
+      "Yak Ban Khaek"
+    ],
+    "semanticFeature": "the Prajadhipok–Itsaraphap intersection and the adjacent Hiran Ruchi, Ban Somdet and Bang Sai Kai institutional edges inside the supplied reference polygon",
+    "sameNameConfusions": [
+      "The intersection, the SAC community profile and neighboring Ban Somdet or Bang Sai Kai communities are related but not interchangeable.",
+      "The historical Thai label must not be expanded into a generic label for Muslim, South Asian or multi-faith residents elsewhere."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "yak-src-sac-community",
+      "yak-src-bma-food",
+      "yak-src-mahathera-hiranruchi"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+    "geometryPath": "../../boundaries/4d458f6d-4930-4061-a260-e9238c2d6a8a.geojson",
+    "geometrySha256": "65324bdc4fe10838ecf318e2451cdbdcc3a4470cdccd848e40886220610ebdc5",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.486065,
+      13.728478,
+      100.496929,
+      13.740397
+    ],
+    "bboxWSEN": [
+      100.486065,
+      13.728478,
+      100.496929,
+      13.740397
+    ],
+    "centroid": {
+      "lon": 100.491144,
+      "lat": 13.73402,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The polygon is a reference story-containment tool and not an administrative or community boundary.",
+    "The SAC community-page coordinates conflict with its exact road-junction text; candidate placement follows the named intersection plus a point cross-check.",
+    "Tonsun Mosque is wider-route context and is not a selected anchor."
+  ]
+}

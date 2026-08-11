@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+  "locale": {
+    "rank": 18,
+    "slug": "samyot",
+    "preferredNameTh": "สามยอด",
+    "preferredNameEn": "Sam Yot"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สามยอด",
+    "preferredNameEn": "Sam Yot",
+    "aliases": [
+      "สามยอด",
+      "สถานีสามยอด",
+      "แยกสามยอด",
+      "Sam Yot",
+      "Sam Yot MRT"
+    ],
+    "semanticFeature": "the station-led walking area around Charoen Krung, Maha Chai, Unakan, Rommaninat Park and Old Siam inside the supplied reference polygon",
+    "sameNameConfusions": [
+      "Sam Yot can mean the MRT station, the historic junction or a wider commercial area; route wording must state which one is intended.",
+      "The former Bangkok Special Prison buildings in Rommaninat Park and the current Corrections Museum in Nonthaburi are not the same operating destination."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "sam-src-bem-station",
+      "sam-src-bem-map",
+      "sam-src-bma-park",
+      "sam-src-corrections"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+    "geometryPath": "../../boundaries/b3221f7e-f41c-43b0-b8b9-24e9ba4884de.geojson",
+    "geometrySha256": "bd61084bf152d2aeda9a082aca19555e141e0a9c46507a592ee2df50680d304e",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.497489,
+      13.743655,
+      100.504079,
+      13.748139
+    ],
+    "bboxWSEN": [
+      100.497489,
+      13.743655,
+      100.504079,
+      13.748139
+    ],
+    "centroid": {
+      "lon": 100.501003,
+      "lat": 13.746079,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "REGENERATE_REQUIRED",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Registry status is REGENERATE_REQUIRED although topology passed; geometry is preserved unchanged as supplied reference data.",
+    "Reference geometry is not an administrative, cadastral, legal or community-consensus boundary."
+  ]
+}

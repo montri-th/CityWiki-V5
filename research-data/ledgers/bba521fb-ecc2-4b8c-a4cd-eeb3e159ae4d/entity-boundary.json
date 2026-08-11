@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+  "locale": {
+    "rank": 37,
+    "slug": "ratchayothin",
+    "preferredNameTh": "รัชโยธิน",
+    "preferredNameEn": "Ratchayothin"
+  },
+  "entityResolution": {
+    "preferredNameTh": "รัชโยธิน",
+    "preferredNameEn": "Ratchayothin",
+    "aliases": [
+      "รัชโยธิน",
+      "แยกรัชโยธิน",
+      "สถานีรัชโยธิน",
+      "Ratchayothin",
+      "Ratcha Yothin"
+    ],
+    "semanticFeature": "station–intersection–tunnel–cinema–office/building corridor around Ratchayothin within the supplied reference boundary",
+    "sameNameConfusions": [
+      "The name can refer to the BTS station, intersection, road corridor, cinema complex or wider commercial area.",
+      "This page uses a contained urban-reading route, not an administrative neighbourhood definition."
+    ],
+    "status": "resolved_for_station_intersection_corridor_with_scope_note",
+    "evidenceSourceIds": [
+      "ratch-src-bts-history",
+      "ratch-src-major",
+      "ratch-src-thaipbs-tunnel",
+      "ratch-src-elephant"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+    "geometryPath": "../../boundaries/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d.geojson",
+    "geometrySha256": "9cef9ae0095e41b3b7f4470d7085c58a0982ca52b47de26c3940a88f519b467d",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.557473,
+      13.809374,
+      100.577593,
+      13.832656
+    ],
+    "bboxWSEN": [
+      100.557473,
+      13.809374,
+      100.577593,
+      13.832656
+    ],
+    "centroid": {
+      "lon": 100.567357,
+      "lat": 13.822429,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference polygon contains the selected corridor anchors but is not a recognised administrative neighbourhood boundary."
+  ]
+}

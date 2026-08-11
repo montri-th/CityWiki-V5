@@ -1,0 +1,369 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+  "basketCoverage": {
+    "orientation_mobility": 3,
+    "work_civic_institutions": 1,
+    "ordinary_life": 2,
+    "culture_memory": 1,
+    "access_friction": 4,
+    "urban_change": 1,
+    "food_late_day": 1
+  },
+  "candidates": [
+    {
+      "candidateId": "rw.cand.exit_graph",
+      "name": "BL19 four-exit interface graph",
+      "candidateClass": "spatial_system",
+      "basket": "orientation_mobility",
+      "charmClass": "spatial_precision",
+      "sourceIds": [
+        "rw-bem-bl19",
+        "rw-mrta-blue-line"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution spine: the official station exits name different city-facing interfaces.",
+      "visitorUse": "Useful only for naming sides of the station after live exit recheck; not a route.",
+      "risks": [
+        "No product-cell containment",
+        "Operational details can change"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.soi8",
+      "name": "Exit 2 / Ratchadaphisek Soi 8 interface",
+      "candidateClass": "gateway_candidate",
+      "basket": "orientation_mobility",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bem-bl19",
+        "rw-bma-dindaeng-streets"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Tests whether the west side should be narrated through a soi interface rather than a nightlife district.",
+      "visitorUse": "Potential arrival vocabulary only.",
+      "risks": [
+        "No containment",
+        "No observed crossing quality"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.exit3",
+      "name": "Exit 3 / AIA–SET–Esplanade interface",
+      "candidateClass": "institutional_cluster",
+      "basket": "work_civic_institutions",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bem-bl19",
+        "rw-set-address"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Institution/office face of the station.",
+      "visitorUse": "Orientation names only.",
+      "risks": [
+        "Mixed east/west relation unresolved"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.exit4",
+      "name": "Exit 4 / Thiam Ruam Mit–The Street interface",
+      "candidateClass": "retail_civic_cluster",
+      "basket": "ordinary_life",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bem-bl19",
+        "rw.src.wongnai_the_street_reviews"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Potential late-day ordinary-life face, with explicit hours conflict.",
+      "visitorUse": "Do not promise 24-hour operation; check each tenant.",
+      "risks": [
+        "Review-only operational evidence",
+        "No containment"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.cultural_centre",
+      "name": "Thailand Cultural Centre",
+      "candidateClass": "cultural_anchor_candidate",
+      "basket": "culture_memory",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bem-bl19",
+        "rw-dcp-cultural-centre-access"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "bbox-and-coordinate screening only; final relation withheld because geometry registry status failed",
+        "distanceToBoundaryM": 65,
+        "geometryStatus": "reference_only",
+        "note": "Approximate venue point lies just east of bbox; no public anchor selection.",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Explains the station name but cannot define the product locale.",
+      "visitorUse": "Venue schedule and access require direct current confirmation.",
+      "risks": [
+        "Same-domain source-integrity incident",
+        "Outside/edge relation",
+        "No current programme source"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.parking",
+      "name": "Thailand Cultural Centre MRT parking inventory",
+      "candidateClass": "practical_system",
+      "basket": "access_friction",
+      "charmClass": null,
+      "sourceIds": [
+        "rw.src.mrta_parking_2026",
+        "rw-bem-bl19"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Shows a transport-service layer around the station.",
+      "visitorUse": "Only after publication-day rates/availability check.",
+      "risks": [
+        "Capacity and rates volatile",
+        "Lot choice unclear"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.ev_shuttle",
+      "name": "MRTA EV shuttle announcement",
+      "candidateClass": "dated_service_signal",
+      "basket": "access_friction",
+      "charmClass": null,
+      "sourceIds": [
+        "rw.src.mrta_ev_shuttle_2025"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Candidate micro-mobility connection between MRTA buildings and station.",
+      "visitorUse": "Do not plan around it until live confirmation.",
+      "risks": [
+        "2025 announcement may be stale"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.orange_interface",
+      "name": "Orange Line project interface",
+      "candidateClass": "urban_change_system",
+      "basket": "urban_change",
+      "charmClass": null,
+      "sourceIds": [
+        "rw.src.mrta_orange_line"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A supported reason to expect changing station interfaces, without inventing disruption.",
+      "visitorUse": "Check current works notices.",
+      "risks": [
+        "Cannot infer local construction impact"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.flood_event",
+      "name": "2025-10-01 Ratchadaphisek/Thiam Ruam Mit flood report",
+      "candidateClass": "dated_friction_event",
+      "basket": "access_friction",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bma-flood-event-20251001"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Counter to friction-free language, not a recurrence narrative.",
+      "visitorUse": "No general risk claim; use only as dated context.",
+      "risks": [
+        "Single event",
+        "Polygon relation unresolved"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.sidewalk_inspection",
+      "name": "2025-06-04 sidewalk inspection",
+      "candidateClass": "counterevidence_event",
+      "basket": "access_friction",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bma-pr-sidewalk-2025"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Demonstrates why one inspection cannot stand for usual sidewalk conditions.",
+      "visitorUse": "None without field observation.",
+      "risks": [
+        "No prevalence inference"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.district_plan",
+      "name": "Din Daeng service-economy/traffic context",
+      "candidateClass": "broad_context",
+      "basket": "ordinary_life",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bma-dindaeng-plan-2569"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Contextualizes corridor pressures without assigning them to every block.",
+      "visitorUse": "Not a block-level planning fact.",
+      "risks": [
+        "District-to-locale fallacy"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.street_registry",
+      "name": "Natong and Ratchada Soi 3 official street names",
+      "candidateClass": "entity_resolution_atom",
+      "basket": "orientation_mobility",
+      "charmClass": null,
+      "sourceIds": [
+        "rw-bma-dindaeng-streets"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Vocabulary for subsequent field search and geometry repair.",
+      "visitorUse": "Do not route from street-name presence alone.",
+      "risks": [
+        "Street inventory does not prove segment containment"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "rw.cand.the_street_conflict",
+      "name": "The Street whole-mall versus tenant-level late-hours conflict",
+      "candidateClass": "charm_attempt",
+      "basket": "food_late_day",
+      "charmClass": "time_specific_ordinary_life",
+      "sourceIds": [
+        "rw.src.wongnai_the_street_reviews"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "not_selected_for_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A useful anti-hype scene only after owner confirmation.",
+      "visitorUse": "Check the exact tenant, date and closing time.",
+      "risks": [
+        "UGC/review cannot prove current hours"
+      ],
+      "experiencePrimitive": true
+    }
+  ]
+}

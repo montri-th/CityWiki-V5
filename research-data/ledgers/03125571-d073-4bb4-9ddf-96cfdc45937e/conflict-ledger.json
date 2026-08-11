@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+  "conflicts": [
+    {
+      "conflictId": "bkp-conflict-palace-status",
+      "topic": "palace suspension text versus July 2026 reopening",
+      "positions": [
+        {
+          "sourceIds": [
+            "bkp-src-botlc-service"
+          ],
+          "statement": "Service page retains a suspension-for-renovation note."
+        },
+        {
+          "sourceIds": [
+            "bkp-src-botlc-news",
+            "bkp-src-reservation"
+          ],
+          "statement": "Dated 4 July 2026 news and an active reservation form indicate resumed guided visits."
+        }
+      ],
+      "resolution": "Use dated July 2026 reopening as later authority, preserve the stale conflict and require live recheck.",
+      "status": "resolved_by_later_dated_operator_source"
+    },
+    {
+      "conflictId": "bkp-conflict-accessibility",
+      "topic": "museum accessibility versus palace limitations",
+      "positions": [
+        {
+          "sourceIds": [
+            "bkp-src-botlc-service"
+          ],
+          "statement": "Museum support fields and palace no-lift/no-wheelchair statements refer to different facilities."
+        }
+      ],
+      "resolution": "Present facility-specific facts only; never summarise the whole site as accessible.",
+      "status": "resolved_by_facility_grain"
+    }
+  ]
+}

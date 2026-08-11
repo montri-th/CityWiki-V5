@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+  "locale": {
+    "rank": 69,
+    "slug": "taling-chan",
+    "preferredNameTh": "ตลิ่งชัน",
+    "preferredNameEn": "Taling Chan"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ตลิ่งชัน",
+    "preferredNameEn": "Taling Chan",
+    "aliases": [
+      "เขตตลิ่งชัน",
+      "แขวงตลิ่งชัน",
+      "Taling Chan Station",
+      "Taling Chan Floating Market"
+    ],
+    "semanticFeature": "same-name collision across district, khwaeng, schools, current/future stations and market",
+    "sameNameConfusions": [
+      "District and khwaeng are different administrative grains.",
+      "Taling Chan and Taling Chan Floating Market are separately named future stations.",
+      "A separate Silom Line study also uses the Taling Chan name."
+    ],
+    "status": "unresolved_multiple_public_grains_reference_shape_has_no_confirmed_owner",
+    "evidenceSourceIds": [
+      "tlc-src-history",
+      "tlc-src-general",
+      "tlc-src-school",
+      "tlc-src-rail-2026",
+      "tlc-src-bts-study",
+      "tlc-src-drainage",
+      "tlc-src-publicspace-market"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:6e33e929-aa4e-4a80-84ae-3518a455a198",
+    "geometryPath": "../../boundaries/6e33e929-aa4e-4a80-84ae-3518a455a198.geojson",
+    "geometrySha256": "772668b2898688cc82bf16ab0fbd7fa8974a4efd7a325c76e5e5dec0820a3621",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.444338,
+      13.775683,
+      100.467414,
+      13.78877
+    ],
+    "bboxWSEN": [
+      100.444338,
+      13.775683,
+      100.467414,
+      13.78877
+    ],
+    "centroid": {
+      "lon": 100.457928,
+      "lat": 13.782729,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 135
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C12"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

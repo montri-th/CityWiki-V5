@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "c403d27a-85e7-44d5-9e40-f26b7063b519",
+  "claims": [
+    {
+      "claimId": "r3w-claim-corridor-grain",
+      "atomicClaim": "เอกสารกรุงเทพมหานครใช้ถนนพระรามที่ 3 เป็นแนวโครงการยาวข้ามหลายบริบท แต่ไม่มีชิ้นใดในชุดนี้นิยามสถานที่สาธารณะชื่อ “พระราม 3-ตะวันตก”",
+      "publicWording": "ถนนพระรามที่ 3 เป็นแนวยาวที่ผ่านหลายบริบท และยังไม่มีจุดเริ่มหรือจุดสิ้นสุดสาธารณะที่นิยามชื่อ “พระราม 3-ตะวันตก”",
+      "claimType": "entity_grain_gap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-budget",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "long project scope"
+        },
+        {
+          "sourceId": "r3w-src-yannawa",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district project points"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "corridor and project records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "documents broader grains; not an entity definition",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3w-claim-roadwork-cap",
+      "atomicClaim": "เอกสารงบประมาณวางโครงการผิวจราจรถนนพระรามที่ 3 ช่วงถนนตกถึงเชื้อเพลิงในปี 2569–2570 จึงเป็นเบาะแสความเปลี่ยนแปลง ไม่ใช่คำยืนยันว่างานกำลังเกิดทุกจุดวันนี้",
+      "publicWording": "งบประมาณระบุโครงการผิวจราจรช่วงถนนตกถึงเชื้อเพลิงในปี 2569–2570 แต่ไม่ได้หมายความว่างานกำลังเกิดทุกจุดในวันนี้",
+      "claimType": "budgeted_roadwork",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-budget",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "budget years and corridor"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "long road-project scope",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "budget/project clue only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3w-claim-lighting-cap",
+      "atomicClaim": "โครงการไฟบริเวณพระราม 3 ซอย 53 มีวันที่ปี 2567–2568 แต่ไม่รองรับคำว่าแสงต่อเนื่องหรือปลอดภัยในเวลากลางคืนปัจจุบัน",
+      "publicWording": "งานไฟบริเวณพระราม 3 ซอย 53 ลงวันที่ปี 2567–2568 ครอบคลุมเฉพาะจุดและช่วงเวลา จึงไม่ได้บอกแสงตลอดแนวหรือความปลอดภัยตอนกลางคืนในปัจจุบัน",
+      "claimType": "dated_lighting_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-lighting",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated project record"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one lighting project",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated work; no current safety claim",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3w-claim-canal-cap",
+      "atomicClaim": "การดำเนินงานของเขตบริเวณคลองบางโคล่วัดเป็นหลักฐานเฉพาะจุดตามวัน ไม่ควรขยายเป็นข้อสรุปเรื่องระบายน้ำ น้ำขัง หรือน้ำท่วมทั้งพระราม 3-ตะวันตก",
+      "publicWording": "งานที่คลองบางโคล่วัดเกิดขึ้นเฉพาะจุดตามวันที่ระบุ จึงไม่ได้บอกสภาพระบายน้ำ น้ำขัง หรือน้ำท่วมทั้งพระราม 3-ตะวันตก",
+      "claimType": "dated_drainage_point",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-bangkholaem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated local intervention"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one local intervention point",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no area-wide drainage or flood claim",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3w-claim-brt-cap",
+      "atomicClaim": "หน้าสถานีที่ให้บริการของผู้ให้บริการระบุสถานีนราราม 3 และสถานีสะพานพระราม 3 ในรายชื่อ BRT แต่ไม่ได้กำหนดว่าสถานีใดเป็นประตูของคำว่า “ตะวันตก” หรือแสดงทางต่อและขากลับไร้ขั้นตลอดช่วง",
+      "publicWording": "หน้าสถานีที่ให้บริการของผู้ให้บริการระบุสถานีนราราม 3 และสถานีสะพานพระราม 3 ในรายชื่อ BRT แต่ไม่ได้กำหนดว่าสถานีใดเป็นประตูของฝั่ง “ตะวันตก” หรือแสดงทางต่อและขากลับไร้ขั้นตลอดช่วง",
+      "claimType": "station_list_identity_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-brt",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station selector entries B5 and B11"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator station-service list",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "named stations only; no same-day service, final-mile or accessibility guarantee",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3w-claim-synthesis",
+      "atomicClaim": "หลักฐานตอนนี้พอชี้ว่าพระราม 3 เป็นแนวยาวที่มีงานถนน โครงการจุด คลอง และ BRT หลาย grain แต่ยังไม่พอเลือกตัวตน จุดแวะ ทางข้าม หรือแผนกลับของพระราม 3-ตะวันตก",
+      "publicWording": "ถนน แม่น้ำ คลอง โครงการเฉพาะจุด และ BRT บรรยายคนละส่วนของแนวยาว ยังไม่ได้รวมเป็นสถานที่หรือแผนไปกลับชื่อ “พระราม 3-ตะวันตก”",
+      "claimType": "field_verification_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3w-src-budget",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "corridor project"
+        },
+        {
+          "sourceId": "r3w-src-yannawa",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "project points"
+        },
+        {
+          "sourceId": "r3w-src-bangkholaem",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "canal point"
+        },
+        {
+          "sourceId": "r3w-src-brt",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "named BRT station list"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification agenda only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "schemaVersion": "citywiki-geometry-ring-poi-discovery-binding-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "57ccce24-5da4-41c0-8bc3-9762993033c9",
+  "sourceReceipt": {
+    "path": "working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/57ccce24-5da4-41c0-8bc3-9762993033c9.json",
+    "sha256": "a5cb6acdf17c93b050c77e726d5b856a86a9230e58851d0d3c767ef6ad22dc90"
+  },
+  "sourceAttemptReceipt": {
+    "path": "working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/c12-geometry-poi-attempt-receipts.json",
+    "sha256": "55cf77926367c24c5445672cb0f6ae9778c838464be09757c81355b7fbf14628",
+    "localeIndexSha256": "a5cb6acdf17c93b050c77e726d5b856a86a9230e58851d0d3c767ef6ad22dc90"
+  },
+  "boundary": {
+    "geometrySha256": "c14c2eee8fdcd9fcb68e31bdc8586d369ab585433ce9867e46f9c33d9c7d6e3e",
+    "geometryType": "MultiPolygon",
+    "componentCount": 1,
+    "ringCount": 1,
+    "holeCount": 0
+  },
+  "method": {
+    "candidateEnumeration": "Named OSM elements carrying at least one relevant map tag, queried by tiled bbox.",
+    "pointClassification": "Exact ray-cast point-in-MultiPolygon with explicit outer rings, holes and components.",
+    "distanceMethod": "Local equirectangular point-to-segment distance across every outer and hole ring.",
+    "nearEdgeThresholdMetres": 300,
+    "representativeCoordinateWarning": "Way/relation rows use Overpass-computed centres; whole-feature intersection or containment is not established."
+  },
+  "relationCounts": {
+    "contained": 72,
+    "nearEdgeSpillovers": 86,
+    "holeExcluded": 0
+  },
+  "keywordSeeds": [
+    "วัดสุทธาโภชน์",
+    "Wat Suttapot",
+    "วัดสุทธาวาส",
+    "institution",
+    "place_of_worship",
+    "buddhist",
+    "thai_mahanikaya",
+    "คลองลำปลาทิว",
+    "Khlong Lam Pla Thio",
+    "waterway",
+    "river",
+    "ซอยฉลองกรุง 22",
+    "Soi Chalong Krung 22",
+    "road_or_path",
+    "residential",
+    "ซอยฉลองกรุง 24",
+    "Soi Chalong Krung 24",
+    "ซอยแท่งไม้",
+    "track",
+    "ซอยคนบุญ",
+    "Soi Khon Bun",
+    "คันดินแดง",
+    "ซอยชุมชนวัดพุทธาวาส",
+    "path",
+    "ซอยฉลองกรุง 22/16",
+    "Soi Chalong Krung 22/16",
+    "ซอยฉลองกรุง 22/5",
+    "Soi Chalong Krung 22/5",
+    "ซอยฉลองกรุง 22/21",
+    "Soi Chalong Krung 22/21",
+    "ซอยฉลองกรุง 22/22",
+    "Soi Chalong Krung 22/22",
+    "ซอยฉลองกรุง 8",
+    "Soi Chalong Krung 8",
+    "tertiary",
+    "ซอยฉลองกรุง 22/2",
+    "ซอยฉลองกรุง 22/3",
+    "Soi Chalong Krung 22/2",
+    "ซอยฉลองกรุง 22/18",
+    "Soi Chalong Krung 22/18",
+    "Soi Chalong Krung 22/3",
+    "ซอยฉลองกรุง 22/8",
+    "Soi Chalong Krung 22/8",
+    "ซอยฉลองกรุง 22/7",
+    "Soi Chalong Krung 22/7",
+    "ซอยฉลองกรุง 22/13",
+    "Soi Chalong Krung 22/13",
+    "ซอยฉลองกรุง 22/17",
+    "Soi Chalong Krung 22/17",
+    "ซอยฉลองกรุง 22/15",
+    "Soi Chalong Krung 22/15",
+    "ซอยฉลองกรุง 22/19",
+    "Soi Chalong Krung 22/19",
+    "ซอยฉลองกรุง 22/12",
+    "Soi Chalong Krung 22/12",
+    "ซอยฉลองกรุง 22/14",
+    "Soi Chalong Krung 22/14",
+    "ซอยฉลองกรุง 22/9",
+    "Soi Chalong Krung 22/9",
+    "ซอยฉลองกรุง 22/20",
+    "Soi Chalong Krung 22/20",
+    "ซอยฉลองกรุง 22/4",
+    "Soi Chalong Krung 22/4",
+    "ถนนสารีบุตร",
+    "Saribut Road",
+    "unclassified",
+    "ซอยสง่า",
+    "Soi Sa-nga",
+    "ซอยชุมชนวัดสุทธาโภชน์ 2",
+    "ชุมชนวัดสุทธาโภชน์ 3",
+    "ซอยชุมชนวัดสุทธาโภชน์ 1",
+    "ถนนสารีบุตร-ทับยาว",
+    "ซอยฉลองกรุง 22/6",
+    "Soi Chalong Krung 22/6",
+    "ซอยฉลองกรุง 22/1",
+    "Soi Chalong Krung 22/1",
+    "ถนนทับยาว",
+    "Thanon Thap Yao",
+    "ซอยวัดอุทัยธรรมาราม",
+    "ซอยทองปลั่ง"
+  ],
+  "discoveryLeads": [
+    {
+      "candidateId": "osm:node/4828089322",
+      "displayName": "วัดสุทธาโภชน์",
+      "category": {
+        "group": "institution",
+        "detail": "place_of_worship"
+      },
+      "keywordSeeds": [
+        "วัดสุทธาโภชน์",
+        "Wat Suttapot",
+        "วัดสุทธาวาส",
+        "institution",
+        "place_of_worship",
+        "buddhist",
+        "thai_mahanikaya"
+      ],
+      "coordinates": {
+        "lon": 100.7956898,
+        "lat": 13.7411847
+      },
+      "positionSemantics": "osm_node_coordinate",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 68.7,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "osm_node_coordinate",
+        "wholeFeatureContainmentEstablished": true
+      },
+      "elementUrl": "https://www.openstreetmap.org/node/4828089322",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/116846616",
+      "displayName": "คลองลำปลาทิว",
+      "category": {
+        "group": "waterway",
+        "detail": "river"
+      },
+      "keywordSeeds": [
+        "คลองลำปลาทิว",
+        "Khlong Lam Pla Thio",
+        "waterway",
+        "river"
+      ],
+      "coordinates": {
+        "lon": 100.795057,
+        "lat": 13.7410905
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 6.4,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/116846616",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/116846611",
+      "displayName": "ซอยฉลองกรุง 22",
+      "category": {
+        "group": "road_or_path",
+        "detail": "residential"
+      },
+      "keywordSeeds": [
+        "ซอยฉลองกรุง 22",
+        "Soi Chalong Krung 22",
+        "road_or_path",
+        "residential"
+      ],
+      "coordinates": {
+        "lon": 100.8010912,
+        "lat": 13.7477437
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 502.2,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/116846611",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1251632238",
+      "displayName": "ซอยฉลองกรุง 24",
+      "category": {
+        "group": "road_or_path",
+        "detail": "residential"
+      },
+      "keywordSeeds": [
+        "ซอยฉลองกรุง 24",
+        "Soi Chalong Krung 24",
+        "road_or_path",
+        "residential"
+      ],
+      "coordinates": {
+        "lon": 100.7975361,
+        "lat": 13.7513528
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 88.5,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1251632238",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1254685546",
+      "displayName": "ซอยแท่งไม้",
+      "category": {
+        "group": "road_or_path",
+        "detail": "track"
+      },
+      "keywordSeeds": [
+        "ซอยแท่งไม้",
+        "road_or_path",
+        "track"
+      ],
+      "coordinates": {
+        "lon": 100.8203552,
+        "lat": 13.7354981
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 441.5,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1254685546",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1254685548",
+      "displayName": "ซอยคนบุญ",
+      "category": {
+        "group": "road_or_path",
+        "detail": "residential"
+      },
+      "keywordSeeds": [
+        "ซอยคนบุญ",
+        "Soi Khon Bun",
+        "road_or_path",
+        "residential"
+      ],
+      "coordinates": {
+        "lon": 100.8299981,
+        "lat": 13.7387212
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 327,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1254685548",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1259424403",
+      "displayName": "คลองเจ๊ก",
+      "category": {
+        "group": "waterway",
+        "detail": "river"
+      },
+      "keywordSeeds": [
+        "คลองเจ๊ก",
+        "Khlong Chek",
+        "waterway",
+        "river"
+      ],
+      "coordinates": {
+        "lon": 100.8126024,
+        "lat": 13.7485676
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 11.7,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1259424403",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/485268505",
+      "displayName": "ทางรถไฟสายตะวันออก",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "ทางรถไฟสายตะวันออก",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ตะวันออก"
+      ],
+      "coordinates": {
+        "lon": 100.8389597,
+        "lat": 13.7230151
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 137.6,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/485268505",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/860367932",
+      "displayName": "ทางรถไฟสายตะวันออก",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "ทางรถไฟสายตะวันออก",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ตะวันออก"
+      ],
+      "coordinates": {
+        "lon": 100.8389583,
+        "lat": 13.7229835
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 141.1,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/860367932",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/485268488",
+      "displayName": "คลองมอญ",
+      "category": {
+        "group": "waterway",
+        "detail": "canal"
+      },
+      "keywordSeeds": [
+        "คลองมอญ",
+        "waterway",
+        "canal"
+      ],
+      "coordinates": {
+        "lon": 100.8167764,
+        "lat": 13.7321796
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 41.5,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/485268488",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1253183566",
+      "displayName": "วัดอุทัยธรรมาราม",
+      "category": {
+        "group": "institution",
+        "detail": "place_of_worship"
+      },
+      "keywordSeeds": [
+        "วัดอุทัยธรรมาราม",
+        "Wat Uthai Thammaram",
+        "institution",
+        "place_of_worship",
+        "buddhist",
+        "thai_mahanikaya"
+      ],
+      "coordinates": {
+        "lon": 100.8184959,
+        "lat": 13.7471489
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 94.5,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1253183566",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/521714308",
+      "displayName": "คลองทับยาว",
+      "category": {
+        "group": "waterway",
+        "detail": "river"
+      },
+      "keywordSeeds": [
+        "คลองทับยาว",
+        "Khlong Thap Yao",
+        "waterway",
+        "river"
+      ],
+      "coordinates": {
+        "lon": 100.8387615,
+        "lat": 13.7327703
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 67.1,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/521714308",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    }
+  ],
+  "canonicalFollowupBindings": [
+    {
+      "leadCandidateId": "osm:node/4828089322",
+      "leadName": "วัดสุทธาโภชน์",
+      "containmentRelation": "inside_polygon",
+      "keywordSeeds": [
+        "วัดสุทธาโภชน์",
+        "วัดสุทธาวาส",
+        "คลองลำปลาทิว",
+        "คลองมอญ"
+      ],
+      "reopenedSourceIds": [
+        "kmj-src-culture-suthaphoch"
+      ],
+      "resultingClaimIds": [
+        "kmj-claim-suthaphoch"
+      ],
+      "disposition": "canonical_followup_opened_at_strictly_bounded_grain"
+    },
+    {
+      "leadCandidateId": "osm:way/1259424403",
+      "leadName": "คลองเจ๊ก",
+      "containmentRelation": "outside_near_edge_representative_centre",
+      "keywordSeeds": [
+        "คลองเจ๊ก",
+        "ลำรางแยกคลองเจ๊ก"
+      ],
+      "reopenedSourceIds": [
+        "kmj-src-jek-branch",
+        "kmj-src-action-plan",
+        "kmj-src-canal-inventory"
+      ],
+      "resultingClaimIds": [
+        "kmj-claim-separate",
+        "kmj-claim-branch"
+      ],
+      "disposition": "canonical_followup_reopened_map_row_not_used_as_claim_evidence"
+    },
+    {
+      "leadCandidateId": "osm:way/485268488",
+      "leadName": "คลองมอญ",
+      "containmentRelation": "outside_near_edge_representative_centre",
+      "keywordSeeds": [
+        "คลองมอญ",
+        "ถนนเลียบคลองมอญ",
+        "ถนนทับยาว"
+      ],
+      "reopenedSourceIds": [
+        "kmj-src-mon-2026",
+        "kmj-src-thairath-road"
+      ],
+      "resultingClaimIds": [
+        "kmj-claim-2026",
+        "kmj-claim-road"
+      ],
+      "disposition": "canonical_followup_reopened_map_row_not_used_as_claim_evidence"
+    }
+  ],
+  "safeguards": {
+    "discoveryLeadOnly": true,
+    "provesEntityIdentity": false,
+    "provesOfficialBoundary": false,
+    "provesCommunityBoundary": false,
+    "provesHistory": false,
+    "provesConsensus": false,
+    "provesCurrentOperation": false,
+    "provesAccessOrRoute": false,
+    "wayOrRelationContainmentIsRepresentativeCentreOnly": true,
+    "selectedPublicAnchorCount": 0
+  }
+}

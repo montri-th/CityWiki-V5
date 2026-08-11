@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a61a6aad-4356-429b-b88f-f3df5b498a6f",
+  "conflicts": [
+    {
+      "conflictId": "bma2-conflict-label",
+      "topic": "BMA 2 semantic scope",
+      "positions": [
+        {
+          "sourceIds": [
+            "bma2-src-yota-contact",
+            "bma2-src-thaigov-2026"
+          ],
+          "statement": "official sources use ศาลาว่าการกรุงเทพมหานคร 2"
+        },
+        {
+          "sourceIds": [
+            "bma2-src-apple-map"
+          ],
+          "statement": "map page uses Bangkok City Hall 2"
+        }
+      ],
+      "resolution": "Do not equate the shorthand to an exact public destination until the product owner names the intended unit/building.",
+      "status": "unresolved_requires_owner_confirmation"
+    },
+    {
+      "conflictId": "bma2-conflict-address",
+      "topic": "111 versus 189 Mit Maitri",
+      "positions": [
+        {
+          "sourceIds": [
+            "bma2-src-yota-contact"
+          ],
+          "statement": "Public Works uses 111"
+        },
+        {
+          "sourceIds": [
+            "bma2-src-health-contact"
+          ],
+          "statement": "Health Fund uses 189"
+        }
+      ],
+      "resolution": "Both are retained at unit grain; no single complex entrance is inferred.",
+      "status": "unresolved_for_route"
+    }
+  ]
+}

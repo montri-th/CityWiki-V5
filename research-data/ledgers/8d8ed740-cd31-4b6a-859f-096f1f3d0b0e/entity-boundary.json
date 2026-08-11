@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "8d8ed740-cd31-4b6a-859f-096f1f3d0b0e",
+  "locale": {
+    "rank": 12,
+    "slug": "siam",
+    "nameTh": "สยาม",
+    "nameEn": "Siam",
+    "productEntityType": "locale_insight_reference_locale"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สยาม",
+    "preferredNameEn": "Siam",
+    "aliases": [
+      "ย่านสยาม",
+      "Siam area",
+      "Siam Square vicinity"
+    ],
+    "semanticFeature": "ย่านศูนย์กลางรอบสถานีสยามที่ประกอบด้วยโครงข่ายถนนแนวราบ ศูนย์การค้า สถานี และพื้นที่ศิลปะสาธารณะ ไม่ใช่ห้างใดห้างหนึ่ง",
+    "sameNameConfusions": [
+      {
+        "name": "Siam Square",
+        "resolution": "core managed district inside the wider CityWiki locale",
+        "relation": "inside_core",
+        "evidenceSourceIds": [
+          "si-src-pmcu-square"
+        ]
+      },
+      {
+        "name": "Ratchaprasong",
+        "resolution": "adjacent commercial district east of the locale",
+        "relation": "outside_do_not_include",
+        "evidenceSourceIds": [
+          "si-src-chula-paper"
+        ]
+      }
+    ],
+    "status": "resolved",
+    "evidenceSourceIds": [
+      "si-src-pmcu-square",
+      "si-src-pmcu-history",
+      "si-src-bts",
+      "si-src-bacc-visit"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:8d8ed740-cd31-4b6a-859f-096f1f3d0b0e",
+    "geometryPath": "../../boundaries/8d8ed740-cd31-4b6a-859f-096f1f3d0b0e.geojson",
+    "geometrySha256": "4ac55df3997c943ecb216b17d38bb410e27e6cd5474b81ce91297c6a8e66611b",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.528799,
+      13.742793,
+      100.536359,
+      13.749533
+    ],
+    "bboxWSEN": [
+      100.528799,
+      13.742793,
+      100.536359,
+      13.749533
+    ],
+    "centroid": {
+      "lon": 100.53257,
+      "lat": 13.746574,
+      "inside": true
+    },
+    "inventoryCopiedExactly": true,
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "REFERENCE_ONLY_CURRENT_BOUNDARY",
+    "topologyPassed": true,
+    "workingCrs": "EPSG:4326",
+    "crsStatus": "inferred_owner_accepted_not_generator_declared",
+    "sourceBoundaryStatus": "current",
+    "sourceRegistryOperationalStatus": "READY"
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight reference boundary for story scope, discovery and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "public access or route"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "zero selected anchors in this cohort"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold, property rights or collective place identity."
+  ]
+}

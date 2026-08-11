@@ -1,0 +1,1423 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 30,
+    "attemptedCount": 30,
+    "openedAttemptCount": 5,
+    "zeroResultAttemptCount": 20,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 5,
+    "openedResultRecordCount": 5,
+    "linkedSourceCount": 5,
+    "sourceLedgerCount": 5,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "liap-klong-song-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"เลียบคลอง 2 Liap Klong Song\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The structured-input pass yielded no additional claim-ready place evidence with public provenance; the locale label and boundary remain contextual search controls only.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "liap-klong-song-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18129&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "liap-klong-song-source-result-01",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18129&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18129&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "lks-src-road-project",
+              "candidateIds": [
+                "liap-klong-song-primitive-01",
+                "liap-klong-song-primitive-05",
+                "liap-klong-song-primitive-07",
+                "liap-klong-song-primitive-08",
+                "liap-klong-song-primitive-09",
+                "liap-klong-song-primitive-10",
+                "liap-klong-song-primitive-12"
+              ],
+              "claimIds": [
+                "lks-claim-road-project",
+                "lks-claim-unresolved"
+              ],
+              "createdCandidateIds": [
+                "liap-klong-song-primitive-01",
+                "liap-klong-song-primitive-05",
+                "liap-klong-song-primitive-07",
+                "liap-klong-song-primitive-08",
+                "liap-klong-song-primitive-09",
+                "liap-klong-song-primitive-10",
+                "liap-klong-song-primitive-12"
+              ],
+              "createdClaimIds": [
+                "lks-claim-road-project",
+                "lks-claim-unresolved"
+              ],
+              "title": "โครงการพัฒนาถนนสวย ถนนเลียบคลองสอง เขตคลองสามวา ปี 2568",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 18129: title, Khlong Sam Wa responsibility, 3.5 km target and 2024–2025 monthly reports",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 7 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 7,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 7,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=8883&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "liap-klong-song-source-result-02",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=8883&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=8883&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "lks-src-small-project",
+              "candidateIds": [
+                "liap-klong-song-primitive-03"
+              ],
+              "claimIds": [
+                "lks-claim-section"
+              ],
+              "createdCandidateIds": [
+                "liap-klong-song-primitive-03"
+              ],
+              "createdClaimIds": [
+                "lks-claim-section"
+              ],
+              "title": "โครงการปรับปรุงถนนเลียบคลองสอง ช่วงลำรางตาเชยถึงถนนหทัยราษฎร์",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 8883: Lam Rang Ta Choei–Hathai Rat segment, 0.13 km, reported complete",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/healthcenter64/index?cover=1",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "liap-klong-song-source-result-03",
+              "resultUrl": "https://webportal.bangkok.go.th/healthcenter64/index?cover=1",
+              "finalUrl": "https://webportal.bangkok.go.th/healthcenter64/index?cover=1",
+              "disposition": "selected_source",
+              "sourceId": "lks-src-health64",
+              "candidateIds": [
+                "liap-klong-song-primitive-02",
+                "liap-klong-song-primitive-04",
+                "liap-klong-song-primitive-11"
+              ],
+              "claimIds": [
+                "lks-claim-address"
+              ],
+              "createdCandidateIds": [
+                "liap-klong-song-primitive-02",
+                "liap-klong-song-primitive-04",
+                "liap-klong-song-primitive-11"
+              ],
+              "createdClaimIds": [
+                "lks-claim-address"
+              ],
+              "title": "ศูนย์บริการสาธารณสุข 64 คลองสามวา",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "homepage address: 1 Soi Liap Khlong Song 10, Bang Chan, Khlong Sam Wa",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/47/ITA/plan_ksw_2568.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "liap-klong-song-source-result-05",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/47/ITA/plan_ksw_2568.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/47/ITA/plan_ksw_2568.pdf",
+              "disposition": "selected_source",
+              "sourceId": "lks-src-district-plan-2568",
+              "candidateIds": [],
+              "claimIds": [
+                "lks-claim-road-inventory"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "lks-claim-road-inventory"
+              ],
+              "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2568 สำนักงานเขตคลองสามวา",
+              "publisher": "สำนักงานเขตคลองสามวา กรุงเทพมหานคร",
+              "evidenceLocator": "road table entry for Thanon Liap Khlong Song: 3,145 metres, 31 sois, six identified as public sois",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Direct governance and currentness could not be validated in the research environment; search snippets were excluded.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"เลียบคลอง 2 Liap Klong Song\" additional official record",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonically readable official page expanded the retained authority scope.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" official Facebook admin access",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The governance and current-access check could not be completed through the dynamic/login surface; snippets were excluded.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed operator or owner page with current threshold, hours and worship conditions was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" ข่าว 2568 2569",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated news page was retained for an operational, access or recurring-activity claim.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:webportal.bangkok.go.th/khlongsamwa \"เลียบคลองสอง\" 2568",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "network_or_tool_failure",
+          "resultRecords": [],
+          "outcome": "A direct district inspection page was discovered but its stable final URL could not be retained; no snippet claim was used.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "liap-klong-song-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" site:ac.th OR site:tci-thaijo.org",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonically readable academic record added a distinct claim beyond the opened dossier sources.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" long-form editorial",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable editorial page with sufficient evidence locators was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable community account with verifiable scope and date was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "liap-klong-song-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "review_platform",
+          "query": "https://www.wongnai.com/restaurants/sangthong",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "liap-klong-song-source-result-04",
+              "resultUrl": "https://www.wongnai.com/restaurants/sangthong",
+              "finalUrl": "https://www.wongnai.com/restaurants/sangthong",
+              "disposition": "selected_source",
+              "sourceId": "lks-src-wongnai-address",
+              "candidateIds": [
+                "liap-klong-song-primitive-06"
+              ],
+              "claimIds": [
+                "lks-claim-commercial"
+              ],
+              "createdCandidateIds": [
+                "liap-klong-song-primitive-06"
+              ],
+              "createdClaimIds": [
+                "lks-claim-commercial"
+              ],
+              "title": "แสงทองเป็ดย่าง ถนนเลียบคลองสอง",
+              "publisher": "Wongnai",
+              "evidenceLocator": "listing name and address on Liap Khlong Song Road; visible reviews are dated",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The platform attempt did not yield a stable canonically readable result; no review, hour, coordinate, accessibility or route claim is reconstructed.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "One exact listing was opened and retained only for address-language evidence; no ranking or operation claim is made.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for a factual place, quality or operation claim was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Instagram",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable exact result suitable for factual support was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" TikTok",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonically readable exact result suitable for factual support was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" YouTube",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable result was retained as factual support; snippets and dated videos were excluded.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map result was promoted into a coordinate, route, entrance or accessibility assertion.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Tripadvisor review",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review-platform result was retained as factual support for quality, hours or access.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The public-social surface did not yield a canonically readable, governable result; snippets were excluded.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Vimeo recent",
+          "channel": "video_ugc",
+          "platform": "Vimeo",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact, dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" alternate Thai spelling",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Alias expansion returned no additional canonical origin suitable for the evidence ledger.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" address district owner",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The address-and-owner expansion did not resolve any remaining threshold or entity question.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" current entrance crossing toilet",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The practical-access expansion produced no direct, current source for entrance, crossing, toilet, seating or return conditions.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "liap-klong-song-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2\" รังสิต คลองหลวง",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Wrong-geography results were observed during discovery, but no canonically opened URL was retained; the collision remains a resolution question, not a factual place claim.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "liap-klong-song-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"เลียบคลอง 2 Liap Klong Song\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file, pixel, camera-location, boundary, privacy, dignity, crop and story-fit review together.",
+          "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 30,
+    "executedQueryAttempts": 30,
+    "broadCandidateAttempts": 30,
+    "openedCanonicalSources": 5,
+    "independentOriginGroups": 5,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 6,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "entity pack only",
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit call to action",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "provenance and owner of the dataset label",
+      "intended grain relative to road, canal, sois and project segments",
+      "wrong-geography collision check with Pathum Thani",
+      "local/authority validation of readable name",
+      "current observed access and mobility conditions"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_entity_resolution_pack",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

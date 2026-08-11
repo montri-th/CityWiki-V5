@@ -1,0 +1,452 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "4d458f6d-4930-4061-a260-e9238c2d6a8a",
+  "candidates": [
+    {
+      "candidateId": "yak-cand-intersection",
+      "name": "ขอบสี่แยกบ้านแขก",
+      "candidateClass": "public_orientation",
+      "basket": "arrival",
+      "sourceIds": [
+        "yak-src-sac-community",
+        "yak-src-bma-food",
+        "yak-src-mrta-closure-2026",
+        "yak-src-mrta-progress-2026"
+      ],
+      "coordinates": {
+        "lat": 13.73092,
+        "lon": 100.49468,
+        "source": "SAC exact-road definition plus OSM junction centroid fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 4.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "begin with the literal junction and name scope",
+      "visitorUse": "orient from a safe public edge; do not linger in crossings",
+      "risks": [
+        "crossing phases and construction unverified"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-food-edge",
+      "name": "แนวแผงลอยที่เคยตรวจปี 2567",
+      "candidateClass": "dated_working_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "yak-src-bma-food"
+      ],
+      "coordinates": {
+        "lat": 13.73092,
+        "lon": 100.49468,
+        "source": "dated BMA location represented at the verified intersection point, not a vendor pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 4.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "show municipal oversight and ordinary trade without promising today’s market",
+      "visitorUse": "observe only if stalls are present and keep the path clear",
+      "risks": [
+        "current vendors, exact frontage, hours and hygiene status unverified"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-hiranruchi",
+      "name": "ขอบวัดหิรัญรูจี",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "yak-src-mahathera-hiranruchi",
+        "yak-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.72883,
+        "lon": 100.49086,
+        "source": "official temple identity plus place-point cross-check; entrance remains unverified",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 22,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "keep the Buddhist institutional anchor distinct from neighboring communities",
+      "visitorUse": "exterior or clearly public area only",
+      "risks": [
+        "exact public threshold, crossing and institution rules require field and owner confirmation"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-bsru-gate",
+      "name": "ขอบทางเข้ามหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา",
+      "candidateClass": "working_institution_edge",
+      "basket": "education",
+      "sourceIds": [
+        "yak-src-bsru-contact"
+      ],
+      "coordinates": {
+        "lat": 13.73193,
+        "lon": 100.48805,
+        "source": "university address plus OSM campus centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 162,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "recognize the university as a working institution and spatial neighbor",
+      "visitorUse": "public frontage only; students are not subjects",
+      "risks": [
+        "campus access and crossing route unverified"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-nurul",
+      "name": "ขอบมัสยิดนูรุ้ลมู่บีน",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "yak-src-sarakadee",
+        "yak-src-bsru-stereotype"
+      ],
+      "coordinates": {
+        "lat": 13.73041,
+        "lon": 100.49103,
+        "source": "Sarakadee exact institution plus OSM worship point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 140.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "end with an institution named by the dated article without staging a faith checklist",
+      "visitorUse": "exterior orientation unless explicitly invited",
+      "risks": [
+        "current access, prayer time and photography rules unverified"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-tonson",
+      "name": "มัสยิดต้นสนในเส้นทางกว้างกว่า",
+      "candidateClass": "controlled_spillover",
+      "basket": "wider_learning",
+      "sourceIds": [
+        "yak-src-sac-tonson",
+        "yak-src-tat-mosque"
+      ],
+      "coordinates": {
+        "lat": 13.7399,
+        "lon": 100.48869,
+        "source": "SAC exact coordinates",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 99.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "keep a verified wider-area mosque separate from the core Ban Khaek walk",
+      "visitorUse": "guided or advance-confirmed visit only",
+      "risks": [
+        "outside core route and possibly edge/spillover"
+      ]
+    },
+    {
+      "candidateId": "yak-cand-bangsaikai-question",
+      "name": "วัดบางไส้ไก่ในบทความปี 2558",
+      "candidateClass": "dated_neighbor_context",
+      "basket": "neighboring_community",
+      "sourceIds": [
+        "yak-src-sarakadee"
+      ],
+      "coordinates": {
+        "lat": 13.7332,
+        "lon": 100.4879,
+        "source": "article neighborhood context; approximate public point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 116.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "retain a distinct neighboring name without extending the route",
+      "visitorUse": "context only",
+      "risks": []
+    },
+    {
+      "candidateId": "yak-cand-church-question",
+      "name": "คริสตจักรแสงสว่างในบทความปี 2558",
+      "candidateClass": "dated_neighbor_context",
+      "basket": "belief",
+      "sourceIds": [
+        "yak-src-sarakadee"
+      ],
+      "coordinates": {
+        "lat": 13.7321,
+        "lon": 100.4896,
+        "source": "article neighborhood context; approximate point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 319.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "preserve the named institution without claiming present access",
+      "visitorUse": "context only",
+      "risks": []
+    },
+    {
+      "candidateId": "yak-cand-food-inspection",
+      "name": "จุดตรวจอาหารตามข่าวปี 2567",
+      "candidateClass": "dated_governance_event",
+      "basket": "governance",
+      "sourceIds": [
+        "yak-src-bma-food"
+      ],
+      "coordinates": {
+        "lat": 13.73105,
+        "lon": 100.4944,
+        "source": "intersection context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 2.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "show oversight as an event rather than a permanent label",
+      "visitorUse": "context only",
+      "risks": []
+    },
+    {
+      "candidateId": "yak-cand-community-profile",
+      "name": "ขอบเขตเรื่องในฐานข้อมูล ศมส.",
+      "candidateClass": "interpretive_question",
+      "basket": "identity",
+      "sourceIds": [
+        "yak-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.7318,
+        "lon": 100.4913,
+        "source": "profile geography corrected against exact intersection",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 162.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "keep profile authorship and date visible",
+      "visitorUse": "not a physical stop",
+      "risks": []
+    },
+    {
+      "candidateId": "yak-cand-campus-arrival",
+      "name": "ทางเข้าซอยอิสรภาพ 15",
+      "candidateClass": "wayfinding_question",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "yak-src-bsru-contact",
+        "yak-src-mrta-closure-2026",
+        "yak-src-mrta-progress-2026"
+      ],
+      "coordinates": {
+        "lat": 13.73235,
+        "lon": 100.49065,
+        "source": "university address and approach point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 248.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "field-start option to test, not a visitor route",
+      "visitorUse": "withheld until crossing and last-mile continuity are observed",
+      "risks": []
+    },
+    {
+      "candidateId": "yak-cand-stereotype-check",
+      "name": "จุดทบทวนภาษาก่อนเล่า",
+      "candidateClass": "editorial_dignity_check",
+      "basket": "dignity",
+      "sourceIds": [
+        "yak-src-bsru-stereotype"
+      ],
+      "coordinates": {
+        "lat": 13.7314,
+        "lon": 100.4915,
+        "source": "area context only; no person pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:4d458f6d-4930-4061-a260-e9238c2d6a8a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 127.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "make anti-stereotype review a visible editorial constraint",
+      "visitorUse": "not a visitor stop",
+      "risks": []
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "ordinary_work",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "belief",
+      "candidateCount": 3,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "education",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "wider_learning",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "neighboring_community",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "governance",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "identity",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "wayfinding",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "dignity",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

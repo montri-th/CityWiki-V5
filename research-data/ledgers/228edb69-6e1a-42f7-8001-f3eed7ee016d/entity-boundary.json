@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "228edb69-6e1a-42f7-8001-f3eed7ee016d",
+  "locale": {
+    "rank": 25,
+    "slug": "ratchprasong",
+    "preferredNameTh": "ราชประสงค์",
+    "preferredNameEn": "Ratchaprasong"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ราชประสงค์",
+    "preferredNameEn": "Ratchaprasong",
+    "aliases": [
+      "ราชประสงค์",
+      "แยกราชประสงค์",
+      "ย่านราชประสงค์",
+      "Ratchaprasong",
+      "Ratchaprasong District"
+    ],
+    "semanticFeature": "the multi-level pedestrian, worship and commercial area around Ratchaprasong intersection, Chit Lom, Erawan Shrine, Gaysorn, CentralWorld and Wat Pathumwanaram inside the supplied reference polygon",
+    "sameNameConfusions": [
+      "The name can mean the road intersection, an operator-defined downtown district, a shrine-walk area or a wider commercial zone; these scopes overlap but are not identical.",
+      "Gaysorn Village and Gaysorn Amarin are separate named destinations connected within a larger network and should not be collapsed in wayfinding."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "ratch-src-rsta",
+      "ratch-src-tat",
+      "ratch-src-bma-study",
+      "ratch-src-erawan"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+    "geometryPath": "../../boundaries/228edb69-6e1a-42f7-8001-f3eed7ee016d.geojson",
+    "geometrySha256": "6f931898fb2aff602b413c87724746921fccc9a8f7e07e2f331cfa644b1d9bf3",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.535705,
+      13.742516,
+      100.542977,
+      13.749546
+    ],
+    "bboxWSEN": [
+      100.535705,
+      13.742516,
+      100.542977,
+      13.749546
+    ],
+    "centroid": {
+      "lon": 100.539456,
+      "lat": 13.74676,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference polygon limits search and point checks only.",
+    "Association district branding, study boundaries and religious catchments are not treated as the supplied polygon."
+  ]
+}

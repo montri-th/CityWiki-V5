@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+  "conflicts": [
+    {
+      "conflictId": "sgh-conflict-bank",
+      "topic": "named pier versus exact boarding and return banks",
+      "positions": [
+        {
+          "sourceIds": [
+            "sgh-src-operator-directory"
+          ],
+          "statement": "Operator directory names the pier but does not resolve the reader’s side."
+        },
+        {
+          "sourceIds": [
+            "sgh-src-otp-reopen",
+            "sgh-src-marine-survey"
+          ],
+          "statement": "Dated records refer separately to north and south sides."
+        }
+      ],
+      "resolution": "Withhold route, duration and bank instruction until current operator confirmation covers arrival and return.",
+      "status": "omit_pending"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b0f6b251-46cc-4704-9b60-d8b318fbd094",
+  "candidates": [
+    {
+      "candidateId": "kaset-cand-station",
+      "name": "สถานีมหาวิทยาลัยเกษตรศาสตร์",
+      "candidateClass": "transit_station",
+      "basket": "arrival",
+      "sourceIds": [
+        "kaset-src-bts-history",
+        "kaset-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.84265,
+        "lon": 100.577,
+        "source": "operator chronology and exact-image/map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start with the 2019 arrival layer",
+      "visitorUse": "arrival; check live exits and crossings",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 29.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-main-gate",
+      "name": "ขอบทางเข้าวิทยาเขตบางเขน",
+      "candidateClass": "working_campus_threshold",
+      "basket": "threshold",
+      "sourceIds": [
+        "kaset-src-campus"
+      ],
+      "coordinates": {
+        "lat": 13.8431,
+        "lon": 100.5764,
+        "source": "official campus address/point and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "change from city movement to working-campus etiquette",
+      "visitorUse": "public threshold; gate rules require live check",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 110.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-history-point",
+      "name": "ชั้นปี 2486 สำหรับอ่านที่ประตู",
+      "candidateClass": "institutional_history_noticing_layer",
+      "basket": "history",
+      "sourceIds": [
+        "kaset-src-history",
+        "kaset-src-campus"
+      ],
+      "coordinates": {
+        "lat": 13.8431,
+        "lon": 100.5764,
+        "source": "official institutional history attached to the verified campus threshold; not a separate visit point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place foundation history at the main threshold without inventing a history venue",
+      "visitorUse": "knowledge layer only; not a route stop or room",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 110.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-library",
+      "name": "สำนักหอสมุด ณ อาคารช่วงเกษตรศิลปการ",
+      "candidateClass": "working_library",
+      "basket": "knowledge_service",
+      "sourceIds": [
+        "kaset-src-library-office",
+        "kaset-src-library-public"
+      ],
+      "coordinates": {
+        "lat": 13.8472,
+        "lon": 100.5692,
+        "source": "official library profile and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show knowledge as a service with an exact building name and explicit external-user rules",
+      "visitorUse": "check external-user conditions before entry",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 391.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-insect",
+      "name": "อาคารพิพิธภัณฑ์แมลง 60 ปี",
+      "candidateClass": "subject_museum",
+      "basket": "science_collection",
+      "sourceIds": [
+        "kaset-src-insect",
+        "kaset-src-museum-hub"
+      ],
+      "coordinates": {
+        "lat": 13.8462,
+        "lon": 100.5705,
+        "source": "official unit address and campus map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "choose one precise subject trail rather than a museum checklist",
+      "visitorUse": "exterior/appointment-first until access is confirmed",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 365.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-museum-network",
+      "name": "รายชื่อพิพิธภัณฑ์จากการสำรวจปี 2557",
+      "candidateClass": "dated_learning_inventory",
+      "basket": "knowledge_network",
+      "sourceIds": [
+        "kaset-src-museum-hub"
+      ],
+      "coordinates": {
+        "lat": 13.84705,
+        "lon": 100.57194,
+        "source": "official campus point used only for a dated network-level concept",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show a 2014 inventory without presenting it as a current network",
+      "visitorUse": "historical discovery layer only; never a current route checklist",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 524.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-aquarium",
+      "name": "Bangkok Aquarium ในภาพเชื่อมสถานี",
+      "candidateClass": "subject_museum_lead",
+      "basket": "aquatic_learning",
+      "sourceIds": [
+        "kaset-src-commons",
+        "kaset-src-museum-hub"
+      ],
+      "coordinates": {
+        "lat": 13.84655,
+        "lon": 100.5746,
+        "source": "dated exact-image relation and campus map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "alternative water-science trail",
+      "visitorUse": "lead only; current access/hours unverified",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 469.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-central-green",
+      "name": "พื้นที่สีเขียวกลางวิทยาเขตในรายการสารคดี",
+      "candidateClass": "dated_editorial_lead",
+      "basket": "green_system",
+      "sourceIds": [
+        "kaset-src-thaipbs-video"
+      ],
+      "coordinates": {
+        "lat": 13.849,
+        "lon": 100.5712,
+        "source": "dated programme lead and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test a green-campus counter-spine",
+      "visitorUse": "field lead; do not infer typical calm or access",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 673.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-fair-layer",
+      "name": "ชั้นกิจกรรมงานเกษตรแฟร์ 2569",
+      "candidateClass": "dated_event_layer",
+      "basket": "temporary_time",
+      "sourceIds": [
+        "kaset-src-ku-fair"
+      ],
+      "coordinates": {
+        "lat": 13.8478,
+        "lon": 100.5725,
+        "source": "official event campus context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate annual event time from everyday campus",
+      "visitorUse": "past dated layer, not current itinerary",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 627.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-food-discovery",
+      "name": "ชั้นข้อมูลอาหารรอบมหาวิทยาลัยที่เปลี่ยนเร็ว",
+      "candidateClass": "volatile_business_layer",
+      "basket": "food_decision",
+      "sourceIds": [
+        "kaset-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.8429,
+        "lon": 100.5756,
+        "source": "platform discovery and polygon-edge cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep food as a live decision instead of story spine",
+      "visitorUse": "check owner pages and current status",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 174.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-quiet-study-edge",
+      "name": "ขอบพื้นที่อ่านหนังสือที่ต้องเคารพการใช้งาน",
+      "candidateClass": "working_learning_edge",
+      "basket": "dignity",
+      "sourceIds": [
+        "kaset-src-library-office"
+      ],
+      "coordinates": {
+        "lat": 13.8474,
+        "lon": 100.5695,
+        "source": "library building context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "put study activity before photography",
+      "visitorUse": "quiet conduct and owner rules",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 427.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kaset-cand-return-gate",
+      "name": "จุดตัดสินใจกลับสู่สถานี",
+      "candidateClass": "route_decision_point",
+      "basket": "return",
+      "sourceIds": [
+        "kaset-src-campus",
+        "kaset-src-bts-history"
+      ],
+      "coordinates": {
+        "lat": 13.8434,
+        "lon": 100.5758,
+        "source": "campus/station relation and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make a short route possible without crossing the whole campus",
+      "visitorUse": "check gate and crossing state before committing",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:b0f6b251-46cc-4704-9b60-d8b318fbd094",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 183.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "threshold",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "history",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "knowledge_service",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "science_collection",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "knowledge_network",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "aquatic_learning",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "green_system",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "temporary_time",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "food_decision",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "dignity",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "return",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

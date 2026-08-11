@@ -1,0 +1,2871 @@
+{
+  "locale": {
+    "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+    "rank": 61,
+    "slug": "asoke-north",
+    "name": {
+      "th": "อโศก-เหนือ",
+      "en": "Asoke-North"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json",
+    "researchLog": "research-data/ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json",
+    "claimLedger": "research-data/ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "an-src-mrta",
+      "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+      "title": "ข้อมูลสถานีรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+      "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าสถานีของ รฟม. แยกโหนดอโศกที่ BL21 และ BL22 พร้อมรายชื่อปลายทางตามทางออก",
+        "en": "two distinct Asok-related rail nodes; named BL21 exit destinations"
+      }
+    },
+    {
+      "id": "an-src-tci",
+      "publisher": "Thailand and The World Economy / TCI",
+      "title": "การศึกษาสภาพแวดล้อมทางกายภาพพื้นที่โดยรอบสถานีอโศก",
+      "url": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "บทความวิชาการปี 2566 ใช้พื้นที่โดยรอบสถานีอโศกเป็นกรอบสำรวจและสัมภาษณ์",
+        "en": "area around Asoke station used as a research frame"
+      }
+    },
+    {
+      "id": "an-src-nation",
+      "publisher": "Nation Thailand",
+      "title": "Train collides with car at Asok–Din Daeng railway crossing",
+      "url": "https://www.nationthailand.com/news/general/40066338",
+      "sourceType": "grade_B__news__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ข่าววันที่ 17 พฤษภาคม 2569 ระบุเหตุหนึ่งครั้งที่จุดตัดรถไฟอโศก–ดินแดงใกล้มักกะสัน",
+        "en": "Asok–Din Daeng is a separate named node north of Sukhumvit"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "an-claim-two-nodes",
+      "claimText": "MRTA แยกสถานีเพชรบุรี BL21 ที่แยกอโศก–เพชรบุรีออกจากสถานีสุขุมวิท BL22 ที่แยกอโศก–สุขุมวิทอย่างชัดเจน คำว่าอโศกจึงไม่ได้ชี้โหนดรถไฟเพียงจุดเดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "an-src-mrta"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "an-claim-exits",
+      "claimText": "ทางออกของ BL21 ที่ MRTA ระบุพาไปยังสะพานเชื่อมแอร์พอร์ตเรลลิงก์มักกะสัน ท่าเรืออโศก และถนนอโศก–ดินแดง ชื่อเหล่านี้ช่วยแยกจุดหมาย แต่ไม่ได้บอกว่าทางระหว่างกันต่อเนื่องหรือไร้ขั้นในวันนี้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "an-src-mrta"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "an-claim-study",
+      "claimText": "บทความปี 2566 ใช้ “พื้นที่โดยรอบสถานีอโศก” เป็นกรอบสำรวจและสัมภาษณ์สำหรับสถานีสายสีเขียว กรอบวิจัยนี้ไม่ได้ตั้งพื้นที่ชื่ออโศก-เหนือ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "an-src-tci"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "an-claim-incident",
+      "claimText": "ข่าววันที่ 17 พฤษภาคม 2569 ระบุเหตุหนึ่งครั้งที่ทางข้ามรถไฟอโศก–ดินแดงใกล้มักกะสัน ใช้ได้เพื่อระบุจุดและวันที่ของเหตุ แต่ไม่ควรขยายเป็นคำตัดสินว่าทั้งพื้นที่อันตรายเสมอ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "an-src-nation"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "an-claim-unresolved",
+      "claimText": "“อโศก-เหนือ” อาจหมายถึงด้านเพชรบุรีของถนนอโศก ช่วงใกล้ BL21 ท่าเรืออโศก หรือแนวอโศก–ดินแดง แต่คำว่า “เหนือ” ยังไม่มีจุดเริ่มและจุดจบที่ใช้ร่วมกัน สำหรับจุดนัดจึงควรระบุแยก ถนน สถานี ทางออก และปลายทางเต็ม",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "an-src-mrta",
+        "an-src-tci",
+        "an-src-nation"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9:id:an-src-commons",
+      "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+      "sourceId": "an-src-commons",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json#/sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+          "raw": {
+            "sourceId": "an-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+            "title": "Category:Asok Montri Road",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only road category, file list and displayed point",
+            "evidenceLocator": "lines 99–174 list road aliases and six files; page last edited 2021",
+            "geographicScope": "Asok Montri Road media category",
+            "temporalScope": "category last edited 2021; reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_and_coordinate_discovery_only"
+            ],
+            "supports": [
+              "named-road discovery counter-signal"
+            ],
+            "limitations": [
+              "old category cannot prove Asoke-North, current access or hero fit"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+          "raw": {
+            "sourceId": "an-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+            "title": "Category:Asok Montri Road",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only road category, file list and displayed point",
+            "evidenceLocator": "lines 99–174 list road aliases and six files; page last edited 2021",
+            "geographicScope": "Asok Montri Road media category",
+            "temporalScope": "category last edited 2021; reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_and_coordinate_discovery_only"
+            ],
+            "supports": [
+              "named-road discovery counter-signal"
+            ],
+            "limitations": [
+              "old category cannot prove Asoke-North, current access or hero fit"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9:id:an-src-mrta",
+      "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+      "sourceId": "an-src-mrta",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1eba4285-b0f8-4f67-8c1c-13f92c307ac9\nan-src-mrta\nhttps://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "an-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "ข้อมูลสถานีรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official station names, codes, intersections and named exits",
+            "evidenceLocator": "lines 433–458: BL21 Phetchaburi at Asok–Phetchaburi with ARL, Asok Pier and Asok–Din Daeng exits; BL22 Sukhumvit at Asok–Sukhumvit",
+            "geographicScope": "two Blue Line station nodes and named exit destinations",
+            "temporalScope": "active page reopened 2026-08-10",
+            "independenceGroup": "mrta_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "named_exit_destination"
+            ],
+            "supports": [
+              "two distinct Asok-related rail nodes",
+              "named BL21 exit destinations"
+            ],
+            "limitations": [
+              "does not define Asoke-North or verify continuous current walking/accessibility"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "an-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "ข้อมูลสถานีรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official station names, codes, intersections and named exits",
+            "evidenceLocator": "lines 433–458: BL21 Phetchaburi at Asok–Phetchaburi with ARL, Asok Pier and Asok–Din Daeng exits; BL22 Sukhumvit at Asok–Sukhumvit",
+            "geographicScope": "two Blue Line station nodes and named exit destinations",
+            "temporalScope": "active page reopened 2026-08-10",
+            "independenceGroup": "mrta_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "named_exit_destination"
+            ],
+            "supports": [
+              "two distinct Asok-related rail nodes",
+              "named BL21 exit destinations"
+            ],
+            "limitations": [
+              "does not define Asoke-North or verify continuous current walking/accessibility"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1eba4285-b0f8-4f67-8c1c-13f92c307ac9.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "id": "an-src-mrta",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "title": "ข้อมูลสถานีรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าสถานีของ รฟม. แยกโหนดอโศกที่ BL21 และ BL22 พร้อมรายชื่อปลายทางตามทางออก",
+              "en": "two distinct Asok-related rail nodes; named BL21 exit destinations"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9:id:an-src-nation",
+      "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+      "sourceId": "an-src-nation",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1eba4285-b0f8-4f67-8c1c-13f92c307ac9\nan-src-nation\nhttps://www.nationthailand.com/news/general/40066338"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.nationthailand.com/news/general/40066338",
+          "raw": {
+            "sourceId": "an-src-nation",
+            "canonicalUrl": "https://www.nationthailand.com/news/general/40066338",
+            "title": "Train collides with car at Asok–Din Daeng railway crossing",
+            "publisher": "Nation Thailand",
+            "channel": "news",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated report of one event and named crossing location",
+            "evidenceLocator": "lines 4–33: report dated 17 May 2026 at Asok–Din Daeng railway crossing near ARL Makkasan",
+            "geographicScope": "one crossing event near Makkasan",
+            "temporalScope": "dated 2026-05-17",
+            "independenceGroup": "nation_newsroom",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_event",
+              "named_location"
+            ],
+            "supports": [
+              "Asok–Din Daeng is a separate named node north of Sukhumvit"
+            ],
+            "limitations": [
+              "one incident cannot establish recurring safety, current condition or whole-area character"
+            ],
+            "publishedDate": "2026-05-17",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.nationthailand.com/news/general/40066338",
+          "raw": {
+            "sourceId": "an-src-nation",
+            "canonicalUrl": "https://www.nationthailand.com/news/general/40066338",
+            "title": "Train collides with car at Asok–Din Daeng railway crossing",
+            "publisher": "Nation Thailand",
+            "channel": "news",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated report of one event and named crossing location",
+            "evidenceLocator": "lines 4–33: report dated 17 May 2026 at Asok–Din Daeng railway crossing near ARL Makkasan",
+            "geographicScope": "one crossing event near Makkasan",
+            "temporalScope": "dated 2026-05-17",
+            "independenceGroup": "nation_newsroom",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_event",
+              "named_location"
+            ],
+            "supports": [
+              "Asok–Din Daeng is a separate named node north of Sukhumvit"
+            ],
+            "limitations": [
+              "one incident cannot establish recurring safety, current condition or whole-area character"
+            ],
+            "publishedDate": "2026-05-17",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1eba4285-b0f8-4f67-8c1c-13f92c307ac9.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.nationthailand.com/news/general/40066338",
+          "raw": {
+            "id": "an-src-nation",
+            "publisher": "Nation Thailand",
+            "title": "Train collides with car at Asok–Din Daeng railway crossing",
+            "url": "https://www.nationthailand.com/news/general/40066338",
+            "sourceType": "grade_B__news__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ข่าววันที่ 17 พฤษภาคม 2569 ระบุเหตุหนึ่งครั้งที่จุดตัดรถไฟอโศก–ดินแดงใกล้มักกะสัน",
+              "en": "Asok–Din Daeng is a separate named node north of Sukhumvit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9:id:an-src-reddit",
+      "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+      "sourceId": "an-src-reddit",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json#/sources/3",
+          "exactCurrentMatch": false,
+          "url": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+          "raw": {
+            "sourceId": "an-src-reddit",
+            "canonicalUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "title": "Asok bridge pavement discussion",
+            "publisher": "Reddit r/Bangkok contributors",
+            "channel": "public_social_ugc",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated public reaction and question-generation only",
+            "evidenceLocator": "thread displayed May 2026; exact photographed bridge and present condition remain unclear",
+            "geographicScope": "claimed Asok bridge location not independently fixed",
+            "temporalScope": "displayed 2026 thread; reopened 2026-08-10",
+            "independenceGroup": "reddit_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "information_need_only"
+            ],
+            "supports": [
+              "current field-check question"
+            ],
+            "limitations": [
+              "UGC cannot establish consensus, exact location, recurring condition or route"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/3",
+          "exactCurrentMatch": false,
+          "url": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+          "raw": {
+            "sourceId": "an-src-reddit",
+            "canonicalUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "title": "Asok bridge pavement discussion",
+            "publisher": "Reddit r/Bangkok contributors",
+            "channel": "public_social_ugc",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated public reaction and question-generation only",
+            "evidenceLocator": "thread displayed May 2026; exact photographed bridge and present condition remain unclear",
+            "geographicScope": "claimed Asok bridge location not independently fixed",
+            "temporalScope": "displayed 2026 thread; reopened 2026-08-10",
+            "independenceGroup": "reddit_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "information_need_only"
+            ],
+            "supports": [
+              "current field-check question"
+            ],
+            "limitations": [
+              "UGC cannot establish consensus, exact location, recurring condition or route"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9:id:an-src-tci",
+      "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+      "sourceId": "an-src-tci",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1eba4285-b0f8-4f67-8c1c-13f92c307ac9\nan-src-tci\nhttps://so05.tci-thaijo.org/index.php/teej/article/view/262927"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+          "raw": {
+            "sourceId": "an-src-tci",
+            "canonicalUrl": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+            "title": "การศึกษาสภาพแวดล้อมทางกายภาพพื้นที่โดยรอบสถานีอโศก",
+            "publisher": "Thailand and The World Economy / TCI",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "article metadata, method and study-area wording",
+            "evidenceLocator": "lines 13–42: published 28 April 2023; field study and interviews around Asoke Station on the Dark Green Line",
+            "geographicScope": "one study area around Asoke station; not Asoke-North",
+            "temporalScope": "published 2023-04-28",
+            "independenceGroup": "tci_academic",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_frame",
+              "method",
+              "publication_date"
+            ],
+            "supports": [
+              "area around Asoke station used as a research frame"
+            ],
+            "limitations": [
+              "does not validate directional label, current conditions or a public boundary"
+            ],
+            "publishedDate": "2023-04-28",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+          "raw": {
+            "sourceId": "an-src-tci",
+            "canonicalUrl": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+            "title": "การศึกษาสภาพแวดล้อมทางกายภาพพื้นที่โดยรอบสถานีอโศก",
+            "publisher": "Thailand and The World Economy / TCI",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "article metadata, method and study-area wording",
+            "evidenceLocator": "lines 13–42: published 28 April 2023; field study and interviews around Asoke Station on the Dark Green Line",
+            "geographicScope": "one study area around Asoke station; not Asoke-North",
+            "temporalScope": "published 2023-04-28",
+            "independenceGroup": "tci_academic",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_frame",
+              "method",
+              "publication_date"
+            ],
+            "supports": [
+              "area around Asoke station used as a research frame"
+            ],
+            "limitations": [
+              "does not validate directional label, current conditions or a public boundary"
+            ],
+            "publishedDate": "2023-04-28",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1eba4285-b0f8-4f67-8c1c-13f92c307ac9.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+          "raw": {
+            "id": "an-src-tci",
+            "publisher": "Thailand and The World Economy / TCI",
+            "title": "การศึกษาสภาพแวดล้อมทางกายภาพพื้นที่โดยรอบสถานีอโศก",
+            "url": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "บทความวิชาการปี 2566 ใช้พื้นที่โดยรอบสถานีอโศกเป็นกรอบสำรวจและสัมภาษณ์",
+              "en": "area around Asoke station used as a research frame"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "asoke-north-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record Asoke-North Bangkok อโศก-เหนือ",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-source-result-01",
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "disposition": "selected_source",
+            "sourceId": "an-src-mrta",
+            "candidateIds": [
+              "asoke-north-primitive-01",
+              "asoke-north-primitive-02",
+              "asoke-north-primitive-03",
+              "asoke-north-primitive-06",
+              "asoke-north-primitive-07",
+              "asoke-north-primitive-08",
+              "asoke-north-primitive-09",
+              "asoke-north-primitive-10",
+              "asoke-north-primitive-12"
+            ],
+            "claimIds": [
+              "an-claim-two-nodes",
+              "an-claim-exits",
+              "an-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "asoke-north-primitive-01",
+              "asoke-north-primitive-02",
+              "asoke-north-primitive-03",
+              "asoke-north-primitive-06",
+              "asoke-north-primitive-07",
+              "asoke-north-primitive-08",
+              "asoke-north-primitive-09",
+              "asoke-north-primitive-10",
+              "asoke-north-primitive-12"
+            ],
+            "createdClaimIds": [
+              "an-claim-two-nodes",
+              "an-claim-exits",
+              "an-claim-unresolved"
+            ],
+            "title": "ข้อมูลสถานีรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "lines 433–458: BL21 Phetchaburi at Asok–Phetchaburi with ARL, Asok Pier and Asok–Din Daeng exits; BL22 Sukhumvit at Asok–Sukhumvit",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 3 atomic claim row(s) and 9 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 9,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 9,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "news",
+        "query": "https://www.nationthailand.com/news/general/40066338",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-source-result-03",
+            "resultUrl": "https://www.nationthailand.com/news/general/40066338",
+            "finalUrl": "https://www.nationthailand.com/news/general/40066338",
+            "disposition": "selected_source",
+            "sourceId": "an-src-nation",
+            "candidateIds": [
+              "asoke-north-primitive-05"
+            ],
+            "claimIds": [
+              "an-claim-incident"
+            ],
+            "createdCandidateIds": [
+              "asoke-north-primitive-05"
+            ],
+            "createdClaimIds": [
+              "an-claim-incident"
+            ],
+            "title": "Train collides with car at Asok–Din Daeng railway crossing",
+            "publisher": "Nation Thailand",
+            "evidenceLocator": "lines 4–33: report dated 17 May 2026 at Asok–Din Daeng railway crossing near ARL Makkasan",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Montri Road Asok Pier Srinakharinwirot official",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Pier Srinakharinwirot operator access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Montri Road Asok Pier news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-29",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok BTS official route map exact result",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-gate-result-29-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.bts.co.th/routemap.html",
+            "finalUrl": "https://www.bts.co.th/routemap.html",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "The opened route-map shell exposes network planning controls but no stable exact Asok station, exit, lift or north-side clause in the research reader; it cannot identify Asoke-North or a last mile.",
+            "title": "เส้นทางและอัตราค่าโดยสาร",
+            "publisher": "Bangkok Mass Transit System PCL",
+            "evidenceLocator": "The opened route-map shell exposes network planning controls but no stable exact Asok station, exit, lift or north-side clause in the research reader; it cannot identify Asoke-North or a last mile."
+          }
+        ],
+        "outcome": "Opened the BTS operator route-map surface and recorded the extract limitation; no station or route assertion was created.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/1/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "asoke-north-gate-33",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/312/Documents/Report_256604.pdf",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact BMA report PDF was not safely retrievable in the research reader. No flood, drainage, corridor or current-condition claim was inferred from its filename or search snippet.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "academic_archive",
+        "query": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-source-result-02",
+            "resultUrl": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+            "finalUrl": "https://so05.tci-thaijo.org/index.php/teej/article/view/262927",
+            "disposition": "selected_source",
+            "sourceId": "an-src-tci",
+            "candidateIds": [
+              "asoke-north-primitive-04",
+              "asoke-north-primitive-11"
+            ],
+            "claimIds": [
+              "an-claim-study"
+            ],
+            "createdCandidateIds": [
+              "asoke-north-primitive-04",
+              "asoke-north-primitive-11"
+            ],
+            "createdClaimIds": [
+              "an-claim-study"
+            ],
+            "title": "การศึกษาสภาพแวดล้อมทางกายภาพพื้นที่โดยรอบสถานีอโศก",
+            "publisher": "Thailand and The World Economy / TCI",
+            "evidenceLocator": "lines 13–42: published 28 April 2023; field study and interviews around Asoke Station on the Dark Green Line",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "asoke-north-gate-27",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Montri Srinakharinwirot academic urban study",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "public_social_ugc",
+        "query": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-source-result-04",
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "disposition": "retained_counter_signal",
+            "sourceId": "an-src-reddit",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Asok bridge pavement discussion",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "thread displayed May 2026; exact photographed bridge and present condition remain unclear",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-28",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Pier Srinakharinwirot Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-30",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok bridge pavement Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-gate-result-30-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "disposition": "rejected_duplicate_origin",
+            "rejectionReason": "This exact 4 May 2026 thread is already retained once in the source ledger as a field-question counter-signal; the additional search result created no new source, claim, candidate, access assurance or consensus.",
+            "title": "Asok bridge's pavement gets widened and the complaints started rolling in",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "This exact 4 May 2026 thread is already retained once in the source ledger as a field-question counter-signal; the additional search result created no new source, claim, candidate, access assurance or consensus."
+          }
+        ],
+        "outcome": "Opened the fresh discussion result and deduplicated it against the retained counter-signal.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/13",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-31",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok rail crossing discussion Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-gate-result-31-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1tfnmhx/the_bus_has_no_choice_but_stuck_on_the_rail_track/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1tfnmhx/the_bus_has_no_choice_but_stuck_on_the_rail_track/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The thread discusses causes and remedies after a dated incident, but comments cannot establish engineering cause, permanent danger, current controls, official response or a safe route.",
+            "title": "The bus has no choice but stuck on the rail track",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "The thread discusses causes and remedies after a dated incident, but comments cannot establish engineering cause, permanent danger, current controls, official response or a safe route."
+          }
+        ],
+        "outcome": "Opened the discussion as a question-generating counter-signal and rejected its causal and area-wide assertions.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/3/attempts/14",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "asoke-north-gate-32",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asok Pier walkway Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-gate-result-32-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1rptfhs/q_asoke_boat_pier_walkway/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1rptfhs/q_asoke_boat_pier_walkway/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The 10 March 2026 thread records a walking and cycling information need plus user comments about interruptions and construction; it cannot verify a continuous, legal, step-free or current route.",
+            "title": "Q: Asoke Boat Pier Walkway",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "The 10 March 2026 thread records a walking and cycling information need plus user comments about interruptions and construction; it cannot verify a continuous, legal, step-free or current route."
+          }
+        ],
+        "outcome": "Opened the fresh walkway thread and retained only the field question, not a path, duration or access claim.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "asoke-north-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "media_repository",
+        "query": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "asoke-north-source-result-05",
+            "resultUrl": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+            "finalUrl": "https://commons.wikimedia.org/wiki/Category:Asok_Montri_Road",
+            "disposition": "retained_counter_signal",
+            "sourceId": "an-src-commons",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Category:Asok Montri Road",
+            "publisher": "Wikimedia Commons contributors",
+            "evidenceLocator": "lines 99–174 list road aliases and six files; page last edited 2021",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "asoke-north-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1eba4285-b0f8-4f67-8c1c-13f92c307ac9/research-log.json#/rounds/4/attempts/2",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "asoke-north-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Asoke-North Bangkok อโศก-เหนือ reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero.",
+        "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record Asoke-North Bangkok อโศก-เหนือ",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "Asoke-North Bangkok อโศก-เหนือ Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Montri Road Asok Pier Srinakharinwirot official",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Pier Srinakharinwirot operator access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Montri Road Asok Pier news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/26",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Montri Srinakharinwirot academic urban study",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/27",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Pier Srinakharinwirot Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/28",
+      "roundId": null,
+      "raw": {
+        "query": "Asok BTS official route map exact result",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.bts.co.th/routemap.html",
+            "finalUrl": "https://www.bts.co.th/routemap.html",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "The opened route-map shell exposes network planning controls but no stable exact Asok station, exit, lift or north-side clause in the research reader; it cannot identify Asoke-North or a last mile.",
+            "title": "เส้นทางและอัตราค่าโดยสาร",
+            "publisher": "Bangkok Mass Transit System PCL",
+            "evidenceLocator": "The opened route-map shell exposes network planning controls but no stable exact Asok station, exit, lift or north-side clause in the research reader; it cannot identify Asoke-North or a last mile."
+          }
+        ],
+        "outcome": "Opened the BTS operator route-map surface and recorded the extract limitation; no station or route assertion was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/29",
+      "roundId": null,
+      "raw": {
+        "query": "Asok bridge pavement Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1t3bhuk/asok_bridges_pavement_gets_widened_and_the/",
+            "disposition": "rejected_duplicate_origin",
+            "rejectionReason": "This exact 4 May 2026 thread is already retained once in the source ledger as a field-question counter-signal; the additional search result created no new source, claim, candidate, access assurance or consensus.",
+            "title": "Asok bridge's pavement gets widened and the complaints started rolling in",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "This exact 4 May 2026 thread is already retained once in the source ledger as a field-question counter-signal; the additional search result created no new source, claim, candidate, access assurance or consensus."
+          }
+        ],
+        "outcome": "Opened the fresh discussion result and deduplicated it against the retained counter-signal."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/30",
+      "roundId": null,
+      "raw": {
+        "query": "Asok rail crossing discussion Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1tfnmhx/the_bus_has_no_choice_but_stuck_on_the_rail_track/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1tfnmhx/the_bus_has_no_choice_but_stuck_on_the_rail_track/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The thread discusses causes and remedies after a dated incident, but comments cannot establish engineering cause, permanent danger, current controls, official response or a safe route.",
+            "title": "The bus has no choice but stuck on the rail track",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "The thread discusses causes and remedies after a dated incident, but comments cannot establish engineering cause, permanent danger, current controls, official response or a safe route."
+          }
+        ],
+        "outcome": "Opened the discussion as a question-generating counter-signal and rejected its causal and area-wide assertions."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/31",
+      "roundId": null,
+      "raw": {
+        "query": "Asok Pier walkway Reddit 2026 exact result",
+        "channel": "public_social_ugc",
+        "platform": "Reddit",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1rptfhs/q_asoke_boat_pier_walkway/",
+            "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1rptfhs/q_asoke_boat_pier_walkway/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The 10 March 2026 thread records a walking and cycling information need plus user comments about interruptions and construction; it cannot verify a continuous, legal, step-free or current route.",
+            "title": "Q: Asoke Boat Pier Walkway",
+            "publisher": "Reddit r/Bangkok contributors",
+            "evidenceLocator": "The 10 March 2026 thread records a walking and cycling information need plus user comments about interruptions and construction; it cannot verify a continuous, legal, step-free or current route."
+          }
+        ],
+        "outcome": "Opened the fresh walkway thread and retained only the field question, not a path, duration or access claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/32",
+      "roundId": null,
+      "raw": {
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/312/Documents/Report_256604.pdf",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact BMA report PDF was not safely retrievable in the research reader. No flood, drainage, corridor or current-condition claim was inferred from its filename or search snippet."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "ee4307fb-49b3-4ce2-bba9-41a7ddddca96",
+  "claims": [
+    {
+      "claimId": "bor-claim-road-grains",
+      "atomicClaim": "เอกสารทางการยืนยันได้ว่าถนนบรมราชชนนีกับพุทธมณฑลสาย 2 เป็นแนวถนนและจุดตัดในระบบคมนาคม แต่ไม่มีเอกสารใดในชุดนี้นิยามสถานที่สาธารณะชื่อ “บรม-สาย 2-เหนือ”",
+      "publicWording": "ถนนบรมราชชนนี พุทธมณฑลสาย 2 และจุดตัดของถนนทั้งสองเป็นคนละสิ่ง และยังไม่รวมเป็นสถานที่สาธารณะชื่อ “บรม-สาย 2-เหนือ”",
+      "claimType": "entity_grain_gap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bor-src-otp",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road/intersection section"
+        },
+        {
+          "sourceId": "bor-src-rdpb",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "elevated corridor alignment"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "road and intersection records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "documents road context; not proof of an entity",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bor-claim-elevated-barrier",
+      "atomicClaim": "ประวัติโครงการทางคู่ขนานลอยฟ้าระบุโครงสร้างและจุดขึ้นลงตามแนวถนน แต่ไม่ได้บอกว่าคนเดินข้ามด้านใดได้อย่างถูกกฎหมายหรือสะดวกในปัจจุบัน",
+      "publicWording": "โครงสร้างทางคู่ขนานลอยฟ้ามีทางขึ้นลงหลายจุด แต่ไม่ได้บอกว่าคนเดินข้ามด้านใดได้อย่างถูกกฎหมายหรือสะดวกในปัจจุบัน",
+      "claimType": "infrastructure_context_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bor-src-rdpb",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "alignment and ramps"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "elevated-road corridor",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "infrastructure history only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bor-claim-current-project",
+      "atomicClaim": "ระเบียนกรุงเทพมหานครปี 2569 กล่าวถึงทั้งบรมราชชนนีและพุทธมณฑลสาย 2 ในบริบทโครงการ แต่เป็นหลักฐานระดับจุดหรือโครงการ ไม่ใช่สภาพทางเดินของกรอบเหนือทั้งหมด",
+      "publicWording": "โครงการกรุงเทพมหานครปี 2569 เอ่ยถึงถนนทั้งสองในบางจุด แต่ไม่ได้อธิบายทางเดินทั้งฝั่งเหนือ",
+      "claimType": "dated_project_context",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bor-src-bma-monitor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated record naming both roads"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "municipal project record",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated point/programme context",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bor-claim-bus-cap",
+      "atomicClaim": "ข้อมูลรถสาย 1-4 ที่พบเป็นหน้าปี 2567 จึงใช้เป็นเบาะแสเครือข่ายได้ แต่ยังไม่ยืนยันผู้ให้บริการ ป้าย ค่าโดยสาร เวลา หรือช่วงสุดท้ายในปี 2569",
+      "publicWording": "หน้าข้อมูลรถสาย 1-4 ลงวันที่ปี 2567 จึงไม่ใช่ตารางเวลา ราคา ป้าย หรือผู้ให้บริการปัจจุบัน",
+      "claimType": "dated_transport_lead",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bor-src-gcc-bus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated route page"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "published route lead",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "discovery only; no current service claim",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bor-claim-repair-cap",
+      "atomicClaim": "ระเบียนซ่อมทางเท้าและท่อระบายน้ำยืนยันการแทรกแซงเฉพาะจุดตามวันที่ ไม่ใช่คำรับรองว่าทางเท้า ทางลาด และการระบายน้ำต่อเนื่องทั้งพื้นที่วันนี้",
+      "publicWording": "งานซ่อมทางเท้าและท่อระบายน้ำเกิดเป็นบางจุดตามวันที่ระบุ จึงไม่ได้บอกสภาพทางเท้า ทางลาด หรือการระบายน้ำตลอดพื้นที่ในวันนี้",
+      "claimType": "dated_repair_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bor-src-bma-health",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "point repairs"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "project points",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated intervention only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bor-claim-synthesis",
+      "atomicClaim": "หลักฐานตอนนี้ช่วยระบุความเสี่ยงจากถนนใหญ่ โครงสร้างยกระดับ จุดตัด และข้อมูลขนส่งเก่า แต่ยังไม่พอสร้างตัวตน จุดแวะ ทางข้าม หรือแผนไปกลับของบรม-สาย 2-เหนือ",
+      "publicWording": "จุดตัดถนนและโครงสร้างยกระดับไม่ได้หมายความว่าบริเวณนี้เป็นย่านที่เดินได้ และยังไม่มีแผนไปกลับสำหรับ “บรม-สาย 2-เหนือ”",
+      "claimType": "field_verification_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bor-src-otp",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "intersection context"
+        },
+        {
+          "sourceId": "bor-src-rdpb",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "elevated structure"
+        },
+        {
+          "sourceId": "bor-src-gcc-bus",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "dated network lead"
+        },
+        {
+          "sourceId": "bor-src-bma-health",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "point repairs"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification agenda only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "citywiki-prewriting-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+  "generationMode": "full_research_prewrite_no_public_prose",
+  "placeTruth": {
+    "oneSentence": "กรุงเทพอภิวัฒน์ไม่ได้ยากเพราะไม่มีป้าย แต่ยากเพราะชื่อสถานีเดียวพาคุณเข้าใกล้ระบบที่หน้าที่ต่างกันหลายชั้น",
+    "strongestDetail": "คำแนะนำที่ปลอดภัยที่สุดจากการรถไฟฯ คือดูตั๋วและกระดานแทนการจำชานชาลา",
+    "counterTruth": "การมาถึงอาคารถูกหลังยังไม่แปลว่ามาถึงระบบหรือจุดนัดที่ถูก",
+    "localAgency": "พนักงานและการประสานงานบริการยังเป็นโครงสร้างพื้นฐานอีกชั้นหนึ่งของสถานี"
+  },
+  "readerContract": {
+    "primaryAudience": "ผู้โดยสารไทยหรือผู้มาเยือนที่ต้องเปลี่ยนระหว่างรถไฟทางไกล สายสีแดง และ MRT โดยไม่อยากเริ่มจากศัพท์เทคนิค",
+    "secondaryAudience": "คนที่มารับ–ส่ง นัดพบ หรือเดินทางพร้อมสัมภาระและต้องการจุดตัดสินใจที่ย้อนกลับได้",
+    "decisionPromise": "ช่วยให้คุณเลือกอาคาร ระบบ จุดนัด และข้อมูลสดที่ต้องตรวจตามลำดับก่อนเดินไกลผิดทาง",
+    "misfit": "ไม่ใช่ตารางรถสด ไม่รับรองหมายเลขชานชาลา และไม่รับรองเส้นทางไร้ขั้นตลอดช่วง"
+  },
+  "routeSpine": {
+    "thesis": "ตั๋วบอกระบบ กระดานบอกการเคลื่อนไหว ป้ายบอกทาง—ใช้ตามลำดับนี้แล้วค่อยเลือกประตู",
+    "selectedCandidateIds": [],
+    "arrivalLogic": "not_published_until_current_thresholds_are_checked",
+    "returnLogic": "not_published_until_end_to_end_return_is_checked",
+    "mainFriction": "current entrances, crossings, surfaces, equipment and return are not evidenced end to end",
+    "routeWithheld": true
+  },
+  "smallTrueThings": [
+    {
+      "text": "MRT บางซื่อมีรหัส BL11 และเป็นอีกระบบจากรถไฟทางไกล",
+      "claimId": "kta-claim-mrt-separate",
+      "class": "system_identity"
+    },
+    {
+      "text": "การรถไฟฯ ให้ดูจอ ฟังเจ้าหน้าที่ และตรวจป้ายกับหมายเลขตู้ก่อนขึ้นรถ",
+      "claimId": "kta-claim-ticket-board",
+      "class": "live_decision"
+    },
+    {
+      "text": "สายสีแดงแยกแนวรังสิตกับแนวตลิ่งชันที่ศูนย์กลางนี้",
+      "claimId": "kta-claim-red-line-branches",
+      "class": "branch_logic"
+    },
+    {
+      "text": "โครงสร้างหลายระดับทำให้จุดนัดต้องมีมากกว่าชื่อสถานี",
+      "claimId": "kta-claim-multilevel",
+      "class": "meeting_logic"
+    },
+    {
+      "text": "หน้า BEM ระบุลิฟต์ แต่สถานะวันเดินทางยังต้องตรวจ",
+      "claimId": "kta-claim-bem-exits",
+      "class": "access_live_check"
+    },
+    {
+      "text": "ชื่อปลายทางในประกาศรถโดยสารไม่ใช่ตารางเดินรถสด",
+      "claimId": "kta-claim-bus-endpoint",
+      "class": "document_limit"
+    }
+  ],
+  "nonTransferableSentences": [
+    "ที่กรุงเทพอภิวัฒน์ คำว่า “ถึงสถานีแล้ว” ยังขาดคำตอบว่าวิธีเดินทางของคุณอยู่ในระบบไหน",
+    "BL11 เป็นรหัสเล็ก ๆ ที่กันความสับสนใหญ่ระหว่าง MRT บางซื่อกับชั้นรถไฟอื่น",
+    "จุดนัดที่ดีที่นี่ต้องมีสามคำตอบ: ระบบไหน ชั้นไหน และมองหาอะไร"
+  ],
+  "storySpines": [
+    {
+      "spineId": "kta-spine-1",
+      "thesis": "การตัดสินใจแรกไม่ใช่ชานชาลา แต่คือระบบรถไฟที่คุณกำลังใช้",
+      "supportingClaimIds": [
+        "kta-claim-terminal-identity",
+        "kta-claim-mrt-separate",
+        "kta-claim-red-line-branches"
+      ],
+      "status": "selected",
+      "score": {
+        "total": 96,
+        "evidenceFit": 30,
+        "readerUtility": 30,
+        "localDignity": 17
+      },
+      "decisionRationale": "solves the highest-cost reader confusion with operator evidence"
+    },
+    {
+      "spineId": "kta-spine-2",
+      "thesis": "ตั๋ว–กระดาน–ป้าย เป็นลำดับอ่านสถานี",
+      "supportingClaimIds": [
+        "kta-claim-ticket-board",
+        "kta-claim-multilevel"
+      ],
+      "status": "rejected_as_primary_retained_as_route_method",
+      "score": {
+        "total": 91,
+        "evidenceFit": 28,
+        "readerUtility": 30,
+        "localDignity": 16
+      },
+      "decisionRationale": "excellent method but narrower than system-layer thesis"
+    },
+    {
+      "spineId": "kta-spine-3",
+      "thesis": "อาคารหลายระดับต้องนัดพบแบบสามส่วน",
+      "supportingClaimIds": [
+        "kta-claim-multilevel"
+      ],
+      "status": "rejected_as_primary_retained_as_primitive",
+      "score": {
+        "total": 82,
+        "evidenceFit": 24,
+        "readerUtility": 28,
+        "localDignity": 14
+      },
+      "decisionRationale": "useful but insufficient as whole-page story"
+    },
+    {
+      "spineId": "kta-spine-4",
+      "thesis": "การเข้าถึงคือชุดตรวจสด ไม่ใช่ไอคอนลิฟต์",
+      "supportingClaimIds": [
+        "kta-claim-bem-exits",
+        "kta-claim-multilevel"
+      ],
+      "status": "rejected_as_primary_retained_as_constraint",
+      "score": {
+        "total": 88,
+        "evidenceFit": 27,
+        "readerUtility": 29,
+        "localDignity": 17
+      },
+      "decisionRationale": "critical constraint without a field-audited end-to-end path"
+    },
+    {
+      "spineId": "kta-spine-5",
+      "thesis": "สถานีใหญ่ยังต้องพึ่งงานคน",
+      "supportingClaimIds": [
+        "kta-claim-current-staff-layer"
+      ],
+      "status": "rejected_as_primary_evidence_too_corporate",
+      "score": {
+        "total": 68,
+        "evidenceFit": 19,
+        "readerUtility": 17,
+        "localDignity": 18
+      },
+      "decisionRationale": "dated corporate evidence cannot carry passenger experience alone"
+    }
+  ],
+  "hookTrials": [
+    {
+      "hookId": "kta-hook-1",
+      "text": "ก่อนหาชานชาลาที่กรุงเทพอภิวัฒน์ ให้ตอบก่อนว่าคุณกำลังใช้รถไฟทางไกล สายสีแดง หรือ MRT",
+      "class": "decision_first",
+      "supportingClaimIds": [
+        "kta-claim-terminal-identity",
+        "kta-claim-mrt-separate",
+        "kta-claim-red-line-branches"
+      ],
+      "status": "selected_publishable",
+      "score": 97,
+      "decisionRationale": "immediate decision value and fully operator-backed"
+    },
+    {
+      "hookId": "kta-hook-2",
+      "text": "อาคารเดียวไม่ใช่ระบบเดียว—BL11 คือเบาะแสเล็ก ๆ ที่ช่วยไม่ให้ตามป้ายผิดชุด",
+      "class": "code_clue",
+      "supportingClaimIds": [
+        "kta-claim-mrt-separate"
+      ],
+      "status": "publishable_alternate",
+      "score": 91,
+      "decisionRationale": "specific, memorable and useful"
+    },
+    {
+      "hookId": "kta-hook-3",
+      "text": "อย่าจำชานชาลาจากบทความ: ดูจอ ฟังเจ้าหน้าที่ และตรวจป้ายกับหมายเลขตู้ในวันเดินทาง",
+      "class": "anti_static_advice",
+      "supportingClaimIds": [
+        "kta-claim-ticket-board"
+      ],
+      "status": "publishable_alternate",
+      "score": 94,
+      "decisionRationale": "source-led protection against stale guidance"
+    },
+    {
+      "hookId": "kta-hook-4",
+      "text": "จุดนัดว่า “สถานี” ยังไม่พอ—เพิ่มระบบ ชั้น และจุดสังเกต",
+      "class": "meeting_rule",
+      "supportingClaimIds": [
+        "kta-claim-multilevel"
+      ],
+      "status": "publishable_alternate",
+      "score": 90,
+      "decisionRationale": "portable only because the terminal is evidenced as multi-level and multi-system"
+    },
+    {
+      "hookId": "kta-hook-5",
+      "text": "เส้นทางที่สั้นที่สุดอาจไม่ใช่เส้นที่ใช้ได้ หากคุณต้องพึ่งลิฟต์ที่ยังไม่ได้ตรวจสถานะ",
+      "class": "access_caution",
+      "supportingClaimIds": [
+        "kta-claim-bem-exits"
+      ],
+      "status": "publishable_alternate",
+      "score": 88,
+      "decisionRationale": "honest operational caveat"
+    },
+    {
+      "hookId": "kta-hook-6",
+      "text": "ชื่อปลายทางบนประกาศรถเมล์บอกได้ว่าเส้นทางเคยถูกกำหนดอย่างไร แต่ยังไม่บอกว่ารถจะมาเมื่อไร",
+      "class": "document_literacy",
+      "supportingClaimIds": [
+        "kta-claim-bus-endpoint"
+      ],
+      "status": "publishable_alternate",
+      "score": 84,
+      "decisionRationale": "shows source limitation in reader language"
+    },
+    {
+      "hookId": "kta-hook-7",
+      "text": "ประตูสู่ทุกการเดินทางของประเทศไทย",
+      "class": "superlative",
+      "supportingClaimIds": [],
+      "status": "rejected_unsourced_superlative",
+      "score": 12,
+      "decisionRationale": "marketing abstraction without reader decision"
+    },
+    {
+      "hookId": "kta-hook-8",
+      "text": "สถานีล้ำสมัยที่เดินทางเชื่อมต่อได้อย่างไร้รอยต่อ",
+      "class": "friction_erasure",
+      "supportingClaimIds": [],
+      "status": "rejected_unverified_seamlessness",
+      "score": 8,
+      "decisionRationale": "erases transfer distance and access uncertainty"
+    },
+    {
+      "hookId": "kta-hook-9",
+      "text": "เพียงตามป้ายก็ไม่มีวันหลง",
+      "class": "false_ease",
+      "supportingClaimIds": [
+        "kta-claim-multilevel"
+      ],
+      "status": "rejected_false_guarantee",
+      "score": 5,
+      "decisionRationale": "multi-system complexity makes this indefensible"
+    },
+    {
+      "hookId": "kta-hook-10",
+      "text": "จำชานชาลาเลขเดิมไว้แล้วไปได้เลย",
+      "class": "stale_operation",
+      "supportingClaimIds": [
+        "kta-claim-ticket-board"
+      ],
+      "status": "rejected_contradicts_operator_guidance",
+      "score": 1,
+      "decisionRationale": "directly contradicts live confirmation rule"
+    },
+    {
+      "hookId": "kta-hook-11",
+      "text": "สถานีเดียวรวมทุกระบบไว้เป็นหนึ่งเดียว",
+      "class": "entity_blur",
+      "supportingClaimIds": [
+        "kta-claim-mrt-separate"
+      ],
+      "status": "rejected_blurs_operators",
+      "score": 7,
+      "decisionRationale": "connected does not mean operationally identical"
+    },
+    {
+      "hookId": "kta-hook-12",
+      "text": "ลิฟต์ทำให้ทุกเส้นทางไร้ขั้น",
+      "class": "access_overclaim",
+      "supportingClaimIds": [
+        "kta-claim-bem-exits"
+      ],
+      "status": "rejected_no_end_to_end_audit",
+      "score": 3,
+      "decisionRationale": "facility listing does not prove continuous accessible path"
+    }
+  ],
+  "experienceInventory": [
+    {
+      "candidateId": "kta-cand-terminal-core",
+      "name": "โถงสถานีกลางกรุงเทพอภิวัฒน์",
+      "basket": "identity",
+      "visitorUse": "arrive early and confirm system before following signs",
+      "boundaryRelation": "controlled_spillover",
+      "sourceIds": [
+        "kta-src-srt-faq",
+        "kta-src-srtet-station"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-ticket-board",
+      "name": "ตั๋วและกระดานประกาศขบวน",
+      "basket": "departure",
+      "visitorUse": "confirm train, platform and boarding zone from same-day information",
+      "boundaryRelation": "controlled_spillover",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-red-line",
+      "name": "จุดตัดสินใจรถไฟสายสีแดง",
+      "basket": "suburban_rail",
+      "visitorUse": "check branch destination before fare gate",
+      "boundaryRelation": "edge",
+      "sourceIds": [
+        "kta-src-srtet-current",
+        "kta-src-srtet-station"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-mrt-bl11",
+      "name": "ทางเชื่อม MRT บางซื่อ BL11",
+      "basket": "mrt_transfer",
+      "visitorUse": "follow BL11/Bang Sue signs, not an assumed platform number",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "kta-src-mrta-blue",
+        "kta-src-bem-bl11"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-meeting-point",
+      "name": "จุดนัดหมายที่ระบุระบบ–ชั้น–จุดสังเกต",
+      "basket": "meeting",
+      "visitorUse": "send a three-part meeting description and screenshot",
+      "boundaryRelation": "controlled_spillover",
+      "sourceIds": [
+        "kta-src-srtet-station"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-return-decision",
+      "name": "จุดตัดสินใจขากลับก่อนเข้าประตูค่าโดยสาร",
+      "basket": "return",
+      "visitorUse": "confirm next system and branch before committing",
+      "boundaryRelation": "edge",
+      "sourceIds": [
+        "kta-src-srtet-current",
+        "kta-src-bem-bl11"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-mrt-lift",
+      "name": "จุดลิฟต์ตามหน้า BEM",
+      "basket": "access",
+      "visitorUse": "check lift state before relying on the route",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "kta-src-bem-bl11"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-area-d",
+      "name": "โถง Area D",
+      "basket": "wayfinding",
+      "visitorUse": "use zone labels as secondary orientation, never as a permanent departure promise",
+      "boundaryRelation": "outside_do_not_include",
+      "sourceIds": [
+        "kta-src-commons-concourse",
+        "kta-src-srt-faq"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-bus-interface",
+      "name": "แนวเชื่อมต่อรถโดยสาร",
+      "basket": "surface_transfer",
+      "visitorUse": "verify operator, stop and frequency on the day",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "kta-src-gazette-bus"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-bang-sue-junction",
+      "name": "สถานีรถไฟชุมทางบางซื่อ",
+      "basket": "entity_resolution",
+      "visitorUse": "do not substitute this name for the central terminal without checking the ticket",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-hua-lamphong",
+      "name": "สถานีกรุงเทพ (หัวลำโพง)",
+      "basket": "entity_resolution",
+      "visitorUse": "read the station name on the ticket",
+      "boundaryRelation": "outside_do_not_include",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ]
+    },
+    {
+      "candidateId": "kta-cand-staff-help",
+      "name": "เจ้าหน้าที่ของระบบที่คุณกำลังใช้",
+      "basket": "assistance",
+      "visitorUse": "ask the operator for the relevant system, not a generic nearby worker",
+      "boundaryRelation": "outside_do_not_include",
+      "sourceIds": [
+        "kta-src-srtet-townhall",
+        "kta-src-srt-faq"
+      ]
+    }
+  ],
+  "draftGate": {
+    "status": "pass",
+    "reason": "Evidence and prewriting thresholds passed for a source-limited reader draft.",
+    "publicDraftAuthorized": false,
+    "requiredDraftMode": "destination_page",
+    "unresolvedBeforePublication": [
+      "same-day departure and gate check",
+      "end-to-end accessibility field/live audit",
+      "current surface-transport stop and frequency check",
+      "four human signoffs",
+      "final media crop/privacy review",
+      "independent exact reader review"
+    ]
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "locale": {
+    "localeId": "f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+    "rank": 59,
+    "slug": "luang-paeng-east",
+    "name": {
+      "th": "หลวงแพ่ง-ตะวันออก",
+      "en": "Luang Paeng-East"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "lpe-cand-onep-market",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-onep-market)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-onep-community"
+      ],
+      "coordinates": {
+        "lat": 13.701361,
+        "lon": 100.840902,
+        "source": "polygon-contained orientation point; ONEP market point remains outside the product segment",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 149.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "the ONEP market point is outside this route and current access is unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-wat-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-wat-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-road",
+        "lpe-src-mapcarta-wat"
+      ],
+      "coordinates": {
+        "lat": 13.705858,
+        "lon": 100.840902,
+        "source": "polygon-contained road point; the mapped temple point remains outside the product segment",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 49,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "the temple itself is outside this contained route",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-canal-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-canal-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "coordinates": {
+        "lat": 13.701361,
+        "lon": 100.840902,
+        "source": "district relationship plus contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 149.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "bank continuity unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-road-check",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-road-check)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-road",
+        "lpe-src-bma-monitor"
+      ],
+      "coordinates": {
+        "lat": 13.710355,
+        "lon": 100.846523,
+        "source": "official project scopes plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 155.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "traffic, drainage, and footway pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-moto-stand",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-moto-stand)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-moto"
+      ],
+      "coordinates": {
+        "lat": 13.710355,
+        "lon": 100.840902,
+        "source": "polygon-contained check point; dated Wat Ratchakosa stand is a wider-area lead, not this exact queue point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 514.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "availability, fare, and exact queue point unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-school-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-school-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-mapcarta-wat"
+      ],
+      "coordinates": {
+        "lat": 13.705858,
+        "lon": 100.83528,
+        "source": "polygon-contained research point; no school stop asserted",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 122.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "no school identity or public stop cleared",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-road-west",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-road-west)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-general"
+      ],
+      "coordinates": {
+        "lat": 13.710355,
+        "lon": 100.83528,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 201.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "field audit pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-drainage-check",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-drainage-check)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "coordinates": {
+        "lat": 13.714853,
+        "lon": 100.840902,
+        "source": "contained project-area point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 516.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "weather-dependent",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-community-scope",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-community-scope)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-sac-community",
+        "lpe-src-onep-community"
+      ],
+      "coordinates": {
+        "lat": 13.705858,
+        "lon": 100.83528,
+        "source": "contained reference point used for scope teaching",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 122.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not a community entrance",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-flower-work-question",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-flower-work-question)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-onep-community"
+      ],
+      "coordinates": {
+        "lat": 13.705858,
+        "lon": 100.840902,
+        "source": "contained reference point, exact workshop not asserted",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 49,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "current practice and public access unknown",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-return-south",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-return-south)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "coordinates": {
+        "lat": 13.701361,
+        "lon": 100.83528,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 230.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "surface pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "lpe-cand-return-north",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (lpe-cand-return-north)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "lpe-src-bma-monitor"
+      ],
+      "coordinates": {
+        "lat": 13.71935,
+        "lon": 100.840902,
+        "source": "contained project-context point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 251.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not field-timed",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "lpe-cand-onep-market",
+      "name": "จุดแก้ขอบเขตด้านตะวันออกภายใน segment",
+      "candidateClass": "heritage_scope_edge",
+      "basket": "community",
+      "sourceIds": [
+        "lpe-src-onep-community"
+      ],
+      "lat": 13.701361,
+      "lon": 100.840902,
+      "coordinateSource": "polygon-contained orientation point; ONEP market point remains outside the product segment",
+      "selected": false,
+      "storyUse": "begin by locating the broader old community beyond this product segment",
+      "visitorUse": "orientation only, not a market entrance",
+      "risks": [
+        "the ONEP market point is outside this route and current access is unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-wat-edge",
+      "name": "แนวถนนภายใน segment ที่ชี้ความสัมพันธ์ไปวัดราชโกษา",
+      "candidateClass": "institutional_relationship",
+      "basket": "worship",
+      "sourceIds": [
+        "lpe-src-bma-road",
+        "lpe-src-mapcarta-wat"
+      ],
+      "lat": 13.705858,
+      "lon": 100.840902,
+      "coordinateSource": "polygon-contained road point; the mapped temple point remains outside the product segment",
+      "selected": false,
+      "storyUse": "connect the road-canal-institution relationship without pretending to arrive at the temple",
+      "visitorUse": "orientation and field check only",
+      "risks": [
+        "the temple itself is outside this contained route"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-canal-edge",
+      "name": "แนวคลองประเวศบุรีรมย์ใกล้วัด",
+      "candidateClass": "canal_edge",
+      "basket": "water",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "lat": 13.701361,
+      "lon": 100.840902,
+      "coordinateSource": "district relationship plus contained reference point",
+      "selected": false,
+      "storyUse": "read the canal as infrastructure and jurisdiction seam",
+      "visitorUse": "short public-edge look",
+      "risks": [
+        "bank continuity unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-road-check",
+      "name": "แนวถนนหลวงแพ่งช่วงตะวันออก",
+      "candidateClass": "road_segment",
+      "basket": "mobility",
+      "sourceIds": [
+        "lpe-src-bma-road",
+        "lpe-src-bma-monitor"
+      ],
+      "lat": 13.710355,
+      "lon": 100.846523,
+      "coordinateSource": "official project scopes plus contained point",
+      "selected": false,
+      "storyUse": "put dated repair evidence beside present friction",
+      "visitorUse": "field-condition check",
+      "risks": [
+        "traffic, drainage, and footway pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-moto-stand",
+      "name": "จุดตรวจ last-mile ภายใน segment",
+      "candidateClass": "last_mile_check",
+      "basket": "arrival",
+      "sourceIds": [
+        "lpe-src-bma-moto"
+      ],
+      "lat": 13.710355,
+      "lon": 100.840902,
+      "coordinateSource": "polygon-contained check point; dated Wat Ratchakosa stand is a wider-area lead, not this exact queue point",
+      "selected": false,
+      "storyUse": "offer a live-check arrival question without moving the dated stand into the polygon",
+      "visitorUse": "verify local transport and return on site",
+      "risks": [
+        "availability, fare, and exact queue point unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-school-edge",
+      "name": "จุดตรวจ safeguarding ภายใน segment",
+      "candidateClass": "school_context_check",
+      "basket": "education",
+      "sourceIds": [
+        "lpe-src-mapcarta-wat"
+      ],
+      "lat": 13.705858,
+      "lon": 100.83528,
+      "coordinateSource": "polygon-contained research point; no school stop asserted",
+      "selected": false,
+      "storyUse": "retain a safeguarding basket without publishing a school route",
+      "visitorUse": "research only",
+      "risks": [
+        "no school identity or public stop cleared"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-road-west",
+      "name": "แนวถนนหลวงแพ่งด้านใน polygon",
+      "candidateClass": "road_segment",
+      "basket": "mobility",
+      "sourceIds": [
+        "lpe-src-bma-general"
+      ],
+      "lat": 13.710355,
+      "lon": 100.83528,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "compare road segments without claiming sameness",
+      "visitorUse": "route fallback",
+      "risks": [
+        "field audit pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-drainage-check",
+      "name": "จุดตรวจการระบายน้ำภาคสนาม",
+      "candidateClass": "infrastructure_check",
+      "basket": "friction",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "lat": 13.714853,
+      "lon": 100.840902,
+      "coordinateSource": "contained project-area point",
+      "selected": false,
+      "storyUse": "test dated repair rationale against current conditions",
+      "visitorUse": "research stop only",
+      "risks": [
+        "weather-dependent"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-community-scope",
+      "name": "จุดเตือนขอบเขตชุมชนกว้างกว่า segment",
+      "candidateClass": "scope_marker",
+      "basket": "orientation",
+      "sourceIds": [
+        "lpe-src-sac-community",
+        "lpe-src-onep-community"
+      ],
+      "lat": 13.705858,
+      "lon": 100.83528,
+      "coordinateSource": "contained reference point used for scope teaching",
+      "selected": false,
+      "storyUse": "keep source geographies separate",
+      "visitorUse": "orientation only",
+      "risks": [
+        "not a community entrance"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-flower-work-question",
+      "name": "จุดตั้งคำถามเรื่องงานดอกไม้แห้ง",
+      "candidateClass": "work_lead",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "lpe-src-onep-community"
+      ],
+      "lat": 13.705858,
+      "lon": 100.840902,
+      "coordinateSource": "contained reference point, exact workshop not asserted",
+      "selected": false,
+      "storyUse": "carry an evidence-led field question",
+      "visitorUse": "do not seek private workshops",
+      "risks": [
+        "current practice and public access unknown"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-return-south",
+      "name": "จุดกลับทางใต้",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "lpe-src-bma-road"
+      ],
+      "lat": 13.701361,
+      "lon": 100.83528,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "avoid crossing into unverified edges",
+      "visitorUse": "return cue",
+      "risks": [
+        "surface pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "lpe-cand-return-north",
+      "name": "จุดกลับช่วงโครงการถนน",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "lpe-src-bma-monitor"
+      ],
+      "lat": 13.71935,
+      "lon": 100.840902,
+      "coordinateSource": "contained project-context point",
+      "selected": false,
+      "storyUse": "preserve a short route",
+      "visitorUse": "return cue",
+      "risks": [
+        "not field-timed"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6/candidate-ledger.json"
+  }
+}

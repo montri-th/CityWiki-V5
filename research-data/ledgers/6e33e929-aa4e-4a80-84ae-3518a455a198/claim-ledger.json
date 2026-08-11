@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+  "claims": [
+    {
+      "claimId": "tlc-claim-district",
+      "atomicClaim": "สำนักงานเขตใช้ “ตลิ่งชัน” ในขนาดเขตและแยกแขวงภายในเขตออกเป็นหน่วยทางปกครอง ข้อมูลระดับเขตจึงไม่อาจบอกโดยลำพังว่าจุดหมายนี้หมายถึงแขวง สถานี ตลาด หรือพื้นที่เล็กส่วนใด",
+      "publicWording": "สำนักงานเขตใช้ “ตลิ่งชัน” ในขนาดเขตและแยกแขวงภายในเขตออกเป็นหน่วยทางปกครอง ข้อมูลระดับเขตจึงไม่อาจบอกโดยลำพังว่าจุดหมายนี้หมายถึงแขวง สถานี ตลาด หรือพื้นที่เล็กส่วนใด",
+      "claimType": "administrative_grain_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tlc-src-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district history scope"
+        },
+        {
+          "sourceId": "tlc-src-general",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district and khwaeng information"
+        }
+      ],
+      "geographicGrain": "district and khwaeng",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "administrative distinction only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-school",
+      "atomicClaim": "โรงเรียนวัดตลิ่งชันเป็นสถาบันหนึ่งที่ใช้ชื่อตลิ่งชัน ระเบียนนี้ระบุโรงเรียนเป็นสถาบันหนึ่ง แต่โรงเรียนไม่ใช่ทางผ่าน จุดถ่ายภาพ หรือขอบเขตของพื้นที่สาธารณะ",
+      "publicWording": "โรงเรียนวัดตลิ่งชันเป็นสถาบันหนึ่งที่ใช้ชื่อตลิ่งชัน ระเบียนนี้ระบุโรงเรียนเป็นสถาบันหนึ่ง แต่โรงเรียนไม่ใช่ทางผ่าน จุดถ่ายภาพ หรือขอบเขตของพื้นที่สาธารณะ",
+      "claimType": "institution_identity_and_safeguarding",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tlc-src-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "school record"
+        }
+      ],
+      "geographicGrain": "single school institution",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity only; no access",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-rail",
+      "atomicClaim": "ประกาศรัฐบาลลงวันที่ 19 พฤษภาคม 2569 เรียก “สถานีตลิ่งชัน” และ “สถานีตลาดน้ำตลิ่งชัน” เป็นคนละสถานีในโครงการสายสีแดงส่วนต่อขยาย และระบุแผนเริ่มงานกับระยะก่อสร้างในอนาคต จึงยังใช้เป็นบริการวันนี้ไม่ได้",
+      "publicWording": "ประกาศรัฐบาลลงวันที่ 19 พฤษภาคม 2569 เรียก “สถานีตลิ่งชัน” และ “สถานีตลาดน้ำตลิ่งชัน” เป็นคนละสถานีในโครงการสายสีแดงส่วนต่อขยาย และระบุแผนเริ่มงานกับระยะก่อสร้างในอนาคต จึงยังใช้เป็นบริการวันนี้ไม่ได้",
+      "claimType": "future_station_distinction",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tlc-src-rail-2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named stations and expected project schedule"
+        }
+      ],
+      "geographicGrain": "single future rail-extension project",
+      "freshnessStatus": "dated_2026_future_project",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated contract and future-plan wording only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-bts",
+      "atomicClaim": "สำนักการจราจรและขนส่งยังใช้ชื่อตลิ่งชันในงานศึกษาส่วนต่อขยายสายสีลมอีกโครงการหนึ่ง สถานีในงานศึกษานี้ต้องแยกจากสถานีรถไฟสายสีแดงและไม่ใช่บริการปัจจุบัน",
+      "publicWording": "สำนักการจราจรและขนส่งยังใช้ชื่อตลิ่งชันในงานศึกษาส่วนต่อขยายสายสีลมอีกโครงการหนึ่ง สถานีในงานศึกษานี้ต้องแยกจากสถานีรถไฟสายสีแดงและไม่ใช่บริการปัจจุบัน",
+      "claimType": "proposed_transit_project_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tlc-src-bts-study",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2026 study/consultation"
+        }
+      ],
+      "geographicGrain": "separate proposed transit project",
+      "freshnessStatus": "dated_2026_study",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "study status only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-maintenance",
+      "atomicClaim": "รายการเปิดทางน้ำไหลปี 2569 เป็นบันทึกงานตามจุดหรือช่วงในเขตตลิ่งชัน ไม่ใช่คำอธิบายสภาพน้ำ ทางเดิน หรือความเสี่ยงของพื้นที่ทั้งเขต",
+      "publicWording": "รายการเปิดทางน้ำไหลปี 2569 เป็นบันทึกงานตามจุดหรือช่วงในเขตตลิ่งชัน ไม่ใช่คำอธิบายสภาพน้ำ ทางเดิน หรือความเสี่ยงของพื้นที่ทั้งเขต",
+      "claimType": "dated_maintenance_scope",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tlc-src-drainage",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project ID 61981"
+        }
+      ],
+      "geographicGrain": "dated maintenance sites",
+      "freshnessStatus": "dated_2026_project",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project record only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-market",
+      "atomicClaim": "แพลตฟอร์มพื้นที่สาธารณะของกรุงเทพมหานครแยก “ตลาดน้ำตลิ่งชัน” เป็นสถานที่ในแขวงคลองชักพระ และแสดงพื้นที่ย่อยหลายจุดพร้อมช่องทางติดต่อผู้รับผิดชอบ ข้อมูลนี้บอกว่าตลาดเป็นหน่วยที่ต้องระบุเต็มชื่อ แต่ยังไม่ตอบเวลาเปิด ทางเข้า กติกาเรือ หรือผู้ดำเนินการในความหมายทางกฎหมาย",
+      "publicWording": "แพลตฟอร์มพื้นที่สาธารณะของกรุงเทพมหานครแยก “ตลาดน้ำตลิ่งชัน” เป็นสถานที่ในแขวงคลองชักพระ และแสดงพื้นที่ย่อยหลายจุดพร้อมช่องทางติดต่อผู้รับผิดชอบ ข้อมูลนี้บอกว่าตลาดเป็นหน่วยที่ต้องระบุเต็มชื่อ แต่ยังไม่ตอบเวลาเปิด ทางเข้า กติกาเรือ หรือผู้ดำเนินการในความหมายทางกฎหมาย",
+      "claimType": "official_market_listing_and_subspaces",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tlc-src-publicspace-market",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "place name, khwaeng, subspaces and responsible contact fields"
+        }
+      ],
+      "geographicGrain": "listed floating-market public-event subspaces",
+      "freshnessStatus": "live_2026_listing",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "listing and contact fields only; no operating/access inference",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "tlc-claim-unresolved",
+      "atomicClaim": "ก่อนใช้ “ตลิ่งชัน” เป็นจุดหมาย ต้องเติมคำว่าเขต แขวง สถานี ตลาดน้ำ หรือชื่อสถาบันให้ชัด เพราะแต่ละคำเปลี่ยนขนาด ทางเข้า และสถานะปัจจุบันของสิ่งที่จะไป",
+      "publicWording": "ก่อนใช้ “ตลิ่งชัน” เป็นจุดหมาย ต้องเติมคำว่าเขต แขวง สถานี ตลาดน้ำ หรือชื่อสถาบันให้ชัด เพราะแต่ละคำเปลี่ยนขนาด ทางเข้า และสถานะปัจจุบันของสิ่งที่จะไป",
+      "claimType": "unresolved_public_entity",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tlc-src-general",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "administrative units"
+        },
+        {
+          "sourceId": "tlc-src-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institution point"
+        },
+        {
+          "sourceId": "tlc-src-rail-2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate future station names"
+        },
+        {
+          "sourceId": "tlc-src-bts-study",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate proposed project"
+        }
+      ],
+      "geographicGrain": "cross-source resolution conclusion",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution guidance only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/6/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 4
+    }
+  ]
+}

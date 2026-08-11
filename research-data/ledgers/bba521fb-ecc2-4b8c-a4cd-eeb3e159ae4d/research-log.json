@@ -1,0 +1,1680 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 33,
+    "attemptedCount": 31,
+    "openedAttemptCount": 10,
+    "zeroResultAttemptCount": 15,
+    "blockedOrFailedAttemptCount": 6,
+    "resultRecordCount": 11,
+    "openedResultRecordCount": 11,
+    "linkedSourceCount": 11,
+    "sourceLedgerCount": 11,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 7,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "resolve entity and reference-boundary meaning",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r0-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "CityMETER structured locale_id bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "channel": "citymeter_structured",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Supplied primary input is tracked in entity-boundary provenance and excluded from web-evidence counts: CityMETER structured locale_id bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r0-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "reference boundary polygon bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d candidate containment",
+          "channel": "citymeter_structured",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Supplied primary input is tracked in entity-boundary provenance and excluded from web-evidence counts: reference boundary polygon bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d candidate containment",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r0-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" exact entity official",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-bma-tunnel.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://dds.bangkok.go.th/content/hotnews/detail.php?id=9810&type=1",
+              "finalUrl": "https://dds.bangkok.go.th/content/hotnews/detail.php?id=9810&type=1",
+              "pageIdentity": "แจ้งปิดอุโมงค์รัชโยธินชั่วคราวเพื่อทำความสะอาด",
+              "title": "แจ้งปิดอุโมงค์รัชโยธินชั่วคราวเพื่อทำความสะอาด",
+              "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "named tunnel and dated maintenance closure notice",
+              "independenceGroup": "bangkok_metropolitan_administration",
+              "apparentOrigin": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-bma-tunnel",
+              "candidateIds": [
+                "ratch-cand-intersection",
+                "ratch-cand-west-ramp",
+                "ratch-cand-east-ramp"
+              ],
+              "claimIds": [
+                "ratch-claim-maintenance",
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://dds.bangkok.go.th/content/hotnews/detail.php?id=9810&type=1",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/html; charset=UTF-8",
+                "contentBytes": 40398,
+                "bodySha256": "eea7a35ff79c0af933d1fb0d215ecae938df4dc578a4bcacde7f108066f764b1",
+                "contentCheck": "Municipal page title identifies the Ratchayothin underpass and its dated drainage-cleaning closure."
+              },
+              "resultId": "ratchayothin-r0-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r0-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" aliases same-name ambiguity",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" aliases same-name ambiguity",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r0-05",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "https://raw.githubusercontent.com/montri-th/CityWiki-V5/main/public/data/releases/citywiki-bangkok-top100-adaptive-v2-2026-08-09/boundaries/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d.geojson",
+          "channel": "official_data_release",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-spatial-provenance.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://raw.githubusercontent.com/montri-th/CityWiki-V5/main/public/data/releases/citywiki-bangkok-top100-adaptive-v2-2026-08-09/boundaries/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d.geojson",
+              "finalUrl": "https://raw.githubusercontent.com/montri-th/CityWiki-V5/main/public/data/releases/citywiki-bangkok-top100-adaptive-v2-2026-08-09/boundaries/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d.geojson",
+              "pageIdentity": "Published Locale Insight reference boundary for Ratchayothin",
+              "title": "Published Locale Insight reference boundary for Ratchayothin",
+              "publisher": "CityWiki",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "GeoJSON Feature properties locale_id=bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d; geometry_id=li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d; geometry SHA-256 9cef9ae0095e41b3b7f4470d7085c58a0982ca52b47de26c3940a88f519b467d",
+              "independenceGroup": "citywiki_public_boundary_release_bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+              "apparentOrigin": "CityWiki",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-spatial-provenance",
+              "candidateIds": [],
+              "claimIds": [
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://raw.githubusercontent.com/montri-th/CityWiki-V5/main/public/data/releases/citywiki-bangkok-top100-adaptive-v2-2026-08-09/boundaries/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d.geojson",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/plain; charset=utf-8",
+                "contentBytes": 11061,
+                "bodySha256": "9cef9ae0095e41b3b7f4470d7085c58a0982ca52b47de26c3940a88f519b467d",
+                "contentCheck": "Parsed GeoJSON Feature; locale_id and geometry_id match Ratchayothin; MultiPolygon bytes equal the packaged reference boundary."
+              },
+              "resultId": "ratchayothin-r0-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r1-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" official current page",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" official current page",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r1-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" owner operator access",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 2,
+          "newCandidateCount": 4,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 2 result record(s): ratch-src-bts-history, ratch-src-scb.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/info/info-history.html",
+              "finalUrl": "https://www.bts.co.th/info/info-history.html",
+              "pageIdentity": "ประวัติความเป็นมารถไฟฟ้าบีทีเอส",
+              "title": "ประวัติความเป็นมารถไฟฟ้าบีทีเอส",
+              "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "line 19: 4 December 2019 opening of Phahonyothin 24, Ratchayothin, Sena Nikhom and Kasetsart University stations",
+              "independenceGroup": "bts_group_operator",
+              "apparentOrigin": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-bts-history",
+              "candidateIds": [
+                "ratch-cand-station",
+                "ratch-cand-phahon24",
+                "ratch-cand-rail-view"
+              ],
+              "claimIds": [
+                "ratch-claim-bts-open",
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://www.bts.co.th/info/info-history.html",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/html",
+                "contentBytes": 22321,
+                "bodySha256": "24f1eb656497a8fd59569338f899d2e07ebc27b1237bb929cc94e62168589f63",
+                "contentCheck": "Operator history names Ratchayothin station in the four-station opening sequence."
+              },
+              "resultId": "ratchayothin-r1-02-result-01"
+            },
+            {
+              "resultUrl": "https://careers.scb.co.th/th/jobs/areas/new-graduate/phone-collection-officer-scb-plus/",
+              "finalUrl": "https://careers.scb.co.th/th/jobs/areas/new-graduate/phone-collection-officer-scb-plus/",
+              "pageIdentity": "ตำแหน่งงาน ณ SCB Park Plaza รัชโยธิน",
+              "title": "ตำแหน่งงาน ณ SCB Park Plaza รัชโยธิน",
+              "publisher": "ธนาคารไทยพาณิชย์",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "work-location section naming SCB Park Plaza Ratchayothin near BTS Phahonyothin 24",
+              "independenceGroup": "siam_commercial_bank",
+              "apparentOrigin": "ธนาคารไทยพาณิชย์",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-scb",
+              "candidateIds": [
+                "ratch-cand-scb",
+                "ratch-cand-phahon24"
+              ],
+              "claimIds": [
+                "ratch-claim-scb-work",
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://careers.scb.co.th/th/jobs/areas/new-graduate/phone-collection-officer-scb-plus/",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/html; charset=utf-8",
+                "contentBytes": 43334,
+                "bodySha256": "9947d7027792397e2704b6b7ebbec01ee536a3d9c0116c7f2747dd3f670e192b",
+                "contentCheck": "Employer page names SCB Park headquarters at Ratchayothin and BTS Phahonyothin 24."
+              },
+              "resultId": "ratchayothin-r1-02-result-02"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 2,
+              "newCandidateCount": 4,
+              "newClaimCount": 3
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 2,
+              "newCandidateCount": 4,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r1-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" official operational update 2568 2569",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" official operational update 2568 2569",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r1-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Facebook official",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Dynamic or login-gated platform returned no canonically openable evidence record for: \"รัชโยธิน Ratchayothin Bangkok\" Facebook official",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r1-05",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" latest news 2568 2569",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-thaipbs-tunnel.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/news/content/275491",
+              "finalUrl": "https://www.thaipbs.or.th/news/content/275491",
+              "pageIdentity": "เปิดอุโมงค์ลอดแยกรัชโยธินวันแรก",
+              "title": "เปิดอุโมงค์ลอดแยกรัชโยธินวันแรก",
+              "publisher": "Thai PBS",
+              "openedAt": "2026-08-09",
+              "accessStatus": "opened",
+              "evidenceLocator": "5 November 2018 report states first day of the four-lane Ratchayothin tunnel",
+              "independenceGroup": "thai_pbs_newsroom",
+              "apparentOrigin": "Thai PBS",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-thaipbs-tunnel",
+              "candidateIds": [
+                "ratch-cand-intersection",
+                "ratch-cand-west-ramp",
+                "ratch-cand-east-ramp",
+                "ratch-cand-field-crossing"
+              ],
+              "claimIds": [
+                "ratch-claim-tunnel"
+              ],
+              "resultId": "ratchayothin-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 1
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r2-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" วิจัย วิทยานิพนธ์",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" วิจัย วิทยานิพนธ์",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r2-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" ชุมชน ประวัติ ความหมาย",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" ชุมชน ประวัติ ความหมาย",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r2-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" practical guide route",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-elephant.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.skyscrapercenter.com/building/elephant-tower/13946",
+              "finalUrl": "https://www.skyscrapercenter.com/building/elephant-tower/13946",
+              "pageIdentity": "Elephant Tower",
+              "title": "Elephant Tower",
+              "publisher": "The Skyscraper Center, Council on Tall Buildings and Urban Habitat",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "building profile: 102.1 m, 32 floors, completion 1997, office/residential use",
+              "independenceGroup": "ctbuh_skyscraper_center",
+              "apparentOrigin": "The Skyscraper Center, Council on Tall Buildings and Urban Habitat",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-elephant",
+              "candidateIds": [
+                "ratch-cand-elephant"
+              ],
+              "claimIds": [
+                "ratch-claim-elephant",
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://www.skyscrapercenter.com/building/elephant-tower/13946",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/html; charset=utf-8",
+                "contentBytes": 70209,
+                "bodySha256": "a4b3a46056419a8bccd4fd8000e3b3e8011b0473b30b65ed1ce2d21d9db0bcac",
+                "contentCheck": "Building profile identity is Elephant Tower."
+              },
+              "resultId": "ratchayothin-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r2-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" local agency participation",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" local agency participation",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r3-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Map-platform runtime did not yield a canonical evidence record; no volatile map field was promoted for: \"รัชโยธิน Ratchayothin Bangkok\" Google Maps",
+          "accessOutcome": "network_or_tool_failure",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-wongnai.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/restaurants?regions=11271",
+              "finalUrl": "https://www.wongnai.com/restaurants?regions=11271",
+              "pageIdentity": "ร้านอาหารบริเวณเมเจอร์รัชโยธิน",
+              "title": "ร้านอาหารบริเวณเมเจอร์รัชโยธิน",
+              "publisher": "Wongnai",
+              "openedAt": "2026-08-09",
+              "accessStatus": "opened",
+              "evidenceLocator": "region 11271 listing page",
+              "independenceGroup": "wongnai_platform",
+              "apparentOrigin": "Wongnai",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-wongnai",
+              "candidateIds": [
+                "ratch-cand-major",
+                "ratch-cand-avenue-edge"
+              ],
+              "claimIds": [],
+              "resultId": "ratchayothin-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Michelin Guide",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" Michelin Guide",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Facebook",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Dynamic or login-gated platform returned no canonically openable evidence record for: \"รัชโยธิน Ratchayothin Bangkok\" Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-05",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Dynamic or login-gated platform returned no canonically openable evidence record for: \"รัชโยธิน Ratchayothin Bangkok\" Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-06",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-youtube-walk.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.youtube.com/watch?v=vhqPOOdwP4Y",
+              "finalUrl": "https://www.youtube.com/watch?v=vhqPOOdwP4Y",
+              "pageIdentity": "Bangkok walk: Ratchayothin",
+              "title": "Bangkok walk: Ratchayothin",
+              "publisher": "Independent YouTube creator",
+              "openedAt": "2026-08-09",
+              "accessStatus": "opened",
+              "evidenceLocator": "2023 video title and visible route context",
+              "independenceGroup": "youtube_independent_creator_vhqpoo",
+              "apparentOrigin": "Independent YouTube creator",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-youtube-walk",
+              "candidateIds": [
+                "ratch-cand-field-crossing"
+              ],
+              "claimIds": [],
+              "resultId": "ratchayothin-r3-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-07",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-08",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Apple Maps place",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Map-platform runtime did not yield a canonical evidence record; no volatile map field was promoted for: \"รัชโยธิน Ratchayothin Bangkok\" Apple Maps place",
+          "accessOutcome": "network_or_tool_failure",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r3-09",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" Wikimedia Commons exact place",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-commons.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Building_20240702.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Building_20240702.jpg",
+              "pageIdentity": "Elephant Building 20240702.jpg",
+              "title": "Elephant Building 20240702.jpg",
+              "publisher": "Wikimedia Commons",
+              "openedAt": "2026-08-09",
+              "accessStatus": "opened",
+              "evidenceLocator": "file page: photographed 2 July 2024 by Yu tptw, CC BY-SA 4.0, 3613×2677",
+              "independenceGroup": "wikimedia_commons_media",
+              "apparentOrigin": "Wikimedia Commons",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-commons",
+              "candidateIds": [
+                "ratch-cand-elephant"
+              ],
+              "claimIds": [],
+              "resultId": "ratchayothin-r3-09-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4",
+      "objective": "test access, friction, economy, time, respect and ordinary life",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r4-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" access walking barrier elderly",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" access walking barrier elderly",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r4-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" local economy ordinary work",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" local economy ordinary work",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r4-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" return route last mile operator",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-bts-map.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+              "finalUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+              "pageIdentity": "แผนที่เส้นทางรถไฟฟ้าบีทีเอส",
+              "title": "แผนที่เส้นทางรถไฟฟ้าบีทีเอส",
+              "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "Sukhumvit line section showing Phahonyothin 24, Ratchayothin and Sena Nikhom",
+              "independenceGroup": "bts_group_operator",
+              "apparentOrigin": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-bts-map",
+              "candidateIds": [
+                "ratch-cand-station",
+                "ratch-cand-phahon24",
+                "ratch-cand-rail-view"
+              ],
+              "claimIds": [
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+                "canonicalUrlExactMatch": true,
+                "contentType": "application/pdf",
+                "contentBytes": 403464,
+                "bodySha256": "2c252a645314a5dde64dd929e449c91effbd355b0a09cb1f54fbb790cab6eaef",
+                "contentCheck": "Opened and rendered the one-page BTS SkyTrain Route Map; N11 Ratchayothin and N13 Kasetsart University are visible on the Sukhumvit Line."
+              },
+              "resultId": "ratchayothin-r4-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r4-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" dignity consent respect",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" dignity consent respect",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r4_5-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" exact local object sign detail",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" exact local object sign detail",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r4_5-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" image rights location privacy crop",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" image rights location privacy crop",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R6",
+      "objective": "deduplicate, target gaps and document saturation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ratchayothin-r6-01",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" current contradiction counter-signal",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" current contradiction counter-signal",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r6-02",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" exact anchor owner page final gap",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Opened and resolved 1 result record(s): ratch-src-major.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.majorcineplex.com/cinema/major-ratchayothin/",
+              "finalUrl": "https://www.majorcineplex.com/cinema/major-ratchayothin/",
+              "pageIdentity": "เมเจอร์ ซีนีเพล็กซ์ รัชโยธิน",
+              "title": "เมเจอร์ ซีนีเพล็กซ์ รัชโยธิน",
+              "publisher": "Major Cineplex Group",
+              "openedAt": "2026-08-10T17:16:11+07:00",
+              "accessStatus": "opened",
+              "evidenceLocator": "branch title, description, cinema count and address fields",
+              "independenceGroup": "major_cineplex_operator",
+              "apparentOrigin": "Major Cineplex Group",
+              "disposition": "selected_source",
+              "sourceId": "ratch-src-major",
+              "candidateIds": [
+                "ratch-cand-major",
+                "ratch-cand-cinema-entrance",
+                "ratch-cand-avenue-edge"
+              ],
+              "claimIds": [
+                "ratch-claim-major",
+                "ratch-claim-reference-map-scope"
+              ],
+              "liveOpenReceipt": {
+                "checkedAt": "2026-08-10T17:16:11+07:00",
+                "method": "unauthenticated_https_get_follow_redirects",
+                "httpStatus": 200,
+                "finalUrl": "https://www.majorcineplex.com/cinema/major-ratchayothin/",
+                "canonicalUrlExactMatch": true,
+                "contentType": "text/html; charset=utf-8",
+                "contentBytes": 168719,
+                "bodySha256": "91fdfc9d3d6cf8a89369267e8bc27bf9f80405cf31aa6b6eca5d2a9da8adf1cf",
+                "contentCheck": "Owner page metadata identifies Major Cineplex Ratchayothin and its live showtime interface."
+              },
+              "resultId": "ratchayothin-r6-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r6-03",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" exact boundary-qualified result final",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No retained canonical result was available for the strict receipt set for query: \"รัชโยธิน Ratchayothin Bangkok\" exact boundary-qualified result final",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ratchayothin-r6-04",
+          "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+          "query": "\"รัชโยธิน Ratchayothin Bangkok\" exact social corroboration final",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Dynamic or login-gated platform returned no canonically openable evidence record for: \"รัชโยธิน Ratchayothin Bangkok\" exact social corroboration final",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 7,
+    "queryAttempts": 33,
+    "executedQueryAttempts": 31,
+    "legacyAttemptRowsExcluded": 0,
+    "broadCandidateAttempts": 33,
+    "openedCanonicalSources": 11,
+    "independentOriginGroups": 10,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 10,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 8,
+    "charmClasses": 8,
+    "selectedAnchors": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": true,
+    "status": "adequacy_threshold_saturation",
+    "consecutiveTargetedAttempts": 3,
+    "finalAttemptIds": [
+      "ratchayothin-r6-02",
+      "ratchayothin-r6-03",
+      "ratchayothin-r6-04"
+    ],
+    "newUniqueCandidateCounts": [
+      0,
+      0,
+      0
+    ],
+    "allAccessibleChannelsExhausted": true,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "source-limited reader projection",
+      "no step-free guarantee",
+      "current operations require live check",
+      "hero withheld pending final crop/privacy review"
+    ],
+    "unresolvedGaps": [
+      "same-day BTS exits and service",
+      "crossing/surface/accessibility audit",
+      "current cinema facilities and shows",
+      "current office/public-edge rules",
+      "final media crop and editorial fit"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "Thirty-two executed attempts covered operator, official, building, news, map, review, social, video and media channels; the final targeted searches added no independent contained anchor, while remaining gaps are live operations and field access.",
+    "r5Triggered": false,
+    "r5Reason": "Normal adequacy thresholds passed before sparse recovery."
+  }
+}

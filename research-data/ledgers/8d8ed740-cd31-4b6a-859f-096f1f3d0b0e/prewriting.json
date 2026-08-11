@@ -1,0 +1,522 @@
+{
+  "schemaVersion": "citywiki-prewriting-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "8d8ed740-cd31-4b6a-859f-096f1f3d0b0e",
+  "generationMode": "may_prompt_2_0_plus_citywiki_2_4_geometry_seeded_evidence_bound",
+  "readerContract": {
+    "primaryReader": "คนไทยเวลาจำกัดที่นัดเจอกันแถวสยามและอยากใช้ครึ่งวันอ่านถนนกับพื้นที่วัฒนธรรม โดยไม่วางเป้าหมายว่าจะเดินครบทุกห้าง",
+    "secondaryReader": "ผู้มาเยือนต่างชาติที่ต้องการเข้าใจว่าทำไมสยามเป็นทั้ง interchange ถนนของคนรุ่นใหม่ และพื้นที่ศิลปะสาธารณะ",
+    "mainJob": "เปลี่ยนสยามจากรายการห้างเป็นระบบเลือกเส้น: สถานีหนึ่งจุด ถนนหนึ่งแกน และวัฒนธรรมหนึ่งสมอ พร้อมข้อมูลเปิด/เดินทางที่ตรวจได้",
+    "mainAnxiety": "คนเยอะ เดินไกล งานหรือ Walking Street ไม่ตรงวัน และบทความที่สัญญาว่ามีโชว์ตลอดโดยเอารีวิวมาปนกับตารางทางการ",
+    "mainDecision": "วันนี้ควรใช้สยามเป็นถนนเดินกับ BACC/Lido หรือเป็นเพียงจุดนัดและเปลี่ยนรถ",
+    "mainActionAfterReading": "เลือกเพียงสองสมอ เช็ก BTS/BACC/ซอย 7/งานเฉพาะแยกกัน แล้วเว้นพื้นที่สำรองสำหรับพักหรือกลับสถานี"
+  },
+  "placeTruth": {
+    "literalIdentity": "locale รอบสถานีสยามที่รวมถนนแนวราบของ Siam Square, สถานี BTS, BACC, Lido Connect, พื้นที่แสดงสาธารณะ และชั้นค้าปลีกหลายรุ่น",
+    "visitorExpectation": "ย่านห้างใหญ่ ร้านเยอะ คนเยอะ และกิจกรรมคนรุ่นใหม่",
+    "expectationCorrection": "แกนของทริปนี้คือการอ่านสยามเป็นระบบเปลี่ยนสเกล: จากชานชาลาลงถนนแนวราบ จากถนนเข้าสู่โรงหนังที่ปรับใช้ใหม่ หรือข้ามไปพื้นที่ศิลปะสาธารณะ",
+    "deepestLocalSystem": "interchange-to-street-to-civic-culture network operated by different institutions with different live checks",
+    "strongestHumanDetail": "จุดแสดงด้านหน้าพารากอนมีขนาด 2×4 เมตร รองรับผู้แสดง 1–3 คน และมีกติกาไม่ให้ใช้ไฟฟ้า—เป็นรายละเอียดระดับคนของพื้นที่สาธารณะในย่านอาคารขนาดใหญ่",
+    "strongestSpatialDetail": "งานวิชาการและ PMCU ต่างชี้ให้เห็นถนนตาราง/อาคารแนวราบของ Siam Square ซึ่งอยู่เคียงกับระบบสถานีและอาคารขนาดใหญ่",
+    "honestDrawback": "ระยะและการเปลี่ยนระดับตลอด locale ยังไม่ได้ตรวจภาคสนาม; accessibility ที่ยืนยันชัดมีระดับอาคาร BACC แต่ยังไม่ใช่เส้นทางต่อเนื่องทั้งย่าน",
+    "localAgencyOrDignity": "ไม่เหมารวมคนหนุ่มสาว นักเรียน นักแสดง หรือผู้ใช้สถานีเป็น persona เดียว; บอกเฉพาะสิ่งที่ผู้ดูแลพื้นที่และหลักฐานปัจจุบันยืนยัน",
+    "mustNotDefineThePlace": "ห้างเดียว แบรนด์เดียว คำว่า youth culture โดยไม่มีหลักฐานประชากร หรือภาพเทศกาลที่ถูกทำให้เป็นบรรยากาศทุกวัน"
+  },
+  "experienceInventory": {
+    "supportedScenes": [
+      {
+        "sceneId": "si-scene-interchange",
+        "scene": "เริ่มที่ BTS สยามในฐานะจุดเปลี่ยนสเกล ไม่ใช่แค่ประตูห้าง",
+        "claimIds": [
+          "si-claim-locale-identity",
+          "si-claim-bts-current",
+          "si-claim-live-recheck"
+        ]
+      },
+      {
+        "sceneId": "si-scene-street",
+        "scene": "ลงไปอ่านถนนตาราง อาคารแนวราบ และซอย 7 ที่มีตาราง Walking Street ของตัวเอง",
+        "claimIds": [
+          "si-claim-open-air-form",
+          "si-claim-gridded-low-rise-form",
+          "si-claim-soi7-schedule"
+        ]
+      },
+      {
+        "sceneId": "si-scene-lido",
+        "scene": "ใช้ Lido Connect อ่านการปรับโรงหนังสู่พื้นที่ภาพยนตร์/การแสดง โดยไม่สัญญาโปรแกรม",
+        "claimIds": [
+          "si-claim-lido-reuse",
+          "si-claim-lido-bts-link"
+        ]
+      },
+      {
+        "sceneId": "si-scene-bacc",
+        "scene": "จบหรือเริ่มอีกฝั่งที่ BACC เพื่อให้พื้นที่ศิลปะสาธารณะเป็นสมอเทียบกับถนนพาณิชย์",
+        "claimIds": [
+          "si-claim-bacc-public-art",
+          "si-claim-bacc-hours",
+          "si-claim-bacc-accessibility",
+          "si-claim-public-commerce-seam"
+        ]
+      }
+    ],
+    "planningPrimitives": [
+      "BTS live check",
+      "Soi 7 day check",
+      "BACC hours/access features",
+      "Lido specific-program check",
+      "bookable-performance occurrence cap",
+      "special-event vs ordinary-day split",
+      "choose-two-anchors trip shape"
+    ],
+    "omittedUntilVerified": [
+      "exact Siam Square origin year",
+      "ordinary crowd/daypart",
+      "continuous step-free locale route",
+      "guaranteed street performance",
+      "generic PMCU calendar events",
+      "demographic persona claims"
+    ]
+  },
+  "storySpines": [
+    {
+      "spineId": "si-spine-1",
+      "title": "สยามไม่ใช่ห้างเดียว",
+      "thesis": "พาผู้อ่านเปลี่ยนสเกลจากสถานีลงถนนแนวราบ แล้วใช้จุดแสดง 2×4 เมตร ก่อนเลือกต่อไปยัง Lido หรือ BACC เพื่ออ่านระบบถนนและพื้นที่วัฒนธรรม [siam:1]",
+      "supportingClaimIds": [
+        "si-claim-locale-identity",
+        "si-claim-open-air-form",
+        "si-claim-gridded-low-rise-form"
+      ],
+      "readerPayoff": "ได้ trip shape ที่ตัดความล้นและตอบว่าควรหยุดตรงไหน",
+      "risk": "ห้ามทำให้ศิลปะเป็นเครื่องตกแต่งการค้า หรือกล่าวว่าทุกสถาบันร่วมมือกัน",
+      "rank": 1,
+      "status": "selected",
+      "score": {
+        "total": 90
+      },
+      "decisionRationale": "Alternative 1 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-bacc-visit",
+        "si-src-bts",
+        "si-src-chula-paper"
+      ]
+    },
+    {
+      "spineId": "si-spine-2",
+      "title": "จากชานชาลาสู่ถนนของคนเดิน",
+      "thesis": "ใช้สถานีเป็นประตูเข้า urban morphology ของ Siam Square และทำให้วัน/ตาราง Walking Street เป็นส่วนของเรื่อง ไม่ใช่ footnote [siam:2]",
+      "supportingClaimIds": [
+        "si-claim-open-air-form",
+        "si-claim-gridded-low-rise-form",
+        "si-claim-soi7-schedule"
+      ],
+      "readerPayoff": "การวางแผนสัมพันธ์กับรูปเมืองและเวลาจริง",
+      "risk": "ไม่สัญญาว่าทุกซอยเป็น pedestrianized หรือเข้าถึงได้ทุกคน",
+      "rank": 2,
+      "status": "rejected_evidence_cap",
+      "score": {
+        "total": 85
+      },
+      "decisionRationale": "Alternative 2 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-chula-paper"
+      ]
+    },
+    {
+      "spineId": "si-spine-3",
+      "title": "เวทีเล็กในย่านใหญ่",
+      "thesis": "เริ่มจากจุดแสดง 2×4 เมตรและผู้แสดง 1–3 คน เพื่อเปิดเรื่องว่าพื้นที่สาธารณะขนาดเล็กทำงานอย่างไรข้างระบบค้าปลีกขนาดใหญ่ [siam:3]",
+      "supportingClaimIds": [
+        "si-claim-gridded-low-rise-form",
+        "si-claim-soi7-schedule",
+        "si-claim-bts-current"
+      ],
+      "readerPayoff": "ภาพจำที่เฉพาะและหักมุมโดยไม่สร้างโชว์ที่ไม่มีหลักฐาน",
+      "risk": "bookable capability must never become occurrence or typical rhythm",
+      "rank": 3,
+      "status": "retained_alternative",
+      "score": {
+        "total": 80
+      },
+      "decisionRationale": "Alternative 3 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "si-src-chula-paper",
+        "si-src-pmcu-square",
+        "si-src-bts"
+      ]
+    },
+    {
+      "spineId": "si-spine-4",
+      "title": "สองสมอก็พอ",
+      "thesis": "เปลี่ยนความล้นของสยามเป็นกติกาเลือกหนึ่งแกนถนนและหนึ่งพื้นที่วัฒนธรรม โดยใช้ BTS เป็นจุดเริ่มและจุดกลับ [siam:4]",
+      "supportingClaimIds": [
+        "si-claim-soi7-schedule",
+        "si-claim-bts-current",
+        "si-claim-bacc-hours"
+      ],
+      "readerPayoff": "ได้ decision rule ที่ช่วยคนเวลาจำกัดโดยไม่บังคับให้เดินครบทุกห้าง",
+      "risk": "โครงเลือกสองสมอใช้ได้กับหลายย่านและยังไม่เฉพาะสยามพอหากไม่มีฉากถนนกับสถาบันจริง",
+      "rank": 4,
+      "trialStatus": "rejected",
+      "trialScore": {
+        "evidenceFit": 5,
+        "placeSpecificity": 3,
+        "readerUsefulness": 5,
+        "emotionalPull": 2,
+        "dignitySafety": 5,
+        "total": 20,
+        "max": 25
+      },
+      "rejectionReason": "เก็บเป็น trip-shape rule แต่ไม่ใช้เป็น spine หลัก เพราะ utility เด่นกว่าตัวตนและเสน่ห์เฉพาะสยาม",
+      "status": "retained_alternative",
+      "score": {
+        "total": 75
+      },
+      "decisionRationale": "Alternative 4 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-bts",
+        "si-src-bacc-visit"
+      ]
+    },
+    {
+      "spineId": "si-spine-5",
+      "title": "วันเทศกาลไม่ใช่วันธรรมดา",
+      "thesis": "เริ่มจากตัวเลขสงกรานต์หกวันแล้วหักกลับสู่อาคารแนวราบ ตาราง Walking Street และพื้นที่แสดงที่เปิดให้จองแต่ไม่รับรองการเกิดโชว์ [siam:5]",
+      "supportingClaimIds": [
+        "si-claim-bts-current",
+        "si-claim-bacc-hours",
+        "si-claim-bacc-public-art"
+      ],
+      "readerPayoff": "ช่วยแยกภาพข่าวขนาดใหญ่จากเงื่อนไขของวันธรรมดาอย่างเป็นรูปธรรม",
+      "risk": "ตัวเลข event outlier อาจยึดพื้นที่เปิดเรื่องมากเกินไปและทำให้ชีวิตปกติถูกนิยามผ่านข้อยกเว้น",
+      "rank": 5,
+      "trialStatus": "rejected",
+      "trialScore": {
+        "evidenceFit": 5,
+        "placeSpecificity": 5,
+        "readerUsefulness": 4,
+        "emotionalPull": 3,
+        "dignitySafety": 3,
+        "total": 20,
+        "max": 25
+      },
+      "rejectionReason": "เหมาะเป็น honesty cap ในตอนท้าย แต่ไม่ใช้เป็น spine เพราะ special-event frame จะกลบระบบสถานี–ถนน–วัฒนธรรม",
+      "status": "retained_alternative",
+      "score": {
+        "total": 70
+      },
+      "decisionRationale": "Alternative 5 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "si-src-bts",
+        "si-src-bacc-visit",
+        "si-src-bacc-about"
+      ]
+    }
+  ],
+  "hookTrials": [
+    {
+      "hookId": "si-hook-1",
+      "text": "สยามดูเหมือนห้างหลายหลัง จนคุณลองเดินมันเหมือนเมืองหนึ่งบล็อกต่อครั้ง",
+      "status": "selected_evidence_bound",
+      "supportingClaimIds": [
+        "si-claim-locale-identity"
+      ],
+      "why": "Corrects expectation and supports choose-two-anchors planning without inventing behavior.",
+      "class": "expectation_flip",
+      "decisionRationale": "Trial 1 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-bacc-visit",
+        "si-src-bts"
+      ]
+    },
+    {
+      "hookId": "si-hook-2",
+      "text": "ใต้ชานชาลาสยาม มีถนนแนวราบที่ไม่ยอมให้ย่านนี้ถูกย่อเป็นทางเข้าห้าง",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "si-claim-open-air-form",
+        "si-claim-gridded-low-rise-form"
+      ],
+      "why": "Specific to station/street relationship and evidence-backed form.",
+      "class": "ordinary_detail",
+      "decisionRationale": "Trial 2 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-chula-paper"
+      ]
+    },
+    {
+      "hookId": "si-hook-3",
+      "text": "พื้นที่แสดง 2×4 เมตรบอกเรื่องสยามได้พอ ๆ กับอาคารขนาดใหญ่—ถ้าเราไม่รีบสมมติว่าจะมีโชว์",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "si-claim-gridded-low-rise-form",
+        "si-claim-soi7-schedule",
+        "si-claim-bts-current"
+      ],
+      "why": "Excellent small-true-thing hook with an honesty cap.",
+      "class": "name_tension",
+      "decisionRationale": "Trial 3 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "si-src-chula-paper",
+        "si-src-pmcu-square",
+        "si-src-bts"
+      ]
+    },
+    {
+      "hookId": "si-hook-4",
+      "text": "สยามไม่ได้ขาดตัวเลือก; สิ่งที่ขาดคือเหตุผลว่าจะหยุดตรงไหน",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "si-claim-soi7-schedule"
+      ],
+      "why": "Strong reader utility but less place-specific.",
+      "class": "spatial_relation",
+      "decisionRationale": "Trial 4 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "si-src-pmcu-square"
+      ]
+    },
+    {
+      "hookId": "si-hook-5",
+      "text": "ถนน โรงหนังเก่า และหอศิลป์สาธารณะอยู่ใน locale เดียวกัน แต่เปิดคนละเวลาและเล่าเมืองคนละแบบ",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "si-claim-bts-current",
+        "si-claim-bacc-hours"
+      ],
+      "why": "Good transition; avoid implying a tested walking order.",
+      "class": "governance_detail",
+      "decisionRationale": "Trial 5 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "si-src-bts",
+        "si-src-bacc-visit"
+      ]
+    },
+    {
+      "hookId": "si-hook-6",
+      "text": "คน 1.53 ล้านในหกวันสงกรานต์บอกขนาดของเทศกาล แต่ยังไม่บอกว่าสยามวันธรรมดารู้สึกอย่างไร",
+      "status": "retained_evidence_bound",
+      "score": {
+        "evidenceFit": 5,
+        "placeSpecificity": 5,
+        "readerPull": 4,
+        "identityCoverage": 1,
+        "total": 15,
+        "max": 20
+      },
+      "why": "หักความเข้าใจผิดได้ดี แต่ event outlier ไม่ควรเป็นประตูเข้าตัวตนปกติของ locale",
+      "class": "dated_layer",
+      "decisionRationale": "Trial 6 keeps a distinct local detail while respecting the claim cap.",
+      "supportingClaimIds": [
+        "si-claim-bacc-hours",
+        "si-claim-bacc-public-art",
+        "si-claim-bacc-accessibility"
+      ],
+      "sourceIds": [
+        "si-src-bacc-visit",
+        "si-src-bacc-about"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-7",
+      "text": "สยาม: BACC อธิบายตนเองเป็นพื้นที่ศิลปะและวัฒนธรรมสาธารณะ และเล่าประวัติการผลักดันทางพลเมืองกับโถงกลางไว้ในประวัติสถาบัน—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 7 อย่างไร",
+      "reason": "Trial 7 tests the reader pull of si-claim-bacc-public-art without adding route or operation claims.",
+      "class": "respect_cue",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 7 tests the reader pull of si-claim-bacc-public-art without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-bacc-public-art"
+      ],
+      "sourceIds": [
+        "si-src-bacc-about"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-8",
+      "text": "สยาม: BACC ระบุรถเข็นให้ยืมเมื่อร้องขอ ห้องน้ำสำหรับรถเข็นทุกชั้น คุณลักษณะของลิฟต์ และลิฟต์จากทางเข้าฝั่ง BTS—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 8 อย่างไร",
+      "reason": "Trial 8 tests the reader pull of si-claim-bacc-accessibility without adding route or operation claims.",
+      "class": "reader_decision",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 8 tests the reader pull of si-claim-bacc-accessibility without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-bacc-accessibility",
+        "si-claim-bacc-national-stadium-return"
+      ],
+      "sourceIds": [
+        "si-src-bacc-visit"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-9",
+      "text": "สยาม: BACC ระบุว่าทางเข้าชั้น 3 เชื่อมกับ BTS สนามกีฬาแห่งชาติ—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 9 อย่างไร",
+      "reason": "Trial 9 tests the reader pull of si-claim-bacc-national-stadium-return without adding route or operation claims.",
+      "class": "human_work",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 9 tests the reader pull of si-claim-bacc-national-stadium-return without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-bacc-national-stadium-return",
+        "si-claim-lido-reuse",
+        "si-claim-lido-bts-link"
+      ],
+      "sourceIds": [
+        "si-src-bacc-visit",
+        "si-src-lido-about",
+        "si-src-pmcu-history",
+        "si-src-lido-contact"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-10",
+      "text": "สยาม: ผู้ดูแล Lido Connect ระบุว่าโรงภาพยนตร์เดิมถูกปรับเป็นพื้นที่สร้างสรรค์และไลฟ์สไตล์ที่รองรับภาพยนตร์กับการแสดงสด—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 10 อย่างไร",
+      "reason": "Trial 10 tests the reader pull of si-claim-lido-reuse without adding route or operation claims.",
+      "class": "threshold_question",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 10 tests the reader pull of si-claim-lido-reuse without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-lido-reuse"
+      ],
+      "sourceIds": [
+        "si-src-lido-about",
+        "si-src-pmcu-history"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-11",
+      "text": "สยาม: หน้าติดต่อของ Lido Connect แนะนำผู้มาเยือนจาก BTS สยาม ทางออก 2—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 11 อย่างไร",
+      "reason": "Trial 11 tests the reader pull of si-claim-lido-bts-link without adding route or operation claims.",
+      "class": "scale_contrast",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 11 tests the reader pull of si-claim-lido-bts-link without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-lido-bts-link",
+        "si-claim-busking-capability"
+      ],
+      "sourceIds": [
+        "si-src-lido-contact",
+        "si-src-bma-publicspace"
+      ]
+    },
+    {
+      "hookId": "siam-hook-added-12",
+      "text": "สยาม: กทม—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 12 อย่างไร",
+      "reason": "Trial 12 tests the reader pull of si-claim-busking-capability without adding route or operation claims.",
+      "class": "honest_limit",
+      "status": "rejected_evidence_cap",
+      "decisionRationale": "Trial 12 tests the reader pull of si-claim-busking-capability without adding route or operation claims.",
+      "supportingClaimIds": [
+        "si-claim-busking-capability",
+        "si-claim-retail-layers",
+        "si-claim-event-not-normal"
+      ],
+      "sourceIds": [
+        "si-src-bma-publicspace",
+        "si-src-siam-center",
+        "si-src-siam-discovery",
+        "si-src-nation-songkran"
+      ]
+    }
+  ],
+  "selectedStorySpineId": "si-spine-1",
+  "selectedHookId": "si-hook-1",
+  "routeSpine": {
+    "thesis": "withheld_until_arrival_crossing_surface_threshold_return_and_current_operation_are_known",
+    "routeWithheld": true,
+    "selectedCandidateIds": [],
+    "arrivalLogic": "not_published",
+    "returnLogic": "not_published",
+    "mainFriction": "current access and end-to-end return are not known"
+  },
+  "smallTrueThings": [
+    {
+      "smallTrueThingId": "siam-truth-1",
+      "text": "สยามในหน้านี้ไม่ได้หมายถึงห้างเดียว แต่รวมถนนสยามสแควร์ สถานี BTS สยาม BACC และอาคารค้าปลีกกับวัฒนธรรมหลายแห่งที่มีผู้ดูแลคนละราย",
+      "claimId": "si-claim-locale-identity",
+      "class": "expectation_flip",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-2",
+      "text": "PMCU อธิบายสยามสแควร์เป็นย่านร้านแนวราบแบบเปิดโล่ง จึงควรอ่านหัวใจของพื้นที่ในระดับถนน ไม่ใช่เพียงทางเชื่อมเข้าอาคาร",
+      "claimId": "si-claim-open-air-form",
+      "class": "ordinary_detail",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-3",
+      "text": "บทความสถาปัตยกรรมของจุฬาลงกรณ์มหาวิทยาลัยอธิบายสยามสแควร์ด้วยผังถนนตารางและอาคารแนวราบที่เคยรวมร้าน สำนักงาน และโรงภาพยนตร์บนที่ดินมหาวิทยาลัยใต้ถนนพระรามที่ 1",
+      "claimId": "si-claim-gridded-low-rise-form",
+      "class": "name_tension",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-4",
+      "text": "หน้า PMCU ระบุสยามสแควร์ซอย 7 เป็น Walking Street วันศุกร์–อาทิตย์; ตารางนี้บอกวันที่ซอยจัดเป็น Walking Street ส่วนกิจกรรมและผู้แสดงขึ้นกับโปรแกรมของวันนั้น",
+      "claimId": "si-claim-soi7-schedule",
+      "class": "spatial_relation",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-5",
+      "text": "ข้อมูลของผู้ให้บริการ BTS ณ วันที่ 9 สิงหาคม 2569 ระบุเวลาบริการของระบบ 05:00–01:00 และแยกเวลาเที่ยวสุดท้ายจากสยามตามทิศทาง; เวลาแต่ละทิศจึงไม่ควรถูกรวมเป็นตัวเลขเดียว",
+      "claimId": "si-claim-bts-current",
+      "class": "governance_detail",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-6",
+      "text": "BACC ระบุเวลาเปิดอังคาร–อาทิตย์ 10:00–20:00 ปิดวันจันทร์ ช่วงปีใหม่ และสงกรานต์ และเข้าชมทั่วไปฟรียกเว้นงานพิเศษ; ประกาศเฉพาะงานอาจต่างออกไป",
+      "claimId": "si-claim-bacc-hours",
+      "class": "dated_layer",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-7",
+      "text": "BACC อธิบายตนเองเป็นพื้นที่ศิลปะและวัฒนธรรมสาธารณะ และเล่าประวัติการผลักดันทางพลเมืองกับโถงกลางไว้ในประวัติสถาบัน; ข้อความนี้ไม่ได้พูดแทนผลของทุกโปรแกรม",
+      "claimId": "si-claim-bacc-public-art",
+      "class": "respect_cue",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-8",
+      "text": "BACC ระบุรถเข็นให้ยืมเมื่อร้องขอ ห้องน้ำสำหรับรถเข็นทุกชั้น คุณลักษณะของลิฟต์ และลิฟต์จากทางเข้าฝั่ง BTS; รายการระดับอาคารนี้ไม่ครอบคลุมทางต่อเนื่องทั่วสยาม",
+      "claimId": "si-claim-bacc-accessibility",
+      "class": "reader_decision",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-9",
+      "text": "BACC ระบุว่าทางเข้าชั้น 3 เชื่อมกับ BTS สนามกีฬาแห่งชาติ; การเชื่อมนี้เป็นข้อมูลของอาคารและสถานี ไม่ได้บอกว่าช่วงถนนจากสยามไร้ขั้นต่อเนื่อง",
+      "claimId": "si-claim-bacc-national-stadium-return",
+      "class": "human_work",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "siam-truth-10",
+      "text": "ผู้ดูแล Lido Connect ระบุว่าโรงภาพยนตร์เดิมถูกปรับเป็นพื้นที่สร้างสรรค์และไลฟ์สไตล์ที่รองรับภาพยนตร์กับการแสดงสด; ความสามารถของสถานที่ไม่ใช่ตารางงานเฉพาะวัน",
+      "claimId": "si-claim-lido-reuse",
+      "class": "threshold_question",
+      "status": "publishable_supported"
+    }
+  ],
+  "nonTransferableSentences": [
+    "สยามในหน้านี้ไม่ได้หมายถึงห้างเดียว แต่รวมถนนสยามสแควร์ สถานี BTS สยาม BACC และอาคารค้าปลีกกับวัฒนธรรมหลายแห่งที่มีผู้ดูแลคนละราย",
+    "PMCU อธิบายสยามสแควร์เป็นย่านร้านแนวราบแบบเปิดโล่ง จึงควรอ่านหัวใจของพื้นที่ในระดับถนน ไม่ใช่เพียงทางเชื่อมเข้าอาคาร",
+    "บทความสถาปัตยกรรมของจุฬาลงกรณ์มหาวิทยาลัยอธิบายสยามสแควร์ด้วยผังถนนตารางและอาคารแนวราบที่เคยรวมร้าน สำนักงาน และโรงภาพยนตร์บนที่ดินมหาวิทยาลัยใต้ถนนพระรามที่ 1",
+    "หน้า PMCU ระบุสยามสแควร์ซอย 7 เป็น Walking Street วันศุกร์–อาทิตย์; ตารางนี้บอกวันที่ซอยจัดเป็น Walking Street ส่วนกิจกรรมและผู้แสดงขึ้นกับโปรแกรมของวันนั้น"
+  ],
+  "draftGate": {
+    "status": "pass",
+    "outputType": "source_limited_planning_draft",
+    "indexPolicy": "noindex",
+    "publicationAuthorized": false,
+    "routeWithheld": true
+  }
+}

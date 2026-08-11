@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+  "claims": [
+    {
+      "claimId": "brk-claim-house-museum",
+      "atomicClaim": "Bangkok Learning City ระบุว่าพิพิธภัณฑ์ชาวบางกอกเกิดจากบ้านพักเดิมที่มอบให้เป็นพิพิธภัณฑ์ ณ 273 ซอยเจริญกรุง 43; บ้านหนึ่งหลังจึงเป็นเลนส์ชีวิตประจำวัน ไม่ใช่ตัวแทนทุกครัวเรือนในบางรัก",
+      "publicWording": "Bangkok Learning City ระบุว่าพิพิธภัณฑ์ชาวบางกอกเกิดจากบ้านพักเดิมที่มอบให้เป็นพิพิธภัณฑ์ ณ 273 ซอยเจริญกรุง 43; บ้านหนึ่งหลังจึงเป็นเลนส์ชีวิตประจำวัน ไม่ใช่ตัวแทนทุกครัวเรือนในบางรัก",
+      "claimType": "house_museum_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "brk-src-learning",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institution and address"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named museum house",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "one museum identity; no whole-area household claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "brk-claim-hours-cap",
+      "atomicClaim": "หน้าปัจจุบันของเมืองลงเวลาอังคาร–อาทิตย์ 09:00–16:00 แต่การปิดพิเศษ กฎถ่ายภาพ และการเข้าถึงภายในบ้านยังต้องตรวจในวันที่ไป",
+      "publicWording": "หน้าปัจจุบันของเมืองลงเวลาอังคาร–อาทิตย์ 09:00–16:00 แต่การปิดพิเศษ กฎถ่ายภาพ และการเข้าถึงภายในบ้านยังต้องตรวจในวันที่ไป",
+      "claimType": "listed_hours_with_recheck",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "brk-src-learning",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "listed days and hours"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "museum operator-style listing",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "listed hours only; recheck required",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "brk-claim-district-history",
+      "atomicClaim": "หน้าเขตบางรักที่ปรับปรุงล่าสุด 11 มีนาคม 2561 เก็บบริบทอาคารและสิ่งจัดแสดงไว้ ส่วนรายงานเมืองเดือนมีนาคม 2568 วางพิพิธภัณฑ์ในระบบความรู้เมือง; ทั้งสองชิ้นไม่ควรชนะหน้าปัจจุบันเรื่องการเปิด",
+      "publicWording": "หน้าเขตบางรักที่ปรับปรุงล่าสุด 11 มีนาคม 2561 เก็บบริบทอาคารและสิ่งจัดแสดงไว้ ส่วนรายงานเมืองเดือนมีนาคม 2568 วางพิพิธภัณฑ์ในระบบความรู้เมือง; ทั้งสองชิ้นไม่ควรชนะหน้าปัจจุบันเรื่องการเปิด",
+      "claimType": "dated_museum_context_layers",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "brk-src-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "older building and exhibit context"
+        },
+        {
+          "sourceId": "brk-src-museum-study",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "city museum-system context"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "named museum plus citywide system",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated context; not current operation",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "brk-claim-postal-contrast",
+      "atomicClaim": "TCDC ยืนยันว่าตึกไปรษณีย์กลางเป็นสถาบันอีกแห่งที่มีผู้ดูแลและเวลาของตนเอง; ใช้เป็นเพียงฉากเปรียบเทียบให้บ้านหลังเล็กเด่นขึ้น ไม่ใช่ภาพหลักหรือเส้นทางเชื่อมที่รับรองแล้ว",
+      "publicWording": "TCDC บอกว่าตึกไปรษณีย์กลางเป็นสถาบันอีกแห่งที่มีผู้ดูแลและเวลาของตนเอง; ใช้เป็นเพียงฉากเปรียบเทียบให้บ้านหลังเล็กเด่นขึ้น ไม่ใช่ภาพหลักหรือเส้นทางเชื่อมที่รู้ว่าใช้ได้",
+      "claimType": "nearby_institution_contrast",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "brk-src-tcdc-postal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institution and hours"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "separate nearby institution",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "contrast only; no route or shared access",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "brk-claim-vendor-programme",
+      "atomicClaim": "โครงการ Re-Vendor: CK32 ที่เผยแพร่ 9 สิงหาคม 2568 รายงานการทำงานกับผู้ค้า 17 รายเพื่อทดลองการอยู่ร่วมกันบนทางเท้า; เป็นคำบอกเล่าของเจ้าของโครงการตามวัน ไม่ใช่ผลประเมินว่าทางเท้าบางรักทั้งหมดดีขึ้นแล้ว",
+      "publicWording": "โครงการ Re-Vendor: CK32 ที่เผยแพร่ 9 สิงหาคม 2568 รายงานการทำงานกับผู้ค้า 17 รายเพื่อทดลองการอยู่ร่วมกันบนทางเท้า; เป็นคำบอกเล่าของเจ้าของโครงการตามวัน ไม่ใช่ผลประเมินว่าทางเท้าบางรักทั้งหมดดีขึ้นแล้ว",
+      "claimType": "dated_programme_owner_account",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "brk-src-cea-vendor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "programme scope and 17 vendors"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "programme-defined Charoen Krung 32 frontage",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "self-reported programme context; no whole-area outcome",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "brk-claim-synthesis",
+      "atomicClaim": "บางรักฉบับนี้อ่านเมืองจากบ้านและของใช้ขนาดเล็ก โดยให้ตึกไปรษณีย์ อาสนวิหาร และงานต่อรองบนทางเท้าเป็นบริบทของสถาบันที่มีผู้ดูแลคนละคน; ความใกล้ไม่รวมสิทธิ์เข้าถึงหรือทำให้เกิดเส้นเที่ยว",
+      "publicWording": "บางรักฉบับนี้อ่านเมืองจากบ้านและของใช้ขนาดเล็ก โดยให้ตึกไปรษณีย์ อาสนวิหาร และงานต่อรองบนทางเท้าเป็นบริบทของสถาบันที่มีผู้ดูแลคนละคน; ความใกล้ไม่รวมสิทธิ์เข้าถึงหรือทำให้เกิดเส้นเที่ยว",
+      "claimType": "evidence_bound_small_house_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "brk-src-learning",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "house museum identity"
+        },
+        {
+          "sourceId": "brk-src-tcdc-postal",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "separate institution"
+        },
+        {
+          "sourceId": "brk-src-cea-vendor",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "pavement programme"
+        },
+        {
+          "sourceId": "brk-src-cathedral",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "living worship context"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "focused institution-and-ordinary-life story frame",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "editorial synthesis; no route or total-area identity",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

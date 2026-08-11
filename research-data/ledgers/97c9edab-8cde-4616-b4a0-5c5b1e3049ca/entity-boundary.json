@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "97c9edab-8cde-4616-b4a0-5c5b1e3049ca",
+  "locale": {
+    "rank": 35,
+    "slug": "misagavan",
+    "preferredNameTh": "มิสกวัน",
+    "preferredNameEn": "Misagavan"
+  },
+  "entityResolution": {
+    "preferredNameTh": "มิสกวัน",
+    "preferredNameEn": "Misagavan",
+    "aliases": [
+      "มิสกวัน",
+      "สวนมิสกวัน",
+      "แยกสวนมิสกวัน",
+      "แยกมิสกวัน",
+      "Misagavan",
+      "Misakawan",
+      "Suan Misakawan"
+    ],
+    "semanticFeature": "unresolved name spanning a road junction, historical setting, present institutions and outside collisions",
+    "sameNameConfusions": [
+      "The Suan Misakawan intersection is not automatically a neighbourhood.",
+      "The former royal-theatre setting is not a surviving attraction by default.",
+      "Suan Misakawan School in Ratchathewi is a separate entity.",
+      "Parusakawan Palace is adjacent context, not a substitute."
+    ],
+    "status": "entity_resolution_required_multiple_non_equivalent_referents",
+    "evidenceSourceIds": [
+      "mis-src-prd-traffic",
+      "mis-src-bma-stat",
+      "mis-src-prd-history",
+      "mis-src-gazette-route",
+      "mis-src-onesqa-school",
+      "mis-src-commons-1910"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:97c9edab-8cde-4616-b4a0-5c5b1e3049ca",
+    "geometryPath": "../../boundaries/97c9edab-8cde-4616-b4a0-5c5b1e3049ca.geojson",
+    "geometrySha256": "2cb2ae908c9d7b300bda2092dfb4ac4a189aa199dd84cc1d54d3dee9113f666c",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.505442,
+      13.76114,
+      100.515068,
+      13.769636
+    ],
+    "bboxWSEN": [
+      100.505442,
+      13.76114,
+      100.515068,
+      13.769636
+    ],
+    "centroid": {
+      "lon": 100.510372,
+      "lat": 13.765912,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The supplied shape cannot decide which of the non-equivalent names was intended."
+  ]
+}

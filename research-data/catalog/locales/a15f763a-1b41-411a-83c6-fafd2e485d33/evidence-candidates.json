@@ -1,0 +1,1912 @@
+{
+  "locale": {
+    "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+    "rank": 52,
+    "slug": "lat-mayom",
+    "name": {
+      "th": "ลัดมะยม",
+      "en": "Lat Mayom"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json",
+    "researchLog": "research-data/ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json",
+    "claimLedger": "research-data/ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "lat-src-dit",
+      "publisher": "กรมการค้าภายใน",
+      "title": "ตลาดน้ำคลองลัดมะยม",
+      "url": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ตลาดน้ำคลองลัดมะยมในฐานะตลาดที่มีชื่อเฉพาะ",
+        "en": "Khlong Lat Mayom Floating Market as a distinct named market"
+      }
+    },
+    {
+      "id": "lat-src-sac",
+      "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+      "title": "คลองลัดมะยม",
+      "url": "https://wikicommunity.sac.or.th/community/675",
+      "sourceType": "grade_B__community_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชุมชน คลอง และตลาดที่เกี่ยวข้องกันแต่เป็นคนละหน่วย",
+        "en": "Community, canal and market as related but distinct place types"
+      }
+    },
+    {
+      "id": "lat-src-bma-monitor",
+      "publisher": "กรุงเทพมหานคร",
+      "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+      "url": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "การใช้ชื่อชุมชนและตลาดแยกกันในระเบียนกรุงเทพมหานคร",
+        "en": "Separate community and market name use in a Bangkok record"
+      }
+    },
+    {
+      "id": "lat-src-tat",
+      "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+      "title": "E-Brochure Bangkok",
+      "url": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+      "sourceType": "grade_B__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ตลาดน้ำในฐานะจุดหมายตามเอกสารท่องเที่ยว",
+        "en": "Floating market as a tourism referent"
+      }
+    },
+    {
+      "id": "lat-src-nrct",
+      "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+      "title": "งานศึกษาชุมชนคลองลัดมะยม",
+      "url": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+      "sourceType": "grade_A__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "งานศึกษากระบวนการชุมชนภายในกลุ่มตัวอย่างขนาดเล็ก",
+        "en": "Small-sample study of a community process"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "lat-claim-collision",
+      "claimText": "คำว่า “ลัดมะยม” อยู่ในชื่อคลอง ชุมชน และตลาดน้ำคนละหน่วย ทั้งสามเกี่ยวข้องกันแต่ไม่มีผู้ดูแล ทางเข้า หรือขอบเขตเดียวกัน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-dit",
+        "lat-src-sac"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lat-claim-market-road",
+      "claimText": "กรมการค้าภายในระบุว่าตลาดน้ำคลองลัดมะยมอยู่ริมคลองและมีถนนบางระมาดตัดผ่านกลางตลาด รายละเอียดนี้อธิบายเฉพาะโครงสร้างของตลาด ไม่ได้ทำให้ชื่อ “ลัดมะยม” ทั้งหมดหมายถึงตลาด",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-dit"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lat-claim-community-author",
+      "claimText": "วิกิชุมชนฉบับวันที่ 26 พฤษภาคม 2566 แยกชุมชน คลอง ตลาด และบางระมาดไว้คนละบริบท จึงช่วยเห็นความสัมพันธ์ของชื่อได้ แต่เป็นประวัติที่มีผู้เขียนและวันที่ ไม่ใช่ขอบเขตทางกฎหมายหรือความเห็นร่วมของคนปัจจุบัน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-sac"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lat-claim-study-cap",
+      "claimText": "งานวิจัยปี 2557 สัมภาษณ์เชิงคุณภาพเจ็ดคนที่คัดตามบทบาท ข้อค้นพบจึงอยู่ในกลุ่มและช่วงเวลานั้น ไม่ใช่เสียงของคนลัดมะยมปัจจุบันทั้งหมด",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-nrct"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lat-claim-tourism-cap",
+      "claimText": "เอกสารการท่องเที่ยวใช้ตลาดน้ำเป็นจุดหมาย ส่วนกรุงเทพมหานครใช้ทั้งชื่อชุมชนและตลาด ก่อนไปจึงต้องระบุให้ชัดว่าจะไปตลาด ศึกษาชุมชน หรือตามคลอง จึงจะเช็กผู้ดูแล ทางเข้า เวลา และทางกลับได้ตรงสถานที่",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-tat",
+        "lat-src-bma-monitor"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lat-claim-synthesis",
+      "claimText": "คลอง ชุมชน ตลาดน้ำ และบางระมาดเกี่ยวข้องกันแต่ไม่ใช่สถานที่เดียวกัน หากยังไม่ระบุว่าจะไปตลาด เรียนรู้เรื่องชุมชน หรือตามคลอง ก็ยังเลือกจุดนัด ทางเข้า พื้นที่ส่วนตัว หรือทางกลับไม่ได้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lat-src-dit",
+        "lat-src-sac",
+        "lat-src-bma-monitor"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-bma-monitor",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-bma-monitor",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a15f763a-1b41-411a-83c6-fafd2e485d33\nlat-src-bma-monitor\nhttps://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+          "raw": {
+            "sourceId": "lat-src-bma-monitor",
+            "canonicalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal project registry using named community and market grains",
+            "evidenceLocator": "project title and activity rows naming community and floating market separately",
+            "geographicScope": "project-defined community and market contexts",
+            "temporalScope": "dated project record; current visitor operation excluded",
+            "independenceGroup": "bma_talingchan_project",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "official_name_usage",
+              "project_scope"
+            ],
+            "supports": [
+              "separate community and market name usage"
+            ],
+            "limitations": [
+              "does not resolve the intended product entity or public route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+          "raw": {
+            "sourceId": "lat-src-bma-monitor",
+            "canonicalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal project registry using named community and market grains",
+            "evidenceLocator": "project title and activity rows naming community and floating market separately",
+            "geographicScope": "project-defined community and market contexts",
+            "temporalScope": "dated project record; current visitor operation excluded",
+            "independenceGroup": "bma_talingchan_project",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "official_name_usage",
+              "project_scope"
+            ],
+            "supports": [
+              "separate community and market name usage"
+            ],
+            "limitations": [
+              "does not resolve the intended product entity or public route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a15f763a-1b41-411a-83c6-fafd2e485d33.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+          "raw": {
+            "id": "lat-src-bma-monitor",
+            "publisher": "กรุงเทพมหานคร",
+            "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+            "url": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "การใช้ชื่อชุมชนและตลาดแยกกันในระเบียนกรุงเทพมหานคร",
+              "en": "Separate community and market name use in a Bangkok record"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-dit",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-dit",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a15f763a-1b41-411a-83c6-fafd2e485d33\nlat-src-dit\nhttps://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+          "raw": {
+            "sourceId": "lat-src-dit",
+            "canonicalUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรมการค้าภายใน",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official market profile and named market entity",
+            "evidenceLocator": "31 August 2025 page: market beside Khlong Lat Mayom, Bang Ramat Road through it, stated founding date and promotional market description",
+            "geographicScope": "Khlong Lat Mayom Floating Market",
+            "temporalScope": "page dated 31 August 2025; hours and operation require operator confirmation",
+            "independenceGroup": "dit_market_profile",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "market_entity",
+              "dated_market_profile"
+            ],
+            "supports": [
+              "a distinct named floating-market entity"
+            ],
+            "limitations": [
+              "promotional prose is not community consensus or proof that Lat Mayom always means the market"
+            ],
+            "language": "th",
+            "publishedDate": "2025-08-31",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+          "raw": {
+            "sourceId": "lat-src-dit",
+            "canonicalUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรมการค้าภายใน",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official market profile and named market entity",
+            "evidenceLocator": "31 August 2025 page: market beside Khlong Lat Mayom, Bang Ramat Road through it, stated founding date and promotional market description",
+            "geographicScope": "Khlong Lat Mayom Floating Market",
+            "temporalScope": "page dated 31 August 2025; hours and operation require operator confirmation",
+            "independenceGroup": "dit_market_profile",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "market_entity",
+              "dated_market_profile"
+            ],
+            "supports": [
+              "a distinct named floating-market entity"
+            ],
+            "limitations": [
+              "promotional prose is not community consensus or proof that Lat Mayom always means the market"
+            ],
+            "language": "th",
+            "publishedDate": "2025-08-31",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a15f763a-1b41-411a-83c6-fafd2e485d33.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+          "raw": {
+            "id": "lat-src-dit",
+            "publisher": "กรมการค้าภายใน",
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "url": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ตลาดน้ำคลองลัดมะยมในฐานะตลาดที่มีชื่อเฉพาะ",
+              "en": "Khlong Lat Mayom Floating Market as a distinct named market"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-nrct",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-nrct",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a15f763a-1b41-411a-83c6-fafd2e485d33\nlat-src-nrct\nhttps://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+          "raw": {
+            "sourceId": "lat-src-nrct",
+            "canonicalUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "title": "งานศึกษาชุมชนคลองลัดมะยม",
+            "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+            "channel": "academic_archive",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "research metadata and bounded qualitative method",
+            "evidenceLocator": "2014 record: qualitative study with seven role-selected interviewees",
+            "geographicScope": "study-defined Khlong Lat Mayom community",
+            "temporalScope": "2014 study; not current resident consensus or operation",
+            "independenceGroup": "nrct_gjl_2014_3",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_metadata",
+              "small_sample_method"
+            ],
+            "supports": [
+              "a bounded community-process study exists"
+            ],
+            "limitations": [
+              "seven role-selected interviewees cannot represent current residents"
+            ],
+            "language": "th",
+            "publishedDate": "2014",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+          "raw": {
+            "sourceId": "lat-src-nrct",
+            "canonicalUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "title": "งานศึกษาชุมชนคลองลัดมะยม",
+            "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+            "channel": "academic_archive",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "research metadata and bounded qualitative method",
+            "evidenceLocator": "2014 record: qualitative study with seven role-selected interviewees",
+            "geographicScope": "study-defined Khlong Lat Mayom community",
+            "temporalScope": "2014 study; not current resident consensus or operation",
+            "independenceGroup": "nrct_gjl_2014_3",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_metadata",
+              "small_sample_method"
+            ],
+            "supports": [
+              "a bounded community-process study exists"
+            ],
+            "limitations": [
+              "seven role-selected interviewees cannot represent current residents"
+            ],
+            "language": "th",
+            "publishedDate": "2014",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a15f763a-1b41-411a-83c6-fafd2e485d33.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+          "raw": {
+            "id": "lat-src-nrct",
+            "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+            "title": "งานศึกษาชุมชนคลองลัดมะยม",
+            "url": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "sourceType": "grade_A__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "งานศึกษากระบวนการชุมชนภายในกลุ่มตัวอย่างขนาดเล็ก",
+              "en": "Small-sample study of a community process"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-sac",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-sac",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a15f763a-1b41-411a-83c6-fafd2e485d33\nlat-src-sac\nhttps://wikicommunity.sac.or.th/community/675"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/675",
+          "raw": {
+            "sourceId": "lat-src-sac",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "title": "คลองลัดมะยม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated authored community profile with named sources and attributed oral/local-history material",
+            "evidenceLocator": "profile by Phatthira Sonchan, prepared 26 May 2023; separates community, canal, market and Bang Ramat contexts",
+            "geographicScope": "profile-defined Khlong Lat Mayom community",
+            "temporalScope": "prepared 26 May 2023; current consensus and operations excluded",
+            "independenceGroup": "sac_wikicommunity_675",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "community_profile",
+              "attributed_local_history",
+              "entity_distinction"
+            ],
+            "supports": [
+              "community, canal and market as related but distinct grains"
+            ],
+            "limitations": [
+              "not legal boundary or current community-wide consensus"
+            ],
+            "language": "th",
+            "publishedDate": "2023-05-26",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/675",
+          "raw": {
+            "sourceId": "lat-src-sac",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "title": "คลองลัดมะยม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated authored community profile with named sources and attributed oral/local-history material",
+            "evidenceLocator": "profile by Phatthira Sonchan, prepared 26 May 2023; separates community, canal, market and Bang Ramat contexts",
+            "geographicScope": "profile-defined Khlong Lat Mayom community",
+            "temporalScope": "prepared 26 May 2023; current consensus and operations excluded",
+            "independenceGroup": "sac_wikicommunity_675",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "community_profile",
+              "attributed_local_history",
+              "entity_distinction"
+            ],
+            "supports": [
+              "community, canal and market as related but distinct grains"
+            ],
+            "limitations": [
+              "not legal boundary or current community-wide consensus"
+            ],
+            "language": "th",
+            "publishedDate": "2023-05-26",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a15f763a-1b41-411a-83c6-fafd2e485d33.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/675",
+          "raw": {
+            "id": "lat-src-sac",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+            "title": "คลองลัดมะยม",
+            "url": "https://wikicommunity.sac.or.th/community/675",
+            "sourceType": "grade_B__community_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชุมชน คลอง และตลาดที่เกี่ยวข้องกันแต่เป็นคนละหน่วย",
+              "en": "Community, canal and market as related but distinct place types"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-tat",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-tat",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a15f763a-1b41-411a-83c6-fafd2e485d33\nlat-src-tat\nhttps://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+          "raw": {
+            "sourceId": "lat-src-tat",
+            "canonicalUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "title": "E-Brochure Bangkok",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "channel": "official_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official tourism framing for the floating market",
+            "evidenceLocator": "Bangkok guide pages referring to Khlong Lat Mayom Floating Market",
+            "geographicScope": "visitor-oriented market entity",
+            "temporalScope": "brochure date and operations require exact page check",
+            "independenceGroup": "tat_bangkok_brochure",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "attributed_tourism_framing"
+            ],
+            "supports": [
+              "floating market as a tourism referent"
+            ],
+            "limitations": [
+              "not a legal boundary, current operator or live route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+          "raw": {
+            "sourceId": "lat-src-tat",
+            "canonicalUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "title": "E-Brochure Bangkok",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "channel": "official_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official tourism framing for the floating market",
+            "evidenceLocator": "Bangkok guide pages referring to Khlong Lat Mayom Floating Market",
+            "geographicScope": "visitor-oriented market entity",
+            "temporalScope": "brochure date and operations require exact page check",
+            "independenceGroup": "tat_bangkok_brochure",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "attributed_tourism_framing"
+            ],
+            "supports": [
+              "floating market as a tourism referent"
+            ],
+            "limitations": [
+              "not a legal boundary, current operator or live route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a15f763a-1b41-411a-83c6-fafd2e485d33.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+          "raw": {
+            "id": "lat-src-tat",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "title": "E-Brochure Bangkok",
+            "url": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "sourceType": "grade_B__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ตลาดน้ำในฐานะจุดหมายตามเอกสารท่องเที่ยว",
+              "en": "Floating market as a tourism referent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a15f763a-1b41-411a-83c6-fafd2e485d33:id:lat-src-wongnai",
+      "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+      "sourceId": "lat-src-wongnai",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/attractions/330650PX",
+          "raw": {
+            "sourceId": "lat-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "Wongnai",
+            "channel": "review_platform",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "recent individual perception and field-question signal only",
+            "evidenceLocator": "2025 reviews mentioning heat, road crossing, weekend use, boats and toilets",
+            "geographicScope": "individual visits to the floating market",
+            "temporalScope": "individual 2025 accounts; current conditions not governed",
+            "independenceGroup": "wongnai_latmayom_reviewers",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "question_generation",
+              "individual_perception"
+            ],
+            "supports": [
+              "field questions about heat, crossings and facilities"
+            ],
+            "limitations": [
+              "not universal, not authority for hours, fees, safety or operation"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c10-specs.mjs#sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/attractions/330650PX",
+          "raw": {
+            "sourceId": "lat-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "Wongnai",
+            "channel": "review_platform",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "recent individual perception and field-question signal only",
+            "evidenceLocator": "2025 reviews mentioning heat, road crossing, weekend use, boats and toilets",
+            "geographicScope": "individual visits to the floating market",
+            "temporalScope": "individual 2025 accounts; current conditions not governed",
+            "independenceGroup": "wongnai_latmayom_reviewers",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "question_generation",
+              "individual_perception"
+            ],
+            "supports": [
+              "field questions about heat, crossings and facilities"
+            ],
+            "limitations": [
+              "not universal, not authority for hours, fees, safety or operation"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lat-mayom-r1-01",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "outcome": "Reopened lat-src-dit; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "finalUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-dit",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-market-road",
+              "lat-claim-synthesis"
+            ],
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรมการค้าภายใน",
+            "evidenceLocator": "31 August 2025 page: market beside Khlong Lat Mayom, Bang Ramat Road through it, stated founding date and promotional market description",
+            "independenceGroup": "dit_market_profile",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r1-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/0/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lat-mayom-r1-02",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened lat-src-bma-monitor; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-bma-monitor",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-tourism-cap",
+              "lat-claim-synthesis"
+            ],
+            "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "project title and activity rows naming community and floating market separately",
+            "independenceGroup": "bma_talingchan_project",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r1-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/0/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lat-mayom-r1-03",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "outcome": "Reopened lat-src-tat; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "finalUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-tat",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-tourism-cap"
+            ],
+            "title": "E-Brochure Bangkok",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "evidenceLocator": "Bangkok guide pages referring to Khlong Lat Mayom Floating Market",
+            "independenceGroup": "tat_bangkok_brochure",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r1-03-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/0/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lat-mayom-r1-04",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lat-mayom-r2-01",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://wikicommunity.sac.or.th/community/675",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "outcome": "Reopened lat-src-sac; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/675",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-sac",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-community-author",
+              "lat-claim-synthesis"
+            ],
+            "title": "คลองลัดมะยม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+            "evidenceLocator": "profile by Phatthira Sonchan, prepared 26 May 2023; separates community, canal, market and Bang Ramat contexts",
+            "independenceGroup": "sac_wikicommunity_675",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r2-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lat-mayom-r2-02",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "outcome": "Reopened lat-src-nrct; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "finalUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-nrct",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-study-cap"
+            ],
+            "title": "งานศึกษาชุมชนคลองลัดมะยม",
+            "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+            "evidenceLocator": "2014 record: qualitative study with seven role-selected interviewees",
+            "independenceGroup": "nrct_gjl_2014_3",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r2-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lat-mayom-r2-03",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"Khlong Lat Mayom community\" SAC WikiCommunity",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "outcome": "Retained the authored, dated profile with attribution and grain caps.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-08-01",
+            "resultUrl": "https://wikicommunity.sac.or.th/community/675",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-sac",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-community-author",
+              "lat-claim-synthesis"
+            ],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-01",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "https://www.wongnai.com/attractions/330650PX",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "outcome": "Reopened lat-src-wongnai; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.wongnai.com/attractions/330650PX",
+            "finalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-wongnai",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "Wongnai",
+            "evidenceLocator": "2025 reviews mentioning heat, road crossing, weekend use, boats and toilets",
+            "independenceGroup": "wongnai_latmayom_reviewers",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "lat-mayom-r3-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-02",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Map results prioritised the floating market and could not resolve the intended entity.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-03",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "outcome": "Recent reviews were retained only to generate field questions about heat, crossings and facilities.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-02-01",
+            "resultUrl": "https://www.wongnai.com/attractions/330650PX",
+            "finalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-wongnai",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-04",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-05",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-06",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lat-mayom-r3-07",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"ลัดมะยม Lat Mayom\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Video used only as a vocabulary and observation lead.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-07-01",
+            "resultUrl": "https://www.youtube.com/watch?v=dOmaGkCMgQI",
+            "finalUrl": "https://www.youtube.com/watch?v=dOmaGkCMgQI",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "Lifestyle narration could not govern history, hours, community consensus or access.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a15f763a-1b41-411a-83c6-fafd2e485d33/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "lat-mayom-r4_5-01",
+        "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+        "query": "\"Khlong Lat Mayom media\" Wikimedia Commons",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No media selected.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-09-01",
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The 2021 market image would prematurely choose the market while the intended entity remains unresolved.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "finalUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99-%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5-%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1/",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-dit",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-market-road",
+              "lat-claim-synthesis"
+            ],
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรมการค้าภายใน",
+            "evidenceLocator": "31 August 2025 page: market beside Khlong Lat Mayom, Bang Ramat Road through it, stated founding date and promotional market description",
+            "independenceGroup": "dit_market_profile",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-dit; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=57491&r=site%2Fprojectview",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-bma-monitor",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-tourism-cap",
+              "lat-claim-synthesis"
+            ],
+            "title": "ระเบียนโครงการชุมชนและตลาดน้ำคลองลัดมะยม",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "project title and activity rows naming community and floating market separately",
+            "independenceGroup": "bma_talingchan_project",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-bma-monitor; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "finalUrl": "https://api.tat.or.th/upload/live/multimedia/8969/E-Brochure_Bangkok_%28Th%29.pdf",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-tat",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-tourism-cap"
+            ],
+            "title": "E-Brochure Bangkok",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "evidenceLocator": "Bangkok guide pages referring to Khlong Lat Mayom Floating Market",
+            "independenceGroup": "tat_bangkok_brochure",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-tat; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://wikicommunity.sac.or.th/community/675",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/675",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-sac",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-community-author",
+              "lat-claim-synthesis"
+            ],
+            "title": "คลองลัดมะยม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน) — วิกิชุมชน",
+            "evidenceLocator": "profile by Phatthira Sonchan, prepared 26 May 2023; separates community, canal, market and Bang Ramat contexts",
+            "independenceGroup": "sac_wikicommunity_675",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-sac; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "finalUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fgjl.2014.3",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-nrct",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-study-cap"
+            ],
+            "title": "งานศึกษาชุมชนคลองลัดมะยม",
+            "publisher": "ฐานข้อมูล DOI สำนักงานการวิจัยแห่งชาติ",
+            "evidenceLocator": "2014 record: qualitative study with seven role-selected interviewees",
+            "independenceGroup": "nrct_gjl_2014_3",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-nrct; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "https://www.wongnai.com/attractions/330650PX",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.wongnai.com/attractions/330650PX",
+            "finalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-wongnai",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "ตลาดน้ำคลองลัดมะยม",
+            "publisher": "Wongnai",
+            "evidenceLocator": "2025 reviews mentioning heat, road crossing, weekend use, boats and toilets",
+            "independenceGroup": "wongnai_latmayom_reviewers",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened lat-src-wongnai; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Map results prioritised the floating market and could not resolve the intended entity.",
+        "platform": "Google Maps"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-02-01",
+            "resultUrl": "https://www.wongnai.com/attractions/330650PX",
+            "finalUrl": "https://www.wongnai.com/attractions/330650PX",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-wongnai",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Recent reviews were retained only to generate field questions about heat, crossings and facilities.",
+        "platform": "Wongnai"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+        "platform": "Michelin"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "platform": "Facebook"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "platform": "Instagram"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+        "platform": "TikTok"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"ลัดมะยม Lat Mayom\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-07-01",
+            "resultUrl": "https://www.youtube.com/watch?v=dOmaGkCMgQI",
+            "finalUrl": "https://www.youtube.com/watch?v=dOmaGkCMgQI",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "Lifestyle narration could not govern history, hours, community consensus or access.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Video used only as a vocabulary and observation lead.",
+        "platform": "YouTube"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/13",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "\"Khlong Lat Mayom community\" SAC WikiCommunity",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-08-01",
+            "resultUrl": "https://wikicommunity.sac.or.th/community/675",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/675",
+            "disposition": "selected_source",
+            "sourceId": "lat-src-sac",
+            "candidateIds": [],
+            "claimIds": [
+              "lat-claim-collision",
+              "lat-claim-community-author",
+              "lat-claim-synthesis"
+            ],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Retained the authored, dated profile with attribution and grain caps.",
+        "platform": "SAC WikiCommunity"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c10-specs.mjs#attempts/14",
+      "roundId": "R4.5",
+      "raw": {
+        "roundId": "R4.5",
+        "query": "\"Khlong Lat Mayom media\" Wikimedia Commons",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "a15f763a-1b41-411a-83c6-fafd2e485d33-receipt-09-01",
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%A1%E0%B8%B0%E0%B8%A2%E0%B8%A1_01.jpg",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The 2021 market image would prematurely choose the market while the intended entity remains unresolved.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "No media selected.",
+        "platform": "Wikimedia Commons"
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

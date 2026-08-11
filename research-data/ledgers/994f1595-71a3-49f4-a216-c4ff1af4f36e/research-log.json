@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 26,
+    "attemptedCount": 22,
+    "openedAttemptCount": 20,
+    "zeroResultAttemptCount": 2,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 20,
+    "openedResultRecordCount": 20,
+    "linkedSourceCount": 19,
+    "sourceLedgerCount": 19,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 13,
+    "linkedClaimCount": 11,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "994f1595-71a3-49f4-a216-c4ff1af4f36e-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "The prior aggregate note is disclosed for provenance only; it contributes no attempt, result, source, candidate, claim, adequacy or saturation count.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "grand-palace-r1-01",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.royalgrandpalace.th/en/visit/practical-information",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-practical; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.royalgrandpalace.th/en/visit/practical-information",
+              "finalUrl": "https://www.royalgrandpalace.th/en/visit/practical-information",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-practical",
+              "candidateIds": [
+                "gp-cand-wat",
+                "gp-cand-time-check",
+                "gp-cand-screening"
+              ],
+              "claimIds": [],
+              "title": "Practical Information",
+              "publisher": "The Grand Palace official website",
+              "evidenceLocator": "visit/practical-information page; body/footer time fields kept separate",
+              "independenceGroup": "grand_palace_official_site_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-02",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.royalgrandpalace.th/en/visit/faq",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-faq; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.royalgrandpalace.th/en/visit/faq",
+              "finalUrl": "https://www.royalgrandpalace.th/en/visit/faq",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-faq",
+              "candidateIds": [
+                "gp-cand-complex",
+                "gp-cand-mani-decision",
+                "gp-cand-time-check",
+                "gp-cand-ticket",
+                "gp-cand-scam"
+              ],
+              "claimIds": [
+                "gp-claim-gate",
+                "gp-claim-time-conflict"
+              ],
+              "title": "Frequently Asked Questions",
+              "publisher": "The Grand Palace official website",
+              "evidenceLocator": "Mani Noppharat Gate from 10 January 2024; advance-ticket, nonrefund, child, audio-guide, body-hour and footer fields",
+              "independenceGroup": "grand_palace_official_site_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-03",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.royalgrandpalace.th/en/buy-ticket",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-ticket; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.royalgrandpalace.th/en/buy-ticket",
+              "finalUrl": "https://www.royalgrandpalace.th/en/buy-ticket",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-ticket",
+              "candidateIds": [
+                "gp-cand-ticket"
+              ],
+              "claimIds": [
+                "gp-claim-ticket"
+              ],
+              "title": "Buy Ticket",
+              "publisher": "The Grand Palace official website",
+              "evidenceLocator": "foreign-visitor 500-baht field, Thai admission conditions and inclusions/validity on the opened page",
+              "independenceGroup": "grand_palace_official_site_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-04",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.royalgrandpalace.th/en/discover/history",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-history; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.royalgrandpalace.th/en/discover/history",
+              "finalUrl": "https://www.royalgrandpalace.th/en/discover/history",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-history",
+              "candidateIds": [
+                "gp-cand-complex",
+                "gp-cand-chedi",
+                "gp-cand-chakri"
+              ],
+              "claimIds": [
+                "gp-claim-identity"
+              ],
+              "title": "History of the Grand Palace",
+              "publisher": "The Grand Palace official website",
+              "evidenceLocator": "official history and complex-function sections",
+              "independenceGroup": "grand_palace_official_site_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-05",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.touristpolice.go.th/en/post/tpbnews2026021901",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-tourist-police; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.touristpolice.go.th/en/post/tpbnews2026021901",
+              "finalUrl": "https://www.touristpolice.go.th/en/post/tpbnews2026021901",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-tourist-police",
+              "candidateIds": [
+                "gp-cand-wat",
+                "gp-cand-mani-decision",
+                "gp-cand-time-check",
+                "gp-cand-screening",
+                "gp-cand-scam"
+              ],
+              "claimIds": [
+                "gp-claim-gate",
+                "gp-claim-2026-notice",
+                "gp-claim-purposes"
+              ],
+              "title": "Royal Household notice summary for Grand Palace visits",
+              "publisher": "Tourist Police Bureau",
+              "evidenceLocator": "general visit daily 08:30–15:30 from 9 November 2025, Mani Nopparat Gate screening, Dusit Maha Prasat closed to general sightseeing, separate mourning rules/slots",
+              "independenceGroup": "tourist_police_royal_notice_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-06",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://thailand.prd.go.th/en/content/category/detail/id/52/iid/499535",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-prd-temp; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thailand.prd.go.th/en/content/category/detail/id/52/iid/499535",
+              "finalUrl": "https://thailand.prd.go.th/en/content/category/detail/id/52/iid/499535",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-prd-temp",
+              "candidateIds": [
+                "gp-cand-temporary"
+              ],
+              "claimIds": [
+                "gp-claim-temporary"
+              ],
+              "title": "Temporary Grand Palace access changes, 2–5 May 2026",
+              "publisher": "Government Public Relations Department",
+              "evidenceLocator": "2–5 May 2026 ceremony-related changes",
+              "independenceGroup": "thai_government_public_relations_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-07",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/439106",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened gp-src-prd-reopen; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/439106",
+              "finalUrl": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/439106",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-prd-reopen",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Grand Palace reopening from 9 November 2025",
+              "publisher": "Government Public Relations Department",
+              "evidenceLocator": "reopening from 9 November 2025 and purpose-specific conditions",
+              "independenceGroup": "thai_government_public_relations_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-08",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"Grand Palace official\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Generic tourism social was rejected; official palace/Royal Household/government notices remain controlling.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "994f1595-71a3-49f4-a216-c4ff1af4f36e-receipt-04-01",
+              "resultUrl": "https://www.facebook.com/visitbangkok.th",
+              "finalUrl": "https://www.facebook.com/visitbangkok.th",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "Search surfaced a generic Visit Bangkok account rather than a canonical Grand Palace operator status channel.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r1-09",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"Grand Palace official\" Instagram",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No clearly canonical operator result added authority beyond the official website and dated government notices.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "grand-palace-r2-01",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.wikidata.org/wiki/Q873769",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 9,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-wd-palace; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q873769",
+              "finalUrl": "https://www.wikidata.org/wiki/Q873769",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-wd-palace",
+              "candidateIds": [
+                "gp-cand-complex",
+                "gp-cand-north-view",
+                "gp-cand-mani-decision",
+                "gp-cand-time-check",
+                "gp-cand-ticket",
+                "gp-cand-screening",
+                "gp-cand-temporary",
+                "gp-cand-scam",
+                "gp-cand-rest"
+              ],
+              "claimIds": [],
+              "title": "Grand Palace (Q873769)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°45′0.4″N 100°29′31.2″E",
+              "independenceGroup": "wikidata_grand_palace",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 9,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r2-02",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.wikidata.org/wiki/Q16304974",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-wd-chakri; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q16304974",
+              "finalUrl": "https://www.wikidata.org/wiki/Q16304974",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-wd-chakri",
+              "candidateIds": [
+                "gp-cand-chakri"
+              ],
+              "claimIds": [],
+              "title": "Chakri Maha Prasat Throne Hall (Q16304974)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°45′7″N 100°29′27″E",
+              "independenceGroup": "wikidata_chakri_maha_prasat",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r2-03",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.wikidata.org/wiki/Q1045876",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-wd-wat; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q1045876",
+              "finalUrl": "https://www.wikidata.org/wiki/Q1045876",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-wd-wat",
+              "candidateIds": [
+                "gp-cand-wat",
+                "gp-cand-guardians"
+              ],
+              "claimIds": [],
+              "title": "Wat Phra Kaew (Q1045876)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°45′5″N 100°29′34″E",
+              "independenceGroup": "wikidata_wat_phra_kaew",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r2-04",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.wikidata.org/wiki/Q16004232",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-wd-chedi; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q16004232",
+              "finalUrl": "https://www.wikidata.org/wiki/Q16004232",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-wd-chedi",
+              "candidateIds": [
+                "gp-cand-chedi"
+              ],
+              "claimIds": [],
+              "title": "Phra Si Ratana Chedi (Q16004232)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°45′5.5″N 100°29′32.3″E",
+              "independenceGroup": "wikidata_phra_si_ratana_chedi",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r2-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "grand-palace-r3-01",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.reddit.com/r/ThailandTourism/comments/1vek61z/i_almost_fell_for_temple_closed_scam_and_missed/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-reddit-scam; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/ThailandTourism/comments/1vek61z/i_almost_fell_for_temple_closed_scam_and_missed/",
+              "finalUrl": "https://www.reddit.com/r/ThailandTourism/comments/1vek61z/i_almost_fell_for_temple_closed_scam_and_missed/",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-reddit-scam",
+              "candidateIds": [
+                "gp-cand-scam"
+              ],
+              "claimIds": [
+                "gp-claim-scam"
+              ],
+              "title": "I almost fell for temple closed scam",
+              "publisher": "Reddit user thread",
+              "evidenceLocator": "user describes a changing closed/lunch-break script and one early-closure experience",
+              "independenceGroup": "reddit_grand_palace_scam_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-02",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.tripadvisor.com/Attraction_Review-g293916-d317603-Reviews-or10-The_Grand_Palace-Bangkok.html",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-tripadvisor; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d317603-Reviews-or10-The_Grand_Palace-Bangkok.html",
+              "finalUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d317603-Reviews-or10-The_Grand_Palace-Bangkok.html",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-tripadvisor",
+              "candidateIds": [
+                "gp-cand-rest"
+              ],
+              "claimIds": [
+                "gp-claim-heat"
+              ],
+              "title": "The Grand Palace Reviews",
+              "publisher": "Tripadvisor reviewers",
+              "evidenceLocator": "February 2026 review reporting heat, heavy crowds, queues and intense visual detail",
+              "independenceGroup": "tripadvisor_grand_palace_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-03",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.reddit.com/r/Bangkok/comments/1u2zs3i/loved_visiting_the_grand_palace/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened gp-src-reddit-positive; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1u2zs3i/loved_visiting_the_grand_palace/",
+              "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1u2zs3i/loved_visiting_the_grand_palace/",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-reddit-positive",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Loved visiting the Grand Palace",
+              "publisher": "Reddit user thread",
+              "evidenceLocator": "June 2026 visitor narrative",
+              "independenceGroup": "reddit_grand_palace_positive_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r3-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-04",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://www.reddit.com/r/Bangkok/comments/1u9uivt/skip_the_grand_palace_crowds_for_one_morning_go/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened gp-src-reddit-compare; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1u9uivt/skip_the_grand_palace_crowds_for_one_morning_go/",
+              "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1u9uivt/skip_the_grand_palace_crowds_for_one_morning_go/",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-reddit-compare",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Skip the Grand Palace crowds?",
+              "publisher": "Reddit user thread",
+              "evidenceLocator": "June 2026 comparison thread",
+              "independenceGroup": "reddit_grand_palace_compare_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r3-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-05",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"พระบรมมหาราชวัง Grand Palace\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable per-result Google Maps receipt was preserved; official identity and exact structured/media points are used with no map-review claim.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-06",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"พระบรมมหาราชวัง Grand Palace\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Wongnai result was preserved; no Wongnai claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-07",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"Grand Palace Bangkok\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Michelin result was preserved; no Michelin claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-08",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"Grand Palace official\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No clearly canonical operator result added authority beyond the official website and dated government notices.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r3-09",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "\"Grand Palace current visit\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonical video page was preserved; no video-derived access or condition claim is reconstructed.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "grand-palace-r4_5-01",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace_Bangkok%2C_Thailand.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-commons-generic; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace_Bangkok%2C_Thailand.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace_Bangkok%2C_Thailand.jpg",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-commons-generic",
+              "candidateIds": [],
+              "claimIds": [
+                "gp-claim-media",
+                "gp-claim-one-question"
+              ],
+              "title": "File:Grand Palace Bangkok, Thailand.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "CC BY-SA 3.0 licence observed; creator/direct URL/dimensions/date still incomplete in handoff",
+              "independenceGroup": "commons_grand_palace_generic_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "grand-palace-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r4_5-02",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://commons.wikimedia.org/wiki/File%3AThe_Grand_Palace_Bangkok.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-commons-guardians; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Grand_Palace_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Grand_Palace_Bangkok.jpg",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-commons-guardians",
+              "candidateIds": [
+                "gp-cand-guardians"
+              ],
+              "claimIds": [],
+              "title": "File:The Grand Palace Bangkok.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Kushch Alexey; CC BY-SA 4.0; 3168×4752; 9 November 2012; giant guardians; no camera coordinate supplied",
+              "independenceGroup": "commons_grand_palace_guardians_2012",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r4_5-03",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace%2C_Bangkok%2C_Thailand_-_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%2C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF%2C_%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%84%E0%B8%97%E0%B8%A2_%2810226330053%29.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened gp-src-commons-pontida; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace%2C_Bangkok%2C_Thailand_-_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%2C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF%2C_%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%84%E0%B8%97%E0%B8%A2_%2810226330053%29.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AGrand_Palace%2C_Bangkok%2C_Thailand_-_%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%A3%E0%B8%A1%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%2C_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF%2C_%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%84%E0%B8%97%E0%B8%A2_%2810226330053%29.jpg",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-commons-pontida",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Grand Palace, Bangkok, Thailand (10226330053)",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Romain Pontida; CC BY-SA 2.0; 11 July 2010; 13.749899/100.491997; dimensions/direct URL still pending",
+              "independenceGroup": "commons_grand_palace_pontida_2010",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r4_5-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "grand-palace-r4_5-04",
+          "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+          "query": "https://commons.wikimedia.org/wiki/File%3AOuter_view_of_the_Grand_Palace_in_Bangkok.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened gp-src-commons-north; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AOuter_view_of_the_Grand_Palace_in_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AOuter_view_of_the_Grand_Palace_in_Bangkok.jpg",
+              "disposition": "selected_source",
+              "sourceId": "gp-src-commons-north",
+              "candidateIds": [
+                "gp-cand-north-view"
+              ],
+              "claimIds": [],
+              "title": "File:Outer view of the Grand Palace in Bangkok.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "CC BY-SA 4.0; camera 13.752508/100.491778; full display metadata not used",
+              "independenceGroup": "commons_grand_palace_north_view",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "grand-palace-r4_5-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 26,
+    "executedQueryAttempts": 22,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 26,
+    "openedCanonicalSources": 19,
+    "independentOriginGroups": 15,
+    "retainedSupportedCandidates": 13,
+    "candidateBaskets": 11,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no last-entry promise",
+      "general/religious/mourning purposes separated",
+      "temporary notices date-bounded",
+      "UGC attributed only",
+      "completionist route rejected",
+      "selected 2013 hero is date-capped and does not evidence current operations"
+    ],
+    "unresolvedGaps": [
+      "visit-day official hours and temporary notices",
+      "security route and exact gate approach",
+      "dress/accessibility/comfort supports",
+      "heat, queue and early-exit conditions",
+      "current internal closures"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "22 strict relational receipt rows and 20 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+  "claims": [
+    {
+      "claimId": "sri-claim-parkride",
+      "atomicClaim": "EBM ระบุว่าอาคารจอดแล้วจรศรีเอี่ยมมี 7 ชั้น รองรับรถประมาณ 2,828 คัน และเชื่อมสถานีที่ชั้น 3; ตัวเลขและการเชื่อมนี้เป็นข้อมูลของผู้ให้บริการ ส่วนค่าบริการ ที่ว่าง และเงื่อนไขต้องตรวจสด",
+      "publicWording": "EBM ระบุว่าอาคารจอดแล้วจรศรีเอี่ยมมี 7 ชั้น รองรับรถประมาณ 2,828 คัน และเชื่อมสถานีที่ชั้น 3; ตัวเลขและการเชื่อมนี้เป็นข้อมูลของผู้ให้บริการ ส่วนค่าบริการ ที่ว่าง และเงื่อนไขต้องตรวจสด",
+      "claimType": "operator_park_and_ride",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sri-src-ebm-park",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Si Iam facility section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_park_and_ride_facility",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-stated structure/capacity/link; volatile conditions live-check",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-depot",
+      "atomicClaim": "หน้าโครงสร้างระบบของ EBM ระบุศูนย์ซ่อมบำรุงใกล้ถนนศรีนครินทร์–บางนา-ตราด อาคารจอดแล้วจร และสถานีศรีเอี่ยม แต่ศูนย์ซ่อมบำรุงไม่ใช่จุดเข้าชมสาธารณะ",
+      "publicWording": "หน้าโครงสร้างระบบของ EBM ระบุศูนย์ซ่อมบำรุงใกล้ถนนศรีนครินทร์–บางนา-ตราด อาคารจอดแล้วจร และสถานีศรีเอี่ยม แต่ศูนย์ซ่อมบำรุงไม่ใช่จุดเข้าชมสาธารณะ",
+      "claimType": "infrastructure_non_visitor",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sri-src-ebm-system",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "depot description"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "yellow_line_infrastructure",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "infrastructure identity; no public access",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-transit-cap",
+      "atomicClaim": "รฟม. ให้บริบทสถานีศรีเอี่ยมในสายสีเหลือง ขณะที่ตารางเวลาอยู่บนหน้าผู้ให้บริการที่เปลี่ยนได้ จึงไม่ควรตรึงความถี่หรือเวลาเดินรถไว้ในเนื้อหาถาวร",
+      "publicWording": "รฟม. ให้บริบทสถานีศรีเอี่ยมในสายสีเหลือง ขณะที่ตารางเวลาอยู่บนหน้าผู้ให้บริการที่เปลี่ยนได้ จึงไม่ควรตรึงความถี่หรือเวลาเดินรถไว้ในเนื้อหาถาวร",
+      "claimType": "volatile_transit_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sri-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Yellow Line overview"
+        },
+        {
+          "sourceId": "sri-src-ebm-time",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "live timetable interface"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "line_and_live_timetable",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "line context plus live-check instruction; no frozen schedule",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-temple-name",
+      "atomicClaim": "รายงานศึกษาคลองของกรุงเทพมหานครกล่าวถึงวัดศรีเอี่ยมและชื่อเก่า “วัดศรีเอี่ยมวัฒนาราม” ในบริบทพื้นที่ศึกษาที่กว้างกว่า รายงานนี้ไม่ได้บอกเวลาเปิดหรือสิทธิ์เข้าวัดปัจจุบัน",
+      "publicWording": "รายงานศึกษาคลองของกรุงเทพมหานครกล่าวถึงวัดศรีเอี่ยมและชื่อเก่า “วัดศรีเอี่ยมวัฒนาราม” ในบริบทพื้นที่ศึกษาที่กว้างกว่า รายงานนี้ไม่ได้บอกเวลาเปิดหรือสิทธิ์เข้าวัดปัจจุบัน",
+      "claimType": "planning_study_temple_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sri-src-bma-canal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "page-located Wat Sri Iam name context"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "wider_canal_planning_study",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed name context only; no operator/access authority",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-flood-cap",
+      "atomicClaim": "บัญชีของกรุงเทพมหานครมีรายการมาตรการน้ำท่วมบริเวณถนนศรีนครินทร์หน้าวัดศรีเอี่ยมตามช่วงเวลาของเอกสาร รายการนี้ไม่ได้บอกว่าวันนี้น้ำท่วมหรือปลอดภัยจากน้ำท่วม",
+      "publicWording": "บัญชีของกรุงเทพมหานครมีรายการมาตรการน้ำท่วมบริเวณถนนศรีนครินทร์หน้าวัดศรีเอี่ยมตามช่วงเวลาของเอกสาร รายการนี้ไม่ได้บอกว่าวันนี้น้ำท่วมหรือปลอดภัยจากน้ำท่วม",
+      "claimType": "dated_flood_mitigation_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sri-src-bma-flood",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named mitigation entry"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_named_road_point",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "historical mitigation context only",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-central",
+      "atomicClaim": "หน้าเจ้าของใช้ชื่อ Central Bangna แต่โพสต์รถรับส่งที่พบไม่แสดงปีและสถานะปัจจุบันชัดเจน จึงใช้วางแผนการเชื่อมต่อในวันไปไม่ได้",
+      "publicWording": "หน้าเจ้าของใช้ชื่อ Central Bangna แต่โพสต์รถรับส่งที่พบไม่แสดงปีและสถานะปัจจุบันชัดเจน จึงใช้วางแผนการเชื่อมต่อในวันไปไม่ได้",
+      "claimType": "commercial_identity_shuttle_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sri-src-central",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "canonical store identity"
+        },
+        {
+          "sourceId": "sri-src-facebook-shuttle",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "dated unresolved shuttle post"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "named_store_and_unresolved_social_post",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity only; shuttle not current-confirmed",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sri-claim-synthesis",
+      "atomicClaim": "ศรีเอี่ยมมีอย่างน้อยสามงานคนละแบบ—การต่อรถและจอดแล้วจร ขอบวัด และกลุ่มการค้า Central Bangna—แต่ยังไม่รู้ทางข้ามหรือรถรับส่งครบพอจะรวมเป็นทริปเดินเดียว",
+      "publicWording": "ศรีเอี่ยมมีอย่างน้อยสามงานคนละแบบ—การต่อรถและจอดแล้วจร ขอบวัด และกลุ่มการค้า Central Bangna—แต่ยังไม่รู้ทางข้ามหรือรถรับส่งครบพอจะรวมเป็นทริปเดินเดียว",
+      "claimType": "separate_purposes_no_route_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sri-src-ebm-park",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "station/park-and-ride facility"
+        },
+        {
+          "sourceId": "sri-src-bma-canal",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "temple name context"
+        },
+        {
+          "sourceId": "sri-src-central",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "store identity"
+        },
+        {
+          "sourceId": "sri-src-facebook-shuttle",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "unresolved shuttle lead"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "three_named_functional_clusters",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "decision synthesis; no walking route",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/6/detail",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

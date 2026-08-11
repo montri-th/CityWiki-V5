@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+  "conflicts": [
+    {
+      "conflictId": "sao-conflict-exit",
+      "dimension": "MRT exit recommendation",
+      "propositions": [
+        {
+          "sourceIds": [
+            "sao-src-bem-sam-yot"
+          ],
+          "proposition": "Exit 3 is operator-named for Wat Suthat and Sao Chingcha; elevator/ramp at Exit 2."
+        },
+        {
+          "sourceIds": [
+            "sao-src-lemon8-trok-mor-2025"
+          ],
+          "proposition": "Individual post recommends Exit 2 for Trok Mor."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Use BEM for factual allocation; explain Exit 2 as accessibility option and avoid declaring the UGC experience false.",
+      "rationale": "operator authority outranks UGC for station facilities; destination preference may differ",
+      "readerWording": "ทางออก 3 ตรงกับปลายทางที่ BEM ระบุ ส่วนผู้ใช้ลิฟต์ให้ดูทางออก 2",
+      "fieldTask": "verify end-to-end curb ramps and crossings before accessible-route publication"
+    },
+    {
+      "conflictId": "sao-conflict-city-museum",
+      "dimension": "visitor availability",
+      "propositions": [
+        {
+          "sourceIds": [
+            "sao-src-bma-city-museum-policy"
+          ],
+          "proposition": "BMA tracks a City Museum policy intention/status."
+        },
+        {
+          "sourceIds": [
+            "sao-src-bma-history-room-2024"
+          ],
+          "proposition": "BMA worked on interpretation content in 2024."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Treat as future/status context and omit from current route.",
+      "rationale": "neither source is an opening notice",
+      "readerWording": "มีแผนพิพิธภัณฑ์เมือง แต่ยังไม่ใช่จุดเข้าชมที่ยืนยันแล้ว",
+      "fieldTask": "recheck official opening notice before promotion"
+    },
+    {
+      "conflictId": "sao-conflict-market-hours",
+      "dimension": "Trok Mor operating time",
+      "propositions": [
+        {
+          "sourceIds": [
+            "sao-src-bma-learning"
+          ],
+          "proposition": "Official page characterizes it as a morning market."
+        },
+        {
+          "sourceIds": [
+            "sao-src-wongnai-trok-mor-2025"
+          ],
+          "proposition": "Recent visitor accounts show varying arrival experiences."
+        }
+      ],
+      "status": "publish_both_attributed",
+      "resolution": "Publish morning identity without exact hours; advise live check.",
+      "rationale": "no owner-level unified timetable exists",
+      "readerWording": "มาเช้าและเผื่อใจว่าร้านแต่ละรายเปิดไม่พร้อมกัน",
+      "fieldTask": "field-check 06:30–09:30 on weekday and weekend"
+    }
+  ]
+}

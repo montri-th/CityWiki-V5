@@ -1,0 +1,1200 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 21,
+    "attemptedCount": 17,
+    "openedAttemptCount": 14,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 14,
+    "openedResultRecordCount": 14,
+    "linkedSourceCount": 14,
+    "sourceLedgerCount": 14,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 13,
+    "linkedClaimCount": 10,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "889ad91b-bd9e-455e-ba65-8ea51083e427-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "The prior aggregate note is disclosed for provenance only; it contributes no attempt, result, source, candidate, claim, adequacy or saturation count.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-chatuchak-r1-01",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://greener.bangkok.go.th/park/suan-chatuchak/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 10,
+          "newClaimCount": 6,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-greener; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://greener.bangkok.go.th/park/suan-chatuchak/",
+              "finalUrl": "https://greener.bangkok.go.th/park/suan-chatuchak/",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-greener",
+              "candidateIds": [
+                "ctk-cand-bts",
+                "ctk-cand-mrt",
+                "ctk-cand-park-point",
+                "ctk-cand-literary",
+                "ctk-cand-flower-clock",
+                "ctk-cand-clocktower",
+                "ctk-cand-asean",
+                "ctk-cand-pond",
+                "ctk-cand-rules",
+                "ctk-cand-toilet"
+              ],
+              "claimIds": [
+                "ctk-claim-practical",
+                "ctk-claim-ordinary-use",
+                "ctk-claim-rules",
+                "ctk-claim-literary",
+                "ctk-claim-arrival",
+                "ctk-claim-toilet"
+              ],
+              "title": "สวนจตุจักร",
+              "publisher": "Greener Bangkok / กรุงเทพมหานคร",
+              "evidenceLocator": "park profile: 04:30–22:00, free, walking/running/resting/nature photography, parking/toilets, BTS/MRT, named features and prohibition list",
+              "independenceGroup": "bangkok_metropolitan_park_authority_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-chatuchak-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 10,
+              "newClaimCount": 6
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-02",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13941/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%88%E0%B8%95%E0%B8%B8%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-bma-park; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13941/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%88%E0%B8%95%E0%B8%B8%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+              "finalUrl": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13941/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%88%E0%B8%95%E0%B8%B8%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-bma-park",
+              "candidateIds": [
+                "ctk-cand-park-point"
+              ],
+              "claimIds": [],
+              "title": "สวนจตุจักร",
+              "publisher": "สำนักงานสวนสาธารณะ กรุงเทพมหานคร",
+              "evidenceLocator": "park identity and operator description",
+              "independenceGroup": "bangkok_metropolitan_park_authority_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-03",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13802/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened ctk-src-bma-history; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13802/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4",
+              "finalUrl": "https://webportal.bangkok.go.th/chatuchakmetropark/page/sub/13802/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-bma-history",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประวัติสวนจตุจักร",
+              "publisher": "สำนักงานสวนสาธารณะ กรุงเทพมหานคร",
+              "evidenceLocator": "history page",
+              "independenceGroup": "bangkok_metropolitan_park_authority_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-04",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://webportal.bangkok.go.th/environmentbma/page/sub/6671/0/4/info/405895/%E0%B8%82%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E2%80%93-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4-%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-0430-%E2%80%93-2200-%E0%B8%99-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-1-%E0%B8%A1%E0%B8%B4%E0%B8%A2-67",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-hours-notice; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/environmentbma/page/sub/6671/0/4/info/405895/%E0%B8%82%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E2%80%93-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4-%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-0430-%E2%80%93-2200-%E0%B8%99-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-1-%E0%B8%A1%E0%B8%B4%E0%B8%A2-67",
+              "finalUrl": "https://webportal.bangkok.go.th/environmentbma/page/sub/6671/0/4/info/405895/%E0%B8%82%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E2%80%93-%E0%B8%9B%E0%B8%B4%E0%B8%94-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%B4-%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-0430-%E2%80%93-2200-%E0%B8%99-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-1-%E0%B8%A1%E0%B8%B4%E0%B8%A2-67",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-hours-notice",
+              "candidateIds": [],
+              "claimIds": [
+                "ctk-claim-practical"
+              ],
+              "title": "ประกาศขยายเวลาเปิดสวนสาธารณะ",
+              "publisher": "สำนักสิ่งแวดล้อม กรุงเทพมหานคร",
+              "evidenceLocator": "notice includes Chatuchak Park among parks extended to 04:30–22:00",
+              "independenceGroup": "bangkok_metropolitan_park_authority_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-05",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://thethaiger.com/th/news/1348028/",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-toilet-news; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thethaiger.com/th/news/1348028/",
+              "finalUrl": "https://thethaiger.com/th/news/1348028/",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-toilet-news",
+              "candidateIds": [
+                "ctk-cand-toilet"
+              ],
+              "claimIds": [
+                "ctk-claim-toilet"
+              ],
+              "title": "ข่าวปรับปรุงห้องน้ำสวนจตุจักร",
+              "publisher": "The Thaiger",
+              "evidenceLocator": "2025 toilet-renovation report",
+              "independenceGroup": "thaiger_toilet_renovation_2025",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-06",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร official\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No clearly governed park-specific page added authority beyond municipal/operator pages.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r1-07",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร official\" Instagram",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No clearly governed park-specific page added authority beyond municipal/operator pages.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "suan-chatuchak-r2-01",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://www.wikidata.org/wiki/Q1936390",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 8,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-wd-park; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q1936390",
+              "finalUrl": "https://www.wikidata.org/wiki/Q1936390",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-wd-park",
+              "candidateIds": [
+                "ctk-cand-park-point",
+                "ctk-cand-literary",
+                "ctk-cand-flower-clock",
+                "ctk-cand-clocktower",
+                "ctk-cand-asean",
+                "ctk-cand-pond",
+                "ctk-cand-rules",
+                "ctk-cand-toilet"
+              ],
+              "claimIds": [],
+              "title": "Chatuchak Park (Q1936390)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°48′29″N 100°33′20″E",
+              "independenceGroup": "wikidata_chatuchak_park",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 8,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r2-02",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://www.wikidata.org/wiki/Q6633742",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-wd-mrt; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q6633742",
+              "finalUrl": "https://www.wikidata.org/wiki/Q6633742",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-wd-mrt",
+              "candidateIds": [
+                "ctk-cand-mrt"
+              ],
+              "claimIds": [],
+              "title": "Chatuchak Park MRT station (Q6633742)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°48′5″N 100°33′2″E",
+              "independenceGroup": "wikidata_mrt_chatuchak_park",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r2-03",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://www.wikidata.org/wiki/Q873641",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-wd-bts; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q873641",
+              "finalUrl": "https://www.wikidata.org/wiki/Q873641",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-wd-bts",
+              "candidateIds": [
+                "ctk-cand-bts",
+                "ctk-cand-arrival-view"
+              ],
+              "claimIds": [],
+              "title": "Mo Chit BTS station (Q873641)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°48′9.4″N 100°33′13.7″E",
+              "independenceGroup": "wikidata_mo_chit_bts",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-chatuchak-r3-01",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://www.reddit.com/r/Bangkok/comments/1u6k1r4/chatuchak_park/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-reddit; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1u6k1r4/chatuchak_park/",
+              "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1u6k1r4/chatuchak_park/",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-reddit",
+              "candidateIds": [],
+              "claimIds": [
+                "ctk-claim-confusion"
+              ],
+              "title": "Chatuchak Park",
+              "publisher": "Reddit user thread",
+              "evidenceLocator": "commenters correct photos as Queen Sirikit or Wachirabenchathat Park",
+              "independenceGroup": "reddit_chatuchak_park_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-02",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://www.tripadvisor.com/Attraction_Review-g293916-d456164-Reviews-Chatuchak_Park-Bangkok.html",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-tripadvisor; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d456164-Reviews-Chatuchak_Park-Bangkok.html",
+              "finalUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d456164-Reviews-Chatuchak_Park-Bangkok.html",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-tripadvisor",
+              "candidateIds": [],
+              "claimIds": [
+                "ctk-claim-shade"
+              ],
+              "title": "Chatuchak Park Reviews",
+              "publisher": "Tripadvisor reviewers",
+              "evidenceLocator": "2025 reviews include both exposed-sun and shady-spot experiences",
+              "independenceGroup": "tripadvisor_chatuchak_reviewers_2025",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-03",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร Chatuchak Park\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable per-result Google Maps receipt was preserved; exact park/station points and operator identity are used, with no map-review claim.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-04",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร Chatuchak Park\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Wongnai result was preserved; no restaurant or park-rating claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-05",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"Chatuchak Park\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Michelin result was preserved; no Michelin claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-06",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร official\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No clearly governed park-specific page added authority beyond municipal/operator pages.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r3-07",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "\"สวนจตุจักร Chatuchak Park\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonical video page was preserved; no video-derived park condition is reconstructed.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-chatuchak-r4_5-01",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://commons.wikimedia.org/wiki/Category%3AChatuchak_Park",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened ctk-src-commons-cat; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/Category%3AChatuchak_Park",
+              "finalUrl": "https://commons.wikimedia.org/wiki/Category%3AChatuchak_Park",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-commons-cat",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Category:Chatuchak Park",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "category page and members",
+              "independenceGroup": "commons_chatuchak_park_category",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r4_5-02",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_%28I%29.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-commons-park; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_%28I%29.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_%28I%29.jpg",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-commons-park",
+              "candidateIds": [
+                "ctk-cand-interior-photo"
+              ],
+              "claimIds": [
+                "ctk-claim-image"
+              ],
+              "title": "File:Chatuchak Park (I).jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Supanut Arunoprayote; CC BY 4.0; 5922×3948; 27 May 2023; 13.806118/100.554222",
+              "independenceGroup": "commons_chatuchak_park_exact_2023",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-chatuchak-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r4_5-03",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://commons.wikimedia.org/wiki/File%3AFountain_at_Chatuchak_Park.JPG",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-commons-fountain; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AFountain_at_Chatuchak_Park.JPG",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AFountain_at_Chatuchak_Park.JPG",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-commons-fountain",
+              "candidateIds": [
+                "ctk-cand-fountain"
+              ],
+              "claimIds": [
+                "ctk-claim-fountain"
+              ],
+              "title": "File:Fountain at Chatuchak Park.JPG",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "public domain; 1800×1200; 2006; 13.803889/100.553056",
+              "independenceGroup": "commons_chatuchak_fountain_2006",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-chatuchak-r4_5-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-chatuchak-r4_5-04",
+          "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+          "query": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_and_Mo_Chit_Station.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ctk-src-commons-arrival; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_and_Mo_Chit_Station.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AChatuchak_Park_and_Mo_Chit_Station.jpg",
+              "disposition": "selected_source",
+              "sourceId": "ctk-src-commons-arrival",
+              "candidateIds": [
+                "ctk-cand-arrival-view"
+              ],
+              "claimIds": [],
+              "title": "File:Chatuchak Park and Mo Chit Station.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "camera point 13.802803/100.553008; exact file page reopened",
+              "independenceGroup": "commons_chatuchak_mochit_arrival",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "suan-chatuchak-r4_5-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 21,
+    "executedQueryAttempts": 17,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 21,
+    "openedCanonicalSources": 14,
+    "independentOriginGroups": 11,
+    "retainedSupportedCandidates": 13,
+    "candidateBaskets": 11,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "adjacent parks excluded",
+      "no cycling/pet/drone permission",
+      "no universal shade, wildlife, flowers or quiet promise",
+      "toilet currentness open",
+      "prior 2006 fountain hero withheld; exact 2023 replacement selected with a currentness cap"
+    ],
+    "unresolvedGaps": [
+      "exact entrances and station exits",
+      "crossings and step-free continuity",
+      "toilet operation and accessible stall",
+      "lighting, heat/rain shelter and seating",
+      "seasonal planting/current events"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "17 strict relational receipt rows and 14 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

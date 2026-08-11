@@ -1,0 +1,2617 @@
+{
+  "locale": {
+    "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+    "rank": 24,
+    "slug": "ratchada-west",
+    "name": {
+      "th": "รัชดา-ตะวันตก",
+      "en": "Ratchada-West"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "not_import_safe_or_transformer_only",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json",
+    "researchLog": "research-data/ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json",
+    "claimLedger": "research-data/ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "rw-bma-huai-khwang-general",
+      "publisher": "Bangkok Metropolitan Administration",
+      "title": "ข้อมูลทั่วไปของสำนักงานเขตห้วยขวาง — กรุงเทพมหานคร",
+      "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09T18:30:00+07:00",
+      "supports": {
+        "th": "สำนักงานเขตอธิบายถนนรัชดาภิเษกในบริบทพื้นที่ห้วยขวาง แต่ไม่ได้ตั้งพื้นที่สาธารณะชื่อ “รัชดา-ตะวันตก”",
+        "en": "The district page describes Ratchadaphisek Road (ถนนรัชดาภิเษก) in the Huai Khwang context, but it does not name a public place called “Ratchada-West.”"
+      }
+    },
+    {
+      "id": "rw-bem-bl19",
+      "publisher": "Bangkok Expressway and Metro (BEM)",
+      "title": "Thailand Cultural Centre Station BL19 — BEM",
+      "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09T18:30:00+07:00",
+      "supports": {
+        "th": "หน้าสถานี BL19 จัดกลุ่มปลายทางตามทางออก 2, 3 และ 4 จึงช่วยเลือกทิศได้ แต่ไม่ได้กำหนดขอบเขตย่าน “ตะวันตก”",
+        "en": "The BL19 station page groups destinations under Exits 2, 3 and 4, which helps with direction but does not define a “West” neighbourhood."
+      }
+    },
+    {
+      "id": "rw-bma-dindaeng-streets",
+      "publisher": "Bangkok Metropolitan Administration",
+      "title": "ทะเบียนถนนและซอย — สำนักงานเขตดินแดง",
+      "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09T18:30:00+07:00",
+      "supports": {
+        "th": "ทะเบียนเขตดินแดงมีชื่อถนนนาทองและรัชดาภิเษกซอย 3 โดยไม่ได้ระบุว่าช่วงใดคือ “รัชดา-ตะวันตก”",
+        "en": "Din Daeng District’s register names Na Thong Road (ถนนนาทอง) and Ratchadaphisek Soi 3 (รัชดาภิเษกซอย 3), without assigning either road segment to “Ratchada-West.”"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "rw.claim.corridor_boundary_context",
+      "claimText": "ชื่อ “รัชดา-ตะวันตก” ในหน้านี้กำกับขอบเขตอ้างอิง ไม่ใช่ชื่อเขตหรือแขวง; สำนักงานเขตห้วยขวางอธิบายถนนรัชดาภิเษกว่าเป็นถนนสำคัญที่สัมพันธ์กับเส้นแบ่งเขต แต่ไม่ได้ตั้งพื้นที่สาธารณะชื่อ “รัชดา-ตะวันตก”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rw-bma-huai-khwang-general"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rw.claim.exit2",
+      "claimText": "หน้าสถานี BL19 ของ BEM วางรัชดาภิเษกซอย 8 อาคารทรูทาวเวอร์ และอาคารจอดแล้วจรไว้กับทางออก 2; รายชื่อนี้บอกทิศของทางออก ไม่ได้บอกว่าสถานที่ทั้งหมดอยู่ในขอบเขตอ้างอิง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rw-bem-bl19"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rw.claim.exit3",
+      "claimText": "หน้าสถานีเดียวกันวางสถานเอกอัครราชทูตจีน อาคาร AIA เอสพลานาด และตลาดหลักทรัพย์แห่งประเทศไทยไว้กับทางออก 3; นี่คือกลุ่มปลายทางของทางออก ไม่ใช่คำนิยามย่านหนึ่งผืน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rw-bem-bl19"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rw.claim.exit4",
+      "claimText": "หน้าสถานีเดียวกันวางถนนเทียมร่วมมิตร เดอะสตรีท บิ๊กซีเอ็กซ์ตร้า และโฮมโปรไว้กับทางออก 4; รายชื่อนี้แยกอีกหน้าหนึ่งของเมืองออกจากทางออก 2 และ 3",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rw-bem-bl19"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rw.claim.street_names",
+      "claimText": "ทะเบียนถนนของสำนักงานเขตดินแดงมีชื่อถนนนาทองและรัชดาภิเษกซอย 3 แต่ยังไม่บอกว่าช่วงใดของถนนสองสายนี้ตรงกับชื่อ “รัชดา-ตะวันตก” ในหน้านี้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rw-bma-dindaeng-streets"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bem-bl19",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bem-bl19",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1d671f78-108c-4bcb-9da8-a29a3117e931\nrw-bem-bl19\nhttps://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+          "raw": {
+            "sourceId": "rw-bem-bl19",
+            "canonicalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+            "title": "Thailand Cultural Centre Station BL19 — BEM",
+            "publisher": "Bangkok Expressway and Metro (BEM)",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: transport_access, station_exit_anchor_graph",
+            "evidenceLocator": "opened text lines 175-178: Exit 1 Thailand Cultural Centre; Exit 2 Ratchada Soi 8; Exit 3 AIA/Esplanade/SET; Exit 4 Thiam Ruam Mit/The Street/Big C/HomePro",
+            "geographicScope": "Thailand Cultural Centre MRT station exits and named nearby destinations; not the Ratchada-West polygon",
+            "temporalScope": "current page opened 2026-08-08; operational details require pre-publication recheck",
+            "independenceGroup": "bem-mrt-operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "transport_access",
+              "station_exit_anchor_graph"
+            ],
+            "supports": [
+              "rw-exit-graph"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "operator_or_owner_page",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1d671f78-108c-4bcb-9da8-a29a3117e931.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+          "raw": {
+            "id": "rw-bem-bl19",
+            "publisher": "Bangkok Expressway and Metro (BEM)",
+            "title": "Thailand Cultural Centre Station BL19 — BEM",
+            "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09T18:30:00+07:00",
+            "supports": {
+              "th": "หน้าสถานี BL19 จัดกลุ่มปลายทางตามทางออก 2, 3 และ 4 จึงช่วยเลือกทิศได้ แต่ไม่ได้กำหนดขอบเขตย่าน “ตะวันตก”",
+              "en": "The BL19 station page groups destinations under Exits 2, 3 and 4, which helps with direction but does not define a “West” neighbourhood."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bma-dindaeng-plan-2569",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bma-dindaeng-plan-2569",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/3",
+          "exactCurrentMatch": false,
+          "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+          "raw": {
+            "sourceId": "rw-bma-dindaeng-plan-2569",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2569 สำนักงานเขตดินแดง",
+            "publisher": "Bangkok Metropolitan Administration",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: district_context, broad_practical_friction",
+            "evidenceLocator": "PDF page 9, opened text lines 206-225: district density/service economy, Ratchadaphisek and other roads, commercial activity, traffic/accident/hawker problems",
+            "geographicScope": "entire Din Daeng district; cannot be localized to Ratchada-West without geometry or field evidence",
+            "temporalScope": "BMA fiscal year 2569 (2026)",
+            "independenceGroup": "bma-din-daeng",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_context",
+              "broad_practical_friction"
+            ],
+            "supports": [
+              "rw-district-urban-context"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bma-dindaeng-streets",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bma-dindaeng-streets",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1d671f78-108c-4bcb-9da8-a29a3117e931\nrw-bma-dindaeng-streets\nhttps://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+          "raw": {
+            "sourceId": "rw-bma-dindaeng-streets",
+            "canonicalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+            "title": "ทะเบียนถนนและซอย — สำนักงานเขตดินแดง",
+            "publisher": "Bangkok Metropolitan Administration",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: street_identity, candidate_route_graph",
+            "evidenceLocator": "opened text lines 447-458 and 508 onward: official street inventory includes Natong and Ratchada Soi 3 among Din Daeng streets",
+            "geographicScope": "Din Daeng street inventory; no product-polygon membership determination",
+            "temporalScope": "current page opened 2026-08-08",
+            "independenceGroup": "bma-din-daeng",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "street_identity",
+              "candidate_route_graph"
+            ],
+            "supports": [
+              "rw-street-network-candidates"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1d671f78-108c-4bcb-9da8-a29a3117e931.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+          "raw": {
+            "id": "rw-bma-dindaeng-streets",
+            "publisher": "Bangkok Metropolitan Administration",
+            "title": "ทะเบียนถนนและซอย — สำนักงานเขตดินแดง",
+            "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09T18:30:00+07:00",
+            "supports": {
+              "th": "ทะเบียนเขตดินแดงมีชื่อถนนนาทองและรัชดาภิเษกซอย 3 โดยไม่ได้ระบุว่าช่วงใดคือ “รัชดา-ตะวันตก”",
+              "en": "Din Daeng District’s register names Na Thong Road (ถนนนาทอง) and Ratchadaphisek Soi 3 (รัชดาภิเษกซอย 3), without assigning either road segment to “Ratchada-West.”"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bma-flood-event-20251001",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bma-flood-event-20251001",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/7",
+          "exactCurrentMatch": false,
+          "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=1727",
+          "raw": {
+            "sourceId": "rw-bma-flood-event-20251001",
+            "canonicalUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=1727",
+            "title": "รายงานจุดน้ำท่วม — สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: dated_incident, field_check_prompt",
+            "evidenceLocator": "opened text lines 65-72: event on 2025-10-01 at Ratchadaphisek/Thiam Ruam Mit, reported depth 10 cm and timings",
+            "geographicScope": "one named intersection/road event; polygon relation unresolved",
+            "temporalScope": "single event, 2025-10-01 only",
+            "independenceGroup": "bma-drainage",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_incident",
+              "field_check_prompt"
+            ],
+            "supports": [
+              "rw-rain-field-check"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bma-huai-khwang-general",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bma-huai-khwang-general",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "1d671f78-108c-4bcb-9da8-a29a3117e931\nrw-bma-huai-khwang-general\nhttps://webportal.bangkok.go.th/public/huaikhwang/page/sub/869"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+          "raw": {
+            "sourceId": "rw-bma-huai-khwang-general",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "title": "ข้อมูลทั่วไปของสำนักงานเขตห้วยขวาง — กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: administrative_context, corridor_identity_risk",
+            "evidenceLocator": "opened text lines 667-670: Ratchadaphisek Road is important and forms a boundary in the Huai Khwang/Din Daeng/Ratchathewi context; MRT runs along the corridor",
+            "geographicScope": "Huai Khwang district and Ratchadaphisek corridor; broader than product locale",
+            "temporalScope": "undated district profile, opened 2026-08-08",
+            "independenceGroup": "bma-huai-khwang",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "administrative_context",
+              "corridor_identity_risk"
+            ],
+            "supports": [
+              "rw-name-ambiguity",
+              "rw-admin-seam"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/1d671f78-108c-4bcb-9da8-a29a3117e931.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+          "raw": {
+            "id": "rw-bma-huai-khwang-general",
+            "publisher": "Bangkok Metropolitan Administration",
+            "title": "ข้อมูลทั่วไปของสำนักงานเขตห้วยขวาง — กรุงเทพมหานคร",
+            "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09T18:30:00+07:00",
+            "supports": {
+              "th": "สำนักงานเขตอธิบายถนนรัชดาภิเษกในบริบทพื้นที่ห้วยขวาง แต่ไม่ได้ตั้งพื้นที่สาธารณะชื่อ “รัชดา-ตะวันตก”",
+              "en": "The district page describes Ratchadaphisek Road (ถนนรัชดาภิเษก) in the Huai Khwang context, but it does not name a public place called “Ratchada-West.”"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-bma-pr-sidewalk-2025",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-bma-pr-sidewalk-2025",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/10",
+          "exactCurrentMatch": false,
+          "url": "https://pr-bangkok.com/?p=496253",
+          "raw": {
+            "sourceId": "rw-bma-pr-sidewalk-2025",
+            "canonicalUrl": "https://pr-bangkok.com/?p=496253",
+            "title": "เทศกิจดินแดงตรวจตรารถจักรยานยนต์บนทางเท้า — สำนักงานประชาสัมพันธ์ กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: dated_enforcement_event, sidewalk_rule, field_check_prompt",
+            "evidenceLocator": "opened text lines 280-299: dated 2025-06-04 inspection on Ratchadaphisek Road and notice that motorcycle parking/riding on the sidewalk is prohibited; no violation was observed during that inspection",
+            "geographicScope": "Ratchadaphisek Road in Din Daeng; exact product-cell relation unresolved",
+            "temporalScope": "single inspection on 2025-06-04; not evidence of typical behavior",
+            "independenceGroup": "bma-public-relations",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_enforcement_event",
+              "sidewalk_rule",
+              "field_check_prompt"
+            ],
+            "supports": [
+              "rw-sidewalk-rule-event"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-chula-green-space-2015",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-chula-green-space-2015",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/9",
+          "exactCurrentMatch": false,
+          "url": "https://digital.car.chula.ac.th/chulaetd/72127/",
+          "raw": {
+            "sourceId": "rw-chula-green-space-2015",
+            "canonicalUrl": "https://digital.car.chula.ac.th/chulaetd/72127/",
+            "title": "Green-space study in Din Daeng District — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Scoped evidence within these caps only: district_environment_context, research_question",
+            "evidenceLocator": "opened text lines 17-70: 2015 district-scale study abstract and metadata",
+            "geographicScope": "Din Daeng district; not exact product locale",
+            "temporalScope": "2015 thesis; historical/comparative only",
+            "independenceGroup": "chula-etd",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_environment_context",
+              "research_question"
+            ],
+            "supports": [
+              "rw-shade-green-field-question"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "academic_or_archive",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-chula-parking-2016",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-chula-parking-2016",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/8",
+          "exactCurrentMatch": false,
+          "url": "https://digital.car.chula.ac.th/chulaetd/72176/",
+          "raw": {
+            "sourceId": "rw-chula-parking-2016",
+            "canonicalUrl": "https://digital.car.chula.ac.th/chulaetd/72176/",
+            "title": "Parking Management in Residential Areas around MRT Rama 9 — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Scoped evidence within these caps only: comparative_urban_friction, research_question",
+            "evidenceLocator": "opened text lines 17-66: 2016 study abstract and metadata on parking conditions in sampled residential buildings around MRT Rama 9",
+            "geographicScope": "sampled Rama 9 station surroundings; not exact Ratchada-West locale",
+            "temporalScope": "2016 thesis; historical/comparative only",
+            "independenceGroup": "chula-etd",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "comparative_urban_friction",
+              "research_question"
+            ],
+            "supports": [
+              "rw-parking-field-question"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "academic_or_archive",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-dcp-cultural-centre-access",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-dcp-cultural-centre-access",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.culture.go.th/off_secretary/ewt_dl_link.php?nid=1507",
+          "raw": {
+            "sourceId": "rw-dcp-cultural-centre-access",
+            "canonicalUrl": "https://www.culture.go.th/off_secretary/ewt_dl_link.php?nid=1507",
+            "title": "คำถามที่พบบ่อย — กรมส่งเสริมวัฒนธรรม",
+            "publisher": "Department of Cultural Promotion / Ministry of Culture domain",
+            "channel": "official_web",
+            "grade": "D",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Discovery-only transport wording from a PDF on an official domain; source-integrity caution applies after a separate Ministry of Culture page was found compromised on 2026-08-09.",
+            "evidenceLocator": "opened text lines 35-45: use MRT Exit 1 then walk or motorcycle roughly 500 m; crossing/access details and bus options",
+            "geographicScope": "route from MRT Thailand Cultural Centre to Thailand Cultural Centre; anchor may be outside product polygon",
+            "temporalScope": "undated access guidance, opened 2026-08-08; recheck before publication",
+            "independenceGroup": "department-cultural-promotion",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "discovery_only"
+            ],
+            "supports": [],
+            "limitations": [
+              "Do not publish this route instruction until the Department of Cultural Promotion reconfirms it on an uncompromised current channel.",
+              "A separate English page on the same official domain served injected gambling content when reopened 2026-08-09."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-mrta-blue-line",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-mrta-blue-line",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/1",
+          "exactCurrentMatch": false,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+          "raw": {
+            "sourceId": "rw-mrta-blue-line",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: transport_access, station_identity",
+            "evidenceLocator": "opened text lines 433-444: official station and exit descriptions for สถานีศูนย์วัฒนธรรมแห่งประเทศไทย",
+            "geographicScope": "MRT Blue Line station; adjacency only until polygon overlay is available",
+            "temporalScope": "current official page opened 2026-08-08",
+            "independenceGroup": "mrta",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "transport_access",
+              "station_identity"
+            ],
+            "supports": [
+              "rw-station-identity"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw-set-address",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw-set-address",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://www.set.or.th/th/tdx/faq",
+          "raw": {
+            "sourceId": "rw-set-address",
+            "canonicalUrl": "https://www.set.or.th/th/tdx/faq",
+            "title": "คำถามที่พบบ่อย — ตลาดหลักทรัพย์แห่งประเทศไทย",
+            "publisher": "Stock Exchange of Thailand",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Official/operator evidence within these caps only: anchor_identity, address",
+            "evidenceLocator": "opened text lines 411-416: official address at 93 Ratchadaphisek Road, Din Daeng",
+            "geographicScope": "SET building address; adjacency to station exit, not membership in Ratchada-West",
+            "temporalScope": "current official page opened 2026-08-08",
+            "independenceGroup": "set",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "anchor_identity",
+              "address"
+            ],
+            "supports": [
+              "rw-adjacent-institution"
+            ],
+            "limitations": [
+              "The source does not by itself prove Locale Insight polygon containment, prevalence, trip fit, safety, or current opening status."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.mrta_ev_shuttle_2025",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.mrta_ev_shuttle_2025",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/12",
+          "exactCurrentMatch": false,
+          "url": "https://www.mrta.co.th/en/news-release/24860",
+          "raw": {
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "circularityRisk": "none identified",
+            "supports": [
+              "rw.claim.ev_shuttle_dated"
+            ],
+            "limitations": [
+              "Do not state that the shuttle still operates without a live operator confirmation."
+            ],
+            "sourceId": "rw.src.mrta_ev_shuttle_2025",
+            "canonicalUrl": "https://www.mrta.co.th/en/news-release/24860",
+            "title": "MRTA EV Shuttle Bus announcement — 29 May 2025",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "channel": "official_web",
+            "grade": "A",
+            "authorityScope": "MRTA's own dated shuttle announcement only.",
+            "evidenceLocator": "Opened lines 136–145: announcement date, four stops and posted service windows.",
+            "geographicScope": "MRTA buildings/Orange Line parking to MRT Thailand Cultural Centre; not a general neighborhood shuttle.",
+            "temporalScope": "Announcement dated 2025-05-29; operation and hours require same-day operator recheck.",
+            "independenceGroup": "mrta_ev_shuttle_announcement_2025",
+            "claimCaps": [
+              "dated_operator_announcement",
+              "discovery_for_last_mile"
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.mrta_orange_line",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.mrta_orange_line",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/13",
+          "exactCurrentMatch": false,
+          "url": "https://www.mrta.co.th/th/the-mrt-orange-line-thailand-cultural-centre---min-buri-suwinthawong/27654",
+          "raw": {
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "circularityRisk": "none identified",
+            "supports": [
+              "rw.claim.orange_interface"
+            ],
+            "limitations": [
+              "Do not infer construction impacts at a specific footpath without current works notices and field observation."
+            ],
+            "sourceId": "rw.src.mrta_orange_line",
+            "canonicalUrl": "https://www.mrta.co.th/th/the-mrt-orange-line-thailand-cultural-centre---min-buri-suwinthawong/27654",
+            "title": "แนวเส้นทางโครงการรถไฟฟ้าสายสีส้ม — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "channel": "official_web",
+            "grade": "A",
+            "authorityScope": "Official project route/status context only.",
+            "evidenceLocator": "Opened lines 85–109 identify the Thailand Cultural Centre–Min Buri Orange Line section among MRTA projects.",
+            "geographicScope": "Orange Line project corridor and station interface; no product-polygon containment or present walking condition.",
+            "temporalScope": "Current official project page opened 2026-08-09; works and access conditions are volatile.",
+            "independenceGroup": "mrta_orange_line_project",
+            "claimCaps": [
+              "official_project_identity",
+              "construction_context"
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.mrta_parking_2026",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.mrta_parking_2026",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/11",
+          "exactCurrentMatch": false,
+          "url": "https://www.mrta.co.th/th/parking-service?content_select=323&parking_id=74",
+          "raw": {
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "circularityRisk": "none identified",
+            "supports": [
+              "rw.claim.parking_inventory"
+            ],
+            "limitations": [
+              "Recheck rates, availability and the exact lot before any reader-facing plan."
+            ],
+            "sourceId": "rw.src.mrta_parking_2026",
+            "canonicalUrl": "https://www.mrta.co.th/th/parking-service?content_select=323&parking_id=74",
+            "title": "บริการที่จอดรถสายสีน้ำเงิน — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "channel": "official_web",
+            "grade": "A",
+            "authorityScope": "Current MRTA parking inventory and service conditions only.",
+            "evidenceLocator": "Opened lines 220–248: the official inventory lists Thailand Cultural Centre Station parking areas/building; page-level conditions and hours appear elsewhere on the same page.",
+            "geographicScope": "MRTA parking assets at multiple Blue Line stations; named Thailand Cultural Centre assets are station-adjacent, not proof of product-cell containment.",
+            "temporalScope": "Current page opened 2026-08-09; rates, capacity and hours are volatile.",
+            "independenceGroup": "mrta_parking",
+            "claimCaps": [
+              "official_parking_inventory",
+              "dated_service_conditions"
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "official_public_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.thairath_orange_demolition_2026",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.thairath_orange_demolition_2026",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/15",
+          "exactCurrentMatch": false,
+          "url": "https://en.thairath.co.th/news/local/bangkok/2949043",
+          "raw": {
+            "sourceId": "rw.src.thairath_orange_demolition_2026",
+            "canonicalUrl": "https://en.thairath.co.th/news/local/bangkok/2949043",
+            "title": "MRTA explains Din Daeng demolition incident during Orange Line works — 28 Jul 2026",
+            "publisher": "Thairath English",
+            "channel": "news",
+            "grade": "B",
+            "retrievedAt": "2026-08-09T22:27:58+07:00",
+            "accessStatus": "opened",
+            "authorityScope": "Dated news rendering of an MRTA-attributed incident statement only.",
+            "evidenceLocator": "Opened lines 42–55: dated 28 Jul 2026; reports an incident at Soi Prachasongkhro 28 during Orange Line demolition and attributes the account to MRTA.",
+            "geographicScope": "One Din Daeng demolition site on the Orange Line works corridor; no proof of conditions inside the Ratchada-West product cell.",
+            "temporalScope": "Single incident dated 27–28 Jul 2026; not a persistent corridor condition.",
+            "independenceGroup": "mrta_demolition_statement_2026_07_28",
+            "circularityRisk": "The report explicitly credits MRTA social media and is not an independent origin for the incident facts.",
+            "claimCaps": [
+              "dated_reported_incident",
+              "orange_line_context"
+            ],
+            "supports": [],
+            "limitations": [
+              "Outside/uncertain product-cell containment; do not infer a current walking hazard or general construction condition.",
+              "No public locale claim retained."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "dated_news",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.timeout_tcc_2018",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.timeout_tcc_2018",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/16",
+          "exactCurrentMatch": false,
+          "url": "https://www.timeout.com/bangkok/theater/thailand-cultural-centre",
+          "raw": {
+            "sourceId": "rw.src.timeout_tcc_2018",
+            "canonicalUrl": "https://www.timeout.com/bangkok/theater/thailand-cultural-centre",
+            "title": "Thailand Cultural Centre — Time Out Bangkok",
+            "publisher": "Time Out Bangkok",
+            "channel": "reputable_editorial",
+            "grade": "B",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "Dated editorial venue description and address only.",
+            "evidenceLocator": "Opened lines 112–137: page dated 3 Oct 2018 describes the state-run performing-arts space and gives its Thiam Ruam Mit Road address.",
+            "geographicScope": "Thailand Cultural Centre entity, not the Ratchada-West product polygon.",
+            "temporalScope": "Editorial page dated 2018; no current programme, access or operating claim.",
+            "independenceGroup": "timeout_bangkok_tcc_2018",
+            "circularityRisk": "Venue basics may derive from institutional material; not treated as independent operational proof.",
+            "claimCaps": [
+              "dated_editorial_venue_description",
+              "candidate_discovery"
+            ],
+            "supports": [],
+            "limitations": [
+              "Adds no new contained anchor and cannot repair the registry geometry.",
+              "No current hours, programme or route language retained."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "reputable_editorial",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.wikivoyage_ratchada",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.wikivoyage_ratchada",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/17",
+          "exactCurrentMatch": false,
+          "url": "https://en.wikivoyage.org/wiki/Bangkok/Ratchadaphisek",
+          "raw": {
+            "sourceId": "rw.src.wikivoyage_ratchada",
+            "canonicalUrl": "https://en.wikivoyage.org/wiki/Bangkok/Ratchadaphisek",
+            "title": "Bangkok/Ratchadaphisek — community-edited travel guide",
+            "publisher": "Wikivoyage contributors",
+            "channel": "community_web",
+            "grade": "C",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "Community-edited discovery and contradiction screening only.",
+            "evidenceLocator": "Opened lines 174–223 and 248: broad Ratchadaphisek listings mix multiple stations, districts, venues, hours and route suggestions.",
+            "geographicScope": "A broad community-defined Ratchadaphisek travel area far larger than the product cell.",
+            "temporalScope": "Continuously edited page with multiple visibly stale/volatile listings; current state not established.",
+            "independenceGroup": "wikivoyage_ratchadaphisek_community_page",
+            "circularityRisk": "Community-edited listings may repeat owner or guidebook material without transparent origin.",
+            "claimCaps": [
+              "discovery_only",
+              "staleness_and_scope_warning"
+            ],
+            "supports": [],
+            "limitations": [
+              "Do not use its hours, prices, route instructions, demographic generalizations or promotional superlatives.",
+              "No new product-cell candidate or public claim retained."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "community_record",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.wongnai_food_street_listing_r7",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.wongnai_food_street_listing_r7",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/18",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/restaurants/222089oZ-food-street-the-street-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-the-street",
+          "raw": {
+            "sourceId": "rw.src.wongnai_food_street_listing_r7",
+            "canonicalUrl": "https://www.wongnai.com/restaurants/222089oZ-food-street-the-street-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-the-street",
+            "title": "Food Street @ The Street Ratchada — Wongnai listing and dated reviews",
+            "publisher": "Wongnai and Wongnai community contributors",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "Platform entity discovery and individually dated member observations only; zero authority for current hours, normal rhythm, quality, price or popularity.",
+            "evidenceLocator": "Opened page lines 32–69 for listing identity/location text and lines 118–258 for member reviews dated 2016–2017; live-looking status labels were not promoted.",
+            "geographicScope": "Food Street inside The Street Ratchada entity; product-cell containment remains unusable while registryOperationalStatus is REGENERATE_REQUIRED.",
+            "temporalScope": "Canonical page opened 2026-08-09, but visible member observations are from 2016–2017 and platform status fields are volatile.",
+            "independenceGroup": "wongnai_individual_reviews_the_street",
+            "circularityRisk": "Same platform/entity origin as the existing Wongnai review receipt; not a new independent evidence group.",
+            "claimCaps": [
+              "listing_discovery_only",
+              "dated_ugc_staleness_screen"
+            ],
+            "supports": [],
+            "limitations": [
+              "Do not promote current status, hours, prices, ratings, suitability or crowd rhythm.",
+              "Do not reuse member text or images as CityWiki media.",
+              "No public claim is supported by this receipt."
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "dated_user_signal",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "1d671f78-108c-4bcb-9da8-a29a3117e931:id:rw.src.wongnai_the_street_reviews",
+      "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+      "sourceId": "rw.src.wongnai_the_street_reviews",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/source-ledger.json#/sources/14",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/reviews/0a7eb6185c7843f9a9766d8368b16594",
+          "raw": {
+            "retrievedAt": "2026-08-09T18:30:00+07:00",
+            "accessStatus": "opened",
+            "circularityRisk": "multiple users on one platform; not independent authority for operations",
+            "supports": [
+              "rw.claim.the_street_review_conflict"
+            ],
+            "limitations": [
+              "Never use review text or images as reusable media; never elevate review hours to current operator fact."
+            ],
+            "sourceId": "rw.src.wongnai_the_street_reviews",
+            "canonicalUrl": "https://www.wongnai.com/reviews/0a7eb6185c7843f9a9766d8368b16594",
+            "title": "The Street Ratchada — dated visitor reviews",
+            "publisher": "Wongnai community reviewer(s)",
+            "channel": "review_platform",
+            "grade": "C",
+            "authorityScope": "Attributed individual visitor observations and review dates only.",
+            "evidenceLocator": "Opened lines 44–68, 90–100, 117–124 and 163–172: 2024–2025 reviews disagree on whether the whole mall or only some zones/tenants operate late.",
+            "geographicScope": "The Street Ratchada entity only; product-cell containment remains unusable while geometry is REGENERATE_REQUIRED.",
+            "temporalScope": "Reviews dated 2024-10-16 through 2025-11-16; hours and tenants are not current proof.",
+            "independenceGroup": "wongnai_individual_reviews_the_street",
+            "claimCaps": [
+              "subjective_experience_signal",
+              "operating_hours_conflict_signal"
+            ],
+            "canonicalPageOpened": true,
+            "sourceCategory": "dated_user_signal",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+            "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=19&lang=en",
+            "disposition": "selected_source",
+            "sourceId": "rw-bem-bl19",
+            "candidateIds": [
+              "rw.cand.exit_graph",
+              "rw.cand.soi8",
+              "rw.cand.exit3",
+              "rw.cand.exit4",
+              "rw.cand.cultural_centre",
+              "rw.cand.parking"
+            ],
+            "claimIds": [
+              "rw.claim.exit2",
+              "rw.claim.exit3",
+              "rw.claim.exit4"
+            ],
+            "title": "Thailand Cultural Centre Station BL19 — BEM",
+            "publisher": "Bangkok Expressway and Metro (BEM)",
+            "evidenceLocator": "opened text lines 175-178: Exit 1 Thailand Cultural Centre; Exit 2 Ratchada Soi 8; Exit 3 AIA/Esplanade/SET; Exit 4 Thiam Ruam Mit/The Street/Big C/HomePro",
+            "independenceGroup": "bem-mrt-operator",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-01-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bem-bl19; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-01",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 6,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 6,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+            "disposition": "selected_source",
+            "sourceId": "rw-mrta-blue-line",
+            "candidateIds": [
+              "rw.cand.exit_graph"
+            ],
+            "claimIds": [],
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "evidenceLocator": "opened text lines 433-444: official station and exit descriptions for สถานีศูนย์วัฒนธรรมแห่งประเทศไทย",
+            "independenceGroup": "mrta",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-02-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-mrta-blue-line; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-02",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "finalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "disposition": "selected_source",
+            "sourceId": "rw-bma-huai-khwang-general",
+            "candidateIds": [],
+            "claimIds": [
+              "rw.claim.corridor_boundary_context"
+            ],
+            "title": "ข้อมูลทั่วไปของสำนักงานเขตห้วยขวาง — กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "evidenceLocator": "opened text lines 667-670: Ratchadaphisek Road is important and forms a boundary in the Huai Khwang/Din Daeng/Ratchathewi context; MRT runs along the corridor",
+            "independenceGroup": "bma-huai-khwang",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-03-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bma-huai-khwang-general; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-03",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "disposition": "selected_source",
+            "sourceId": "rw-bma-dindaeng-plan-2569",
+            "candidateIds": [
+              "rw.cand.district_plan"
+            ],
+            "claimIds": [
+              "rw.claim.district_context"
+            ],
+            "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2569 สำนักงานเขตดินแดง",
+            "publisher": "Bangkok Metropolitan Administration",
+            "evidenceLocator": "PDF page 9, opened text lines 206-225: district density/service economy, Ratchadaphisek and other roads, commercial activity, traffic/accident/hawker problems",
+            "independenceGroup": "bma-din-daeng",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-04-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bma-dindaeng-plan-2569; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-04",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+            "finalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99",
+            "disposition": "selected_source",
+            "sourceId": "rw-bma-dindaeng-streets",
+            "candidateIds": [
+              "rw.cand.soi8",
+              "rw.cand.street_registry"
+            ],
+            "claimIds": [
+              "rw.claim.street_names"
+            ],
+            "title": "ทะเบียนถนนและซอย — สำนักงานเขตดินแดง",
+            "publisher": "Bangkok Metropolitan Administration",
+            "evidenceLocator": "opened text lines 447-458 and 508 onward: official street inventory includes Natong and Ratchada Soi 3 among Din Daeng streets",
+            "independenceGroup": "bma-din-daeng",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-05-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bma-dindaeng-streets; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-05",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.culture.go.th/off_secretary/ewt_dl_link.php?nid=1507",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.culture.go.th/off_secretary/ewt_dl_link.php?nid=1507",
+            "finalUrl": "https://www.culture.go.th/off_secretary/ewt_dl_link.php?nid=1507",
+            "disposition": "selected_source",
+            "sourceId": "rw-dcp-cultural-centre-access",
+            "candidateIds": [
+              "rw.cand.cultural_centre"
+            ],
+            "claimIds": [],
+            "title": "คำถามที่พบบ่อย — กรมส่งเสริมวัฒนธรรม",
+            "publisher": "Department of Cultural Promotion / Ministry of Culture domain",
+            "evidenceLocator": "opened text lines 35-45: use MRT Exit 1 then walk or motorcycle roughly 500 m; crossing/access details and bus options",
+            "independenceGroup": "department-cultural-promotion",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-06-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-dcp-cultural-centre-access; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-06",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.set.or.th/th/tdx/faq",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.set.or.th/th/tdx/faq",
+            "finalUrl": "https://www.set.or.th/th/tdx/faq",
+            "disposition": "selected_source",
+            "sourceId": "rw-set-address",
+            "candidateIds": [
+              "rw.cand.exit3"
+            ],
+            "claimIds": [],
+            "title": "คำถามที่พบบ่อย — ตลาดหลักทรัพย์แห่งประเทศไทย",
+            "publisher": "Stock Exchange of Thailand",
+            "evidenceLocator": "opened text lines 411-416: official address at 93 Ratchadaphisek Road, Din Daeng",
+            "independenceGroup": "set",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-07-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-set-address; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-07",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=1727",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=1727",
+            "finalUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=1727",
+            "disposition": "selected_source",
+            "sourceId": "rw-bma-flood-event-20251001",
+            "candidateIds": [
+              "rw.cand.flood_event"
+            ],
+            "claimIds": [
+              "rw.claim.flood_event"
+            ],
+            "title": "รายงานจุดน้ำท่วม — สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "evidenceLocator": "opened text lines 65-72: event on 2025-10-01 at Ratchadaphisek/Thiam Ruam Mit, reported depth 10 cm and timings",
+            "independenceGroup": "bma-drainage",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-08-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bma-flood-event-20251001; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-08",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://pr-bangkok.com/?p=496253",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://pr-bangkok.com/?p=496253",
+            "finalUrl": "https://pr-bangkok.com/?p=496253",
+            "disposition": "selected_source",
+            "sourceId": "rw-bma-pr-sidewalk-2025",
+            "candidateIds": [
+              "rw.cand.sidewalk_inspection"
+            ],
+            "claimIds": [
+              "rw.claim.sidewalk_counter"
+            ],
+            "title": "เทศกิจดินแดงตรวจตรารถจักรยานยนต์บนทางเท้า — สำนักงานประชาสัมพันธ์ กรุงเทพมหานคร",
+            "publisher": "Bangkok Metropolitan Administration",
+            "evidenceLocator": "opened text lines 280-299: dated 2025-06-04 inspection on Ratchadaphisek Road and notice that motorcycle parking/riding on the sidewalk is prohibited; no violation was observed during that inspection",
+            "independenceGroup": "bma-public-relations",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-09-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-bma-pr-sidewalk-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-09",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/th/parking-service?content_select=323&parking_id=74",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/parking-service?content_select=323&parking_id=74",
+            "finalUrl": "https://www.mrta.co.th/th/parking-service?content_select=323&parking_id=74",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.mrta_parking_2026",
+            "candidateIds": [
+              "rw.cand.parking"
+            ],
+            "claimIds": [
+              "rw.claim.parking_inventory"
+            ],
+            "title": "บริการที่จอดรถสายสีน้ำเงิน — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "evidenceLocator": "Opened lines 220–248: the official inventory lists Thailand Cultural Centre Station parking areas/building; page-level conditions and hours appear elsewhere on the same page.",
+            "independenceGroup": "mrta_parking",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-10-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.mrta_parking_2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-10",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/en/news-release/24860",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/en/news-release/24860",
+            "finalUrl": "https://www.mrta.co.th/en/news-release/24860",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.mrta_ev_shuttle_2025",
+            "candidateIds": [
+              "rw.cand.ev_shuttle"
+            ],
+            "claimIds": [
+              "rw.claim.ev_shuttle_dated"
+            ],
+            "title": "MRTA EV Shuttle Bus announcement — 29 May 2025",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "evidenceLocator": "Opened lines 136–145: announcement date, four stops and posted service windows.",
+            "independenceGroup": "mrta_ev_shuttle_announcement_2025",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-11-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.mrta_ev_shuttle_2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-11",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/th/the-mrt-orange-line-thailand-cultural-centre---min-buri-suwinthawong/27654",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/the-mrt-orange-line-thailand-cultural-centre---min-buri-suwinthawong/27654",
+            "finalUrl": "https://www.mrta.co.th/th/the-mrt-orange-line-thailand-cultural-centre---min-buri-suwinthawong/27654",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.mrta_orange_line",
+            "candidateIds": [
+              "rw.cand.orange_interface"
+            ],
+            "claimIds": [
+              "rw.claim.orange_interface"
+            ],
+            "title": "แนวเส้นทางโครงการรถไฟฟ้าสายสีส้ม — MRTA",
+            "publisher": "Mass Rapid Transit Authority of Thailand",
+            "evidenceLocator": "Opened lines 85–109 identify the Thailand Cultural Centre–Min Buri Orange Line section among MRTA projects.",
+            "independenceGroup": "mrta_orange_line_project",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-12-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.mrta_orange_line; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-12",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/0/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://en.thairath.co.th/news/local/bangkok/2949043",
+        "channel": "news",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://en.thairath.co.th/news/local/bangkok/2949043",
+            "finalUrl": "https://en.thairath.co.th/news/local/bangkok/2949043",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.thairath_orange_demolition_2026",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "MRTA explains Din Daeng demolition incident during Orange Line works — 28 Jul 2026",
+            "publisher": "Thairath English",
+            "evidenceLocator": "Opened lines 42–55: dated 28 Jul 2026; reports an incident at Soi Prachasongkhro 28 during Orange Line demolition and attributes the account to MRTA.",
+            "independenceGroup": "mrta_demolition_statement_2026_07_28",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-13-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.thairath_orange_demolition_2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R1-13",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://digital.car.chula.ac.th/chulaetd/72176/",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://digital.car.chula.ac.th/chulaetd/72176/",
+            "finalUrl": "https://digital.car.chula.ac.th/chulaetd/72176/",
+            "disposition": "selected_source",
+            "sourceId": "rw-chula-parking-2016",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "Parking Management in Residential Areas around MRT Rama 9 — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University",
+            "evidenceLocator": "opened text lines 17-66: 2016 study abstract and metadata on parking conditions in sampled residential buildings around MRT Rama 9",
+            "independenceGroup": "chula-etd",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-01-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-chula-parking-2016; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-01",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://digital.car.chula.ac.th/chulaetd/72127/",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://digital.car.chula.ac.th/chulaetd/72127/",
+            "finalUrl": "https://digital.car.chula.ac.th/chulaetd/72127/",
+            "disposition": "selected_source",
+            "sourceId": "rw-chula-green-space-2015",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "Green-space study in Din Daeng District — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University",
+            "evidenceLocator": "opened text lines 17-70: 2015 district-scale study abstract and metadata",
+            "independenceGroup": "chula-etd",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-02-result-01"
+          }
+        ],
+        "outcome": "Reopened rw-chula-green-space-2015; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-02",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://www.timeout.com/bangkok/theater/thailand-cultural-centre",
+        "channel": "reputable_editorial",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.timeout.com/bangkok/theater/thailand-cultural-centre",
+            "finalUrl": "https://www.timeout.com/bangkok/theater/thailand-cultural-centre",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.timeout_tcc_2018",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "Thailand Cultural Centre — Time Out Bangkok",
+            "publisher": "Time Out Bangkok",
+            "evidenceLocator": "Opened lines 112–137: page dated 3 Oct 2018 describes the state-run performing-arts space and gives its Thiam Ruam Mit Road address.",
+            "independenceGroup": "timeout_bangkok_tcc_2018",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-03-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.timeout_tcc_2018; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-03",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://en.wikivoyage.org/wiki/Bangkok/Ratchadaphisek",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://en.wikivoyage.org/wiki/Bangkok/Ratchadaphisek",
+            "finalUrl": "https://en.wikivoyage.org/wiki/Bangkok/Ratchadaphisek",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.wikivoyage_ratchada",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "Bangkok/Ratchadaphisek — community-edited travel guide",
+            "publisher": "Wikivoyage contributors",
+            "evidenceLocator": "Opened lines 174–223 and 248: broad Ratchadaphisek listings mix multiple stations, districts, venues, hours and route suggestions.",
+            "independenceGroup": "wikivoyage_ratchadaphisek_community_page",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-04-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.wikivoyage_ratchada; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R2-04",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "https://www.wongnai.com/reviews/0a7eb6185c7843f9a9766d8368b16594",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.wongnai.com/reviews/0a7eb6185c7843f9a9766d8368b16594",
+            "finalUrl": "https://www.wongnai.com/reviews/0a7eb6185c7843f9a9766d8368b16594",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.wongnai_the_street_reviews",
+            "candidateIds": [
+              "rw.cand.exit4",
+              "rw.cand.the_street_conflict"
+            ],
+            "claimIds": [
+              "rw.claim.the_street_review_conflict"
+            ],
+            "title": "The Street Ratchada — dated visitor reviews",
+            "publisher": "Wongnai community reviewer(s)",
+            "evidenceLocator": "Opened lines 44–68, 90–100, 117–124 and 163–172: 2024–2025 reviews disagree on whether the whole mall or only some zones/tenants operate late.",
+            "independenceGroup": "wongnai_individual_reviews_the_street",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-01-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.wongnai_the_street_reviews; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-01",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "https://www.wongnai.com/restaurants/222089oZ-food-street-the-street-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-the-street",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.wongnai.com/restaurants/222089oZ-food-street-the-street-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-the-street",
+            "finalUrl": "https://www.wongnai.com/restaurants/222089oZ-food-street-the-street-%E0%B8%A3%E0%B8%B1%E0%B8%8A%E0%B8%94%E0%B8%B2-the-street",
+            "disposition": "selected_source",
+            "sourceId": "rw.src.wongnai_food_street_listing_r7",
+            "candidateIds": [],
+            "claimIds": [],
+            "title": "Food Street @ The Street Ratchada — Wongnai listing and dated reviews",
+            "publisher": "Wongnai and Wongnai community contributors",
+            "evidenceLocator": "Opened page lines 32–69 for listing identity/location text and lines 118–258 for member reviews dated 2016–2017; live-looking status labels were not promoted.",
+            "independenceGroup": "wongnai_individual_reviews_the_street",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-02-result-01"
+          }
+        ],
+        "outcome": "Reopened rw.src.wongnai_food_street_listing_r7; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-02",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+        "platform": "Google Maps",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-03",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+        "platform": "Wongnai",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-04",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+        "platform": "Michelin",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-05",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+        "platform": "Facebook",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-06",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Visual discovery was not factual support.",
+        "platform": "Instagram",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-07",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Dynamic video discovery was not factual support.",
+        "platform": "TikTok",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-08",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก Ratchada-West\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Video discovery did not replace an authority page or field observation.",
+        "platform": "YouTube",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-09",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/1d671f78-108c-4bcb-9da8-a29a3117e931/research-log.json#/rounds/2/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันตก exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-01",
+            "resultUrl": "https://www.openstreetmap.org/node/5160290950",
+            "finalUrl": "https://www.openstreetmap.org/node/5160290950",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "คลังยารัชดา3 (รัชดา ซ.3) (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-02",
+            "resultUrl": "https://www.openstreetmap.org/way/368893106",
+            "finalUrl": "https://www.openstreetmap.org/way/368893106",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "สถานเอกอัครราชทูตจีน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-03",
+            "resultUrl": "https://www.openstreetmap.org/way/1319867503",
+            "finalUrl": "https://www.openstreetmap.org/way/1319867503",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ศูนย์ปฏิบัติการตำรวจชุมชนเคหะดินแดง 2 (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-04",
+            "resultUrl": "https://www.openstreetmap.org/way/176298735",
+            "finalUrl": "https://www.openstreetmap.org/way/176298735",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ฟอร์จูนทาวน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-05",
+            "resultUrl": "https://www.openstreetmap.org/node/9405251417",
+            "finalUrl": "https://www.openstreetmap.org/node/9405251417",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "สำนักงานหนังสือเดินทางและบริการกงสุลสาธารณรัฐประชาชนจีน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-06",
+            "resultUrl": "https://www.openstreetmap.org/way/357977469",
+            "finalUrl": "https://www.openstreetmap.org/way/357977469",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "คริสตจักรยุคพระคุณ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-07",
+            "resultUrl": "https://www.openstreetmap.org/way/369892485",
+            "finalUrl": "https://www.openstreetmap.org/way/369892485",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ศูนย์บริการสาธารณสุข 52 สามเสนนอก (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-08",
+            "resultUrl": "https://www.openstreetmap.org/node/4208776982",
+            "finalUrl": "https://www.openstreetmap.org/node/4208776982",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "Claustrophobia Escape Room (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-09",
+            "resultUrl": "https://www.openstreetmap.org/node/9599005743",
+            "finalUrl": "https://www.openstreetmap.org/node/9599005743",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "DHL (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-10",
+            "resultUrl": "https://www.openstreetmap.org/node/9599005745",
+            "finalUrl": "https://www.openstreetmap.org/node/9599005745",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "Thailand Post (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-11",
+            "resultUrl": "https://www.openstreetmap.org/node/9796826981",
+            "finalUrl": "https://www.openstreetmap.org/node/9796826981",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "Foodland (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "1d671f78-108c-4bcb-9da8-a29a3117e931-receipt-08-12",
+            "resultUrl": "https://www.openstreetmap.org/node/280179427",
+            "finalUrl": "https://www.openstreetmap.org/node/280179427",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "พระราม 9 (outside_near_edge) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened 12 geometry-ring POI records. Names, categories, operators and addresses remain discovery seeds with zero source, claim, route or identity promotion.",
+        "platform": "OpenStreetMap / Overpass",
+        "attemptId": "1d671f78-108c-4bcb-9da8-a29a3117e931-R3-10",
+        "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+        "resultCount": 12,
+        "openedCount": 12,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 12,
+            "openedCount": 12,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

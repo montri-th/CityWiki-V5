@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b0f6b251-46cc-4704-9b60-d8b318fbd094",
+  "conflicts": [
+    {
+      "conflictId": "kaset-conflict-public-library",
+      "topic": "public reading access versus external membership/borrowing conditions",
+      "positions": [
+        {
+          "sourceIds": [
+            "kaset-src-library-public"
+          ],
+          "statement": "current owner page publishes external membership conditions"
+        },
+        {
+          "sourceIds": [],
+          "statement": "older public-facing pages may describe reading-space access differently"
+        }
+      ],
+      "resolution": "State only that an external-user path exists and require a same-day check for entry, fees and borrowing.",
+      "status": "resolved_with_service_distinction"
+    },
+    {
+      "conflictId": "kaset-conflict-fair-everyday",
+      "topic": "annual fair layer versus ordinary campus",
+      "positions": [
+        {
+          "sourceIds": [
+            "kaset-src-ku-fair"
+          ],
+          "statement": "2026 event has explicit start/end dates"
+        },
+        {
+          "sourceIds": [
+            "kaset-src-campus",
+            "kaset-src-library-office"
+          ],
+          "statement": "campus and library are working institutions beyond event dates"
+        }
+      ],
+      "resolution": "Omit fair stalls from the route and use the dated event only as a time-layer lesson.",
+      "status": "resolved_by_omission"
+    },
+    {
+      "conflictId": "kaset-conflict-museum-access",
+      "topic": "museum-network existence versus walk-in availability",
+      "positions": [
+        {
+          "sourceIds": [
+            "kaset-src-museum-hub",
+            "kaset-src-insect"
+          ],
+          "statement": "university pages identify venues"
+        }
+      ],
+      "resolution": "Select one appointment-first subject anchor and never promise all venues open.",
+      "status": "resolved_with_access_cap"
+    }
+  ]
+}

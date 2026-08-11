@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+  "locale": {
+    "rank": 65,
+    "slug": "klong-ton-sai-south",
+    "nameTh": "คลองต้นไทรใต้",
+    "nameEn": "Klong Ton Sai-South",
+    "productEntityType": "locale_insight_reference_locale"
+  },
+  "entityResolution": {
+    "preferredNameTh": "คลองต้นไทรใต้",
+    "preferredNameEn": "Klong Ton Sai-South",
+    "aliases": [
+      "Khlong Ton Sai South",
+      "คลองต้นไทรฝั่งใต้ (descriptive only)"
+    ],
+    "semanticFeature": "Versioned Locale Insight product cell in the Bang Kho/Wutthakat rail corridor around Khlong Ton Sai SRT halt; not an administrative khwaeng.",
+    "sameNameConfusions": [
+      {
+        "name": "แขวงคลองต้นไทร เขตคลองสาน",
+        "confusion": "Official same-name khwaeng west of the Chao Phraya; wrong geography.",
+        "disposition": "outside_do_not_include"
+      },
+      {
+        "name": "ที่หยุดรถคลองต้นไทร",
+        "confusion": "SRT point/entity inside the product cell; not the boundary itself.",
+        "disposition": "contained_gateway"
+      },
+      {
+        "name": "คลองต้นไทร (waterway/name variants)",
+        "confusion": "Hydrographic/name search results may refer to other places.",
+        "disposition": "require_coordinate_and_authority"
+      },
+      {
+        "name": "พื้นที่ท่องเที่ยววัดราชโอรสาราม",
+        "confusion": "BMA study area with explicitly imprecise boundary.",
+        "disposition": "context_not_geometry"
+      }
+    ],
+    "status": "resolved_for_research_field_pack",
+    "evidenceSourceIds": [
+      "kts.src.srt_legacy_2022",
+      "kts.src.khlongsan_admin",
+      "kts.src.sac_khlongsan",
+      "kts.src.wikidata_halt",
+      "kts.src.bma_tourism_study"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:e3f25f1e-35ab-4225-9cef-785b12612c98",
+    "geometryPath": "../../boundaries/e3f25f1e-35ab-4225-9cef-785b12612c98.geojson",
+    "geometrySha256": "a67c3de5f065625973d9b41b04f257a81d12dcf7ae75293b0885c0c350d71ae9",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.463973,
+      13.693918,
+      100.482558,
+      13.710188
+    ],
+    "centroid": {
+      "lon": 100.472897,
+      "lat": 13.702168,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "REFERENCE_ONLY_CURRENT_BOUNDARY",
+    "topologyPassed": true,
+    "sourceBoundaryStatus": "current",
+    "sourceRegistryOperationalStatus": "READY"
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight reference boundary for story scope, discovery and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "public access or route"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "zero selected anchors in this cohort"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold, property rights or collective place identity."
+  ]
+}

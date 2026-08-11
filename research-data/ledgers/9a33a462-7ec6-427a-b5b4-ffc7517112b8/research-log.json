@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 14,
+    "attemptedCount": 14,
+    "openedAttemptCount": 12,
+    "zeroResultAttemptCount": 2,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 13,
+    "openedResultRecordCount": 13,
+    "linkedSourceCount": 8,
+    "sourceLedgerCount": 8,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 8,
+    "linkedClaimCount": 8,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-01",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "CityMETER structured locale_id 9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Read structured identity and contextual signals only to seed questions; no generated persona, rhythm or causal story was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-02",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "reference boundary polygon 9a33a462-7ec6-427a-b5b4-ffc7517112b8 containment",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Loaded the exact versioned MultiPolygon for evidence search and point checks only; it was not treated as an administrative, cadastral, legal or community-consensus boundary.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-03",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" exact entity official",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened records use Lat Phrao 48 across multiple named branches, services, institutions and project addresses, but no authority defines the exact product cell as a single public destination or proves road connectivity.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-04",
+      "roundId": "R0",
+      "channel": "community_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" aliases same-name ambiguity",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Preserved the unresolved product qualifier instead of substituting a broader public place.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-05",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" official current page",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened a canonical authority page and capped retained statements to its publisher, geography and date.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-06",
+      "roundId": "R1",
+      "channel": "operator_or_owner",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" owner operator access",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Opened the closest owner/operator record, but it did not close the exact entity gap.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-07",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" official operational update 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained only explicitly dated operating or institutional signals.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-08",
+      "roundId": "R1",
+      "channel": "official_social",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" official Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 4,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Located a named official presence; login-wall and snippet text were not promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-09",
+      "roundId": "R1",
+      "channel": "news",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" latest news 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened dated reporting to test present-tense claims; retained facts remain explicitly date-bounded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-10",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" วิจัย วิทยานิพนธ์",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional or peer-reviewed record and retained findings only at the study grain.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-11",
+      "roundId": "R2",
+      "channel": "community_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" ชุมชน ประวัติ ความหมาย",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional community or cultural record; history remains attributed and scoped.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-12",
+      "roundId": "R2",
+      "channel": "reputable_editorial",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" practical guide route",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Broader guides did not resolve the named cell; no itinerary was created.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-13",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" local agency ordinary use",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Retained only source-bounded ordinary use and converted missing knowledge into verification tasks.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-14",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Google Maps",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 6,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Used exact-place search for discovery and coordinate cross-check only; reviews, hours and access were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-15",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Wongnai",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 8,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Opened an exact or nearby page for discovery/counter-signal only; it did not prove current operation.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-16",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Michelin Guide",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No exact destination result; honest no-result recorded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-17",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named lead; social content was not sole support for history, safety, access or hours.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-18",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Instagram",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named visual lead; no post text was promoted without canonical access.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-19",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" TikTok",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video lead; no high-risk fact was retained.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-20",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" YouTube",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 7,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video result; used only as discovery or a dated counter-signal.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-21",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Apple Maps place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Map result was used only to challenge coordinates and naming; no volatile field was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-22",
+      "roundId": "R3",
+      "channel": "media_repository",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" Wikimedia Commons exact place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Media search did not resolve the product meaning or field gap.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-23",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" access walking barrier elderly",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No end-to-end access evidence; route remained withheld.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-24",
+      "roundId": "R4",
+      "channel": "community_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" local economy ordinary work",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Recorded source-bounded activity only, not a visitor-economy narrative.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-25",
+      "roundId": "R4",
+      "channel": "operator_or_owner",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" return route last mile operator",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No safe visitor route could be resolved; route remained withheld.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-26",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" dignity consent respect",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Retained consent and field questions only; no inferred behaviour was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-27",
+      "roundId": "R4.5",
+      "channel": "reputable_editorial",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" exact local object sign detail",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No publishable charm atom survived the unresolved gate.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-28",
+      "roundId": "R4.5",
+      "channel": "media_repository",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" image rights location privacy crop",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No image was used to create false destination readiness.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-29",
+      "roundId": "R6",
+      "channel": "news",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" current contradiction counter-signal",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Counter-signals confirmed the downgrade instead of licensing a destination page.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-30",
+      "roundId": "R6",
+      "channel": "operator_or_owner",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" exact anchor owner page final gap",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No authority source closed the named gap; no anchor was selected.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-31",
+      "roundId": "R6",
+      "channel": "official_web",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" exact boundary-qualified result final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Final targeted search did not resolve the field or entity gate; downgrade saturation documented.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-legacy-32",
+      "roundId": "R6",
+      "channel": "public_social_ugc",
+      "query": "\"ลาดพร้าว 48 ซอยลาดพร้าว 48\" exact social corroboration final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No additional canonically opened fact; snippets and login walls were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ladprao-48-r1-01",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/Election/Governor%20%26%20Councilor/G%20%26%20C%202569/%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%20%E0%B8%9E.%E0%B8%84.%2069.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-election; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/Election/Governor%20%26%20Councilor/G%20%26%20C%202569/%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%20%E0%B8%9E.%E0%B8%84.%2069.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/Election/Governor%20%26%20Councilor/G%20%26%20C%202569/%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%20%E0%B8%9E.%E0%B8%84.%2069.pdf",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-election",
+              "candidateIds": [
+                "lad-cand-main-spine",
+                "lad-cand-school"
+              ],
+              "claimIds": [
+                "lad-claim-branches",
+                "lad-claim-unresolved"
+              ],
+              "title": "หน่วยเลือกตั้งเขตห้วยขวาง พฤษภาคม 2569",
+              "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+              "evidenceLocator": "rows for Lat Phrao 48 branch 6, Watthana Niwet 5/7, schools and other branch-level places",
+              "independenceGroup": "huai_khwang_election_2026",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-02",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/statistics%20new/fiscal%20year%202568/O10%20Pick-up%20point%20motorbike%20for%20hire%20Oct67-Mar68.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-motorbike; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/statistics%20new/fiscal%20year%202568/O10%20Pick-up%20point%20motorbike%20for%20hire%20Oct67-Mar68.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/59/Data%20Room%20HK/statistics%20new/fiscal%20year%202568/O10%20Pick-up%20point%20motorbike%20for%20hire%20Oct67-Mar68.pdf",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-motorbike",
+              "candidateIds": [
+                "lad-cand-main-spine",
+                "lad-cand-motorbike"
+              ],
+              "claimIds": [
+                "lad-claim-motorbike",
+                "lad-claim-unresolved"
+              ],
+              "title": "จุดรอรับคนโดยสารรถจักรยานยนต์รับจ้าง ครึ่งปีแรก 2568",
+              "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+              "evidenceLocator": "row names “ซอยสิทธิชน ซอยลาดพร้าว 48” and certificate counts for October 2024–March 2025",
+              "independenceGroup": "huai_khwang_mobility_inventory_2025",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-03",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://pumps.bangkok.go.th/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-pumps; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://pumps.bangkok.go.th/",
+              "finalUrl": "https://pumps.bangkok.go.th/",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-pumps",
+              "candidateIds": [
+                "lad-cand-main-spine",
+                "lad-cand-pump"
+              ],
+              "claimIds": [
+                "lad-claim-pump",
+                "lad-claim-unresolved"
+              ],
+              "title": "ระบบติดตามสถานีสูบน้ำกรุงเทพมหานคร",
+              "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+              "evidenceLocator": "system lists “ซอยลาดพร้าว 48 แยก 22” and displays a latest-connection timestamp",
+              "independenceGroup": "bangkok_drainage_live_system",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-04",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://eia.onep.go.th/eia/detail?id=10490",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-eia; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://eia.onep.go.th/eia/detail?id=10490",
+              "finalUrl": "https://eia.onep.go.th/eia/detail?id=10490",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-eia",
+              "candidateIds": [
+                "lad-cand-main-spine",
+                "lad-cand-eia"
+              ],
+              "claimIds": [
+                "lad-claim-eia",
+                "lad-claim-unresolved"
+              ],
+              "title": "Smart EIA Plus: Groove Scape 48",
+              "publisher": "สำนักงานนโยบายและแผนทรัพยากรธรรมชาติและสิ่งแวดล้อม",
+              "evidenceLocator": "project at Lat Phrao 48 branch 8-1 (Phatthalung), approved 30 August 2021",
+              "independenceGroup": "onep_eia_registry",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "ladprao-48-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-05",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://baantonmai.ac.th/contact-en/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-school; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://baantonmai.ac.th/contact-en/",
+              "finalUrl": "https://baantonmai.ac.th/contact-en/",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-school",
+              "candidateIds": [
+                "lad-cand-main-spine",
+                "lad-cand-pibul",
+                "lad-cand-school"
+              ],
+              "claimIds": [
+                "lad-claim-school",
+                "lad-claim-unresolved"
+              ],
+              "title": "Contact — BAANTONMAI SCHOOL (โรงเรียนอนุบาลสามภาษาบ้านต้นไม้)",
+              "publisher": "BAANTONMAI SCHOOL (โรงเรียนอนุบาลสามภาษาบ้านต้นไม้)",
+              "evidenceLocator": "contact page gives 973 Soi Lat Phrao 48 and 973/2 Pibul Upatham/Sutthisan Winitchai addresses and school identity",
+              "independenceGroup": "baantonmai_school_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-06",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://www.bangkokbiznews.com/news/news-update/1147956",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-news; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bangkokbiznews.com/news/news-update/1147956",
+              "finalUrl": "https://www.bangkokbiznews.com/news/news-update/1147956",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-news",
+              "candidateIds": [
+                "lad-cand-branch16"
+              ],
+              "claimIds": [
+                "lad-claim-incident"
+              ],
+              "title": "รถชนเสาไฟล้มในซอยลาดพร้าว 48 วันที่ 6 ตุลาคม 2567",
+              "publisher": "กรุงเทพธุรกิจ",
+              "evidenceLocator": "6 October 2024 report: branch 16 blocked after 12 poles fell; officials suggested branch 1 toward Watthana Niwet 7 during the incident",
+              "independenceGroup": "bangkokbiznews_incident_2024",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r1-07",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://webportal.bangkok.go.th/huaikhwang/page/sub/21625/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/52/info/434791/%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87-%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%9A%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A1%E0%B9%89-%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B9%83%E0%B8%99%E0%B8%8B%E0%B8%AD%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-48",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Opened the exact district page and retained it only as dated official road-name usage; the incident was not turned into a present safety claim or place story.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/huaikhwang/page/sub/21625/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/52/info/434791/%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87-%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%9A%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A1%E0%B9%89-%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B9%83%E0%B8%99%E0%B8%8B%E0%B8%AD%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-48",
+              "finalUrl": "https://webportal.bangkok.go.th/huaikhwang/page/sub/21625/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/52/info/434791/%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87-%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%9A%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A1%E0%B9%89-%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B9%83%E0%B8%99%E0%B8%8B%E0%B8%AD%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-48",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-district-fire-2024",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "สำนักงานเขตห้วยขวางลงพื้นที่ช่วยเหลือผู้ประสบเหตุเพลิงไหม้ภายในซอยลาดพร้าว 48",
+              "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+              "evidenceLocator": "district news page dated 6 August 2024; title and body name an incident inside Soi Lat Phrao 48",
+              "independenceGroup": "huai_khwang_district_dated_news_2024",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "ladprao-48-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "ladprao-48-r2-01",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/67/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.pdf",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The former road-study URL was removed from evidence, reader cards, claims and dependent public wording because its current response contains no usable source body.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-fresh-search-01",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/67/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/67/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.pdf",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "The direct current response is empty HTML rather than a non-empty PDF; it cannot support any public road-network assertion or reader source card.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ladprao-48-r3-01",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "https://www.wongnai.com/restaurants/548917vN-%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94-48-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A748%E0%B9%81%E0%B8%A2%E0%B8%817",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row lad-src-wongnai; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/restaurants/548917vN-%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94-48-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A748%E0%B9%81%E0%B8%A2%E0%B8%817",
+              "finalUrl": "https://www.wongnai.com/restaurants/548917vN-%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94-48-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A748%E0%B9%81%E0%B8%A2%E0%B8%817",
+              "disposition": "selected_source",
+              "sourceId": "lad-src-wongnai",
+              "candidateIds": [
+                "lad-cand-branch7"
+              ],
+              "claimIds": [
+                "lad-claim-ugc"
+              ],
+              "title": "ผัดไทหอยทอด 48 (ลาดพร้าว 48 แยก 7)",
+              "publisher": "Wongnai",
+              "evidenceLocator": "listing at 855 Lat Phrao 48 branch 7 with one review dated 20 October 2021",
+              "independenceGroup": "wongnai_ladprao48_branch7_2021",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ladprao-48-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r3-02",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "\"ลาดพร้าว 48\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Fresh map discovery returned a business-directory proxy rather than a public area entity, reinforcing the entity-resolution downgrade.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-fresh-search-01",
+              "resultUrl": "https://www.thaithurkic.com/%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1_2K-02-275-5399",
+              "finalUrl": "https://www.thaithurkic.com/%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1_2K-02-275-5399",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "This is a third-party directory that links to a map, not a canonical map entity for the branching Lat Phrao 48 area.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r3-03",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "\"ลาดพร้าว 48\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Fresh Wongnai search exposed multiple ordinary businesses but did not define Lat Phrao 48 as one visitor destination or provide independent currentness.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-fresh-search-01",
+              "resultUrl": "https://www.wongnai.com/restaurants/714605Pg-%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%95%E0%B8%B6%E0%B8%81-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-48",
+              "finalUrl": "https://www.wongnai.com/restaurants/714605Pg-%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%95%E0%B8%B6%E0%B8%81-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7-48",
+              "disposition": "rejected_duplicate_origin",
+              "rejectionReason": "A second Wongnai merchant page adds merchant discovery but not an independent origin or a definition of the whole branching place cell.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            },
+            {
+              "resultId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-fresh-search-02",
+              "resultUrl": "https://www.wongnai.com/restaurants/548917vN-%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94-48-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A748%E0%B9%81%E0%B8%A2%E0%B8%817",
+              "finalUrl": "https://www.wongnai.com/restaurants/548917vN-%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%AB%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94-48-%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A748%E0%B9%81%E0%B8%A2%E0%B8%817",
+              "disposition": "rejected_duplicate_origin",
+              "rejectionReason": "This canonical page is already retained in the source ledger; the fresh search result is deduplicated and does not prove current operation.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r3-04",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "\"ลาดพร้าว 48\" Facebook Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The social search returned an aggregator for a private-address lead; it was opened and rejected to avoid routing readers into residential space.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8-fresh-search-01",
+              "resultUrl": "https://bangkok.worldplaces.me/review/198035666-48.html",
+              "finalUrl": "https://bangkok.worldplaces.me/review/198035666-48.html",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "The aggregator merely exposes old social links for one private address and cannot support place identity, access or ordinary-life claims.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r3-05",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "\"ลาดพร้าว 48\" TikTok YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonically readable video result resolved the product cell; no snippet or inferred daypart was promoted.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ladprao-48-r3-06",
+          "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+          "query": "\"ลาดพร้าว 48\" Michelin Guide",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact Michelin destination result defined Lat Phrao 48 as one public place; restaurant coverage was not substituted for the unresolved road-network entity.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 14,
+    "executedQueryAttempts": 14,
+    "legacyAttemptRowsExcluded": 32,
+    "broadCandidateAttempts": 14,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 8,
+    "retainedSupportedCandidates": 7,
+    "candidateBaskets": 7,
+    "storySpineCount": 0,
+    "selectedStorySpines": 0,
+    "rejectedStorySpines": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no destination story",
+      "no food recommendations",
+      "no road-connectivity claim after the former BMA study URL returned an empty non-PDF body",
+      "no permanent mobility or flood claim",
+      "no route or hero"
+    ],
+    "unresolvedGaps": [
+      "exact intended feature inside the supplied cell",
+      "branch and entrance topology on the ground",
+      "current walking, crossing, lighting and water conditions",
+      "a stable content-bearing official road source if historical network relationships are to be restored",
+      "local/owner consent for any ordinary-life story"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_downgrade",
+    "reason": "14 strict relational receipt rows and 13 result records were verified; 32 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

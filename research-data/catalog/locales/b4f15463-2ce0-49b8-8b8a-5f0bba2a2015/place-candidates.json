@@ -1,0 +1,643 @@
+{
+  "locale": {
+    "localeId": "b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+    "rank": 96,
+    "slug": "wat-bang-kradi",
+    "name": {
+      "th": "วัดบางกระดี่",
+      "en": "Wat Bang Kradi"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "wat-cand-temple-forecourt",
+      "name": "ขอบลานหน้าวัดบางกระดี่",
+      "candidateClass": "public_orientation",
+      "basket": "arrival",
+      "sourceIds": [
+        "wat-src-bma-tourism-study",
+        "wat-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.60002,
+        "lon": 100.40527,
+        "source": "official study and institutional community profile, place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 36,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "begin in a public institutional edge rather than a residence",
+      "visitorUse": "orientation; worship takes priority",
+      "risks": [
+        "surface and ceremony status unverified"
+      ]
+    },
+    {
+      "candidateId": "wat-cand-temple-architecture",
+      "name": "แนวสถาปัตยกรรมภายในขอบวัด",
+      "candidateClass": "heritage_observation",
+      "basket": "belief_and_history",
+      "sourceIds": [
+        "wat-src-bma-culture",
+        "wat-src-bma-tourism-study"
+      ],
+      "coordinates": {
+        "lat": 13.59992,
+        "lon": 100.40542,
+        "source": "temple point and municipal heritage context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 54.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show how history is inferred rather than declared",
+      "visitorUse": "observe only where public and not disruptive",
+      "risks": [
+        "interior access and photography rules unverified"
+      ]
+    },
+    {
+      "candidateId": "wat-cand-cultural-centre",
+      "name": "ศูนย์ศิลปวัฒนธรรมมอญบางกระดี่",
+      "candidateClass": "appointment_first_learning",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-bma-museum-report",
+        "wat-src-sac-museum",
+        "wat-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.600187,
+        "lon": 100.405688,
+        "source": "exact municipal inventory point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 48,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "move from temple-centred orientation to community-held collections",
+      "visitorUse": "appointment-first; do not assume drop-in entry",
+      "risks": [
+        "current operator/channel and step-free access unverified"
+      ]
+    },
+    {
+      "candidateId": "wat-cand-school-wall",
+      "name": "ขอบกำแพงโรงเรียนวัดบางกระดี่",
+      "candidateClass": "working_school_edge",
+      "basket": "education",
+      "sourceIds": [
+        "wat-src-bma-school",
+        "wat-src-bma-monitor-2569"
+      ],
+      "coordinates": {
+        "lat": 13.59935,
+        "lon": 100.40548,
+        "source": "official school identity and program-specific wall-art reference",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 109.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep program wall art beside the fact that this is a functioning school",
+      "visitorUse": "exterior only; avoid school hours and student images",
+      "risks": [
+        "exact public viewing point and privacy controls unverified"
+      ]
+    },
+    {
+      "candidateId": "wat-cand-canal-edge",
+      "name": "ขอบคลองสนามไชยหรือคลองบางกระดี่",
+      "candidateClass": "canal_orientation",
+      "basket": "water_relationship",
+      "sourceIds": [
+        "wat-src-navanurak",
+        "wat-src-bma-tourism-study",
+        "wat-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.59892,
+        "lon": 100.40482,
+        "source": "institutional community and municipal study geography",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 106.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end with the two-sided canal relationship without entering homes",
+      "visitorUse": "public-edge orientation only",
+      "risks": [
+        "edge safety and public access unverified"
+      ]
+    },
+    {
+      "candidateId": "wat-cand-shrine",
+      "name": "ศาลเจ้าพ่อบางกระดี่ในโครงการปี 2569",
+      "candidateClass": "program_anchor",
+      "basket": "belief",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "coordinates": {
+        "lat": 13.60018,
+        "lon": 100.40515,
+        "source": "program-specific named anchor; approximate temple-area point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 14,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain a named program stop without promising independent access",
+      "visitorUse": "guided-program context only",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-sweet-house",
+      "name": "บ้านขนมหวานในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "coordinates": {
+        "lat": 13.60035,
+        "lon": 100.4058,
+        "source": "program-specific name; approximate context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 40.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "evidence of guided knowledge, not self-guided route",
+      "visitorUse": "do not visit without invitation",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-sash-house",
+      "name": "บ้านปักผ้าสไบมอญในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "craft",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "coordinates": {
+        "lat": 13.5998,
+        "lon": 100.40595,
+        "source": "program-specific name; approximate context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 99.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "evidence of guided craft interpretation",
+      "visitorUse": "do not visit without invitation",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-haircut-house",
+      "name": "บ้านตัดผมบ้านแซ่ในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "coordinates": {
+        "lat": 13.59955,
+        "lon": 100.4058,
+        "source": "program-specific name; approximate context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 111.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show ordinary work in the official program while withholding self-guided access",
+      "visitorUse": "do not visit without invitation",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-thayae",
+      "name": "ทะแยมอญในบันทึกมรดกวัฒนธรรม",
+      "candidateClass": "intangible_heritage",
+      "basket": "performance",
+      "sourceIds": [
+        "wat-src-bma-culture"
+      ],
+      "coordinates": {
+        "lat": 13.60005,
+        "lon": 100.4055,
+        "source": "temple/community context point only; performance not pinned",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 47.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "bring named instruments into the story without promising performance",
+      "visitorUse": "listen only in an authorized event",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-creative-meeting",
+      "name": "วงหารือย่านสร้างสรรค์ปี 2567",
+      "candidateClass": "dated_governance_event",
+      "basket": "community_agency",
+      "sourceIds": [
+        "wat-src-bma-district-2024"
+      ],
+      "coordinates": {
+        "lat": 13.60008,
+        "lon": 100.40532,
+        "source": "meeting at/around temple, context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 33.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show institutions coordinating rather than claiming finished development",
+      "visitorUse": "context only",
+      "risks": []
+    },
+    {
+      "candidateId": "wat-cand-origin-question",
+      "name": "คำถามเรื่องที่มาชุมชนหลายแบบ",
+      "candidateClass": "historical_question",
+      "basket": "identity",
+      "sourceIds": [
+        "wat-src-sac-community",
+        "wat-src-bma-culture"
+      ],
+      "coordinates": {
+        "lat": 13.5997,
+        "lon": 100.4051,
+        "source": "community/temple context point only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b4f15463-2ce0-49b8-8b8a-5f0bba2a2015",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 54.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep competing origin accounts visible",
+      "visitorUse": "interpretive question, not a physical stop",
+      "risks": []
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "wat-cand-temple-forecourt",
+      "name": "ขอบลานหน้าวัดบางกระดี่",
+      "candidateClass": "public_orientation",
+      "basket": "arrival",
+      "sourceIds": [
+        "wat-src-bma-tourism-study",
+        "wat-src-sac-community"
+      ],
+      "lat": 13.60002,
+      "lon": 100.40527,
+      "coordinateSource": "official study and institutional community profile, place-point cross-check",
+      "selected": true,
+      "storyUse": "begin in a public institutional edge rather than a residence",
+      "visitorUse": "orientation; worship takes priority",
+      "risks": [
+        "surface and ceremony status unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-temple-architecture",
+      "name": "แนวสถาปัตยกรรมภายในขอบวัด",
+      "candidateClass": "heritage_observation",
+      "basket": "belief_and_history",
+      "sourceIds": [
+        "wat-src-bma-culture",
+        "wat-src-bma-tourism-study"
+      ],
+      "lat": 13.59992,
+      "lon": 100.40542,
+      "coordinateSource": "temple point and municipal heritage context",
+      "selected": true,
+      "storyUse": "show how history is inferred rather than declared",
+      "visitorUse": "observe only where public and not disruptive",
+      "risks": [
+        "interior access and photography rules unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-cultural-centre",
+      "name": "ศูนย์ศิลปวัฒนธรรมมอญบางกระดี่",
+      "candidateClass": "operator_confirmation_required_learning",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-bma-museum-report",
+        "wat-src-sac-community"
+      ],
+      "lat": 13.600187,
+      "lon": 100.405688,
+      "coordinateSource": "exact municipal inventory point",
+      "selected": false,
+      "storyUse": "retain the centre as an identity/learning lead without routing a visit",
+      "visitorUse": "do not enter or route until a current institutional channel confirms access",
+      "risks": [
+        "current operator, channel, opening and step-free access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-school-wall",
+      "name": "ขอบกำแพงโรงเรียนวัดบางกระดี่",
+      "candidateClass": "working_school_edge",
+      "basket": "education",
+      "sourceIds": [
+        "wat-src-bma-school",
+        "wat-src-bma-monitor-2569"
+      ],
+      "lat": 13.59935,
+      "lon": 100.40548,
+      "coordinateSource": "official school identity and program-specific wall-art reference",
+      "selected": true,
+      "storyUse": "keep program wall art beside the fact that this is a functioning school",
+      "visitorUse": "exterior only; avoid school hours and student images",
+      "risks": [
+        "exact public viewing point and privacy controls unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-canal-edge",
+      "name": "ขอบคลองสนามไชยหรือคลองบางกระดี่",
+      "candidateClass": "canal_orientation",
+      "basket": "water_relationship",
+      "sourceIds": [
+        "wat-src-navanurak",
+        "wat-src-bma-tourism-study",
+        "wat-src-sac-community"
+      ],
+      "lat": 13.59892,
+      "lon": 100.40482,
+      "coordinateSource": "institutional community and municipal study geography",
+      "selected": true,
+      "storyUse": "end with the two-sided canal relationship without entering homes",
+      "visitorUse": "public-edge orientation only",
+      "risks": [
+        "edge safety and public access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-shrine",
+      "name": "ศาลเจ้าพ่อบางกระดี่ในโครงการปี 2569",
+      "candidateClass": "program_anchor",
+      "basket": "belief",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "lat": 13.60018,
+      "lon": 100.40515,
+      "coordinateSource": "program-specific named anchor; approximate temple-area point",
+      "selected": false,
+      "storyUse": "retain a named program stop without promising independent access",
+      "visitorUse": "guided-program context only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-sweet-house",
+      "name": "บ้านขนมหวานในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "lat": 13.60035,
+      "lon": 100.4058,
+      "coordinateSource": "program-specific name; approximate context point",
+      "selected": false,
+      "storyUse": "evidence of guided knowledge, not self-guided route",
+      "visitorUse": "do not visit without invitation",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-sash-house",
+      "name": "บ้านปักผ้าสไบมอญในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "craft",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "lat": 13.5998,
+      "lon": 100.40595,
+      "coordinateSource": "program-specific name; approximate context point",
+      "selected": false,
+      "storyUse": "evidence of guided craft interpretation",
+      "visitorUse": "do not visit without invitation",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-haircut-house",
+      "name": "บ้านตัดผมบ้านแซ่ในโครงการปี 2569",
+      "candidateClass": "guided_private_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "wat-src-bma-monitor-2569"
+      ],
+      "lat": 13.59955,
+      "lon": 100.4058,
+      "coordinateSource": "program-specific name; approximate context point",
+      "selected": false,
+      "storyUse": "show ordinary work in the official program while withholding self-guided access",
+      "visitorUse": "do not visit without invitation",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-thayae",
+      "name": "ทะแยมอญในบันทึกมรดกวัฒนธรรม",
+      "candidateClass": "intangible_heritage",
+      "basket": "performance",
+      "sourceIds": [
+        "wat-src-bma-culture"
+      ],
+      "lat": 13.60005,
+      "lon": 100.4055,
+      "coordinateSource": "temple/community context point only; performance not pinned",
+      "selected": false,
+      "storyUse": "bring named instruments into the story without promising performance",
+      "visitorUse": "listen only in an authorized event",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-creative-meeting",
+      "name": "วงหารือย่านสร้างสรรค์ปี 2567",
+      "candidateClass": "dated_governance_event",
+      "basket": "community_agency",
+      "sourceIds": [
+        "wat-src-bma-district-2024"
+      ],
+      "lat": 13.60008,
+      "lon": 100.40532,
+      "coordinateSource": "meeting at/around temple, context point",
+      "selected": false,
+      "storyUse": "show institutions coordinating rather than claiming finished development",
+      "visitorUse": "context only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wat-cand-origin-question",
+      "name": "คำถามเรื่องที่มาชุมชนหลายแบบ",
+      "candidateClass": "historical_question",
+      "basket": "identity",
+      "sourceIds": [
+        "wat-src-sac-community",
+        "wat-src-bma-culture"
+      ],
+      "lat": 13.5997,
+      "lon": 100.4051,
+      "coordinateSource": "community/temple context point only",
+      "selected": false,
+      "storyUse": "keep competing origin accounts visible",
+      "visitorUse": "source-bound noticing question, not a physical stop",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/b4f15463-2ce0-49b8-8b8a-5f0bba2a2015/candidate-ledger.json"
+  }
+}

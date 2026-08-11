@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "95bf643e-28dc-478a-9b26-d76137c6d952",
+  "conflicts": [
+    {
+      "conflictId": "pran-conflict-market-identity",
+      "topic": "Phran Nok Market versus Bangkok Noi Market",
+      "positions": [
+        {
+          "sourceIds": [
+            "pran-src-thaipbs-2016"
+          ],
+          "statement": "2016 documentary uses the names in one older market story"
+        },
+        {
+          "sourceIds": [
+            "pran-src-prbkk-2024"
+          ],
+          "statement": "2024 BMA release names two receiving market areas separately"
+        }
+      ],
+      "resolution": "Do not merge the entities; survey entrances, signs, operators and current trader location.",
+      "status": "omit_pending"
+    },
+    {
+      "conflictId": "pran-conflict-frontage-current",
+      "topic": "former permitted frontage versus current pedestrian space",
+      "positions": [
+        {
+          "sourceIds": [
+            "pran-src-bangkoknoi-2025"
+          ],
+          "statement": "district announced cancellation in the context of sidewalk work"
+        },
+        {
+          "sourceIds": [
+            "pran-src-standard-sidewalk"
+          ],
+          "statement": "reporting described programme intent and relocation"
+        }
+      ],
+      "resolution": "Treat both as dated change records and verify completion/current use in the field.",
+      "status": "field_verification_required"
+    },
+    {
+      "conflictId": "pran-conflict-hours",
+      "topic": "older 24-hour area-guide language",
+      "positions": [
+        {
+          "sourceIds": [
+            "pran-src-siriraj-market"
+          ],
+          "statement": "institutional guide contains volatile broad hours language"
+        }
+      ],
+      "resolution": "Omit operating-hours claim until an owner/current source is opened.",
+      "status": "resolved_by_omission"
+    }
+  ]
+}

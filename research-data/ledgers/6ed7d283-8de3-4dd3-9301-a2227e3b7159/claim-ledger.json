@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+  "claims": [
+    {
+      "claimId": "its-claim-exits",
+      "atomicClaim": "รายชื่อทางออกวางวัด มัสยิด ตำรวจ ซอย และทางน้ำไว้ในประโยคเดียว",
+      "publicWording": "รายชื่อทางออกวางวัด มัสยิด ตำรวจ ซอย และทางน้ำไว้ในประโยคเดียว",
+      "claimType": "operator_exit_destinations",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-bem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Exit 1 and Exit 2 destination lists"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_exit_destination_list",
+      "freshnessStatus": "current_live_check_required",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-listed destinations, not route continuity",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "its-claim-station-access",
+      "atomicClaim": "ข้อมูลในสถานีจึงไม่ได้บอกสภาพทางทั้งช่วง",
+      "publicWording": "ข้อมูลในสถานีจึงไม่ได้บอกสภาพทางทั้งช่วง",
+      "claimType": "accessibility_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "its-src-bem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station facility icons and fields"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_facilities_only",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station only; no end-to-end step-free claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "its-claim-mrta",
+      "atomicClaim": "สถานี BL32 จึงเป็นจุดอ่านความสัมพันธ์ของสถาบันหลายหน้าที่",
+      "publicWording": "สถานี BL32 จึงเป็นจุดอ่านความสัมพันธ์ของสถาบันหลายหน้าที่",
+      "claimType": "authority_station_crosscheck",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "its-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL32 and exit list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_exit_interface",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "authority station/exit relationship only",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "its-claim-banmon",
+      "atomicClaim": "ระเบียน ศมส. ระบุบ้านมอญที่วัดประดิษฐารามบนถนนอิสรภาพพร้อมจุดอ้างอิง แต่สถานที่นี้อยู่ถัดจากช่วงที่หน้านี้เล่า จึงใช้เป็นบริบท ไม่ใช้เป็นจุดแวะ",
+      "publicWording": "ระเบียน ศมส. ระบุบ้านมอญที่วัดประดิษฐารามบนถนนอิสรภาพพร้อมจุดอ้างอิง แต่สถานที่นี้อยู่ถัดจากช่วงที่หน้านี้เล่า จึงใช้เป็นบริบท ไม่ใช้เป็นจุดแวะ",
+      "claimType": "contextual_spillover_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-sac-banmon",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "local name, address, 2023 record and published point"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_documented_community_point",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "attributed 2023 record and contextual spillover only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "its-claim-watratch",
+      "atomicClaim": "ใช้เป็นทางเลือก ไม่ใช่จุดที่ต้องเก็บเพิ่ม",
+      "publicWording": "ใช้เป็นทางเลือก ไม่ใช่จุดที่ต้องเก็บเพิ่ม",
+      "claimType": "temple_identity_access_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-bma-watratch",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "temple identity/history page"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "wat_ratchasittharam",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity/history only; current worship access not established",
+      "jsonPointers": [
+        "/body/supportedModules/routeDraft/stops/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "its-claim-wathong",
+      "atomicClaim": "หน้าของการท่องเที่ยวแห่งประเทศไทยบอกชื่อกับที่ตั้ง",
+      "publicWording": "หน้าของการท่องเที่ยวแห่งประเทศไทยบอกชื่อกับที่ตั้ง",
+      "claimType": "temple_identity_freshness_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-tat-wathong",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "temple identity/address"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "wat_hong_rattanaram",
+      "freshnessStatus": "live_check_required",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity/address lead only",
+      "jsonPointers": [
+        "/body/supportedModules/routeDraft/stops/1/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "its-claim-project",
+      "atomicClaim": "โครงการเดินทางกลับอย่างปลอดภัยรอบ MRT อิสรภาพเป็นสัญญาณงานเมืองตามช่วงเวลา ไม่ใช่บริการรับส่งถาวรที่ผู้อ่านควรพึ่งโดยไม่ตรวจใหม่",
+      "publicWording": "โครงการเดินทางกลับอย่างปลอดภัยรอบ MRT อิสรภาพเป็นสัญญาณงานเมืองตามช่วงเวลา ไม่ใช่บริการรับส่งถาวรที่ผู้อ่านควรพึ่งโดยไม่ตรวจใหม่",
+      "claimType": "dated_project_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "its-src-policy",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project identity and period"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_municipal_project",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "dated project only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "its-claim-study",
+      "atomicClaim": "รายงานเดินและจักรยานของกรุงเทพมหานครช่วยเห็นโจทย์ทางสัญจรในแนวท่าพระ–อิสรภาพ แต่เป็นข้อเสนอ ไม่ได้บอกว่าสิ่งอำนวยความสะดวกสร้างเสร็จหรือใช้งานได้วันนี้",
+      "publicWording": "รายงานเดินและจักรยานของกรุงเทพมหานครช่วยเห็นโจทย์ทางสัญจรในแนวท่าพระ–อิสรภาพ แต่เป็นข้อเสนอ ไม่ได้บอกว่าสิ่งอำนวยความสะดวกสร้างเสร็จหรือใช้งานได้วันนี้",
+      "claimType": "study_implementation_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-bike-study",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "study recommendations"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "study_corridor",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "study recommendations, not present implementation",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "its-claim-image",
+      "atomicClaim": "ภาพวัดหงส์รัตนารามของ Chainwit. ถ่ายเมื่อ 29 กรกฎาคม 2562 ใช้สัญญาอนุญาต CC BY-SA 4.0 และมีจุดกล้องตรวจย้อนกลับได้ แต่ภาพยังไม่ยืนยันสภาพหรือสิทธิ์เข้าในปัจจุบัน",
+      "publicWording": "ภาพวัดหงส์รัตนารามของ Chainwit. ถ่ายเมื่อ 29 กรกฎาคม 2562 ใช้สัญญาอนุญาต CC BY-SA 4.0 และมีจุดกล้องตรวจย้อนกลับได้ แต่ภาพยังไม่ยืนยันสภาพหรือสิทธิ์เข้าในปัจจุบัน",
+      "claimType": "media_rights_and_date",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "its-src-commons-wathong",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "creator, licence, date, dimensions and camera point"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2019_photo",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "media rights and dated visual context only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "its-claim-dilfallah",
+      "atomicClaim": "ทำเนียบทางการระบุชื่อและที่ตั้งของมัสยิดดินฟัลลาห์",
+      "publicWording": "ทำเนียบทางการระบุชื่อและที่ตั้งของมัสยิดดินฟัลลาห์",
+      "claimType": "official_mosque_identity_and_point_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "its-src-cicot-dilfallah",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "directory title, subdistrict and embedded map destination"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "exact_named_mosque_and_embedded_reference_point",
+      "freshnessStatus": "stable_identity_live_access_unverified",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity and point only; no public-access, worship-time, photography or route promise",
+      "jsonPointers": [
+        "/body/supportedModules/routeDraft/stops/2/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

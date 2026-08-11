@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d4b7a040-2175-4948-85ee-7a312e4c43c4",
+  "locale": {
+    "rank": 29,
+    "slug": "satu-pradit",
+    "preferredNameTh": "สาธุประดิษฐ์",
+    "preferredNameEn": "Sathu Pradit"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สาธุประดิษฐ์",
+    "preferredNameEn": "Sathu Pradit",
+    "aliases": [
+      "สาธุประดิษฐ์",
+      "ถนนสาธุประดิษฐ์",
+      "สาธุประดิษฐ์ 33",
+      "Sathu Pradit",
+      "Sathupradit"
+    ],
+    "semanticFeature": "the long Sathu Pradit civic and commercial corridor between Ratchadaphisek, Rama III, Wat Dokmai, BRT, markets and canal relationships inside the supplied reference polygon",
+    "sameNameConfusions": [
+      "The name can refer to the road, its many numbered sois, a wider neighbourhood or institutions using the road name; a single point cannot stand for the entire corridor.",
+      "Wat Dokmai, the recreation centre, the BRT stop and the canal form a southern cluster but remain separate institutions and infrastructure."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "satu-src-sidewalk",
+      "satu-src-learning",
+      "satu-src-brt",
+      "satu-src-market-news"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+    "geometryPath": "../../boundaries/d4b7a040-2175-4948-85ee-7a312e4c43c4.geojson",
+    "geometrySha256": "4413aaec2094c6182e7d7950778005270c424568f86124db7dac697b1e23e86c",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.519997,
+      13.673095,
+      100.545832,
+      13.706524
+    ],
+    "bboxWSEN": [
+      100.519997,
+      13.673095,
+      100.545832,
+      13.706524
+    ],
+    "centroid": {
+      "lon": 100.534728,
+      "lat": 13.689389,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The northern project point is a non-public controlled spillover.",
+    "The approximate market point is retained only as an unselected field question.",
+    "All four selected southern anchors must remain point-level, non-parcel planning references."
+  ]
+}

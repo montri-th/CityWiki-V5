@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+  "conflicts": [
+    {
+      "conflictId": "kta-conflict-name",
+      "topic": "current and former terminal names",
+      "positions": [
+        {
+          "sourceIds": [
+            "kta-src-srt-faq"
+          ],
+          "statement": "official page uses Krung Thep Aphiwat while former Bang Sue name persists historically"
+        }
+      ],
+      "resolution": "Use the current official name and expose the former name only as an alias.",
+      "status": "resolved_with_alias"
+    },
+    {
+      "conflictId": "kta-conflict-one-place-many-systems",
+      "topic": "one building versus multiple operational systems",
+      "positions": [
+        {
+          "sourceIds": [
+            "kta-src-srt-faq",
+            "kta-src-srtet-current"
+          ],
+          "statement": "SRT and Red Line layers share the hub"
+        },
+        {
+          "sourceIds": [
+            "kta-src-mrta-blue",
+            "kta-src-bem-bl11"
+          ],
+          "statement": "MRT Bang Sue is BL11 under a separate operator"
+        }
+      ],
+      "resolution": "Organise the page by the reader’s system decision, not by a single undifferentiated station route.",
+      "status": "resolved_as_story_spine"
+    },
+    {
+      "conflictId": "kta-conflict-static-platform",
+      "topic": "static platform advice",
+      "positions": [
+        {
+          "sourceIds": [
+            "kta-src-srt-faq"
+          ],
+          "statement": "passengers should consult ticket and display"
+        }
+      ],
+      "resolution": "Omit platform numbers from prose; live board and ticket govern.",
+      "status": "resolved_by_omission"
+    }
+  ]
+}

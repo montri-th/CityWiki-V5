@@ -1,0 +1,472 @@
+{
+  "locale": {
+    "localeId": "8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+    "rank": 46,
+    "slug": "deves-south",
+    "name": {
+      "th": "เทเวศวร์-ใต้",
+      "en": "Deves-South"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "deves-cand-broad-thewet",
+      "name": "ย่านเทเวศร์ในแหล่งชุมชน",
+      "candidateClass": "broad_area_context",
+      "basket": "entity_context",
+      "sourceIds": [
+        "deves-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.7665,
+        "lon": 100.50433,
+        "source": "reference cell centroid and broad community context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the verified broad name visible",
+      "visitorUse": "no south-specific visit recommendation",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 181.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-market-history",
+      "name": "ชั้นประวัติตลาดเทเวศร์",
+      "candidateClass": "historic_market_layer",
+      "basket": "history",
+      "sourceIds": [
+        "deves-src-finearts-history"
+      ],
+      "coordinates": {
+        "lat": 13.7671,
+        "lon": 100.504,
+        "source": "historic study and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain the dated market development context",
+      "visitorUse": "history only",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 164.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-water-mouth",
+      "name": "ความสัมพันธ์กับปากคลองผดุงกรุงเกษม",
+      "candidateClass": "water_relation",
+      "basket": "water_system",
+      "sourceIds": [
+        "deves-src-sac-community",
+        "deves-src-finearts-history"
+      ],
+      "coordinates": {
+        "lat": 13.7659,
+        "lon": 100.5032,
+        "source": "broad source relationship and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test a water-based field reading",
+      "visitorUse": "public edge and safety unresolved",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 76.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-rmutp-edge",
+      "name": "ขอบสถาบันราชมงคลพระนคร",
+      "candidateClass": "working_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "deves-src-rmutp-workshop"
+      ],
+      "coordinates": {
+        "lat": 13.7669,
+        "lon": 100.506,
+        "source": "institutional programme context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that the area includes a working learning institution",
+      "visitorUse": "no campus access implied",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 16.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-intersection",
+      "name": "แยกเทเวศร์ในข้อมูลจราจร",
+      "candidateClass": "transport_node",
+      "basket": "movement",
+      "sourceIds": [
+        "deves-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.7691,
+        "lon": 100.5051,
+        "source": "official intersection identity and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "turn crossing conditions into a field question",
+      "visitorUse": "no safety or ease claim",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 68.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-south-sign-task",
+      "name": "ป้ายหรือชื่อ “เทเวศวร์-ใต้” ที่ต้องค้นภาคสนาม",
+      "candidateClass": "field_resolution_task",
+      "basket": "naming",
+      "sourceIds": [
+        "deves-src-sac-community",
+        "deves-src-wongnai-region"
+      ],
+      "coordinates": {
+        "lat": 13.7643,
+        "lon": 100.5041,
+        "source": "southern reference-cell task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "test whether the qualifier is locally used",
+      "visitorUse": "do not route",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 74.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-edge-task",
+      "name": "จุดขอบเหนือ–ใต้ที่ต้องถามผู้ใช้พื้นที่",
+      "candidateClass": "field_resolution_task",
+      "basket": "boundary",
+      "sourceIds": [
+        "deves-src-chula-thesis"
+      ],
+      "coordinates": {
+        "lat": 13.766,
+        "lon": 100.5072,
+        "source": "reference boundary edge task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "collect local-language boundary evidence",
+      "visitorUse": "not a destination",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 9.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "deves-cand-crossing-task",
+      "name": "ทางข้ามและพื้นผิวที่ต้องสำรวจสองช่วงเวลา",
+      "candidateClass": "field_resolution_task",
+      "basket": "access",
+      "sourceIds": [
+        "deves-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.7652,
+        "lon": 100.5052,
+        "source": "traffic-record context and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "convert dated traffic evidence into observable tasks",
+      "visitorUse": "do not route until verified",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 128.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "deves-cand-broad-thewet",
+      "name": "ย่านเทเวศร์ในแหล่งชุมชน",
+      "candidateClass": "broad_area_context",
+      "basket": "entity_context",
+      "sourceIds": [
+        "deves-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.7665,
+        "lon": 100.50433,
+        "source": "reference cell centroid and broad community context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the verified broad name visible",
+      "visitorUse": "no south-specific visit recommendation",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-market-history",
+      "name": "ชั้นประวัติตลาดเทเวศร์",
+      "candidateClass": "historic_market_layer",
+      "basket": "history",
+      "sourceIds": [
+        "deves-src-finearts-history"
+      ],
+      "coordinates": {
+        "lat": 13.7671,
+        "lon": 100.504,
+        "source": "historic study and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain the dated market development context",
+      "visitorUse": "history only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-water-mouth",
+      "name": "ความสัมพันธ์กับปากคลองผดุงกรุงเกษม",
+      "candidateClass": "water_relation",
+      "basket": "water_system",
+      "sourceIds": [
+        "deves-src-sac-community",
+        "deves-src-finearts-history"
+      ],
+      "coordinates": {
+        "lat": 13.7659,
+        "lon": 100.5032,
+        "source": "broad source relationship and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test a water-based field reading",
+      "visitorUse": "public edge and safety unresolved",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-rmutp-edge",
+      "name": "ขอบสถาบันราชมงคลพระนคร",
+      "candidateClass": "working_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "deves-src-rmutp-workshop"
+      ],
+      "coordinates": {
+        "lat": 13.7669,
+        "lon": 100.506,
+        "source": "institutional programme context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that the area includes a working learning institution",
+      "visitorUse": "no campus access implied",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-intersection",
+      "name": "แยกเทเวศร์ในข้อมูลจราจร",
+      "candidateClass": "transport_node",
+      "basket": "movement",
+      "sourceIds": [
+        "deves-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.7691,
+        "lon": 100.5051,
+        "source": "official intersection identity and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "turn crossing conditions into a field question",
+      "visitorUse": "no safety or ease claim",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-south-sign-task",
+      "name": "ป้ายหรือชื่อ “เทเวศวร์-ใต้” ที่ต้องค้นภาคสนาม",
+      "candidateClass": "field_resolution_task",
+      "basket": "naming",
+      "sourceIds": [
+        "deves-src-sac-community",
+        "deves-src-wongnai-region"
+      ],
+      "coordinates": {
+        "lat": 13.7643,
+        "lon": 100.5041,
+        "source": "southern reference-cell task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "test whether the qualifier is locally used",
+      "visitorUse": "do not route",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-edge-task",
+      "name": "จุดขอบเหนือ–ใต้ที่ต้องถามผู้ใช้พื้นที่",
+      "candidateClass": "field_resolution_task",
+      "basket": "boundary",
+      "sourceIds": [
+        "deves-src-chula-thesis"
+      ],
+      "coordinates": {
+        "lat": 13.766,
+        "lon": 100.5072,
+        "source": "reference boundary edge task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "collect local-language boundary evidence",
+      "visitorUse": "not a destination",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "deves-cand-crossing-task",
+      "name": "ทางข้ามและพื้นผิวที่ต้องสำรวจสองช่วงเวลา",
+      "candidateClass": "field_resolution_task",
+      "basket": "access",
+      "sourceIds": [
+        "deves-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.7652,
+        "lon": 100.5052,
+        "source": "traffic-record context and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "gap_task",
+      "publishable": false,
+      "storyUse": "convert dated traffic evidence into observable tasks",
+      "visitorUse": "do not route until verified",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/8ddb4be2-e46b-464f-8ed9-0c66ab8e0913/candidate-ledger.json"
+  }
+}

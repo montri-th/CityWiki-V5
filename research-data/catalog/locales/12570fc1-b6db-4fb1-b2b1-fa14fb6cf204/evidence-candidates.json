@@ -1,0 +1,2690 @@
+{
+  "locale": {
+    "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+    "rank": 93,
+    "slug": "lam-pak-chi-north",
+    "name": {
+      "th": "ลำผักชี-เหนือ",
+      "en": "Lam Pak Chi-North"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json",
+    "researchLog": "research-data/ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json",
+    "claimLedger": "research-data/ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "lpn-src-bma-health",
+      "publisher": "ศูนย์บริการสาธารณสุข 44 กรุงเทพมหานคร",
+      "title": "ศูนย์ฯ สาขาลำพะอง",
+      "url": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ศูนย์สาขาหมู่ 7 พื้นที่บริการหมู่ 7 และที่อยู่ศูนย์หลักหมู่ 9",
+        "en": "Moo 7 branch/service area and Moo 9 main centre address"
+      }
+    },
+    {
+      "id": "lpn-src-bma-school",
+      "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+      "title": "โรงเรียนลำผักชี",
+      "url": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "โรงเรียนลำผักชีและที่อยู่หมู่ 10",
+        "en": "Lam Pak Chi School and its Moo 10 address"
+      }
+    },
+    {
+      "id": "lpn-src-mosque",
+      "publisher": "สำนักงานคณะกรรมการอิสลามประจำกรุงเทพมหานคร",
+      "title": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก)",
+      "url": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก) และที่อยู่หมู่ 8",
+        "en": "Darun Nasihah Mosque (Lam Khaek) and its Moo 8 address"
+      }
+    },
+    {
+      "id": "lpn-src-tci-study",
+      "publisher": "วารสารสันติศึกษาปริทรรศน์ มจร",
+      "title": "การพัฒนากระบวนการสร้างความสุขในครอบครัวตามหลักพุทธสันติ",
+      "url": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "งานศึกษาระดับแขวงที่เลือกครอบครัว 15 ครอบครัวแบบเจาะจง",
+        "en": "a khwaeng-level study with a purposive sample of 15 families"
+      }
+    },
+    {
+      "id": "lpn-src-rdpb",
+      "publisher": "สำนักงาน กปร.",
+      "title": "สกร.แขวงลำผักชี",
+      "url": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ศูนย์การเรียนรู้และที่อยู่หมู่ 6",
+        "en": "Lam Pak Chi learning centre and its Moo 6 address"
+      }
+    },
+    {
+      "id": "lpn-src-fm91",
+      "publisher": "สวพ.FM91",
+      "title": "รายงานเหตุบนสะพานข้ามคลองลำผักชี ถนนสุวินทวงศ์",
+      "url": "https://www.fm91bkk.com/newsarticle/50072",
+      "sourceType": "grade_C__news__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "คลองลำผักชีและสะพานบนถนนสุวินทวงศ์ในรายงานลงวันที่",
+        "en": "Lam Pak Chi as a canal/bridge feature name"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "lpn-claim-health-locations",
+      "claimText": "ศูนย์บริการสาธารณสุข 44 แยกสาขาลำพะองที่หมู่ 7 ซึ่งรับผิดชอบลำผักชีหมู่ 7 ออกจากศูนย์หลักที่มีที่อยู่หมู่ 9 หากไปใช้บริการควรระบุชื่อสาขาและเลขหมู่ ไม่ใช้คำว่า “ลำผักชี-เหนือ” อย่างเดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-bma-health"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-school-m10",
+      "claimText": "โรงเรียนลำผักชีอยู่ที่หมู่ 10 ถนนสุวินทวงศ์ เป็นสถาบันหนึ่งในแขวง ไม่ใช่ทางผ่านหรือจุดแทนพื้นที่ทั้งหมด และการเข้าเขตโรงเรียนต้องยึดเงื่อนไขของโรงเรียน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-bma-school"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-mosque-m8",
+      "claimText": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก) อยู่ที่หมู่ 8 ถนนสุวินทวงศ์ และจดทะเบียนเมื่อ 4 มีนาคม 2502 ที่นี่เป็นศาสนสถานที่มีชีวิต—ควรถามเรื่องเวลา การแต่งกาย และการถ่ายภาพกับผู้ดูแล ไม่ใช้ข้อมูลส่วนบุคคลเป็นทางเข้าถึง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-mosque"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-study-scope",
+      "claimText": "งานวิจัยปี 2566 ที่ใช้คำว่า “ชุมชนแขวงลำผักชี” ศึกษาครอบครัวแบบเจาะจง 15 ครอบครัว เรื่องราวของกลุ่มตัวอย่างนี้จึงไม่ควรถูกใช้แทนครอบครัวทุกศาสนา ทุกหมู่ หรือคนทั้งแขวง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-tci-study"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-learning-m6",
+      "claimText": "ระเบียนของสำนักงาน กปร. ระบุ “สกร.แขวงลำผักชี” ที่หมู่ 6 และปีจัดตั้ง 2558 ที่อยู่นี้ช่วยแยกอีกปลายทางหนึ่ง แต่เวลาเปิดและกิจกรรมปัจจุบันยังต้องถามหน่วยงานโดยตรง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-rdpb"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-canal-feature",
+      "claimText": "FM91 ใช้ชื่อ “สะพานข้ามคลองลำผักชี” บนถนนสุวินทวงศ์ในรายงานวันที่ 14 พฤษภาคม 2568 ลำผักชีจึงเป็นทั้งชื่อแขวงและชื่อคลอง ส่วนสภาพการข้ามหรือความปลอดภัยวันนี้ต้องเช็กใหม่ ไม่ควรเหมารวมจากเหตุครั้งเดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-fm91"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lpn-claim-unresolved-north",
+      "claimText": "ชื่อที่ใช้จริงในที่อยู่เหล่านี้คือแขวงลำผักชี คลองลำผักชี และหมู่ 6–10 ส่วน “ลำผักชี-เหนือ” ยังไม่ใช่ชื่อร่วมที่ควรใช้พาคนเดินทาง ให้ระบุสถาบัน เลขหมู่ และถนนแทน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-rdpb",
+        "lpn-src-tci-study"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-bma-health",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-bma-health",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-bma-health\nhttps://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+          "raw": {
+            "sourceId": "lpn-src-bma-health",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+            "title": "ศูนย์ฯ สาขาลำพะอง",
+            "publisher": "ศูนย์บริการสาธารณสุข 44 กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal branch identity, address and stated service-area grain",
+            "evidenceLocator": "lines naming Lam Pha Ong branch at Moo 7 and responsibility for Lam Pak Chi Moo 7; Health Center 44 address at Moo 9",
+            "geographicScope": "specific public-health facilities at Moo 7 and Moo 9",
+            "temporalScope": "live page reopened 2026-08-10; population and travel claims excluded",
+            "independenceGroup": "bma_lam_pak_chi_services",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_identity",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Moo 7 branch/service area and Moo 9 main centre address"
+            ],
+            "limitations": [
+              "not current population, route, whole-khwaeng identity or a “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+          "raw": {
+            "sourceId": "lpn-src-bma-health",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+            "title": "ศูนย์ฯ สาขาลำพะอง",
+            "publisher": "ศูนย์บริการสาธารณสุข 44 กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal branch identity, address and stated service-area grain",
+            "evidenceLocator": "lines naming Lam Pha Ong branch at Moo 7 and responsibility for Lam Pak Chi Moo 7; Health Center 44 address at Moo 9",
+            "geographicScope": "specific public-health facilities at Moo 7 and Moo 9",
+            "temporalScope": "live page reopened 2026-08-10; population and travel claims excluded",
+            "independenceGroup": "bma_lam_pak_chi_services",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_identity",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Moo 7 branch/service area and Moo 9 main centre address"
+            ],
+            "limitations": [
+              "not current population, route, whole-khwaeng identity or a “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+          "raw": {
+            "id": "lpn-src-bma-health",
+            "publisher": "ศูนย์บริการสาธารณสุข 44 กรุงเทพมหานคร",
+            "title": "ศูนย์ฯ สาขาลำพะอง",
+            "url": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ศูนย์สาขาหมู่ 7 พื้นที่บริการหมู่ 7 และที่อยู่ศูนย์หลักหมู่ 9",
+              "en": "Moo 7 branch/service area and Moo 9 main centre address"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-bma-school",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-bma-school",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-bma-school\nhttps://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+          "raw": {
+            "sourceId": "lpn-src-bma-school",
+            "canonicalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+            "title": "โรงเรียนลำผักชี",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal school identity and address",
+            "evidenceLocator": "school detail: 52/4 Moo 10, Suwinthawong Road, Lam Pak Chi, Nong Chok",
+            "geographicScope": "one public school at Moo 10",
+            "temporalScope": "live record reopened 2026-08-10; personnel/contact data omitted",
+            "independenceGroup": "bma_lam_pak_chi_services",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "school_identity",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Lam Pak Chi School and its Moo 10 address"
+            ],
+            "limitations": [
+              "not student experience, current route, school access or a “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+          "raw": {
+            "sourceId": "lpn-src-bma-school",
+            "canonicalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+            "title": "โรงเรียนลำผักชี",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal school identity and address",
+            "evidenceLocator": "school detail: 52/4 Moo 10, Suwinthawong Road, Lam Pak Chi, Nong Chok",
+            "geographicScope": "one public school at Moo 10",
+            "temporalScope": "live record reopened 2026-08-10; personnel/contact data omitted",
+            "independenceGroup": "bma_lam_pak_chi_services",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "school_identity",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Lam Pak Chi School and its Moo 10 address"
+            ],
+            "limitations": [
+              "not student experience, current route, school access or a “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+          "raw": {
+            "id": "lpn-src-bma-school",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "title": "โรงเรียนลำผักชี",
+            "url": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "โรงเรียนลำผักชีและที่อยู่หมู่ 10",
+              "en": "Lam Pak Chi School and its Moo 10 address"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-fm91",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-fm91",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-fm91\nhttps://www.fm91bkk.com/newsarticle/50072"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://www.fm91bkk.com/newsarticle/50072",
+          "raw": {
+            "sourceId": "lpn-src-fm91",
+            "canonicalUrl": "https://www.fm91bkk.com/newsarticle/50072",
+            "title": "รายงานเหตุบนสะพานข้ามคลองลำผักชี ถนนสุวินทวงศ์",
+            "publisher": "สวพ.FM91",
+            "channel": "news",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated traffic report and named geographic feature only",
+            "evidenceLocator": "14 May 2025 report naming Suwinthawong Road bridge over Khlong Lam Pak Chi in Nong Chok; personal incident details deliberately excluded",
+            "geographicScope": "one bridge over Khlong Lam Pak Chi on Suwinthawong Road",
+            "temporalScope": "incident on 13 May 2025; no recurring-safety inference",
+            "independenceGroup": "fm91_50072",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "named_bridge_and_canal_only"
+            ],
+            "supports": [
+              "Lam Pak Chi as a canal/bridge feature name"
+            ],
+            "limitations": [
+              "not a recurring danger, route, victim story or “north” area"
+            ],
+            "publishedDate": "2025-05-14",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://www.fm91bkk.com/newsarticle/50072",
+          "raw": {
+            "sourceId": "lpn-src-fm91",
+            "canonicalUrl": "https://www.fm91bkk.com/newsarticle/50072",
+            "title": "รายงานเหตุบนสะพานข้ามคลองลำผักชี ถนนสุวินทวงศ์",
+            "publisher": "สวพ.FM91",
+            "channel": "news",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated traffic report and named geographic feature only",
+            "evidenceLocator": "14 May 2025 report naming Suwinthawong Road bridge over Khlong Lam Pak Chi in Nong Chok; personal incident details deliberately excluded",
+            "geographicScope": "one bridge over Khlong Lam Pak Chi on Suwinthawong Road",
+            "temporalScope": "incident on 13 May 2025; no recurring-safety inference",
+            "independenceGroup": "fm91_50072",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "named_bridge_and_canal_only"
+            ],
+            "supports": [
+              "Lam Pak Chi as a canal/bridge feature name"
+            ],
+            "limitations": [
+              "not a recurring danger, route, victim story or “north” area"
+            ],
+            "publishedDate": "2025-05-14",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://www.fm91bkk.com/newsarticle/50072",
+          "raw": {
+            "id": "lpn-src-fm91",
+            "publisher": "สวพ.FM91",
+            "title": "รายงานเหตุบนสะพานข้ามคลองลำผักชี ถนนสุวินทวงศ์",
+            "url": "https://www.fm91bkk.com/newsarticle/50072",
+            "sourceType": "grade_C__news__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "คลองลำผักชีและสะพานบนถนนสุวินทวงศ์ในรายงานลงวันที่",
+              "en": "Lam Pak Chi as a canal/bridge feature name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-mosque",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-mosque",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-mosque\nhttps://masjid.islamicbangkok.or.th/masjid/id/15318"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+          "raw": {
+            "sourceId": "lpn-src-mosque",
+            "canonicalUrl": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+            "title": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก)",
+            "publisher": "สำนักงานคณะกรรมการอิสลามประจำกรุงเทพมหานคร",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "registered mosque identity, registration date and public address",
+            "evidenceLocator": "registration 97 dated 4 March 1959; address 97 Moo 8, Suwinthawong Road, Lam Pak Chi",
+            "geographicScope": "one living mosque at Moo 8",
+            "temporalScope": "registration/history page reopened 2026-08-10; current personnel and household counts omitted",
+            "independenceGroup": "islamic_bangkok_masjid_15318",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "registered_mosque_identity",
+              "public_address",
+              "registration_date"
+            ],
+            "supports": [
+              "Darun Nasihah Mosque (Lam Khaek) and its Moo 8 address"
+            ],
+            "limitations": [
+              "not worship access, present schedule, private household data, land-title detail or whole-area identity"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+          "raw": {
+            "sourceId": "lpn-src-mosque",
+            "canonicalUrl": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+            "title": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก)",
+            "publisher": "สำนักงานคณะกรรมการอิสลามประจำกรุงเทพมหานคร",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "registered mosque identity, registration date and public address",
+            "evidenceLocator": "registration 97 dated 4 March 1959; address 97 Moo 8, Suwinthawong Road, Lam Pak Chi",
+            "geographicScope": "one living mosque at Moo 8",
+            "temporalScope": "registration/history page reopened 2026-08-10; current personnel and household counts omitted",
+            "independenceGroup": "islamic_bangkok_masjid_15318",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "registered_mosque_identity",
+              "public_address",
+              "registration_date"
+            ],
+            "supports": [
+              "Darun Nasihah Mosque (Lam Khaek) and its Moo 8 address"
+            ],
+            "limitations": [
+              "not worship access, present schedule, private household data, land-title detail or whole-area identity"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+          "raw": {
+            "id": "lpn-src-mosque",
+            "publisher": "สำนักงานคณะกรรมการอิสลามประจำกรุงเทพมหานคร",
+            "title": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก)",
+            "url": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก) และที่อยู่หมู่ 8",
+              "en": "Darun Nasihah Mosque (Lam Khaek) and its Moo 8 address"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-rdpb",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-rdpb",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-rdpb\nhttps://projects.rdpb.go.th/studyCenter/4651693320962048"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+          "raw": {
+            "sourceId": "lpn-src-rdpb",
+            "canonicalUrl": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+            "title": "สกร.แขวงลำผักชี",
+            "publisher": "สำนักงาน กปร.",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "public learning-centre record, name and address",
+            "evidenceLocator": "record names สกร.แขวงลำผักชี, established 2558, address 51 Moo 6, Lam Pak Chi, Nong Chok",
+            "geographicScope": "one learning-centre record at Moo 6",
+            "temporalScope": "live record reopened 2026-08-10; programme outcomes not inferred",
+            "independenceGroup": "rdpb_studycenter_4651693320962048",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_record",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Lam Pak Chi learning centre and its Moo 6 address"
+            ],
+            "limitations": [
+              "not current opening, programme quality, personnel contact or “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+          "raw": {
+            "sourceId": "lpn-src-rdpb",
+            "canonicalUrl": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+            "title": "สกร.แขวงลำผักชี",
+            "publisher": "สำนักงาน กปร.",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "public learning-centre record, name and address",
+            "evidenceLocator": "record names สกร.แขวงลำผักชี, established 2558, address 51 Moo 6, Lam Pak Chi, Nong Chok",
+            "geographicScope": "one learning-centre record at Moo 6",
+            "temporalScope": "live record reopened 2026-08-10; programme outcomes not inferred",
+            "independenceGroup": "rdpb_studycenter_4651693320962048",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_record",
+              "village_number_grain"
+            ],
+            "supports": [
+              "Lam Pak Chi learning centre and its Moo 6 address"
+            ],
+            "limitations": [
+              "not current opening, programme quality, personnel contact or “north” boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+          "raw": {
+            "id": "lpn-src-rdpb",
+            "publisher": "สำนักงาน กปร.",
+            "title": "สกร.แขวงลำผักชี",
+            "url": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ศูนย์การเรียนรู้และที่อยู่หมู่ 6",
+              "en": "Lam Pak Chi learning centre and its Moo 6 address"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204:id:lpn-src-tci-study",
+      "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+      "sourceId": "lpn-src-tci-study",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204\nlpn-src-tci-study\nhttps://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+          "raw": {
+            "sourceId": "lpn-src-tci-study",
+            "canonicalUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "title": "การพัฒนากระบวนการสร้างความสุขในครอบครัวตามหลักพุทธสันติ",
+            "publisher": "วารสารสันติศึกษาปริทรรศน์ มจร",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "published study scope, date and sampling method",
+            "evidenceLocator": "abstract: Lam Pak Chi khwaeng, Nong Chok; purposively selected 15 families; published 31 Oct 2023",
+            "geographicScope": "study framed at whole-khwaeng level with 15 selected families",
+            "temporalScope": "published 2023-10-31; findings are sample-bound",
+            "independenceGroup": "tci_mcu_264570",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_scope",
+              "sampling_method_only"
+            ],
+            "supports": [
+              "a khwaeng-level study with a purposive sample of 15 families"
+            ],
+            "limitations": [
+              "cannot generalise family conditions to all residents or create a “north” identity"
+            ],
+            "publishedDate": "2023-10-31",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+          "raw": {
+            "sourceId": "lpn-src-tci-study",
+            "canonicalUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "title": "การพัฒนากระบวนการสร้างความสุขในครอบครัวตามหลักพุทธสันติ",
+            "publisher": "วารสารสันติศึกษาปริทรรศน์ มจร",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "published study scope, date and sampling method",
+            "evidenceLocator": "abstract: Lam Pak Chi khwaeng, Nong Chok; purposively selected 15 families; published 31 Oct 2023",
+            "geographicScope": "study framed at whole-khwaeng level with 15 selected families",
+            "temporalScope": "published 2023-10-31; findings are sample-bound",
+            "independenceGroup": "tci_mcu_264570",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_scope",
+              "sampling_method_only"
+            ],
+            "supports": [
+              "a khwaeng-level study with a purposive sample of 15 families"
+            ],
+            "limitations": [
+              "cannot generalise family conditions to all residents or create a “north” identity"
+            ],
+            "publishedDate": "2023-10-31",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+          "raw": {
+            "id": "lpn-src-tci-study",
+            "publisher": "วารสารสันติศึกษาปริทรรศน์ มจร",
+            "title": "การพัฒนากระบวนการสร้างความสุขในครอบครัวตามหลักพุทธสันติ",
+            "url": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "งานศึกษาระดับแขวงที่เลือกครอบครัว 15 ครอบครัวแบบเจาะจง",
+              "en": "a khwaeng-level study with a purposive sample of 15 families"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record \"ลำผักชี-เหนือ Lam Pak Chi-North\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The structured context yielded no public-provenance fact beyond a search label and reference geometry; neither was used as historical or civic proof.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-01",
+            "resultUrl": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+            "finalUrl": "https://webportal.bangkok.go.th/public/healthcenter44/page/sub/13600",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-bma-health",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-01",
+              "lam-pak-chi-north-primitive-02",
+              "lam-pak-chi-north-primitive-08",
+              "lam-pak-chi-north-primitive-09",
+              "lam-pak-chi-north-primitive-12"
+            ],
+            "claimIds": [
+              "lpn-claim-health-locations",
+              "lpn-claim-unresolved-north"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-01",
+              "lam-pak-chi-north-primitive-02",
+              "lam-pak-chi-north-primitive-08",
+              "lam-pak-chi-north-primitive-09",
+              "lam-pak-chi-north-primitive-12"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-health-locations",
+              "lpn-claim-unresolved-north"
+            ],
+            "title": "ศูนย์ฯ สาขาลำพะอง",
+            "publisher": "ศูนย์บริการสาธารณสุข 44 กรุงเทพมหานคร",
+            "evidenceLocator": "lines naming Lam Pha Ong branch at Moo 7 and responsibility for Lam Pak Chi Moo 7; Health Center 44 address at Moo 9",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 5,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 5,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-02",
+            "resultUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+            "finalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=830&mode=searchschoolDetail",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-bma-school",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-03"
+            ],
+            "claimIds": [
+              "lpn-claim-school-m10"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-03"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-school-m10"
+            ],
+            "title": "โรงเรียนลำผักชี",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "evidenceLocator": "school detail: 52/4 Moo 10, Suwinthawong Road, Lam Pak Chi, Nong Chok",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-03",
+            "resultUrl": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+            "finalUrl": "https://masjid.islamicbangkok.or.th/masjid/id/15318",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-mosque",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-04"
+            ],
+            "claimIds": [
+              "lpn-claim-mosque-m8"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-04"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-mosque-m8"
+            ],
+            "title": "มัสยิดดารุ้นนาซีฮะห์ (ลำแขก)",
+            "publisher": "สำนักงานคณะกรรมการอิสลามประจำกรุงเทพมหานคร",
+            "evidenceLocator": "registration 97 dated 4 March 1959; address 97 Moo 8, Suwinthawong Road, Lam Pak Chi",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-05",
+            "resultUrl": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+            "finalUrl": "https://projects.rdpb.go.th/studyCenter/4651693320962048",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-rdpb",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-06"
+            ],
+            "claimIds": [
+              "lpn-claim-learning-m6"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-06"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-learning-m6"
+            ],
+            "title": "สกร.แขวงลำผักชี",
+            "publisher": "สำนักงาน กปร.",
+            "evidenceLocator": "record names สกร.แขวงลำผักชี, established 2558, address 51 Moo 6, Lam Pak Chi, Nong Chok",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "news",
+        "query": "https://www.fm91bkk.com/newsarticle/50072",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-06",
+            "resultUrl": "https://www.fm91bkk.com/newsarticle/50072",
+            "finalUrl": "https://www.fm91bkk.com/newsarticle/50072",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-fm91",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-07",
+              "lam-pak-chi-north-primitive-11"
+            ],
+            "claimIds": [
+              "lpn-claim-canal-feature"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-07",
+              "lam-pak-chi-north-primitive-11"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-canal-feature"
+            ],
+            "title": "รายงานเหตุบนสะพานข้ามคลองลำผักชี ถนนสุวินทวงศ์",
+            "publisher": "สวพ.FM91",
+            "evidenceLocator": "14 May 2025 report naming Suwinthawong Road bridge over Khlong Lam Pak Chi in Nong Chok; personal incident details deliberately excluded",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:go.th \"ลำผักชี-เหนือ Lam Pak Chi-North\" additional official record",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page added a distinct claim within its authority scope.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page resolved the intended entity, current threshold, hours or end-to-end access.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" ข่าว 2568 2569",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current access, route or recurring-pattern claim.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" official social recent photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location; no image was carried forward.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Land Development Department Lam Pak Chi land-use PDF exact open",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact PDF returned an internal error; search snippets were not used as evidence.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "academic_archive",
+        "query": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-source-result-04",
+            "resultUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "finalUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "disposition": "selected_source",
+            "sourceId": "lpn-src-tci-study",
+            "candidateIds": [
+              "lam-pak-chi-north-primitive-05",
+              "lam-pak-chi-north-primitive-10"
+            ],
+            "claimIds": [
+              "lpn-claim-study-scope"
+            ],
+            "createdCandidateIds": [
+              "lam-pak-chi-north-primitive-05",
+              "lam-pak-chi-north-primitive-10"
+            ],
+            "createdClaimIds": [
+              "lpn-claim-study-scope"
+            ],
+            "title": "การพัฒนากระบวนการสร้างความสุขในครอบครัวตามหลักพุทธสันติ",
+            "publisher": "วารสารสันติศึกษาปริทรรศน์ มจร",
+            "evidenceLocator": "abstract: Lam Pak Chi khwaeng, Nong Chok; purposively selected 15 families; published 31 Oct 2023",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" site:ac.th OR site:tci-thaijo.org",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened academic origin changed the entity decision.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" long-form local editorial",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form page survived entity-grain and claim-cap review.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" local webboard account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with verifiable authorship and place grain was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable community account with verifiable date, authorship and scope was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Cultural Map Thailand Wat U-Taphao Lam Pak Chi exact page",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact cultural-map page returned an internal error and was not selected.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Lam Pak Chi family study general neighbourhood character",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "lam-pak-chi-north-gate-result-26-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "finalUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The study used a purposive sample of 15 families; its family findings cannot characterise the whole khwaeng or the supplied north label.",
+            "receiptOrigin": "live_direct_open"
+          }
+        ],
+        "outcome": "Only method, sample and study grain were retained; substantive family generalisations were rejected.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not provide a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours or access.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical Wongnai result added a claim beyond any explicitly opened listing already recorded for this place.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated post with sufficient entity scope and consent context was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated video suitable for a factual claim was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated video with independently verifiable place grain and claim scope was retained.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic social surface did not yield a stable canonical post with sufficient authorship, date and entity scope.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, coordinate, route or accessibility assertion.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" current entrance crossing toilet seating",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified an arrival, threshold, crossing, toilet, seating and return together.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "lam-pak-chi-north-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wikimedia Commons fresh media search",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact reusable original could be tied to the still-unresolved entity and verified camera point inside the reference geometry.",
+        "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record \"ลำผักชี-เหนือ Lam Pak Chi-North\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The structured context yielded no public-provenance fact beyond a search label and reference geometry; neither was used as historical or civic proof."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "site:go.th \"ลำผักชี-เหนือ Lam Pak Chi-North\" additional official record",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page added a distinct claim within its authority scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page resolved the intended entity, current threshold, hours or end-to-end access."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" site:ac.th OR site:tci-thaijo.org",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened academic origin changed the entity decision."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" long-form local editorial",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form page survived entity-grain and claim-cap review."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" ข่าว 2568 2569",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current access, route or recurring-pattern claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not provide a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours or access."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical Wongnai result added a claim beyond any explicitly opened listing already recorded for this place."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Governance and currentness could not be validated through the login/dynamic surface; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated post with sufficient entity scope and consent context was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated video suitable for a factual claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated video with independently verifiable place grain and claim scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic social surface did not yield a stable canonical post with sufficient authorship, date and entity scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, coordinate, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" local webboard account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with verifiable authorship and place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable community account with verifiable date, authorship and scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" current entrance crossing toilet seating",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified an arrival, threshold, crossing, toilet, seating and return together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" Wikimedia Commons fresh media search",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact reusable original could be tied to the still-unresolved entity and verified camera point inside the reference geometry."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลำผักชี-เหนือ Lam Pak Chi-North\" official social recent photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location; no image was carried forward."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "Land Development Department Lam Pak Chi land-use PDF exact open",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact PDF returned an internal error; search snippets were not used as evidence."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "Cultural Map Thailand Wat U-Taphao Lam Pak Chi exact page",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact cultural-map page returned an internal error and was not selected."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "Lam Pak Chi family study general neighbourhood character",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "finalUrl": "https://so03.tci-thaijo.org/index.php/journal-peace/article/view/264570",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The study used a purposive sample of 15 families; its family findings cannot characterise the whole khwaeng or the supplied north label.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Only method, sample and study grain were retained; substantive family generalisations were rejected."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

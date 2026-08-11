@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a61a6aad-4356-429b-b88f-f3df5b498a6f",
+  "claims": [
+    {
+      "claimId": "bma2-claim-official-name-use",
+      "atomicClaim": "แหล่งทางการใช้ชื่อ “ศาลาว่าการกรุงเทพมหานคร 2” กับกลุ่มอาคารบนถนนมิตรไมตรี เขตดินแดง",
+      "publicWording": "แหล่งทางการใช้ชื่อ “ศาลาว่าการกรุงเทพมหานคร 2” กับกลุ่มอาคารบนถนนมิตรไมตรี เขตดินแดง",
+      "claimType": "entity_resolution",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bma2-src-yota-contact",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official contact page"
+        },
+        {
+          "sourceId": "bma2-src-thaigov-2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2026 event title"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "institutional_complex",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "formal complex name; not a tourism destination or product boundary",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bma2-claim-address-conflict",
+      "atomicClaim": "หน่วยงาน กทม. ภายในศาลาว่าการ 2 ใช้ทั้งเลขที่ 111 และ 189 ถนนมิตรไมตรี จึงยังระบุทางเข้าสำหรับผู้มาติดต่อจากคำว่า “BMA 2” เพียงคำเดียวไม่ได้",
+      "publicWording": "หน่วยงาน กทม. ภายในศาลาว่าการ 2 ใช้ทั้งเลขที่ 111 และ 189 ถนนมิตรไมตรี จึงยังระบุทางเข้าสำหรับผู้มาติดต่อจากคำว่า “BMA 2” เพียงคำเดียวไม่ได้",
+      "claimType": "entity_resolution_conflict",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bma2-src-yota-contact",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Public Works address 111 Mit Maitri"
+        },
+        {
+          "sourceId": "bma2-src-health-contact",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "health-fund address 189 Mit Maitri"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "unit_contact_addresses",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "address convention conflict; do not infer which entrance serves a named appointment",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bma2-claim-relocation-1989",
+      "atomicClaim": "ประวัติสำนักการโยธาระบุว่าย้ายมาศาลาว่าการกรุงเทพมหานคร 2 ใน พ.ศ. 2532",
+      "publicWording": "ประวัติสำนักการโยธาระบุว่าย้ายมาศาลาว่าการกรุงเทพมหานคร 2 ใน พ.ศ. 2532",
+      "claimType": "stable_institutional_history",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bma2-src-yota-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "department history: relocation year"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "public_works_department",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "department relocation only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bma2-claim-current-venue",
+      "atomicClaim": "บันทึกรัฐบาลเดือนกรกฎาคม 2569 ยังใช้ศาลาว่าการกรุงเทพมหานคร 2 เป็นสถานที่ประชุมสภากรุงเทพมหานคร",
+      "publicWording": "บันทึกรัฐบาลเดือนกรกฎาคม 2569 ยังใช้ศาลาว่าการกรุงเทพมหานคร 2 เป็นสถานที่ประชุมสภากรุงเทพมหานคร",
+      "claimType": "dated_current_venue_usage",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bma2-src-thaigov-2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated video page title"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single_dated_event",
+      "freshnessStatus": "dated_current",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "dated event only; no general public access claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bma2-claim-qualifier-unresolved",
+      "atomicClaim": "สำหรับผู้อ่าน คำย่อ “BMA 2” ยังกว้างเกินกว่าจะเลือกหน่วยงานหรือทางเข้า เพราะหน้าที่เปิดอ่านใช้ชื่อกลุ่มอาคารทางการแต่แสดงหน้าที่และเลขที่ต่างกัน",
+      "publicWording": "สำหรับผู้อ่าน คำย่อ “BMA 2” ยังกว้างเกินกว่าจะเลือกหน่วยงานหรือทางเข้า เพราะหน้าที่เปิดอ่านใช้ชื่อกลุ่มอาคารทางการแต่แสดงหน้าที่และเลขที่ต่างกัน",
+      "claimType": "documented_absence",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bma2-src-yota-contact",
+          "role": "counter_signal",
+          "directness": "direct",
+          "locator": "official naming contrast"
+        },
+        {
+          "sourceId": "bma2-src-apple-map",
+          "role": "counter_signal",
+          "directness": "direct",
+          "locator": "map-platform naming contrast"
+        },
+        {
+          "sourceId": "bma2-src-standard-2025",
+          "role": "counter_signal",
+          "directness": "direct",
+          "locator": "news naming contrast"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "product_qualifier",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "absence across executed channels as of retrieval, not proof no such usage exists anywhere",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

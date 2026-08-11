@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "f26ef073-2efb-4447-a6bf-7314e273ee71",
+  "locale": {
+    "rank": 76,
+    "slug": "bang-ken",
+    "preferredNameTh": "บางเขน",
+    "preferredNameEn": "Bang Ken"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางเขน",
+    "preferredNameEn": "Bang Ken",
+    "aliases": [
+      "Bang Khen",
+      "Bangkhen",
+      "บางเขน"
+    ],
+    "semanticFeature": "unsuffixed label colliding across current district, khwaeng, station, school, canal and university-campus uses",
+    "sameNameConfusions": [
+      "Bang Khen District and Talat Bang Khen khwaeng are current but different administrative units.",
+      "Bang Khen station, Bangkhen Campus and Bangkhen School are separately governed institutions.",
+      "Khlong Bang Khen is an infrastructure name, not a people boundary."
+    ],
+    "status": "unresolved_multiple_public_grains_reference_shape_has_no_confirmed_owner",
+    "evidenceSourceIds": [
+      "bkn-src-district",
+      "bkn-src-laksi",
+      "bkn-src-station",
+      "bkn-src-campus",
+      "bkn-src-school",
+      "bkn-src-canal"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:f26ef073-2efb-4447-a6bf-7314e273ee71",
+    "geometryPath": "../../boundaries/f26ef073-2efb-4447-a6bf-7314e273ee71.geojson",
+    "geometrySha256": "54eef9ef9b7a2ace4193ad8b1e7db2870a09df20ef0fa9489c70b07a2d45c799",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.565896,
+      13.85579,
+      100.588344,
+      13.884126
+    ],
+    "bboxWSEN": [
+      100.565896,
+      13.85579,
+      100.588344,
+      13.884126
+    ],
+    "centroid": {
+      "lon": 100.579522,
+      "lat": 13.868002,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 337
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C13"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

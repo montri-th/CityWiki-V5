@@ -1,0 +1,334 @@
+{
+  "locale": {
+    "localeId": "95bf643e-28dc-478a-9b26-d76137c6d952",
+    "rank": 7,
+    "slug": "pran-nok",
+    "name": {
+      "th": "พรานนก",
+      "en": "Pran Nok"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "pran-cand-intersection",
+      "name": "แยกพรานนก–อิสรภาพ",
+      "candidateClass": "field_survey_intersection",
+      "basket": "crossing",
+      "sourceIds": [
+        "pran-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.75556,
+        "lon": 100.47798,
+        "source": "exact coordinate in BMA traffic study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold traffic and pedestrian conflict at study grain",
+      "visitorUse": "field task only; no route recommendation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 378.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-market-point",
+      "name": "จุดแผนที่ตลาดพรานนก",
+      "candidateClass": "unresolved_market_point",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "pran-src-mapcarta",
+        "pran-src-siriraj-market"
+      ],
+      "coordinates": {
+        "lat": 13.75487,
+        "lon": 100.47814,
+        "source": "Mapcarta/OSM point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "candidate point, not a resolved frontage",
+      "visitorUse": "field task only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 300.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-phran-frontage",
+      "name": "แนวหน้าตลาดพรานนก",
+      "candidateClass": "changed_trading_frontage",
+      "basket": "public_space_change",
+      "sourceIds": [
+        "pran-src-bangkoknoi-2025",
+        "pran-src-prbkk-2024"
+      ],
+      "coordinates": {
+        "lat": 13.75462,
+        "lon": 100.47772,
+        "source": "district-notice place description and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "verify the post-cancellation frontage",
+      "visitorUse": "survey only; current stalls not asserted",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 278.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-saengsueksa",
+      "name": "แนวหน้าแสงศึกษา",
+      "candidateClass": "changed_trading_frontage",
+      "basket": "public_space_change",
+      "sourceIds": [
+        "pran-src-bangkoknoi-2025"
+      ],
+      "coordinates": {
+        "lat": 13.75423,
+        "lon": 100.47743,
+        "source": "district-notice place description and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compare named frontage after sidewalk work",
+      "visitorUse": "survey only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 245.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-bangkoknoi-market",
+      "name": "พื้นที่ตลาดบางกอกน้อยที่ประกาศกล่าวถึง",
+      "candidateClass": "unresolved_receiving_market",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "pran-src-prbkk-2024",
+        "pran-src-thaipbs-2016"
+      ],
+      "coordinates": {
+        "lat": 13.75396,
+        "lon": 100.4772,
+        "source": "dated programme and documentary geography; exact entrance unresolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test whether old shared name masks separate current entities",
+      "visitorUse": "field task only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 228.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-crosswalk",
+      "name": "แนวทางข้ามที่รายงานพบสิ่งกีดขวาง",
+      "candidateClass": "field_safety_task",
+      "basket": "crossing",
+      "sourceIds": [
+        "pran-src-bma-traffic"
+      ],
+      "coordinates": {
+        "lat": 13.75549,
+        "lon": 100.47789,
+        "source": "BMA study intersection coordinate; exact crossing must be surveyed",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place uncertainty next to any future access claim",
+      "visitorUse": "do not route until verified",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 371.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-sidewalk",
+      "name": "ช่วงทางเท้าที่ปรับปรุง",
+      "candidateClass": "field_surface_task",
+      "basket": "access",
+      "sourceIds": [
+        "pran-src-bangkoknoi-2025",
+        "pran-src-standard-sidewalk"
+      ],
+      "coordinates": {
+        "lat": 13.75444,
+        "lon": 100.47757,
+        "source": "project frontage context; exact work limits unresolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "verify completion, width, ramps and obstacles",
+      "visitorUse": "field task only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 262.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-meat-trade",
+      "name": "สัญญาณการค้าเนื้อจากทะเบียน",
+      "candidateClass": "dated_registry_signal",
+      "basket": "work_history",
+      "sourceIds": [
+        "pran-src-dld-meat",
+        "pran-src-thaipbs-2016"
+      ],
+      "coordinates": {
+        "lat": 13.75477,
+        "lon": 100.47802,
+        "source": "registry market label and map point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect old wholesale story to one narrow dated current signal without generalising",
+      "visitorUse": "research task only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 290.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-wat-yang-school",
+      "name": "โรงเรียนวัดยางสุทธาราม",
+      "candidateClass": "ordinary_use_anchor",
+      "basket": "daily_life",
+      "sourceIds": [
+        "pran-src-bma-school"
+      ],
+      "coordinates": {
+        "lat": 13.7594,
+        "lon": 100.4751,
+        "source": "official school registry address and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ensure any future route recognises school movement and child privacy",
+      "visitorUse": "not a visitor stop; consent/privacy constraint",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 213.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pran-cand-wongnai-layer",
+      "name": "รายชื่อกิจการใกล้เคียงจาก Wongnai",
+      "candidateClass": "discovery_only_layer",
+      "basket": "business_discovery",
+      "sourceIds": [
+        "pran-src-wongnai-nearby"
+      ],
+      "coordinates": {
+        "lat": 13.7549,
+        "lon": 100.4781,
+        "source": "platform-defined nearby point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "discovery_only",
+      "publishable": false,
+      "storyUse": "candidate search only",
+      "visitorUse": "not usable without owner verification",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:95bf643e-28dc-478a-9b26-d76137c6d952",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 304.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/95bf643e-28dc-478a-9b26-d76137c6d952/candidate-ledger.json"
+  }
+}

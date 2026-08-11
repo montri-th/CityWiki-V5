@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "97c9edab-8cde-4616-b4a0-5c5b1e3049ca",
+  "claims": [
+    {
+      "claimId": "mis-claim-junction",
+      "atomicClaim": "ประกาศกรมประชาสัมพันธ์วันที่ 25 พฤศจิกายน 2567 ใช้ทั้งชื่อ “แยกสวนมิสกวัน” และ “แยกมิสกวัน” กับช่วงถนนพิษณุโลก–ราชดำเนินนอก; นี่เป็นหลักฐานเรื่องชื่อแยก ไม่ใช่ชื่อย่านสำหรับผู้มาเยือน",
+      "publicWording": "ประกาศกรมประชาสัมพันธ์วันที่ 25 พฤศจิกายน 2567 ใช้ทั้งชื่อ “แยกสวนมิสกวัน” และ “แยกมิสกวัน” กับช่วงถนนพิษณุโลก–ราชดำเนินนอก; ข้อความนี้ใช้ชื่อแยก ไม่ได้ตั้งชื่อย่านสำหรับผู้มาเยือน",
+      "claimType": "dated_junction_name",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-prd-traffic",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated closure corridor"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "road junction",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "junction name only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "mis-claim-survey-point",
+      "atomicClaim": "ตารางสถิติกรุงเทพมหานครปี 2566 มี “สวนมิสกวัน” เป็นจุดสำรวจบนถนนราชดำเนิน แต่จุดนับการจราจรไม่อาจบอกว่าพื้นที่นี้เริ่มและจบตรงไหน",
+      "publicWording": "ตารางสถิติกรุงเทพมหานครปี 2566 มี “สวนมิสกวัน” เป็นจุดสำรวจบนถนนราชดำเนิน แต่จุดนับการจราจรไม่อาจบอกว่าพื้นที่นี้เริ่มและจบตรงไหน",
+      "claimType": "statistical_point_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-bma-stat",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF page 51"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "traffic survey point",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no area definition",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "mis-claim-history",
+      "atomicClaim": "บทความกรมประชาสัมพันธ์วันที่ 12 กรกฎาคม 2567 บอกว่าสวนมิสกวันอยู่ตรงข้ามวังปารุสกวัน เคยเป็นโรงโขนหลวง และปัจจุบันเป็นที่ตั้งกองบัญชาการกองทัพภาคที่ 1; ข้อมูลนี้ไม่แปลว่าโรงโขนยังอยู่หรือพื้นที่เปิดให้เข้าชม",
+      "publicWording": "บทความกรมประชาสัมพันธ์วันที่ 12 กรกฎาคม 2567 บอกว่าสวนมิสกวันอยู่ตรงข้ามวังปารุสกวัน เคยเป็นโรงโขนหลวง และปัจจุบันเป็นที่ตั้งกองบัญชาการกองทัพภาคที่ 1; ข้อมูลนี้ไม่แปลว่าโรงโขนยังอยู่หรือพื้นที่เปิดให้เข้าชม",
+      "claimType": "historical_place_relation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-prd-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 96–98"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "historic site and current institution",
+      "freshnessStatus": "mixed_historic_current_institution",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no surviving structure or public access implication",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "mis-claim-formal-route-name",
+      "atomicClaim": "ราชกิจจานุเบกษาวันที่ 30 กันยายน 2568 ใช้ “แยกสวนมิสกวัน” เป็นจุดเลี้ยวในคำอธิบายเส้นทางรถโดยสาร จึงยืนยันการใช้ชื่อแยกอย่างเป็นทางการ แต่ไม่ยืนยันป้ายหยุด ตารางรถ หรือทางเดินที่ใช้ได้วันนี้",
+      "publicWording": "ราชกิจจานุเบกษาวันที่ 30 กันยายน 2568 ใช้ “แยกสวนมิสกวัน” เป็นจุดเลี้ยวในคำอธิบายเส้นทางรถโดยสาร จึงระบุการใช้ชื่อแยกอย่างเป็นทางการ แต่ไม่ได้บอกป้ายหยุด ตารางรถ หรือทางเดินที่ใช้ได้วันนี้",
+      "claimType": "official_route_name",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-gazette-route",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF page 5 lines 149–153"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "formal route description",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no service or walking promise",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "mis-claim-name-collision",
+      "atomicClaim": "เอกสารปี 2569 ของสำนักงานรับรองมาตรฐานและประเมินคุณภาพการศึกษามีชื่อโรงเรียนสวนมิสกวันในทุ่งพญาไท–ราชเทวี ซึ่งเป็นคนละสถานที่และต้องไม่ถูกรวมเข้ากับชื่อแยกนี้",
+      "publicWording": "เอกสารปี 2569 ของสำนักงานประเมินคุณภาพการศึกษา (สมศ.) มีชื่อโรงเรียนสวนมิสกวันในทุ่งพญาไท–ราชเทวี ซึ่งเป็นคนละสถานที่และต้องไม่ถูกรวมเข้ากับชื่อแยกนี้",
+      "claimType": "authoritative_name_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-onesqa-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF page 11 school row"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "outside institution",
+      "freshnessStatus": "current_dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "collision only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "mis-claim-resolution",
+      "atomicClaim": "ภาพประวัติศาสตร์ปี 1910 ใช้ชื่อสวนมิสกวันกับเหตุการณ์ชั่วคราวในอดีต ขณะที่เอกสารปัจจุบันใช้ชื่อนี้กับแยกและสถาบันหลายแบบ; จึงยังตอบไม่ได้ว่าชื่อ “Misagavan” ที่ให้มาหมายถึงแยก อดีตสวน พื้นที่ราชการ หรือสิ่งอื่น",
+      "publicWording": "ภาพประวัติศาสตร์ปี 1910 ใช้ชื่อสวนมิสกวันกับเหตุการณ์ชั่วคราวในอดีต ขณะที่เอกสารปัจจุบันใช้ชื่อนี้กับแยกและสถาบันหลายแบบ; จึงยังตอบไม่ได้ว่าชื่อ “Misagavan” ที่ให้มาหมายถึงแยก อดีตสวน พื้นที่ราชการ หรือสิ่งอื่น",
+      "claimType": "entity_resolution_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "mis-src-commons-1910",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "historic image metadata"
+        },
+        {
+          "sourceId": "mis-src-prd-traffic",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "junction name"
+        },
+        {
+          "sourceId": "mis-src-prd-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "historic/current relation"
+        },
+        {
+          "sourceId": "mis-src-onesqa-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "outside collision"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "multiple non-equivalent referents",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no visitor entity, anchor or route",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

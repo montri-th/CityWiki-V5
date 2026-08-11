@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a61a6aad-4356-429b-b88f-f3df5b498a6f",
+  "locale": {
+    "rank": 64,
+    "slug": "bma-2",
+    "preferredNameTh": "BMA 2",
+    "preferredNameEn": "BMA 2"
+  },
+  "entityResolution": {
+    "preferredNameTh": "BMA 2",
+    "preferredNameEn": "BMA 2",
+    "aliases": [
+      "BMA 2",
+      "ศาลาว่าการกรุงเทพมหานคร 2",
+      "ศาลาว่าการ กทม. 2",
+      "Bangkok City Hall 2"
+    ],
+    "semanticFeature": "unresolved product label overlapping Bangkok City Hall 2 and multiple agency contact points inside the supplied reference boundary",
+    "sameNameConfusions": [
+      "BMA 2 may be shorthand for the whole City Hall 2 complex, a particular building, or an internal product cell.",
+      "Official units publish different street numbers and appointment destinations within the complex."
+    ],
+    "status": "unresolved_qualified_entity_do_not_publish_as_destination",
+    "evidenceSourceIds": [
+      "bma2-src-yota-contact",
+      "bma2-src-health-contact",
+      "bma2-src-thaigov-2026",
+      "bma2-src-apple-map"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:a61a6aad-4356-429b-b88f-f3df5b498a6f",
+    "geometryPath": "../../boundaries/a61a6aad-4356-429b-b88f-f3df5b498a6f.geojson",
+    "geometrySha256": "ae1101c1311236648a90d22e2cf1611a40263e198e431b02246546e7136f92c9",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.550188,
+      13.764096,
+      100.558815,
+      13.773506
+    ],
+    "bboxWSEN": [
+      100.550188,
+      13.764096,
+      100.558815,
+      13.773506
+    ],
+    "centroid": {
+      "lon": 100.554165,
+      "lat": 13.7689,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference polygon does not resolve which building or unit the shorthand means.",
+    "Official address conventions differ by unit.",
+    "No public-access route is authorized."
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 18,
+    "attemptedCount": 18,
+    "openedAttemptCount": 13,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 13,
+    "openedResultRecordCount": 13,
+    "linkedSourceCount": 8,
+    "sourceLedgerCount": 8,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 7,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "4e153a68-4296-4280-8840-9a71a15c116d-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "song-wat-r1-01",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://www.moc.go.th/th/gallery/article/detail/id/5/iid/1101",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-moc; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.moc.go.th/th/gallery/article/detail/id/5/iid/1101",
+              "finalUrl": "https://www.moc.go.th/th/gallery/article/detail/id/5/iid/1101",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-moc",
+              "candidateIds": [
+                "swt-cand-5",
+                "swt-cand-6"
+              ],
+              "claimIds": [
+                "swt-claim-old-new",
+                "swt-claim-synthesis"
+              ],
+              "title": "กระทรวงพาณิชย์ลงพื้นที่ถนนทรงวาด",
+              "publisher": "กระทรวงพาณิชย์",
+              "evidenceLocator": "10–11 August 2025 visit, named Made in Song Wat representative, old/new business and infrastructure discussion",
+              "independenceGroup": "ministry_of_commerce_song_wat_visit",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r1-02",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://thailand.go.th/event-detail/awakening-song-wat-2025?hl=th",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-event; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thailand.go.th/event-detail/awakening-song-wat-2025?hl=th",
+              "finalUrl": "https://thailand.go.th/event-detail/awakening-song-wat-2025?hl=th",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-event",
+              "candidateIds": [
+                "swt-cand-7"
+              ],
+              "claimIds": [
+                "swt-claim-event-date"
+              ],
+              "title": "Awakening Song Wat 2025",
+              "publisher": "THAILAND.GO.TH",
+              "evidenceLocator": "8–17 August 2025, 17:00–23:00, event description and location",
+              "independenceGroup": "thailand_government_event_listing",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r1-03",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://thai.tourismthailand.org/Articles/a-day-trip-in-song-wat",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-tat; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thai.tourismthailand.org/Articles/a-day-trip-in-song-wat",
+              "finalUrl": "https://thai.tourismthailand.org/Articles/a-day-trip-in-song-wat",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-tat",
+              "candidateIds": [
+                "swt-cand-8"
+              ],
+              "claimIds": [
+                "swt-claim-synthesis"
+              ],
+              "title": "A day trip in Song Wat",
+              "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+              "evidenceLocator": "named Ratchawong Pier, Tuk Khaek, Lao Pun Tao Kong shrine and Luang Kocha Itsahak mosque",
+              "independenceGroup": "tat_song_wat_route",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r1-04",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://md.go.th/wp-content/uploads/2025/03/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B9%81%E0%B8%99%E0%B9%88%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2-67.pdf?97=",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-marine; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://md.go.th/wp-content/uploads/2025/03/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B9%81%E0%B8%99%E0%B9%88%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2-67.pdf?97=",
+              "finalUrl": "https://md.go.th/wp-content/uploads/2025/03/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B9%81%E0%B8%99%E0%B9%88%E0%B8%99%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2-67.pdf?97=",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-marine",
+              "candidateIds": [
+                "swt-cand-12"
+              ],
+              "claimIds": [],
+              "title": "รายงานการสำรวจความหนาแน่นผู้โดยสารเรือโดยสารพลังงานไฟฟ้า ปี 2567",
+              "publisher": "กรมเจ้าท่า",
+              "evidenceLocator": "2024 tables include Ratchawong Pier",
+              "independenceGroup": "marine_department_passenger_survey",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r1-05",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "song-wat-r2-01",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://so08.tci-thaijo.org/index.php/artssu/article/view/5015",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-study; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so08.tci-thaijo.org/index.php/artssu/article/view/5015",
+              "finalUrl": "https://so08.tci-thaijo.org/index.php/artssu/article/view/5015",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-study",
+              "candidateIds": [
+                "swt-cand-1",
+                "swt-cand-2",
+                "swt-cand-3",
+                "swt-cand-4"
+              ],
+              "claimIds": [
+                "swt-claim-trade-form",
+                "swt-claim-shared-space",
+                "swt-claim-synthesis"
+              ],
+              "title": "The Impacts of Historic District Revitalization in the Transition Toward Creative Districts: A Case Study of Song Wat, Bangkok",
+              "publisher": "Journal of Arts and Thai Studies",
+              "evidenceLocator": "volume 47(3), E5015, pages 1–18; abstract and full PDF",
+              "independenceGroup": "silpakorn_journal_song_wat_study",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r2-02",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://cnaluxury.channelnewsasia.com/experiences/song-wat-bangkok-guide-what-do-eat-shop-294496",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-cna; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://cnaluxury.channelnewsasia.com/experiences/song-wat-bangkok-guide-what-do-eat-shop-294496",
+              "finalUrl": "https://cnaluxury.channelnewsasia.com/experiences/song-wat-bangkok-guide-what-do-eat-shop-294496",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-cna",
+              "candidateIds": [
+                "swt-cand-9"
+              ],
+              "claimIds": [
+                "swt-claim-current-view",
+                "swt-claim-ugc-conflict",
+                "swt-claim-synthesis"
+              ],
+              "title": "What to do in Song Wat, one of Bangkok’s coolest neighbourhoods near Chinatown",
+              "publisher": "CNA Luxury",
+              "evidenceLocator": "published 8 July 2026; opening street observation and named businesses",
+              "independenceGroup": "cna_song_wat_2026",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r2-03",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://www.koktailmagazine.com/2026/03/10/koktail-kulture-vulture-where-locals-love-to-go-in-song-wat/",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-koktail; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.koktailmagazine.com/2026/03/10/koktail-kulture-vulture-where-locals-love-to-go-in-song-wat/",
+              "finalUrl": "https://www.koktailmagazine.com/2026/03/10/koktail-kulture-vulture-where-locals-love-to-go-in-song-wat/",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-koktail",
+              "candidateIds": [
+                "swt-cand-10"
+              ],
+              "claimIds": [
+                "swt-claim-ugc-conflict"
+              ],
+              "title": "Koktail Kulture Vulture: Where Locals Love to Go in Song Wat",
+              "publisher": "Koktail",
+              "evidenceLocator": "10 March 2026 article and embedded interview framing",
+              "independenceGroup": "koktail_song_wat_interviews",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r2-04",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"Song Wat current guide\" CNA",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Fresh reporter observation retained with editorial and spatial caps.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "4e153a68-4296-4280-8840-9a71a15c116d-receipt-09-01",
+              "resultUrl": "https://cnaluxury.channelnewsasia.com/experiences/song-wat-bangkok-guide-what-do-eat-shop-294496",
+              "finalUrl": "https://cnaluxury.channelnewsasia.com/experiences/song-wat-bangkok-guide-what-do-eat-shop-294496",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-cna",
+              "candidateIds": [
+                "swt-cand-9"
+              ],
+              "claimIds": [
+                "swt-claim-current-view",
+                "swt-claim-ugc-conflict",
+                "swt-claim-synthesis"
+              ],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "song-wat-r3-01",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "https://www.reddit.com/r/ThailandTourism/comments/1p51zsf/song_wat/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened swt-src-reddit; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/ThailandTourism/comments/1p51zsf/song_wat/",
+              "finalUrl": "https://www.reddit.com/r/ThailandTourism/comments/1p51zsf/song_wat/",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-reddit",
+              "candidateIds": [
+                "swt-cand-11"
+              ],
+              "claimIds": [],
+              "title": "Song Wat",
+              "publisher": "Reddit / r/ThailandTourism",
+              "evidenceLocator": "2025–2026 thread comments on commercialisation, day differences and river conditions",
+              "independenceGroup": "reddit_song_wat_thread",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "song-wat-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-02",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Map search supported discovery but could not govern a road-scale entity or route.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "4e153a68-4296-4280-8840-9a71a15c116d-receipt-01-01",
+              "resultUrl": "https://www.google.com/maps/search/?api=1&query=Song%20Wat%20Road%20Bangkok",
+              "finalUrl": "https://www.google.com/maps/search/?api=1&query=Song%20Wat%20Road%20Bangkok",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "Search result used for discovery only; no hours, popularity or route claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-03",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "One exact venue result was reopened and excluded from the place story.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "4e153a68-4296-4280-8840-9a71a15c116d-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/restaurants/2852722xg-local-boys-coffee-co-song-wat",
+              "finalUrl": "https://www.wongnai.com/restaurants/2852722xg-local-boys-coffee-co-song-wat",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "One venue listing cannot represent the street; live hours and status were not independently governed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-04",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-05",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-06",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-07",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"ทรงวาด Song Wat\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact video added a governed fact.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "song-wat-r3-08",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"Song Wat recent discussion\" Reddit",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Retained only as an individual field-question signal; no public claim depends on it.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "4e153a68-4296-4280-8840-9a71a15c116d-receipt-08-01",
+              "resultUrl": "https://www.reddit.com/r/ThailandTourism/comments/1p51zsf/song_wat/",
+              "finalUrl": "https://www.reddit.com/r/ThailandTourism/comments/1p51zsf/song_wat/",
+              "disposition": "selected_source",
+              "sourceId": "swt-src-reddit",
+              "candidateIds": [
+                "swt-cand-11"
+              ],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "song-wat-r4_5-01",
+          "localeId": "4e153a68-4296-4280-8840-9a71a15c116d",
+          "query": "\"Song Wat old street image\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No media selected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "4e153a68-4296-4280-8840-9a71a15c116d-receipt-10-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%A7%E0%B8%B2%E0%B8%941.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%A7%E0%B8%B2%E0%B8%941.jpg",
+              "disposition": "rejected_stale_or_undated",
+              "rejectionReason": "2020 street image lacked a retained exact current location/privacy/story-fit pass.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 18,
+    "executedQueryAttempts": 18,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 18,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 8,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no itinerary CTA",
+      "no café ranking",
+      "no crowd/flood promise",
+      "no selected hero"
+    ],
+    "unresolvedGaps": [
+      "current contained operators and public thresholds",
+      "MRT/pier arrival and return",
+      "shared-space conditions by time",
+      "toilets, shade and mobility access",
+      "permission-aware current media and additional local voice"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "18 strict relational receipt rows and 13 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+  "claims": [
+    {
+      "claimId": "bpw-claim-admin",
+      "atomicClaim": "สำนักงานเขตบางแคระบุบางไผ่เป็นหนึ่งในสี่แขวงของเขต แต่ไม่มีแขวงชื่อ “บางไผ่-ตะวันตก” ชื่อที่เติมทิศจึงยังต้องหาว่าใครใช้และแบ่งด้วยอะไร",
+      "publicWording": "สำนักงานเขตบางแคระบุบางไผ่เป็นหนึ่งในสี่แขวงของเขต แต่ไม่มีแขวงชื่อ “บางไผ่-ตะวันตก” ชื่อที่เติมทิศจึงยังต้องหาว่าใครใช้และแบ่งด้วยอะไร",
+      "claimType": "official_khwaeng_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bpw-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "four-khwaeng list"
+        }
+      ],
+      "geographicGrain": "khwaeng",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "official khwaeng identity only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bpw-claim-school",
+      "atomicClaim": "โรงเรียนบางไผ่มีที่อยู่บนถนนบางแวก แขวงบางไผ่ เขตบางแค ที่อยู่นี้บอกตำแหน่งโรงเรียนหนึ่งแห่ง ไม่ได้ทำให้พื้นที่รอบโรงเรียนเป็น “บางไผ่-ตะวันตก” และโรงเรียนไม่ใช่ทางผ่านหรือจุดถ่ายภาพ",
+      "publicWording": "โรงเรียนบางไผ่มีที่อยู่บนถนนบางแวก แขวงบางไผ่ เขตบางแค ที่อยู่นี้บอกตำแหน่งโรงเรียนหนึ่งแห่ง ไม่ได้ทำให้พื้นที่รอบโรงเรียนเป็น “บางไผ่-ตะวันตก” และโรงเรียนไม่ใช่ทางผ่านหรือจุดถ่ายภาพ",
+      "claimType": "school_address_grain",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bpw-src-bma-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "school identity and address; personnel omitted"
+        }
+      ],
+      "geographicGrain": "single public school",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity/address only; no access or area identity",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bpw-claim-health",
+      "atomicClaim": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่ระบุพื้นที่รับผิดชอบบางไผ่หมู่ 1–2 นี่เป็นขอบเขตบริการของหน่วยงานหนึ่ง ไม่ใช่ขอบเขตของแขวงทั้งแขวงหรือขอบพื้นที่ฝั่งตะวันตก",
+      "publicWording": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่ระบุพื้นที่รับผิดชอบบางไผ่หมู่ 1–2 นี่เป็นขอบเขตบริการของหน่วยงานหนึ่ง ไม่ใช่ขอบเขตของแขวงทั้งแขวงหรือขอบพื้นที่ฝั่งตะวันตก",
+      "claimType": "service_catchment_grain",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bpw-src-bma-health",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "branch and Moo 1–2 service statement"
+        }
+      ],
+      "geographicGrain": "health-service catchment",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "service scope only; no population or patient inference",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bpw-claim-nonthaburi",
+      "atomicClaim": "สถานีคลองบางไผ่ PP01 ของรถไฟฟ้าสายสีม่วงอยู่ที่บางรักพัฒนา อำเภอบางบัวทอง จังหวัดนนทบุรี ไม่ใช่แขวงบางไผ่ เขตบางแค การค้นด้วยชื่อสั้นจึงอาจพาไปผิดจังหวัด",
+      "publicWording": "สถานีคลองบางไผ่ PP01 ของรถไฟฟ้าสายสีม่วงอยู่ที่บางรักพัฒนา อำเภอบางบัวทอง จังหวัดนนทบุรี ไม่ใช่แขวงบางไผ่ เขตบางแค การค้นด้วยชื่อสั้นจึงอาจพาไปผิดจังหวัด",
+      "claimType": "wrong_entity_station_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bpw-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station jurisdiction"
+        }
+      ],
+      "geographicGrain": "single rail station in Nonthaburi",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity and jurisdiction only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bpw-claim-phichit",
+      "atomicClaim": "ยังมีเทศบาลตำบลบางไผ่อยู่ที่อำเภอบางมูลนาก จังหวัดพิจิตรอีกแห่ง ชื่อ “บางไผ่” จึงต้องมาพร้อมเขต จังหวัด หรือชื่อสถาบันทุกครั้งที่ใช้เป็นจุดหมาย",
+      "publicWording": "ยังมีเทศบาลตำบลบางไผ่อยู่ที่อำเภอบางมูลนาก จังหวัดพิจิตรอีกแห่ง ชื่อ “บางไผ่” จึงต้องมาพร้อมเขต จังหวัด หรือชื่อสถาบันทุกครั้งที่ใช้เป็นจุดหมาย",
+      "claimType": "wrong_entity_municipality_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bpw-src-phichit",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "municipality jurisdiction"
+        }
+      ],
+      "geographicGrain": "separate municipality in Phichit",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "same-name jurisdiction collision only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bpw-claim-unresolved",
+      "atomicClaim": "สำหรับพื้นที่กรุงเทพฯ ข้อมูลตรงระบุได้เพียงแขวงบางไผ่ สถาบันบางแห่ง และเขตบริการบางช่วง ส่วนคำว่า “ตะวันตก” ยังไม่บอกว่าแบ่งด้วยคลอง ถนน เขตบริการ หรือภาษาของคนในพื้นที่",
+      "publicWording": "สำหรับพื้นที่กรุงเทพฯ ข้อมูลตรงระบุได้เพียงแขวงบางไผ่ สถาบันบางแห่ง และเขตบริการบางช่วง ส่วนคำว่า “ตะวันตก” ยังไม่บอกว่าแบ่งด้วยคลอง ถนน เขตบริการ หรือภาษาของคนในพื้นที่",
+      "claimType": "unresolved_directional_label",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bpw-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "khwaeng grain"
+        },
+        {
+          "sourceId": "bpw-src-bma-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institution grain"
+        },
+        {
+          "sourceId": "bpw-src-bma-health",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "service-catchment grain"
+        }
+      ],
+      "geographicGrain": "cross-source synthesis within Bangkok",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution conclusion; no collective place identity",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 3
+    }
+  ]
+}

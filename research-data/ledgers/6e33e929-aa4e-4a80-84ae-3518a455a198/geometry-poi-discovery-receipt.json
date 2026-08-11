@@ -1,0 +1,585 @@
+{
+  "schemaVersion": "citywiki-geometry-ring-poi-discovery-binding-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+  "sourceReceipt": {
+    "path": "working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+    "sha256": "1489fb04a878f32324b71adb948cb1fbfbb55e2504b101b617d9ccdb992d1c92"
+  },
+  "sourceAttemptReceipt": {
+    "path": "working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/c12-geometry-poi-attempt-receipts.json",
+    "sha256": "55cf77926367c24c5445672cb0f6ae9778c838464be09757c81355b7fbf14628",
+    "localeIndexSha256": "1489fb04a878f32324b71adb948cb1fbfbb55e2504b101b617d9ccdb992d1c92"
+  },
+  "boundary": {
+    "geometrySha256": "772668b2898688cc82bf16ab0fbd7fa8974a4efd7a325c76e5e5dec0820a3621",
+    "geometryType": "MultiPolygon",
+    "componentCount": 1,
+    "ringCount": 1,
+    "holeCount": 0
+  },
+  "method": {
+    "candidateEnumeration": "Named OSM elements carrying at least one relevant map tag, queried by tiled bbox.",
+    "pointClassification": "Exact ray-cast point-in-MultiPolygon with explicit outer rings, holes and components.",
+    "distanceMethod": "Local equirectangular point-to-segment distance across every outer and hole ring.",
+    "nearEdgeThresholdMetres": 300,
+    "representativeCoordinateWarning": "Way/relation rows use Overpass-computed centres; whole-feature intersection or containment is not established."
+  },
+  "relationCounts": {
+    "contained": 194,
+    "nearEdgeSpillovers": 168,
+    "holeExcluded": 0
+  },
+  "keywordSeeds": [
+    "วัดตลิ่งชัน",
+    "Wat Taling Chan",
+    "institution",
+    "place_of_worship",
+    "buddhist",
+    "thai_mahanikaya",
+    "ตลาดน้ำตลิ่งชัน",
+    "Taling Chan Floating Market",
+    "market_or_retail",
+    "marketplace",
+    "สำนักงานเขตตลิ่งชัน",
+    "Taling Chan District Office",
+    "townhall",
+    "โรงเรียนวัดตลิ่งชัน",
+    "Wat Talingchan School",
+    "school",
+    "ตลิ่งชัน",
+    "Taling Chan",
+    "เขตตลิ่งชัน",
+    "Taling Chan District",
+    "named_place",
+    "suburb",
+    "แขวงตลิ่งชัน",
+    "Taling Chan Subdistrict",
+    "quarter",
+    "สำนักงานเขตตลิ่งชัน - 79",
+    "Taling Chan District Office - Bus 79",
+    "road_or_path",
+    "bus_stop",
+    "ชุมชนโรงเรียนวัดตลิ่งชัน",
+    "neighbourhood",
+    "วัดไก่เตี้ย",
+    "Wat Kai Tia",
+    "วัดนครป่าหมาก",
+    "Wat Nakhon Pa Mak",
+    "ทางรถไฟสายใต้",
+    "Southern Line",
+    "การรถไฟแห่งประเทศไทย",
+    "public_transport",
+    "rail",
+    "สายใต้เดิม",
+    "Former Southern Line",
+    "ใต้",
+    "บางระมาด",
+    "Bang Ramat",
+    "halt",
+    "รม.",
+    "ศูนย์มานุษยวิทยาสิรินธร",
+    "Princess Maha Chakri Sirindhorn Anthropology Centre",
+    "college",
+    "โรงเรียนวัดไก่เตี้ย",
+    "Song Klong Floating Market",
+    "7-Eleven",
+    "convenience",
+    "ถนนบรมราชชนนี (ทางขนาน)",
+    "Borommaratchachonnani Road (frontage)",
+    "secondary",
+    "338",
+    "ทางคู่ขนานลอยฟ้าบรมราชชนนี",
+    "Borommaratchachonnani Elevated Highway",
+    "primary",
+    "ถนนบรมราชชนนี",
+    "Borommaratchachonnani Road",
+    "ถนนสิรินธร",
+    "Sirindhorn Road",
+    "341",
+    "ต่างระดับบรมราชชนนี",
+    "motorway_junction",
+    "6",
+    "ถนนชัยพฤกษ์",
+    "Chaiyaphruek Road",
+    "tertiary",
+    "ถนนคู่ขนานทางพิเศษประจิมรัถยา",
+    "ถนนเลียบทางรถไฟสายใต้",
+    "Liap Thang Rotfai Sai Tai Road",
+    "ทางพิเศษประจิมรัถยา",
+    "Prachim Ratthaya Expressway",
+    "motorway",
+    "ถนนราชพฤกษ์",
+    "Ratchaphruek Road"
+  ],
+  "discoveryLeads": [
+    {
+      "candidateId": "osm:way/379125932",
+      "displayName": "วัดตลิ่งชัน",
+      "category": {
+        "group": "institution",
+        "detail": "place_of_worship"
+      },
+      "keywordSeeds": [
+        "วัดตลิ่งชัน",
+        "Wat Taling Chan",
+        "institution",
+        "place_of_worship",
+        "buddhist",
+        "thai_mahanikaya"
+      ],
+      "coordinates": {
+        "lon": 100.4577437,
+        "lat": 13.778318
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 92.8,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/379125932",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/256162460",
+      "displayName": "ตลาดน้ำตลิ่งชัน",
+      "category": {
+        "group": "market_or_retail",
+        "detail": "marketplace"
+      },
+      "keywordSeeds": [
+        "ตลาดน้ำตลิ่งชัน",
+        "Taling Chan Floating Market",
+        "market_or_retail",
+        "marketplace"
+      ],
+      "coordinates": {
+        "lon": 100.4562759,
+        "lat": 13.7764076
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 34.3,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/256162460",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:node/374199084",
+      "displayName": "สำนักงานเขตตลิ่งชัน",
+      "category": {
+        "group": "institution",
+        "detail": "townhall"
+      },
+      "keywordSeeds": [
+        "สำนักงานเขตตลิ่งชัน",
+        "Taling Chan District Office",
+        "institution",
+        "townhall"
+      ],
+      "coordinates": {
+        "lon": 100.4563214,
+        "lat": 13.7769458
+      },
+      "positionSemantics": "osm_node_coordinate",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 83.9,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "osm_node_coordinate",
+        "wholeFeatureContainmentEstablished": true
+      },
+      "elementUrl": "https://www.openstreetmap.org/node/374199084",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1428665134",
+      "displayName": "โรงเรียนวัดตลิ่งชัน",
+      "category": {
+        "group": "institution",
+        "detail": "school"
+      },
+      "keywordSeeds": [
+        "โรงเรียนวัดตลิ่งชัน",
+        "Wat Talingchan School",
+        "institution",
+        "school"
+      ],
+      "coordinates": {
+        "lon": 100.4566528,
+        "lat": 13.7794139
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 254.3,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1428665134",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:node/6632685016",
+      "displayName": "ตลิ่งชัน",
+      "category": {
+        "group": "named_place",
+        "detail": "suburb"
+      },
+      "keywordSeeds": [
+        "ตลิ่งชัน",
+        "Taling Chan",
+        "เขตตลิ่งชัน",
+        "Taling Chan District",
+        "named_place",
+        "suburb"
+      ],
+      "coordinates": {
+        "lon": 100.4570707,
+        "lat": 13.7777
+      },
+      "positionSemantics": "osm_node_coordinate",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 71.1,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "osm_node_coordinate",
+        "wholeFeatureContainmentEstablished": true
+      },
+      "elementUrl": "https://www.openstreetmap.org/node/6632685016",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:node/7856994497",
+      "displayName": "ตลิ่งชัน",
+      "category": {
+        "group": "named_place",
+        "detail": "quarter"
+      },
+      "keywordSeeds": [
+        "ตลิ่งชัน",
+        "Taling Chan",
+        "แขวงตลิ่งชัน",
+        "Taling Chan Subdistrict",
+        "named_place",
+        "quarter"
+      ],
+      "coordinates": {
+        "lon": 100.4569727,
+        "lat": 13.777729
+      },
+      "positionSemantics": "osm_node_coordinate",
+      "spatial": {
+        "containmentRelation": "inside_polygon",
+        "componentIndex": 0,
+        "ringIndex": 0,
+        "nearestEdge": {
+          "distanceMetres": 80.5,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "osm_node_coordinate",
+        "wholeFeatureContainmentEstablished": true
+      },
+      "elementUrl": "https://www.openstreetmap.org/node/7856994497",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1408738389",
+      "displayName": "รถไฟฟ้าสายสีส้ม ส่วนต่อขยายตะวันตก ช่วงตลิ่งชัน - บางขุนนนท์",
+      "category": {
+        "group": "public_transport",
+        "detail": "proposed"
+      },
+      "keywordSeeds": [
+        "รถไฟฟ้าสายสีส้ม ส่วนต่อขยายตะวันตก ช่วงตลิ่งชัน - บางขุนนนท์",
+        "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+        "public_transport",
+        "proposed",
+        "BTS",
+        "OR"
+      ],
+      "coordinates": {
+        "lon": 100.4545128,
+        "lat": 13.7772972
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 9.7,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1408738389",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1331253671",
+      "displayName": "ด่านเก็บค่าผ่านทางพิเศษ ตลิ่งชัน",
+      "category": {
+        "group": "institution",
+        "detail": "government"
+      },
+      "keywordSeeds": [
+        "ด่านเก็บค่าผ่านทางพิเศษ ตลิ่งชัน",
+        "institution",
+        "government"
+      ],
+      "coordinates": {
+        "lon": 100.4469809,
+        "lat": 13.7860179
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 104.6,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1331253671",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1453506632",
+      "displayName": "สายใต้เดิม",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "สายใต้เดิม",
+        "Former Southern Line",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ใต้"
+      ],
+      "coordinates": {
+        "lon": 100.4517684,
+        "lat": 13.7855947
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 0.2,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1453506632",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/1453506627",
+      "displayName": "สายใต้เดิม",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "สายใต้เดิม",
+        "Former Southern Line",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ใต้"
+      ],
+      "coordinates": {
+        "lon": 100.4585565,
+        "lat": 13.7871818
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 1.7,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/1453506627",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/199808436",
+      "displayName": "สายใต้เดิม",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "สายใต้เดิม",
+        "Former Southern Line",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ใต้"
+      ],
+      "coordinates": {
+        "lon": 100.4655258,
+        "lat": 13.7887652
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 7.6,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/199808436",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    },
+    {
+      "candidateId": "osm:way/199808437",
+      "displayName": "สายใต้เดิม",
+      "category": {
+        "group": "public_transport",
+        "detail": "rail"
+      },
+      "keywordSeeds": [
+        "สายใต้เดิม",
+        "Former Southern Line",
+        "การรถไฟแห่งประเทศไทย",
+        "public_transport",
+        "rail",
+        "ใต้"
+      ],
+      "coordinates": {
+        "lon": 100.4653071,
+        "lat": 13.7887149
+      },
+      "positionSemantics": "overpass_computed_feature_centre",
+      "spatial": {
+        "containmentRelation": "outside_near_edge",
+        "componentIndex": null,
+        "ringIndex": null,
+        "nearestEdge": {
+          "distanceMetres": 7,
+          "componentIndex": 0,
+          "ringIndex": 0,
+          "ringRole": "outer"
+        },
+        "relationAppliesTo": "overpass_computed_feature_centre",
+        "wholeFeatureContainmentEstablished": false
+      },
+      "elementUrl": "https://www.openstreetmap.org/way/199808437",
+      "discoveryStatus": "discovery_only_not_claim_evidence",
+      "canonicalSourceReopenRequired": true
+    }
+  ],
+  "canonicalFollowupBindings": [
+    {
+      "leadCandidateId": "osm:way/256162460",
+      "leadName": "ตลาดน้ำตลิ่งชัน",
+      "containmentRelation": "inside_polygon_representative_centre",
+      "keywordSeeds": [
+        "ตลาดน้ำตลิ่งชัน",
+        "Taling Chan Floating Market",
+        "ผู้ดูแล",
+        "พื้นที่ย่อย"
+      ],
+      "reopenedSourceIds": [
+        "tlc-src-publicspace-market"
+      ],
+      "resultingClaimIds": [
+        "tlc-claim-market"
+      ],
+      "disposition": "canonical_followup_opened_map_row_not_used_as_claim_evidence"
+    }
+  ],
+  "safeguards": {
+    "discoveryLeadOnly": true,
+    "provesEntityIdentity": false,
+    "provesOfficialBoundary": false,
+    "provesCommunityBoundary": false,
+    "provesHistory": false,
+    "provesConsensus": false,
+    "provesCurrentOperation": false,
+    "provesAccessOrRoute": false,
+    "wayOrRelationContainmentIsRepresentativeCentreOnly": true,
+    "selectedPublicAnchorCount": 0
+  }
+}

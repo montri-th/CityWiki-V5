@@ -1,0 +1,246 @@
+{
+  "locale": {
+    "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+    "rank": 68,
+    "slug": "talat-phlu-north",
+    "name": {
+      "th": "ตลาดพลูเหนือ",
+      "en": "Talat Phlu North"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "tpn-cand-sac-point",
+      "name": "จุดอ้างอิงชุมชนตลาดพลูของ ศมส.",
+      "candidateClass": "broad_community_reference",
+      "basket": "identity",
+      "sourceIds": [
+        "tpn-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.717918,
+        "lon": 100.475469,
+        "source": "SAC community record exact point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "fieldwork seed only",
+      "visitorUse": "not a boundary or route start",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 208.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-reference-centroid",
+      "name": "จุดกึ่งกลางพื้นที่อ้างอิงตลาดพลูเหนือ",
+      "candidateClass": "internal_fieldwork_seed",
+      "basket": "fieldwork",
+      "sourceIds": [
+        "tpn-src-bma-fieldwork"
+      ],
+      "coordinates": {
+        "lat": 13.720928,
+        "lon": 100.475324,
+        "source": "versioned reference-boundary centroid; semantic meaning unverified",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "sample point for north-qualifier interviews",
+      "visitorUse": "not public guidance",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 117.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-srt-context",
+      "name": "บริบทสถานีรถไฟตลาดพลู",
+      "candidateClass": "transport_entity",
+      "basket": "rail",
+      "sourceIds": [
+        "tpn-src-srt",
+        "tpn-src-tat-2025"
+      ],
+      "coordinates": {
+        "lat": 13.7187,
+        "lon": 100.4771,
+        "source": "operator and dated tourism context cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "test whether rail is inside local north usage",
+      "visitorUse": "no timetable or route published",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 174.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-bts-context",
+      "name": "บริบท BTS ตลาดพลู",
+      "candidateClass": "transport_entity",
+      "basket": "rapid_transit",
+      "sourceIds": [
+        "tpn-src-bts-guide",
+        "tpn-src-tat-2025"
+      ],
+      "coordinates": {
+        "lat": 13.71995,
+        "lon": 100.47928,
+        "source": "operator station context; point inside supplied reference boundary",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "test station-name spillover",
+      "visitorUse": "no onward walking promise",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 106.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-public-space",
+      "name": "จุดพื้นที่สาธารณะชื่อ “ตลาดพลู” ของ กทม.",
+      "candidateClass": "official_named_point",
+      "basket": "public_space",
+      "sourceIds": [
+        "tpn-src-bma-public-space"
+      ],
+      "coordinates": {
+        "lat": 13.72034,
+        "lon": 100.47474,
+        "source": "BMA public-space record cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "field observation lead",
+      "visitorUse": "condition and northern identity unverified",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 72.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-food-interviews",
+      "name": "กลุ่มคำถามเรื่องอาหารกับผู้ทำงานในพื้นที่",
+      "candidateClass": "field_interview_primitive",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "tpn-src-dru-food"
+      ],
+      "coordinates": {
+        "lat": 13.72131,
+        "lon": 100.47602,
+        "source": "reference-boundary sample point; no vendor asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "ask who makes, sells and narrates food here",
+      "visitorUse": "not a vendor recommendation",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 97.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tpn-cand-north-threshold",
+      "name": "แนวคำถามว่าคนในพื้นที่เริ่มเรียก “เหนือ” ตรงไหน",
+      "candidateClass": "field_boundary_primitive",
+      "basket": "naming",
+      "sourceIds": [
+        "tpn-src-bma-fieldwork",
+        "tpn-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.72218,
+        "lon": 100.47541,
+        "source": "northern sample point inside reference polygon",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "participatory boundary question",
+      "visitorUse": "not a claimed threshold",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 5.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/candidate-ledger.json"
+  }
+}

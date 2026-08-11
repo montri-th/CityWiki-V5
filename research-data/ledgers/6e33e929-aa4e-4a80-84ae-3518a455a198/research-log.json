@@ -1,0 +1,2302 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 39,
+    "attemptedCount": 39,
+    "openedAttemptCount": 9,
+    "zeroResultAttemptCount": 25,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 21,
+    "openedResultRecordCount": 21,
+    "linkedSourceCount": 7,
+    "sourceLedgerCount": 7,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 7,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "taling-chan-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"ตลิ่งชัน Taling Chan\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "taling-chan-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/talingchan/page/sub/26600",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-01",
+              "resultUrl": "https://webportal.bangkok.go.th/public/talingchan/page/sub/26600",
+              "finalUrl": "https://webportal.bangkok.go.th/public/talingchan/page/sub/26600",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-history",
+              "candidateIds": [
+                "taling-chan-primitive-01",
+                "taling-chan-primitive-02",
+                "taling-chan-primitive-09",
+                "taling-chan-primitive-12"
+              ],
+              "claimIds": [
+                "tlc-claim-district"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-01",
+                "taling-chan-primitive-02",
+                "taling-chan-primitive-09",
+                "taling-chan-primitive-12"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-district"
+              ],
+              "title": "ประวัติความเป็นมาเขตตลิ่งชัน",
+              "publisher": "สำนักงานเขตตลิ่งชัน กรุงเทพมหานคร",
+              "evidenceLocator": "district history page, reopened 2026-08-10",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 4 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/talingchan/page/sub/6958/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%95%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B1%E0%B8%99",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-02",
+              "resultUrl": "https://webportal.bangkok.go.th/talingchan/page/sub/6958/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%95%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B1%E0%B8%99",
+              "finalUrl": "https://webportal.bangkok.go.th/talingchan/page/sub/6958/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%95%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B1%E0%B8%99",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-general",
+              "candidateIds": [
+                "taling-chan-primitive-08"
+              ],
+              "claimIds": [
+                "tlc-claim-unresolved"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-08"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-unresolved"
+              ],
+              "title": "ข้อมูลทั่วไปเขตตลิ่งชัน",
+              "publisher": "สำนักงานเขตตลิ่งชัน กรุงเทพมหานคร",
+              "evidenceLocator": "district general-information page and khwaeng list",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://saronline.bangkok.go.th/web/portal.htm?id=699&mode=searchschoolDetail",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-03",
+              "resultUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=699&mode=searchschoolDetail",
+              "finalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=699&mode=searchschoolDetail",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-school",
+              "candidateIds": [
+                "taling-chan-primitive-03"
+              ],
+              "claimIds": [
+                "tlc-claim-school"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-03"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-school"
+              ],
+              "title": "โรงเรียนวัดตลิ่งชัน",
+              "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+              "evidenceLocator": "school portal record for Wat Taling Chan School",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://www.thaigov.go.th/th/news/164227",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-04",
+              "resultUrl": "https://www.thaigov.go.th/th/news/164227",
+              "finalUrl": "https://www.thaigov.go.th/th/news/164227",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-rail-2026",
+              "candidateIds": [
+                "taling-chan-primitive-04",
+                "taling-chan-primitive-05",
+                "taling-chan-primitive-10",
+                "taling-chan-primitive-11"
+              ],
+              "claimIds": [
+                "tlc-claim-rail"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-04",
+                "taling-chan-primitive-05",
+                "taling-chan-primitive-10",
+                "taling-chan-primitive-11"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-rail"
+              ],
+              "title": "การรถไฟฯ ลงนามสัญญาก่อสร้างรถไฟฟ้าสายสีแดงส่วนต่อขยาย",
+              "publisher": "รัฐบาลไทย / การรถไฟแห่งประเทศไทย",
+              "evidenceLocator": "published 19 May 2026; distinguishes Taling Chan and Taling Chan Floating Market stations; NTP expected July 2026 and construction period 36 months",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 4 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://traffic.bangkok.go.th/activity/2569/10022569/10022569.html",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-05",
+              "resultUrl": "https://traffic.bangkok.go.th/activity/2569/10022569/10022569.html",
+              "finalUrl": "https://traffic.bangkok.go.th/activity/2569/10022569/10022569.html",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-bts-study",
+              "candidateIds": [
+                "taling-chan-primitive-06"
+              ],
+              "claimIds": [
+                "tlc-claim-bts"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-06"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-bts"
+              ],
+              "title": "การรับฟังความคิดเห็นโครงการศึกษาส่วนต่อขยายรถไฟฟ้าสายสีลม",
+              "publisher": "สำนักการจราจรและขนส่ง กรุงเทพมหานคร",
+              "evidenceLocator": "February 2026 study material names a proposed Taling Chan station on a separate Silom Line extension concept",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=61981&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-06",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=61981&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=61981&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-drainage",
+              "candidateIds": [],
+              "claimIds": [
+                "tlc-claim-maintenance"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "tlc-claim-maintenance"
+              ],
+              "title": "กิจกรรมเปิดทางน้ำไหลเขตตลิ่งชัน",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 61981, 2026 reports",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-source-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://publicspace.bangkok.go.th/Spaces/Info/0375DF67-2223-400F-9D34-1420565E239A",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-source-result-07",
+              "resultUrl": "https://publicspace.bangkok.go.th/Spaces/Info/0375DF67-2223-400F-9D34-1420565E239A",
+              "finalUrl": "https://publicspace.bangkok.go.th/Spaces/Info/0375DF67-2223-400F-9D34-1420565E239A",
+              "disposition": "selected_source",
+              "sourceId": "tlc-src-publicspace-market",
+              "candidateIds": [
+                "taling-chan-primitive-07"
+              ],
+              "claimIds": [
+                "tlc-claim-market"
+              ],
+              "createdCandidateIds": [
+                "taling-chan-primitive-07"
+              ],
+              "createdClaimIds": [
+                "tlc-claim-market"
+              ],
+              "title": "ตลาดน้ำตลิ่งชัน",
+              "publisher": "แพลตฟอร์มจองพื้นที่สาธารณะ กรุงเทพมหานคร",
+              "evidenceLocator": "listing names Taling Chan Floating Market, identifies Khlong Chak Phra, shows at least three separately named subspaces and provides a responsible contact label",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"ตลิ่งชัน Taling Chan\" exact public entity",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"ตลิ่งชัน Taling Chan\"",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-27",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" official social recent reusable photo",
+          "channel": "official_social",
+          "platform": "Facebook/Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "taling-chan-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" long-form local editorial history",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" local webboard resident worker account",
+          "channel": "community_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Thai National Library archive",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Internet Archive historic page",
+          "channel": "community_web",
+          "platform": "Internet Archive",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "taling-chan-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Google Street View latest",
+          "channel": "map_platform",
+          "platform": "Google Street View",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Apple Maps exact place",
+          "channel": "map_platform",
+          "platform": "Apple Maps",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Tripadvisor",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review result was retained for quality, hours, access or shared place character.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" TikTok recent",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated video suitable for a factual claim was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" YouTube recent",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" current entrance crossing toilet seating return",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" current opening access official",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-28",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" commercial neighbourhood guide",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-30",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Taling Chan Floating Market Google Maps current hours",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-gate-result-30-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.google.com/maps",
+              "finalUrl": "https://www.google.com/maps",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "A dynamic map listing cannot govern whole-market hours or resolve the intended entity.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No hour, coordinate or route was promoted.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-31",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:michelin.com Taling Chan Bangkok",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result added entity-resolution or current-access evidence.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-32",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "OpenStreetMap Overpass geometry-ring POI discovery for ตลิ่งชัน / Taling Chan; exact MultiPolygon containment, holes/components and 300m near-edge spillover; locale-index SHA-256 1489fb04a878f32324b71adb948cb1fbfbb55e2504b101b617d9ccdb992d1c92",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap via Overpass API",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "taling-chan-geometry-poi-result-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/379125932",
+              "finalUrl": "https://www.openstreetmap.org/way/379125932",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/379125932; representative coordinate 13.778318,100.4577437; relation inside_polygon; nearest edge 92.8 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/379125932",
+              "keywordSeeds": [
+                "วัดตลิ่งชัน",
+                "Wat Taling Chan",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 92.8,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-02",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/256162460",
+              "finalUrl": "https://www.openstreetmap.org/way/256162460",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ตลาดน้ำตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/256162460; representative coordinate 13.7764076,100.4562759; relation inside_polygon; nearest edge 34.3 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/256162460",
+              "keywordSeeds": [
+                "ตลาดน้ำตลิ่งชัน",
+                "Taling Chan Floating Market",
+                "market_or_retail",
+                "marketplace"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 34.3,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-03",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1428665134",
+              "finalUrl": "https://www.openstreetmap.org/way/1428665134",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "โรงเรียนวัดตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1428665134; representative coordinate 13.7794139,100.4566528; relation inside_polygon; nearest edge 254.3 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/1428665134",
+              "keywordSeeds": [
+                "โรงเรียนวัดตลิ่งชัน",
+                "Wat Talingchan School",
+                "institution",
+                "school"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 254.3,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-04",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/374199084",
+              "finalUrl": "https://www.openstreetmap.org/node/374199084",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "สำนักงานเขตตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/374199084; representative coordinate 13.7769458,100.4563214; relation inside_polygon; nearest edge 83.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:node/374199084",
+              "keywordSeeds": [
+                "สำนักงานเขตตลิ่งชัน",
+                "Taling Chan District Office",
+                "institution",
+                "townhall"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 83.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-05",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1408738389",
+              "finalUrl": "https://www.openstreetmap.org/way/1408738389",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "รถไฟฟ้าสายสีส้ม ส่วนต่อขยายตะวันตก ช่วงตลิ่งชัน - บางขุนนนท์",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1408738389; representative coordinate 13.7772972,100.4545128; relation outside_near_edge; nearest edge 9.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/1408738389",
+              "keywordSeeds": [
+                "รถไฟฟ้าสายสีส้ม ส่วนต่อขยายตะวันตก ช่วงตลิ่งชัน - บางขุนนนท์",
+                "ทางด่วนและรถไฟฟ้ากรุงเทพ",
+                "public_transport",
+                "proposed",
+                "BTS",
+                "OR"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 9.7,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-06",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/6632685016",
+              "finalUrl": "https://www.openstreetmap.org/node/6632685016",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/6632685016; representative coordinate 13.7777,100.4570707; relation inside_polygon; nearest edge 71.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:node/6632685016",
+              "keywordSeeds": [
+                "ตลิ่งชัน",
+                "Taling Chan",
+                "เขตตลิ่งชัน",
+                "Taling Chan District",
+                "named_place",
+                "suburb"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 71.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-07",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/4770140425",
+              "finalUrl": "https://www.openstreetmap.org/node/4770140425",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "สำนักงานเขตตลิ่งชัน - 79",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/4770140425; representative coordinate 13.7775605,100.4551437; relation inside_polygon; nearest edge 56.2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:node/4770140425",
+              "keywordSeeds": [
+                "สำนักงานเขตตลิ่งชัน - 79",
+                "Taling Chan District Office - Bus 79",
+                "road_or_path",
+                "bus_stop"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 56.2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-08",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1331253671",
+              "finalUrl": "https://www.openstreetmap.org/way/1331253671",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ด่านเก็บค่าผ่านทางพิเศษ ตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1331253671; representative coordinate 13.7860179,100.4469809; relation outside_near_edge; nearest edge 104.6 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/1331253671",
+              "keywordSeeds": [
+                "ด่านเก็บค่าผ่านทางพิเศษ ตลิ่งชัน",
+                "institution",
+                "government"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 104.6,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-09",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/13133785712",
+              "finalUrl": "https://www.openstreetmap.org/node/13133785712",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ชุมชนโรงเรียนวัดตลิ่งชัน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/13133785712; representative coordinate 13.7805542,100.456339; relation inside_polygon; nearest edge 384.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:node/13133785712",
+              "keywordSeeds": [
+                "ชุมชนโรงเรียนวัดตลิ่งชัน",
+                "named_place",
+                "neighbourhood"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 384.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-10",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/377896478",
+              "finalUrl": "https://www.openstreetmap.org/way/377896478",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดไก่เตี้ย",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/377896478; representative coordinate 13.7852885,100.4652809; relation inside_polygon; nearest edge 63.2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/377896478",
+              "keywordSeeds": [
+                "วัดไก่เตี้ย",
+                "Wat Kai Tia",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 63.2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-11",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/377896481",
+              "finalUrl": "https://www.openstreetmap.org/way/377896481",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดนครป่าหมาก",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/377896481; representative coordinate 13.7836708,100.4636445; relation inside_polygon; nearest edge 257.5 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/377896481",
+              "keywordSeeds": [
+                "วัดนครป่าหมาก",
+                "Wat Nakhon Pa Mak",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 257.5,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-12",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1117294956",
+              "finalUrl": "https://www.openstreetmap.org/way/1117294956",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ทางรถไฟสายใต้",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1117294956; representative coordinate 13.7788416,100.4529778; relation inside_polygon; nearest edge 15.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/1117294956",
+              "keywordSeeds": [
+                "ทางรถไฟสายใต้",
+                "Southern Line",
+                "การรถไฟแห่งประเทศไทย",
+                "public_transport",
+                "rail"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 15.4,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "taling-chan-geometry-poi-result-13",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/119067268",
+              "finalUrl": "https://www.openstreetmap.org/way/119067268",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ถนนเลียบทางรถไฟสายใต้",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/119067268; representative coordinate 13.7775309,100.4543567; relation outside_near_edge; nearest edge 0.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+              "discoveryCandidateId": "osm:way/119067268",
+              "keywordSeeds": [
+                "ถนนเลียบทางรถไฟสายใต้",
+                "Liap Thang Rotfai Sai Tai Road",
+                "road_or_path",
+                "secondary"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 0.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            }
+          ],
+          "outcome": "Geometry-ring POI discovery opened 13 exact OSM element records after bbox enumeration and exact representative-point MultiPolygon classification. Names, operators, addresses and categories were retained only as follow-up keyword seeds; zero source, claim, public anchor, route, hour or access fact was promoted. Full locale index: working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/6e33e929-aa4e-4a80-84ae-3518a455a198.json",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 13,
+          "openedCount": 13,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 13,
+              "openedCount": 13,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "taling-chan-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ตลิ่งชัน Taling Chan\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "taling-chan-gate-29",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:openverse.org \"Taling Chan\" Bangkok exact reusable photo",
+          "channel": "media_repository",
+          "platform": "Openverse",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The exact-name repository search returned no result; no file, rights, coordinate or story-fit claim was created.",
+          "localeId": "6e33e929-aa4e-4a80-84ae-3518a455a198",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 39,
+    "executedQueryAttempts": 39,
+    "broadCandidateAttempts": 39,
+    "openedCanonicalSources": 7,
+    "independentOriginGroups": 6,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 7,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit instruction",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "owner and intended grain of Taling Chan label",
+      "current market opening threshold and legal operator",
+      "present versus future transit status on build day",
+      "end-to-end arrival crossing and return",
+      "media exact-coordinate entity and safeguarding review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_entity_resolution_pack",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

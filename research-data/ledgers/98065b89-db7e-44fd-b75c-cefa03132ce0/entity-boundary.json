@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "98065b89-db7e-44fd-b75c-cefa03132ce0",
+  "locale": {
+    "rank": 70,
+    "slug": "thonglor-north",
+    "preferredNameTh": "ทองหล่อ-เหนือ",
+    "preferredNameEn": "Thonglor-North"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ทองหล่อ-เหนือ",
+    "preferredNameEn": "Thonglor-North",
+    "aliases": [
+      "ทองหล่อ-เหนือ",
+      "สุขุมวิท 55 ตอนเหนือ",
+      "ทองหล่อ 10-17",
+      "ท่าซอยทองหล่อ",
+      "Thonglor North",
+      "Sukhumvit 55 north"
+    ],
+    "semanticFeature": "CityWiki northern reference segment from the middle of Sukhumvit 55 toward Khlong Saen Saep, including pocket-park, mixed-use, public-service, Khlong Peng, and pier relationships inside the supplied polygon",
+    "sameNameConfusions": [
+      "“เหนือ” is a CityWiki segment label, not an official khwaeng or district division.",
+      "Thonglor can mean Sukhumvit 55, the BTS-adjacent south, a nightlife brand, or a broader property market; this page covers only the supplied northern segment."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "tln-src-bma-road",
+      "tln-src-thaipbs-khlong",
+      "tln-src-marine-pier"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+    "geometryPath": "../../boundaries/98065b89-db7e-44fd-b75c-cefa03132ce0.geojson",
+    "geometrySha256": "6cfac5b81cad24b819123187b47e13a4f85884dd324a31c6d6d2267cd1387cd8",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.57698,
+      13.73193,
+      100.589116,
+      13.744137
+    ],
+    "bboxWSEN": [
+      100.57698,
+      13.73193,
+      100.589116,
+      13.744137
+    ],
+    "centroid": {
+      "lon": 100.58334,
+      "lat": 13.738226,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The segment excludes parts of the broader Thonglor brand and BTS-adjacent south.",
+    "Canal/pier points require exact public-entry checks.",
+    "Directional naming must remain explicitly product-scoped."
+  ]
+}

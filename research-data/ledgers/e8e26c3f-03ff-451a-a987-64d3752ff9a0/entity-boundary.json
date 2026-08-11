@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+  "locale": {
+    "rank": 5,
+    "slug": "tha-din-daeng",
+    "preferredNameTh": "ท่าดินแดง",
+    "preferredNameEn": "Tha Din Daeng"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ท่าดินแดง",
+    "preferredNameEn": "Tha Din Daeng",
+    "aliases": [
+      "ท่าดินแดง",
+      "ถนนท่าดินแดง",
+      "ตลาดท่าดินแดง",
+      "Tha Din Daeng",
+      "Thadin Daeng"
+    ],
+    "semanticFeature": "river-edge market and ordinary urban corridor around Tha Din Daeng Road, the pier, nearby communities and Wat Thong Noppakhun within the supplied reference boundary",
+    "sameNameConfusions": [
+      "The name may refer to the road, pier, market, or wider everyday area; these are related but not interchangeable entities.",
+      "A same-name place exists outside Bangkok; exact Khlong San context and polygon containment are required."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "tha-src-marine-pier",
+      "tha-src-khlongsan-community",
+      "tha-src-mapcarta-market"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+    "geometryPath": "../../boundaries/e8e26c3f-03ff-451a-a987-64d3752ff9a0.geojson",
+    "geometrySha256": "f91daad950f00c0604c17c0d12c0377ab1ecdabfb6e31d21c63f16904deda5cc",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.494829,
+      13.72841,
+      100.511086,
+      13.738471
+    ],
+    "bboxWSEN": [
+      100.494829,
+      13.72841,
+      100.511086,
+      13.738471
+    ],
+    "centroid": {
+      "lon": 100.502425,
+      "lat": 13.733023,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference polygon is not an administrative, cadastral, legal or community-consensus boundary.",
+    "Road, pier, market and wider community uses of the name are related but not identical.",
+    "The dated 5.5 km research route extends beyond the reference polygon and is not reproduced."
+  ]
+}

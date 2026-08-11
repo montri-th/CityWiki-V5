@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+  "locale": {
+    "rank": 77,
+    "slug": "bang-ken-srt",
+    "preferredNameTh": "บางเขน SRT",
+    "preferredNameEn": "Bang Ken SRT"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางเขน SRT",
+    "preferredNameEn": "Bang Ken SRT",
+    "aliases": [
+      "Bang Khen SRT",
+      "สถานีบางเขน รถไฟฟ้าสายสีแดง"
+    ],
+    "semanticFeature": "rail-suffixed internal label colliding among a station node, adjacent station, potential catchment and separately governed institutions",
+    "sameNameConfusions": [
+      "Bang Khen and Wat Samian Nari are separate operator-defined stations.",
+      "Bangkhen Campus and MOCA are separately governed institutions, not station boundaries.",
+      "SRT does not by itself define station building, catchment or arrival side."
+    ],
+    "status": "unresolved_multiple_public_grains_reference_shape_has_no_confirmed_owner",
+    "evidenceSourceIds": [
+      "bksrt-src-bangkhen",
+      "bksrt-src-wat",
+      "bksrt-src-route",
+      "bksrt-src-moca",
+      "bksrt-src-campus"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:3b120005-eb97-4244-b635-579c3abdfaa6",
+    "geometryPath": "../../boundaries/3b120005-eb97-4244-b635-579c3abdfaa6.geojson",
+    "geometrySha256": "bc203b80e7718d7066e77a4c92a1f506305ba3e5cc31aa57a5af2ab77f3be24e",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.555676,
+      13.839951,
+      100.565786,
+      13.855471
+    ],
+    "bboxWSEN": [
+      100.555676,
+      13.839951,
+      100.565786,
+      13.855471
+    ],
+    "centroid": {
+      "lon": 100.560573,
+      "lat": 13.847727,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 55
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C13"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

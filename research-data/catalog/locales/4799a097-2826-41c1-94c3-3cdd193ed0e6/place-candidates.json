@@ -1,0 +1,761 @@
+{
+  "locale": {
+    "localeId": "4799a097-2826-41c1-94c3-3cdd193ed0e6",
+    "rank": 54,
+    "slug": "wat-somanas",
+    "name": {
+      "th": "วัดโสมนัสราชวรวิหาร",
+      "en": "Wat Somanas"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "somanas-cand-main-gate",
+      "name": "ขอบประตูวัดโสมนัสราชวรวิหาร",
+      "candidateClass": "working_temple_threshold",
+      "basket": "arrival",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-bmta-53",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.50925,
+        "source": "official temple identity, dated operator route, recent exterior and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start by reading whether worship or ceremony is using the place",
+      "visitorUse": "public threshold; current stop, traffic and gate rules require observation",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 121.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-bus-53-recheck",
+      "name": "ตัวเลือกสาย 53 ที่ต้องตรวจใหม่",
+      "candidateClass": "dated_arrival_lead",
+      "basket": "arrival_recheck",
+      "sourceIds": [
+        "somanas-src-bmta-53"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.50925,
+        "source": "dated BMTA route 53 publication linked to the named temple; stop and service remain live checks",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep a dated no-car arrival lead separate from the temple story",
+      "visitorUse": "recheck route, stop, service and stop-to-gate path before relying on it",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 121.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-ubosot",
+      "name": "พระอุโบสถ",
+      "candidateClass": "working_sacred_architecture",
+      "basket": "architecture",
+      "sourceIds": [
+        "somanas-src-finearts-architecture",
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76028,
+        "lon": 100.51021,
+        "source": "SAC exact artwork coordinates and Fine Arts study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read architecture and mural method together",
+      "visitorUse": "interior only if open and worship is not disturbed",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 156,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-viharn",
+      "name": "พระวิหารหลวง",
+      "candidateClass": "working_sacred_architecture",
+      "basket": "design_idea",
+      "sourceIds": [
+        "somanas-src-chula-viharn"
+      ],
+      "coordinates": {
+        "lat": 13.76085,
+        "lon": 100.51075,
+        "source": "thesis case-study identity and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect image installation to architectural proportion and doctrine",
+      "visitorUse": "conditional exterior/interior; no access guarantee",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 101.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-chedi",
+      "name": "แนวพระเจดีย์และระเบียงคด",
+      "candidateClass": "discovery_only_spatial_question",
+      "basket": "spatial_sequence",
+      "sourceIds": [
+        "somanas-src-finearts-architecture",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.7611,
+        "lon": 100.5109,
+        "source": "geometry-led discovery point; canonical sources do not establish the claimed spatial relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "discovery_only_unconfirmed",
+      "publishable": false,
+      "storyUse": "private canonical-source follow-up question only",
+      "visitorUse": "do not route or publish",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 70.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-outer-edge",
+      "name": "คำถามเรื่องขอบวัดด้านถนนกรุงเกษม",
+      "candidateClass": "research_only_address_context",
+      "basket": "return_research",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.76025,
+        "lon": 100.50885,
+        "source": "official address context and recent exterior cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "private field question only; the cited sources do not establish a public wall or road stop",
+      "visitorUse": "do not route or publish",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 83.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-mural-cycle",
+      "name": "วงจิตรกรรมอสุภกรรมฐานสิบประเภท",
+      "candidateClass": "artwork_layer",
+      "basket": "art_method",
+      "sourceIds": [
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76028,
+        "lon": 100.51021,
+        "source": "SAC exact artwork coordinates",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "interpret a precise mural method without spectacle",
+      "visitorUse": "interior detail only when open; do not promise viewing or photography",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 156,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-window-bays",
+      "name": "ช่วงผนังระหว่างหน้าต่างของพระอุโบสถ",
+      "candidateClass": "architectural_detail",
+      "basket": "small_detail",
+      "sourceIds": [
+        "somanas-src-sac-murals",
+        "somanas-src-finearts-architecture"
+      ],
+      "coordinates": {
+        "lat": 13.7603,
+        "lon": 100.51018,
+        "source": "artwork locator and architectural study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make the artwork’s physical placement legible",
+      "visitorUse": "interior only if permitted",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 159.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-principal-image",
+      "name": "ความสัมพันธ์พระพุทธปฏิมาประธานกับบุษบกในพระวิหารหลวง",
+      "candidateClass": "design_relation",
+      "basket": "scholarship",
+      "sourceIds": [
+        "somanas-src-chula-viharn"
+      ],
+      "coordinates": {
+        "lat": 13.76085,
+        "lon": 100.51075,
+        "source": "thesis case-study location",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show doctrine materialised through proportion and placement",
+      "visitorUse": "interpretation only; worship and access first",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 101.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-name-layer",
+      "name": "ชื่อวัดในฐานะอนุสรณ์",
+      "candidateClass": "historical_semantic_layer",
+      "basket": "memory",
+      "sourceIds": [
+        "somanas-src-finearts-memory"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.5096,
+        "source": "temple-wide historical identity and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start the story from the name rather than decorative inventory",
+      "visitorUse": "orientation layer only",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 156.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-working-sangha",
+      "name": "บริบทสถาบันสงฆ์ในมติทางการ",
+      "candidateClass": "dated_official_institution_context",
+      "basket": "living_belief",
+      "sourceIds": [
+        "somanas-src-onab"
+      ],
+      "coordinates": {
+        "lat": 13.7612,
+        "lon": 100.5102,
+        "source": "official sangha identity and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain official name, address and sangha context without inferring current operation",
+      "visitorUse": "no access to monastic/private areas",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 117.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-learning-layer",
+      "name": "ชั้นกิจกรรมการเรียนรู้ในเอกสารกรุงเทพมหานคร",
+      "candidateClass": "dated_activity_layer",
+      "basket": "learning",
+      "sourceIds": [
+        "somanas-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.7614,
+        "lon": 100.5099,
+        "source": "dated study context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show a past working-learning layer without promising recurrence",
+      "visitorUse": "dated context only",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "somanas-cand-field-protocol",
+      "name": "จุดตรวจพิธี การถ่ายภาพ และการเปิดอาคาร",
+      "candidateClass": "field_check_point",
+      "basket": "respect",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76055,
+        "lon": 100.50945,
+        "source": "temple threshold protocol task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "turn missing operational rules into an explicit decision",
+      "visitorUse": "check signs/ask institutional channel; no personal contacts",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:4799a097-2826-41c1-94c3-3cdd193ed0e6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 142,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "somanas-cand-main-gate",
+      "name": "ขอบประตูวัดโสมนัสราชวรวิหาร",
+      "candidateClass": "dated_identity_threshold",
+      "basket": "arrival",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.50925,
+        "source": "dated official temple identity, dated exterior and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "frame a verification point from the official name/address and dated exterior without inferring an open gate or active ceremony",
+      "visitorUse": "field-check point only; current traffic, gate, ceremony and access are unknown",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-exterior-record",
+      "name": "ภาพภายนอกวัดตามวันที่ 13 พฤศจิกายน 2567",
+      "candidateClass": "dated_exterior_context",
+      "basket": "exterior_time",
+      "sourceIds": [
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.50925,
+        "source": "exact named-temple exterior image and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain a date-bounded exterior layer without turning the image into arrival, access or current-condition evidence",
+      "visitorUse": "research context only; recheck traffic, gate, ceremony and photography conditions",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-ubosot",
+      "name": "พระอุโบสถ",
+      "candidateClass": "documented_sacred_architecture",
+      "basket": "architecture",
+      "sourceIds": [
+        "somanas-src-finearts-architecture",
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76028,
+        "lon": 100.51021,
+        "source": "SAC exact artwork coordinates and Fine Arts study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read documented architecture and mural method together",
+      "visitorUse": "documented interior subject only; current opening, ceremony and access are unknown",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-viharn",
+      "name": "พระวิหารหลวง",
+      "candidateClass": "documented_sacred_architecture",
+      "basket": "design_idea",
+      "sourceIds": [
+        "somanas-src-chula-viharn"
+      ],
+      "coordinates": {
+        "lat": 13.76085,
+        "lon": 100.51075,
+        "source": "thesis case-study identity and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect the documented image installation to architectural proportion and doctrine",
+      "visitorUse": "documented subject only; current opening, ceremony and access are unknown",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-chedi",
+      "name": "แนวพระเจดีย์และระเบียงคด",
+      "candidateClass": "discovery_only_spatial_question",
+      "basket": "spatial_sequence",
+      "sourceIds": [
+        "somanas-src-finearts-architecture",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.7611,
+        "lon": 100.5109,
+        "source": "geometry-led discovery point; canonical sources do not establish the claimed spatial relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "discovery_only_unconfirmed",
+      "publishable": false,
+      "storyUse": "private canonical-source follow-up question only",
+      "visitorUse": "do not route or publish",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-outer-edge",
+      "name": "คำถามเรื่องขอบวัดด้านถนนกรุงเกษม",
+      "candidateClass": "research_only_address_context",
+      "basket": "return_research",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.76025,
+        "lon": 100.50885,
+        "source": "official address context and recent exterior cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "private field question only; the cited sources do not establish a public wall or road stop",
+      "visitorUse": "do not route or publish",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-mural-cycle",
+      "name": "วงจิตรกรรมอสุภกรรมฐานสิบประเภท",
+      "candidateClass": "artwork_layer",
+      "basket": "art_method",
+      "sourceIds": [
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76028,
+        "lon": 100.51021,
+        "source": "SAC exact artwork coordinates",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "interpret a precise mural method without spectacle",
+      "visitorUse": "interior detail only when open; do not promise viewing or photography",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-window-bays",
+      "name": "ช่วงผนังระหว่างหน้าต่างของพระอุโบสถ",
+      "candidateClass": "architectural_detail",
+      "basket": "small_detail",
+      "sourceIds": [
+        "somanas-src-sac-murals",
+        "somanas-src-finearts-architecture"
+      ],
+      "coordinates": {
+        "lat": 13.7603,
+        "lon": 100.51018,
+        "source": "artwork locator and architectural study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make the artwork’s physical placement legible",
+      "visitorUse": "interior only if permitted",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-principal-image",
+      "name": "ความสัมพันธ์พระพุทธปฏิมาประธานกับบุษบกในพระวิหารหลวง",
+      "candidateClass": "design_relation",
+      "basket": "scholarship",
+      "sourceIds": [
+        "somanas-src-chula-viharn"
+      ],
+      "coordinates": {
+        "lat": 13.76085,
+        "lon": 100.51075,
+        "source": "thesis case-study location",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show doctrine materialised through proportion and placement",
+      "visitorUse": "interpretation only; worship and access first",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-name-layer",
+      "name": "ชื่อวัดในฐานะอนุสรณ์",
+      "candidateClass": "historical_semantic_layer",
+      "basket": "memory",
+      "sourceIds": [
+        "somanas-src-finearts-memory"
+      ],
+      "coordinates": {
+        "lat": 13.76065,
+        "lon": 100.5096,
+        "source": "temple-wide historical identity and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start the story from the name rather than decorative inventory",
+      "visitorUse": "source-bound story layer only; not a separate route stop",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "somanas-cand-dated-sangha-context",
+      "name": "บริบทชื่อ ที่ตั้ง และธรรมยุตในมติทางการ",
+      "candidateClass": "dated_official_institution_context",
+      "basket": "dated_identity",
+      "sourceIds": [
+        "somanas-src-onab"
+      ],
+      "coordinates": {
+        "lat": 13.7612,
+        "lon": 100.5102,
+        "source": "dated official sangha record and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain dated official name, address and Dhammayut context without inferring present operation",
+      "visitorUse": "context only; current operation, ceremonies and access are unknown",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-learning-layer",
+      "name": "ชั้นกิจกรรมการเรียนรู้ในเอกสารกรุงเทพมหานคร",
+      "candidateClass": "dated_activity_layer",
+      "basket": "learning",
+      "sourceIds": [
+        "somanas-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.7614,
+        "lon": 100.5099,
+        "source": "dated study context and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show a past working-learning layer without promising recurrence",
+      "visitorUse": "dated context only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "somanas-cand-field-protocol",
+      "name": "จุดตรวจพิธี การถ่ายภาพ และการเปิดอาคาร",
+      "candidateClass": "field_check_point",
+      "basket": "respect",
+      "sourceIds": [
+        "somanas-src-onab",
+        "somanas-src-sac-murals"
+      ],
+      "coordinates": {
+        "lat": 13.76055,
+        "lon": 100.50945,
+        "source": "temple threshold protocol task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "turn missing operational rules into an explicit decision",
+      "visitorUse": "check signs/ask institutional channel; no personal contacts",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/4799a097-2826-41c1-94c3-3cdd193ed0e6/candidate-ledger.json"
+  }
+}

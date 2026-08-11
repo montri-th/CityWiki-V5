@@ -1,0 +1,512 @@
+{
+  "locale": {
+    "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+    "rank": 6,
+    "slug": "pak-klong-talat",
+    "name": {
+      "th": "ปากคลองตลาด",
+      "en": "Pak Klong Talat"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "pak-cand-sanam-chai-exit4",
+      "name": "MRT สนามไชย ทางออก 4",
+      "candidateClass": "transit_gateway",
+      "basket": "access_gateway",
+      "sourceIds": [
+        "pak-src-bem",
+        "pak-src-mrta",
+        "pak-src-commons-exit-sign"
+      ],
+      "coordinates": {
+        "lat": 13.74403,
+        "lon": 100.49469,
+        "source": "BEM/MRTA exit identity and station sign cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "gateway with explicit 250 m operator route",
+      "visitorUse": "primary no-car arrival",
+      "risks": [
+        "walking surface and curb continuity not verified"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 267.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-market-organization",
+      "name": "ตลาดองค์การตลาด",
+      "candidateClass": "wholesale_market",
+      "basket": "market_system",
+      "sourceIds": [
+        "pak-src-bma-district",
+        "pak-src-market-organization"
+      ],
+      "coordinates": {
+        "lat": 13.74204,
+        "lon": 100.49878,
+        "source": "owner branch address and market point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "logistics infrastructure behind flower-market image",
+      "visitorUse": "observe work without blocking carts or unloading",
+      "risks": [
+        "legacy numeric figures need current confirmation",
+        "office hours are not market hours"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 227.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-yodpiman-market",
+      "name": "ตลาดยอดพิมาน",
+      "candidateClass": "market",
+      "basket": "market_system",
+      "sourceIds": [
+        "pak-src-bma-district",
+        "pak-src-dit-mothersday-2024"
+      ],
+      "coordinates": {
+        "lat": 13.74292,
+        "lon": 100.49494,
+        "source": "BMA named component and official seasonal field-check location",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "one component of the multi-market system",
+      "visitorUse": "flower/produce browsing and river-edge connection",
+      "risks": [
+        "seller hours vary",
+        "festival reports are not normal-day proof"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 198.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-thai-agri-market",
+      "name": "ตลาดส่งเสริมเกษตรไทย",
+      "candidateClass": "market",
+      "basket": "market_system",
+      "sourceIds": [
+        "pak-src-bma-district"
+      ],
+      "coordinates": {
+        "lat": 13.74155,
+        "lon": 100.4981,
+        "source": "BMA named component and market point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "third official component correcting the single-market assumption",
+      "visitorUse": "short observational pass",
+      "risks": [
+        "current tenant mix and hours unverified"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 191.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-chak-phet-frontage",
+      "name": "แนวร้านดอกไม้ถนนจักรเพชร",
+      "candidateClass": "retail_frontage",
+      "basket": "flower_trade",
+      "sourceIds": [
+        "pak-src-bem",
+        "pak-src-academic-media-2025",
+        "pak-src-wongnai-2025"
+      ],
+      "coordinates": {
+        "lat": 13.74208,
+        "lon": 100.49802,
+        "source": "BEM walking route and study area cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "where wholesale systems meet newer small-bouquet retail",
+      "visitorUse": "compare quantities and formats; ask before close photography",
+      "risks": [
+        "narrow circulation",
+        "UGC cannot prove normal crowd"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 243.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-asadang-unloading",
+      "name": "แนวรับส่งสินค้า–รถเข็นฝั่งอัษฎางค์",
+      "candidateClass": "logistics_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "pak-src-market-organization",
+        "pak-src-bma-reorg-2016"
+      ],
+      "coordinates": {
+        "lat": 13.74244,
+        "lon": 100.49705,
+        "source": "operator logistics description plus street-edge map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "makes labor and movement visible without romanticizing it",
+      "visitorUse": "observe from clear edge; never obstruct",
+      "risks": [
+        "historic public-way conditions cannot be assumed current",
+        "moving carts and wet surfaces"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 243.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-rajini-pier",
+      "name": "ท่าเรือราชินี",
+      "candidateClass": "pier_gateway",
+      "basket": "river_interface",
+      "sourceIds": [
+        "pak-src-am2026",
+        "pak-src-commons-exit-sign"
+      ],
+      "coordinates": {
+        "lat": 13.74342,
+        "lon": 100.49395,
+        "source": "official guide route and Sanam Chai sign",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "river interface and alternate arrival",
+      "visitorUse": "optional only after service recheck",
+      "risks": [
+        "current service and accessibility not verified"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 163,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-yodpiman-pier",
+      "name": "ท่าเรือยอดพิมาน",
+      "candidateClass": "pier_gateway",
+      "basket": "river_interface",
+      "sourceIds": [
+        "pak-src-am2026"
+      ],
+      "coordinates": {
+        "lat": 13.74403,
+        "lon": 100.49422,
+        "source": "official guide named pier and riverfront map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "optional river continuation",
+      "visitorUse": "return option after live service check",
+      "risks": [
+        "service schedule volatile"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 231.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-flower-bouquets",
+      "name": "ร้านช่อดอกไม้ขนาดเล็กในแนวจักรเพชร",
+      "candidateClass": "retail_practice",
+      "basket": "flower_trade",
+      "sourceIds": [
+        "pak-src-academic-media-2025",
+        "pak-src-thaitabloid-valentine-2026"
+      ],
+      "coordinates": {
+        "lat": 13.74225,
+        "lon": 100.49772,
+        "source": "study area and current retail-frontage map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "newer consumer-facing adaptation within wholesale system",
+      "visitorUse": "observe formats rather than hunt a single “best” shop",
+      "risks": [
+        "study sample small",
+        "seasonal event reports cannot define normal sales"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 249.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-wat-ratchaburana",
+      "name": "วัดราชบูรณะ",
+      "candidateClass": "religious_anchor",
+      "basket": "belief_context",
+      "sourceIds": [
+        "pak-src-bem"
+      ],
+      "coordinates": {
+        "lat": 13.74457,
+        "lon": 100.49695,
+        "source": "BEM locale description and map point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "shows market wrapped around institutional neighbors",
+      "visitorUse": "optional respectful exterior/temple stop",
+      "risks": [
+        "temple access and ceremonies not researched deeply in this round"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 106.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-memorial-bridge",
+      "name": "สะพานพระพุทธยอดฟ้า",
+      "candidateClass": "urban_landmark",
+      "basket": "orientation",
+      "sourceIds": [
+        "pak-src-bma-district"
+      ],
+      "coordinates": {
+        "lat": 13.73988,
+        "lon": 100.49705,
+        "source": "BMA local context and bridge point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "south orientation, not core market evidence",
+      "visitorUse": "optional exit from route",
+      "risks": [
+        "traffic and crossings"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 21,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-yodpiman-river-walk",
+      "name": "ทางเดินริมน้ำยอดพิมาน",
+      "candidateClass": "rest_segment",
+      "basket": "rest_pause",
+      "sourceIds": [
+        "pak-src-am2026"
+      ],
+      "coordinates": {
+        "lat": 13.74346,
+        "lon": 100.49435,
+        "source": "official route context and riverfront map point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "decompression after dense market lanes",
+      "visitorUse": "short pause, subject to access",
+      "risks": [
+        "private/commercial rules and event changes"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 196.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-flower-detail",
+      "name": "จุดสังเกตการคัดและจัดดอกไม้",
+      "candidateClass": "experience_primitive",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "pak-src-market-organization",
+        "pak-src-academic-media-2025"
+      ],
+      "coordinates": {
+        "lat": 13.7419,
+        "lon": 100.49855,
+        "source": "market branch center point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "attention to bundles, carts and preparation rather than staged portraits",
+      "visitorUse": "observe without interrupting",
+      "risks": [
+        "do not identify workers or photograph closely without consent"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 245.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "pak-cand-seasonal-price-check",
+      "name": "seasonal market condition checkpoint",
+      "candidateClass": "planning_check",
+      "basket": "seasonal_economy",
+      "sourceIds": [
+        "pak-src-dit-mothersday-2024",
+        "pak-src-thaipbs-valentine-2024",
+        "pak-src-thaitabloid-valentine-2026"
+      ],
+      "coordinates": {
+        "lat": 13.74235,
+        "lon": 100.4978,
+        "source": "market core representative point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_locale_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "reminds reader that festivals reshape price, crowd and inventory",
+      "visitorUse": "check holiday/event dates before choosing trip",
+      "risks": [
+        "not a physical POI; never treat dated prices as current"
+      ],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryMeters": 263.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/5b92c50c-995b-4448-bab5-4c08ee15de84/candidate-ledger.json"
+  }
+}

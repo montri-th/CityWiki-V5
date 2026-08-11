@@ -1,0 +1,501 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+  "claims": [
+    {
+      "claimId": "chula-claim-gateways",
+      "atomicClaim": "แผนที่มหาวิทยาลัยระบุทางเข้าถึงจาก BTS สยาม สนามกีฬาแห่งชาติ และ MRT สามย่านทางออก 2 แต่ไม่ได้บอกเส้นทางไร้ขั้นต่อเนื่องถึงทุกอาคาร",
+      "publicWording": "แผนที่มหาวิทยาลัยระบุทางเข้าถึงจาก BTS สยาม สนามกีฬาแห่งชาติ และ MRT สามย่านทางออก 2 แต่ไม่ได้บอกเส้นทางไร้ขั้นต่อเนื่องถึงทุกอาคาร",
+      "claimType": "current_access",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-map",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official rail gateway section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "campus gateways",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_official",
+      "claimCap": "Recheck current route notices; no accessible-path claim.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-open-campus-limited-buildings",
+      "atomicClaim": "มหาวิทยาลัยเชิญคนทั่วไปมาดูสถาปัตยกรรมและพิพิธภัณฑ์ ขณะที่เอกสารเยี่ยมชมและหน้าห้องสมุดบอกว่าการเข้าอาคารขึ้นกับกติกาของแต่ละแห่ง",
+      "publicWording": "มหาวิทยาลัยเชิญคนทั่วไปมาดูสถาปัตยกรรมและพิพิธภัณฑ์ ขณะที่เอกสารเยี่ยมชมและหน้าห้องสมุดบอกว่าการเข้าอาคารขึ้นกับกติกาของแต่ละแห่ง",
+      "claimType": "venue_specific_access_guardrail",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "current public-facing architecture and museum invitation"
+        },
+        {
+          "sourceId": "chula-src-central-library-faq",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "current external-user FAQ"
+        },
+        {
+          "sourceId": "chula-src-med-library-faq",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "current outside-public seating restriction"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "public-facing campus invitation plus two specific libraries",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_grade_a_owner_comparison",
+      "claimCap": "Do not infer a universal campus/building rule; current owner page for each selected venue controls.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-natural-hours",
+      "atomicClaim": "หน้าผู้ดูแลพิพิธภัณฑสถานธรรมชาติวิทยาระบุการเข้าชมฟรีในวันทำการและควรเปิดดูวันหยุดหรือการเปลี่ยนแปลงอีกครั้งใกล้วันมา",
+      "publicWording": "หน้าผู้ดูแลพิพิธภัณฑสถานธรรมชาติวิทยาระบุการเข้าชมฟรีในวันทำการและควรเปิดดูวันหยุดหรือการเปลี่ยนแปลงอีกครั้งใกล้วันมา",
+      "claimType": "current_operation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-natural-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "service information block opened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single venue",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "30-day live recheck; no guarantee of every exhibit.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-cu-museum-hours",
+      "atomicClaim": "หน้าผู้ดูแลพิพิธภัณฑ์จุฬาฯ ระบุการเข้าชมฟรีในวันทำการ ส่วนวันหยุด เวลา และนิทรรศการอาจเปลี่ยนได้",
+      "publicWording": "หน้าผู้ดูแลพิพิธภัณฑ์จุฬาฯ ระบุการเข้าชมฟรีในวันทำการ ส่วนวันหยุด เวลา และนิทรรศการอาจเปลี่ยนได้",
+      "claimType": "current_operation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-cu-museum",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "service information block opened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single venue",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "30-day live recheck; exhibitions change.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-park-hours",
+      "atomicClaim": "หน้าผู้ดูแลอุทยาน 100 ปีระบุช่วงเวลาให้บริการครบเจ็ดวัน แต่กิจกรรมหรือการปิดชั่วคราวยังอาจเปลี่ยนแผน",
+      "publicWording": "หน้าผู้ดูแลอุทยาน 100 ปีระบุช่วงเวลาให้บริการครบเจ็ดวัน แต่กิจกรรมหรือการปิดชั่วคราวยังอาจเปลี่ยนแผน",
+      "claimType": "current_operation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-park",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "public access and hours block opened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "CU Centenary Park",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "30-day recheck; do not infer uninterrupted access, no temporary closure, shade or accessibility.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-venue-specific-libraries",
+      "atomicClaim": "หอสมุดกลางมีขั้นตอนสำหรับผู้ใช้ภายนอก ขณะที่ห้องสมุดคณะแพทยศาสตร์ระบุว่าไม่เปิดที่นั่งแก่บุคคลภายนอก จึงใช้กติกาเดียวแทนทุกห้องสมุดไม่ได้",
+      "publicWording": "หอสมุดกลางมีขั้นตอนสำหรับผู้ใช้ภายนอก ขณะที่ห้องสมุดคณะแพทยศาสตร์ระบุว่าไม่เปิดที่นั่งแก่บุคคลภายนอก จึงใช้กติกาเดียวแทนทุกห้องสมุดไม่ได้",
+      "claimType": "access_policy",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-central-library-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "external-user FAQ"
+        },
+        {
+          "sourceId": "chula-src-med-library-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "outside-public seating rule"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two specific libraries",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner_comparison",
+      "claimCap": "Do not generalize to every library; recheck fees/IDs without publishing PII.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-booking-path",
+      "atomicClaim": "การเยี่ยมชมหอสมุดแบบกลุ่มมีช่องทางจองแยกต่างหาก คำว่าเปิดจึงไม่ได้หมายถึงการเข้าใช้แบบเดียวกันสำหรับทุกคน",
+      "publicWording": "การเยี่ยมชมหอสมุดแบบกลุ่มมีช่องทางจองแยกต่างหาก คำว่าเปิดจึงไม่ได้หมายถึงการเข้าใช้แบบเดียวกันสำหรับทุกคน",
+      "claimType": "current_process",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-library-booking",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "live reservation interface"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Central Library organized visits",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "No claim about walk-in seating.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-museum-constellation",
+      "atomicClaim": "หน้ามหาวิทยาลัยรวบรวมพิพิธภัณฑ์ 16 แห่งไว้หลายโซน ทำให้การเลือกตามความสนใจสำคัญกว่าการพยายามเก็บทุกแห่ง",
+      "publicWording": "หน้ามหาวิทยาลัยรวบรวมพิพิธภัณฑ์ 16 แห่งไว้หลายโซน ทำให้การเลือกตามความสนใจสำคัญกว่าการพยายามเก็บทุกแห่ง",
+      "claimType": "institutional_inventory",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "16 museums and zone descriptions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "campus museum network",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "official_editorial",
+      "claimCap": "Do not promise all 16 are open at the same time; select only owner-verified venues.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/7/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-natural-content",
+      "atomicClaim": "พิพิธภัณฑสถานธรรมชาติวิทยาใช้โครงกระดูก ตัวอย่างสตัฟฟ์ และการเก็บรักษาหลายแบบเป็นสื่อเรียนรู้เรื่องชีวิต",
+      "publicWording": "พิพิธภัณฑสถานธรรมชาติวิทยาใช้โครงกระดูก ตัวอย่างสตัฟฟ์ และการเก็บรักษาหลายแบบเป็นสื่อเรียนรู้เรื่องชีวิต",
+      "claimType": "experience_primitive",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Natural History Museum exhibit description"
+        },
+        {
+          "sourceId": "chula-src-amarin-natural",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "family-oriented visit account"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "Natural History Museum",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "corroborated",
+      "claimCap": "Exhibit availability may change; avoid exhaustive inventory.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/8/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-thai-house",
+      "atomicClaim": "เรือนไทยจุฬาฯ เชื่อมเรือนภาคกลางกับดนตรี นาฏศิลป์ และวัตถุทางวัฒนธรรมตามหน้าผู้ดูแล",
+      "publicWording": "เรือนไทยจุฬาฯ เชื่อมเรือนภาคกลางกับดนตรี นาฏศิลป์ และวัตถุทางวัฒนธรรมตามหน้าผู้ดูแล",
+      "claimType": "venue_identity",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-thai-house",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "venue description"
+        },
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "Thai House context"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Chula Thai House",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "Recheck current access/hours; event use can override.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/9/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-memorial-hall",
+      "atomicClaim": "หอประวัติในอาคารจักรพงษ์เป็นพื้นที่ที่มหาวิทยาลัยใช้เล่าประวัติและเก็บเอกสารของสถาบัน",
+      "publicWording": "หอประวัติในอาคารจักรพงษ์เป็นพื้นที่ที่มหาวิทยาลัยใช้เล่าประวัติและเก็บเอกสารของสถาบัน",
+      "claimType": "venue_identity",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-memorial-hall",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "department identity and exhibitions"
+        },
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "institutional history description"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Chula Memorial Hall",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_owner",
+      "claimCap": "Confirm exhibition access before route publication.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/10/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-park-heat",
+      "atomicClaim": "A recent individual Wongnai review reports that a midday visit to CU Centenary Park felt very hot.",
+      "publicWording": "ถ้าจะใช้สวนเป็นช่วงพัก ให้เลี่ยงกลางวันจัด—นี่เป็นสัญญาณจากผู้ใช้ล่าสุด ไม่ใช่คำรับรองว่าสวนร้อนทุกวัน",
+      "claimType": "recent_friction_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-wongnai-park",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "individual 2025 midday review"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "CU Centenary Park",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "ugc_attributed_only",
+      "claimCap": "Must remain attributed/conditional; weather varies.",
+      "jsonPointers": [
+        "/practical/friction",
+        "/content/routeSpine/frictions/1"
+      ],
+      "status": "attributed_only",
+      "publishable": false
+    },
+    {
+      "claimId": "chula-claim-family-fit",
+      "atomicClaim": "บทความสำหรับครอบครัวและรีวิวหนึ่งชิ้นเสนอพิพิธภัณฑสถานธรรมชาติวิทยาแก่เด็กที่สนใจสัตว์และวิทยาศาสตร์ โดยเป็นสัญญาณความเหมาะจากกลุ่มผู้อ่าน ไม่ใช่คำแทนครอบครัวทุกกลุ่ม",
+      "publicWording": "บทความสำหรับครอบครัวและรีวิวหนึ่งชิ้นเสนอพิพิธภัณฑสถานธรรมชาติวิทยาแก่เด็กที่สนใจสัตว์และวิทยาศาสตร์ โดยเป็นสัญญาณความเหมาะจากกลุ่มผู้อ่าน ไม่ใช่คำแทนครอบครัวทุกกลุ่ม",
+      "claimType": "audience_fit",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "chula-src-wongnai-natural",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "individual family review"
+        },
+        {
+          "sourceId": "chula-src-amarin-natural",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "family editorial account"
+        },
+        {
+          "sourceId": "chula-src-natural-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner venue description"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "Natural History Museum",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "bounded_fit_synthesis",
+      "claimCap": "Frame as likely fit, not universal child response.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/11/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-park-proposal-not-built",
+      "atomicClaim": "The Chula page dated 23 Jan 2025 presents park redesign content as competition proposals at that date.",
+      "publicWording": "ภาพประกวดปรับปรุงสวนวันที่ 23 มกราคม 2025 เป็นหลักฐานของข้อเสนอในวันนั้นเท่านั้น จึงไม่นำมาอธิบายสภาพปัจจุบันหากไม่มีหลักฐานเสร็จงานใหม่",
+      "claimType": "dated_source_guardrail",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "chula-src-park-competition",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated competition/proposal wording"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "2025 competition page",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "research_guardrail_only",
+      "claimCap": "No claim that proposals remain unbuilt or are complete; omit all proposal features pending current completion evidence.",
+      "jsonPointers": [
+        "/research/omissions/parkRedesign"
+      ],
+      "status": "omit_pending",
+      "publishable": false
+    },
+    {
+      "claimId": "chula-claim-public-learning-not-prestige",
+      "atomicClaim": "หน้ามหาวิทยาลัยและหน้าผู้ดูแลสถานที่ทำให้การมาเยือนมีประโยชน์เมื่อเลือกพื้นที่เรียนรู้ไม่กี่แห่งให้ตรงความสนใจ มากกว่ามาเพียงเพื่อชื่อสถาบัน",
+      "publicWording": "หน้ามหาวิทยาลัยและหน้าผู้ดูแลสถานที่ทำให้การมาเยือนมีประโยชน์เมื่อเลือกพื้นที่เรียนรู้ไม่กี่แห่งให้ตรงความสนใจ มากกว่ามาเพียงเพื่อชื่อสถาบัน",
+      "claimType": "editorial_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "public-learning invitation"
+        },
+        {
+          "sourceId": "chula-src-natural-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner venue access"
+        },
+        {
+          "sourceId": "chula-src-cu-museum",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner venue access"
+        },
+        {
+          "sourceId": "chula-src-visit-policy",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "access boundary"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "Locale Insight product locale",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "evidence_synthesis",
+      "claimCap": "No claim about academic ranking or student persona.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/12/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "chula-claim-exterior-architecture",
+      "atomicClaim": "อาคารมหาจุฬาลงกรณ์และหอประชุมสามารถเป็นจุดสังเกตจากพื้นที่ภายนอกได้โดยไม่สมมติว่าเข้าอาคารได้",
+      "publicWording": "อาคารมหาจุฬาลงกรณ์และหอประชุมสามารถเป็นจุดสังเกตจากพื้นที่ภายนอกได้โดยไม่สมมติว่าเข้าอาคารได้",
+      "claimType": "visitor_use",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "chula-src-highlight",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "architecture walking invitation"
+        },
+        {
+          "sourceId": "chula-src-visit-policy",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "building access guardrail"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "campus architecture route",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "official_plus_guardrail",
+      "claimCap": "Exterior only unless venue/event permission exists.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/13/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

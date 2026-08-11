@@ -1,0 +1,1650 @@
+{
+  "locale": {
+    "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+    "rank": 36,
+    "slug": "ratchada-east",
+    "name": {
+      "th": "รัชดา-ตะวันออก",
+      "en": "Ratchada-East"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json",
+    "researchLog": "research-data/ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json",
+    "claimLedger": "research-data/ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "rce-src-dindaeng-roads",
+      "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+      "title": "ถนน ตรอก และซอย",
+      "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+      "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ทำเนียบเขตดินแดงแยกถนนแต่ละสายและช่วงรับผิดชอบ แทนการรวมเป็นย่านเดียว",
+        "en": "The Din Daeng directory separates named roads and responsibility segments instead of merging one area."
+      }
+    },
+    {
+      "id": "rce-src-huaikhwang-info",
+      "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+      "title": "ข้อมูลทั่วไปในพื้นที่",
+      "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+      "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ข้อมูลเขตห้วยขวางให้บริบทระดับเขต ซึ่งกว้างกว่าชื่อบอกทิศ Ratchada-East",
+        "en": "Huai Khwang’s district context is broader than the directional label Ratchada-East."
+      }
+    },
+    {
+      "id": "rce-src-mrta-stations",
+      "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+      "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+      "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าการรถไฟฟ้าแยกหลายสถานีและทางออก จึงยังไม่มีสถานีเดียวแทนพื้นที่ยาวนี้",
+        "en": "MRTA separates several stations and exits, so no single station can stand for this long area."
+      }
+    },
+    {
+      "id": "rce-src-bem-huai-khwang",
+      "publisher": "Bangkok Expressway and Metro",
+      "title": "Blue Line — Huai Khwang station",
+      "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าผู้เดินรถระบุตัวสถานีห้วยขวางเพียงแห่งเดียว ไม่ได้บอกทางต่อเนื่องตลอดแนว",
+        "en": "The operator page identifies Huai Khwang station alone, not a continuous path across the corridor."
+      }
+    },
+    {
+      "id": "rce-src-dindaeng-plan",
+      "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+      "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+      "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+      "sourceType": "grade_A__official_web__opened_canonical__citation_only",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": "district-level adjacency"
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "rce-claim-roads",
+      "claimText": "ทำเนียบสำนักงานเขตดินแดงแยกถนนรัชดาภิเษก ประชาราษฎร์บำเพ็ญ และประชาสงเคราะห์เป็นคนละสายพร้อมช่วงรับผิดชอบ; เอกสารนี้ไม่ใช้ชื่อ “Ratchada-East” เป็นพื้นที่เดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-dindaeng-roads"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rce-claim-district",
+      "claimText": "สำนักงานเขตห้วยขวางบอกว่ารัชดาภิเษกเป็นถนนสายหลัก แนวเขต และแนวรถไฟฟ้าในบริบทระดับเขต; บริบทนี้กว้างกว่าชื่อ “Ratchada-East” และไม่บอกว่าคำว่า East เริ่มตรงไหน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-huaikhwang-info"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rce-claim-station-sequence",
+      "claimText": "หน้าการรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทยแยกสถานีรัชดาภิเษก สุทธิสาร ห้วยขวาง ศูนย์วัฒนธรรมแห่งประเทศไทย และพระราม 9 พร้อมทางออกต่างกัน จึงยังเลือกสถานีเดียวเป็นประตูของ “Ratchada-East” ไม่ได้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-mrta-stations"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rce-claim-one-station-cap",
+      "claimText": "หน้าผู้เดินรถของสถานีห้วยขวางบอกได้เพียงตัวตนของสถานีหนึ่งแห่ง; มันไม่อาจบอกทางต่อเนื่องตลอดพื้นที่ยาวหรือแทนสถานีอื่นที่อาจเกี่ยวข้อง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-bem-huai-khwang"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rce-claim-two-districts",
+      "claimText": "แผนสำนักงานเขตดินแดงปี 2569 กับข้อมูลสำนักงานเขตห้วยขวางพูดคนละขอบงานราชการที่แตะบริบทเดียวกัน; ชื่อทางการเหล่านี้ไม่ควรถูกกลืนเป็นย่านเดียวเพราะคำว่า “East”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-dindaeng-plan",
+        "rce-src-huaikhwang-info"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "rce-claim-resolution",
+      "claimText": "เอกสารเหล่านี้ระบุถนน สถานี และเขตหลายชุด แต่ยังตอบไม่ได้ว่าคนในพื้นที่หรือผู้ดูแลใช้ชื่อ “Ratchada-East” หมายถึงแนวใด; จึงยังไม่ควรกำหนดจุดแวะ ทางเดิน เวลา หรือคำชวนไป",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "rce-src-dindaeng-roads",
+        "rce-src-mrta-stations",
+        "rce-src-huaikhwang-info"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "f2d3acd4-0320-4033-8cb9-f7ec18125db0:id:rce-src-bem-huai-khwang",
+      "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+      "sourceId": "rce-src-bem-huai-khwang",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "f2d3acd4-0320-4033-8cb9-f7ec18125db0\nrce-src-bem-huai-khwang\nhttps://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+          "raw": {
+            "sourceId": "rce-src-bem-huai-khwang",
+            "canonicalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "title": "Blue Line — Huai Khwang station",
+            "publisher": "Bangkok Expressway and Metro",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail operator station record",
+            "evidenceLocator": "station-specific page reopened 2026-08-10",
+            "geographicScope": "Huai Khwang station",
+            "temporalScope": "current operator page; exits and paths need day-of check",
+            "independenceGroup": "bem_huai_khwang_station",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity"
+            ],
+            "supports": [
+              "one station-specific operator context"
+            ],
+            "limitations": [
+              "one station cannot define a long directional area"
+            ],
+            "language": "en",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c8-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+          "raw": {
+            "sourceId": "rce-src-bem-huai-khwang",
+            "canonicalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "title": "Blue Line — Huai Khwang station",
+            "publisher": "Bangkok Expressway and Metro",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail operator station record",
+            "evidenceLocator": "station-specific page reopened 2026-08-10",
+            "geographicScope": "Huai Khwang station",
+            "temporalScope": "current operator page; exits and paths need day-of check",
+            "independenceGroup": "bem_huai_khwang_station",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity"
+            ],
+            "supports": [
+              "one station-specific operator context"
+            ],
+            "limitations": [
+              "one station cannot define a long directional area"
+            ],
+            "language": "en",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/f2d3acd4-0320-4033-8cb9-f7ec18125db0.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+          "raw": {
+            "id": "rce-src-bem-huai-khwang",
+            "publisher": "Bangkok Expressway and Metro",
+            "title": "Blue Line — Huai Khwang station",
+            "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าผู้เดินรถระบุตัวสถานีห้วยขวางเพียงแห่งเดียว ไม่ได้บอกทางต่อเนื่องตลอดแนว",
+              "en": "The operator page identifies Huai Khwang station alone, not a continuous path across the corridor."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "f2d3acd4-0320-4033-8cb9-f7ec18125db0:id:rce-src-dindaeng-plan",
+      "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+      "sourceId": "rce-src-dindaeng-plan",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "f2d3acd4-0320-4033-8cb9-f7ec18125db0\nrce-src-dindaeng-plan\nhttps://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+          "raw": {
+            "sourceId": "rce-src-dindaeng-plan",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district annual plan and administrative context",
+            "evidenceLocator": "PDF context describing Din Daeng and neighbouring Huai Khwang",
+            "geographicScope": "Din Daeng district",
+            "temporalScope": "FY2026 plan",
+            "independenceGroup": "din_daeng_annual_plan_2026",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_plan_context"
+            ],
+            "supports": [
+              "district-level adjacency"
+            ],
+            "limitations": [
+              "cannot define a visitor-facing Ratchada-East entity"
+            ],
+            "language": "th",
+            "publishedDate": "2026",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c8-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+          "raw": {
+            "sourceId": "rce-src-dindaeng-plan",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district annual plan and administrative context",
+            "evidenceLocator": "PDF context describing Din Daeng and neighbouring Huai Khwang",
+            "geographicScope": "Din Daeng district",
+            "temporalScope": "FY2026 plan",
+            "independenceGroup": "din_daeng_annual_plan_2026",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_plan_context"
+            ],
+            "supports": [
+              "district-level adjacency"
+            ],
+            "limitations": [
+              "cannot define a visitor-facing Ratchada-East entity"
+            ],
+            "language": "th",
+            "publishedDate": "2026",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/f2d3acd4-0320-4033-8cb9-f7ec18125db0.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+          "raw": {
+            "id": "rce-src-dindaeng-plan",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+            "url": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "sourceType": "grade_A__official_web__opened_canonical__citation_only",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": "district-level adjacency"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "f2d3acd4-0320-4033-8cb9-f7ec18125db0:id:rce-src-dindaeng-roads",
+      "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+      "sourceId": "rce-src-dindaeng-roads",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "f2d3acd4-0320-4033-8cb9-f7ec18125db0\nrce-src-dindaeng-roads\nhttps://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+          "raw": {
+            "sourceId": "rce-src-dindaeng-roads",
+            "canonicalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "title": "ถนน ตรอก และซอย",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official road-responsibility directory with named segments",
+            "evidenceLocator": "lines 396–410: Ratchadaphisek, Pracha Rat Bamphen, Pracha Songkhro and other separately defined roads",
+            "geographicScope": "road segments within Din Daeng responsibility",
+            "temporalScope": "current directory reopened 2026-08-10",
+            "independenceGroup": "din_daeng_road_directory",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "road_name",
+              "responsibility_segment"
+            ],
+            "supports": [
+              "separate named road segments"
+            ],
+            "limitations": [
+              "does not define Ratchada-East or a visitor route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c8-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+          "raw": {
+            "sourceId": "rce-src-dindaeng-roads",
+            "canonicalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "title": "ถนน ตรอก และซอย",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official road-responsibility directory with named segments",
+            "evidenceLocator": "lines 396–410: Ratchadaphisek, Pracha Rat Bamphen, Pracha Songkhro and other separately defined roads",
+            "geographicScope": "road segments within Din Daeng responsibility",
+            "temporalScope": "current directory reopened 2026-08-10",
+            "independenceGroup": "din_daeng_road_directory",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "road_name",
+              "responsibility_segment"
+            ],
+            "supports": [
+              "separate named road segments"
+            ],
+            "limitations": [
+              "does not define Ratchada-East or a visitor route"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/f2d3acd4-0320-4033-8cb9-f7ec18125db0.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+          "raw": {
+            "id": "rce-src-dindaeng-roads",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "title": "ถนน ตรอก และซอย",
+            "url": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ทำเนียบเขตดินแดงแยกถนนแต่ละสายและช่วงรับผิดชอบ แทนการรวมเป็นย่านเดียว",
+              "en": "The Din Daeng directory separates named roads and responsibility segments instead of merging one area."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "f2d3acd4-0320-4033-8cb9-f7ec18125db0:id:rce-src-huaikhwang-info",
+      "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+      "sourceId": "rce-src-huaikhwang-info",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "f2d3acd4-0320-4033-8cb9-f7ec18125db0\nrce-src-huaikhwang-info\nhttps://webportal.bangkok.go.th/public/huaikhwang/page/sub/869"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+          "raw": {
+            "sourceId": "rce-src-huaikhwang-info",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "title": "ข้อมูลทั่วไปในพื้นที่",
+            "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district-level geography, roads and institution list",
+            "evidenceLocator": "lines 458–500 and 665–670: three khwaeng, Ratchadaphisek as district edge and rail alignment",
+            "geographicScope": "Huai Khwang district",
+            "temporalScope": "current page reopened 2026-08-10",
+            "independenceGroup": "huai_khwang_district_information",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_context",
+              "main_road_relation"
+            ],
+            "supports": [
+              "district and road context"
+            ],
+            "limitations": [
+              "district grain does not validate the supplied directional name"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c8-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+          "raw": {
+            "sourceId": "rce-src-huaikhwang-info",
+            "canonicalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "title": "ข้อมูลทั่วไปในพื้นที่",
+            "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district-level geography, roads and institution list",
+            "evidenceLocator": "lines 458–500 and 665–670: three khwaeng, Ratchadaphisek as district edge and rail alignment",
+            "geographicScope": "Huai Khwang district",
+            "temporalScope": "current page reopened 2026-08-10",
+            "independenceGroup": "huai_khwang_district_information",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "district_context",
+              "main_road_relation"
+            ],
+            "supports": [
+              "district and road context"
+            ],
+            "limitations": [
+              "district grain does not validate the supplied directional name"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/f2d3acd4-0320-4033-8cb9-f7ec18125db0.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+          "raw": {
+            "id": "rce-src-huaikhwang-info",
+            "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+            "title": "ข้อมูลทั่วไปในพื้นที่",
+            "url": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ข้อมูลเขตห้วยขวางให้บริบทระดับเขต ซึ่งกว้างกว่าชื่อบอกทิศ Ratchada-East",
+              "en": "Huai Khwang’s district context is broader than the directional label Ratchada-East."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "f2d3acd4-0320-4033-8cb9-f7ec18125db0:id:rce-src-mrta-stations",
+      "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+      "sourceId": "rce-src-mrta-stations",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "f2d3acd4-0320-4033-8cb9-f7ec18125db0\nrce-src-mrta-stations\nhttps://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "rce-src-mrta-stations",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail authority station names, locations and exit references",
+            "evidenceLocator": "lines 357–431: Ratchadaphisek, Sutthisan, Huai Khwang, Cultural Centre and Rama 9 as separate stations",
+            "geographicScope": "Blue Line station sequence",
+            "temporalScope": "current page reopened 2026-08-10; live exit condition unverified",
+            "independenceGroup": "mrta_blue_line_station_directory",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "published_exit_reference"
+            ],
+            "supports": [
+              "multiple distinct station contexts"
+            ],
+            "limitations": [
+              "does not nominate one arrival for Ratchada-East or certify the last mile"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c8-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "rce-src-mrta-stations",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail authority station names, locations and exit references",
+            "evidenceLocator": "lines 357–431: Ratchadaphisek, Sutthisan, Huai Khwang, Cultural Centre and Rama 9 as separate stations",
+            "geographicScope": "Blue Line station sequence",
+            "temporalScope": "current page reopened 2026-08-10; live exit condition unverified",
+            "independenceGroup": "mrta_blue_line_station_directory",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "published_exit_reference"
+            ],
+            "supports": [
+              "multiple distinct station contexts"
+            ],
+            "limitations": [
+              "does not nominate one arrival for Ratchada-East or certify the last mile"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/f2d3acd4-0320-4033-8cb9-f7ec18125db0.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "id": "rce-src-mrta-stations",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+            "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าการรถไฟฟ้าแยกหลายสถานีและทางออก จึงยังไม่มีสถานีเดียวแทนพื้นที่ยาวนี้",
+              "en": "MRTA separates several stations and exits, so no single station can stand for this long area."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-01",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened rce-src-dindaeng-roads; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "finalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-dindaeng-roads",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-roads",
+              "rce-claim-resolution"
+            ],
+            "title": "ถนน ตรอก และซอย",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "evidenceLocator": "lines 396–410: Ratchadaphisek, Pracha Rat Bamphen, Pracha Songkhro and other separately defined roads",
+            "independenceGroup": "din_daeng_road_directory",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "ratchada-east-r1-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-02",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "outcome": "Reopened rce-src-huaikhwang-info; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "finalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-huaikhwang-info",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-district",
+              "rce-claim-two-districts",
+              "rce-claim-resolution"
+            ],
+            "title": "ข้อมูลทั่วไปในพื้นที่",
+            "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+            "evidenceLocator": "lines 458–500 and 665–670: three khwaeng, Ratchadaphisek as district edge and rail alignment",
+            "independenceGroup": "huai_khwang_district_information",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "ratchada-east-r1-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-03",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened rce-src-mrta-stations; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-mrta-stations",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-station-sequence",
+              "rce-claim-resolution"
+            ],
+            "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "lines 357–431: Ratchadaphisek, Sutthisan, Huai Khwang, Cultural Centre and Rama 9 as separate stations",
+            "independenceGroup": "mrta_blue_line_station_directory",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "ratchada-east-r1-03-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-04",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "outcome": "Reopened rce-src-bem-huai-khwang; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-bem-huai-khwang",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-one-station-cap"
+            ],
+            "title": "Blue Line — Huai Khwang station",
+            "publisher": "Bangkok Expressway and Metro",
+            "evidenceLocator": "station-specific page reopened 2026-08-10",
+            "independenceGroup": "bem_huai_khwang_station",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "ratchada-east-r1-04-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-05",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "outcome": "Reopened rce-src-dindaeng-plan; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-dindaeng-plan",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-two-districts"
+            ],
+            "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "evidenceLocator": "PDF context describing Din Daeng and neighbouring Huai Khwang",
+            "independenceGroup": "din_daeng_annual_plan_2026",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "ratchada-east-r1-05-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-06",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/0/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ratchada-east-r1-07",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"Ratchada-East exact authority search\" BMA district portals",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Exact Thai and English directional labels did not produce an authority-defined public entity.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "ratchada-east-r2-01",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"Ratchada-East continuous accessible path and return search\" current accessibility and local reporting",
+        "channel": "reputable_editorial",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No source-level evidence established one continuous step-free path, safe crossings and a verified return for the unresolved directional label.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-01",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Map discovery did not resolve the directional name.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0-receipt-01-01",
+            "resultUrl": "https://www.google.com/maps/search/?api=1&query=Ratchada-East%20Bangkok",
+            "finalUrl": "https://www.google.com/maps/search/?api=1&query=Ratchada-East%20Bangkok",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "Results returned broad Ratchada businesses and stations rather than an authoritative directional entity.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-02",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No exact reader-facing entity with accountable governance was retained.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-03",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No exact result for the directional name was found.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-04",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-05",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/f2d3acd4-0320-4033-8cb9-f7ec18125db0/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ratchada-east-r3-06",
+        "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No readable exact video result was retained as factual support.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "finalUrl": "https://webportal.bangkok.go.th/dindaeng/page/sub/624/%E0%B8%96%E0%B8%99%E0%B8%99-%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%A2",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-dindaeng-roads",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-roads",
+              "rce-claim-resolution"
+            ],
+            "title": "ถนน ตรอก และซอย",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "evidenceLocator": "lines 396–410: Ratchadaphisek, Pracha Rat Bamphen, Pracha Songkhro and other separately defined roads",
+            "independenceGroup": "din_daeng_road_directory",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened rce-src-dindaeng-roads; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "finalUrl": "https://webportal.bangkok.go.th/public/huaikhwang/page/sub/869",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-huaikhwang-info",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-district",
+              "rce-claim-two-districts",
+              "rce-claim-resolution"
+            ],
+            "title": "ข้อมูลทั่วไปในพื้นที่",
+            "publisher": "สำนักงานเขตห้วยขวาง กรุงเทพมหานคร",
+            "evidenceLocator": "lines 458–500 and 665–670: three khwaeng, Ratchadaphisek as district edge and rail alignment",
+            "independenceGroup": "huai_khwang_district_information",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened rce-src-huaikhwang-info; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-mrta-stations",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-station-sequence",
+              "rce-claim-resolution"
+            ],
+            "title": "สถานีรถไฟฟ้า สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "lines 357–431: Ratchadaphisek, Sutthisan, Huai Khwang, Cultural Centre and Rama 9 as separate stations",
+            "independenceGroup": "mrta_blue_line_station_directory",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened rce-src-mrta-stations; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=18&lang=en",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-bem-huai-khwang",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-one-station-cap"
+            ],
+            "title": "Blue Line — Huai Khwang station",
+            "publisher": "Bangkok Expressway and Metro",
+            "evidenceLocator": "station-specific page reopened 2026-08-10",
+            "independenceGroup": "bem_huai_khwang_station",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened rce-src-bem-huai-khwang; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/56/69/OIT/O4/Din_Daeng_District_Yearly_Plan_2569.pdf",
+            "disposition": "selected_source",
+            "sourceId": "rce-src-dindaeng-plan",
+            "candidateIds": [],
+            "claimIds": [
+              "rce-claim-two-districts"
+            ],
+            "title": "แผนปฏิบัติราชการประจำปี 2569 สำนักงานเขตดินแดง",
+            "publisher": "สำนักงานเขตดินแดง กรุงเทพมหานคร",
+            "evidenceLocator": "PDF context describing Din Daeng and neighbouring Huai Khwang",
+            "independenceGroup": "din_daeng_annual_plan_2026",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened rce-src-dindaeng-plan; retained only the exact place, authority, date and claim caps recorded in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0-receipt-01-01",
+            "resultUrl": "https://www.google.com/maps/search/?api=1&query=Ratchada-East%20Bangkok",
+            "finalUrl": "https://www.google.com/maps/search/?api=1&query=Ratchada-East%20Bangkok",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "Results returned broad Ratchada businesses and stations rather than an authoritative directional entity.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Map discovery did not resolve the directional name.",
+        "platform": "Google Maps"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact reader-facing entity with accountable governance was retained.",
+        "platform": "Wongnai"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result for the directional name was found.",
+        "platform": "Michelin"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "platform": "Facebook"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "platform": "Instagram"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+        "platform": "TikTok"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"รัชดา-ตะวันออก รัชดาฝั่งตะวันออก Ratchada-East\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable exact video result was retained as factual support.",
+        "platform": "YouTube"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "\"Ratchada-East exact authority search\" BMA district portals",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Exact Thai and English directional labels did not produce an authority-defined public entity.",
+        "platform": "BMA district portals"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c8-specs.mjs#attempts/13",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "\"Ratchada-East continuous accessible path and return search\" current accessibility and local reporting",
+        "channel": "reputable_editorial",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No source-level evidence established one continuous step-free path, safe crossings and a verified return for the unresolved directional label.",
+        "platform": "current accessibility and local reporting"
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

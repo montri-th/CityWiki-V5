@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "a3984617-1191-4de0-b732-44cc41894887",
+  "locale": {
+    "rank": 89,
+    "slug": "rajavithi",
+    "preferredNameTh": "ราชวิถี",
+    "preferredNameEn": "Rajavithi"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ราชวิถี",
+    "preferredNameEn": "Rajavithi",
+    "aliases": [
+      "Rajavithi Road",
+      "ถนนราชวิถี",
+      "โรงพยาบาลราชวิถี"
+    ],
+    "semanticFeature": "unresolved overlap among road, construction corridor, junction and medical-institution grains",
+    "sameNameConfusions": [
+      "Rajavithi Road, Rajavithi Hospital and the skywalk project are not the same entity.",
+      "Facility directions do not establish a public route through active works."
+    ],
+    "status": "unresolved_multiple_public_grains_reference_shape_has_no_confirmed_owner",
+    "evidenceSourceIds": [
+      "rv-src-bma-skywalk",
+      "rv-src-bma-monument",
+      "rv-src-hospital-privacy",
+      "rv-src-mahidol-clinic"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:a3984617-1191-4de0-b732-44cc41894887",
+    "geometryPath": "../../boundaries/a3984617-1191-4de0-b732-44cc41894887.geojson",
+    "geometrySha256": "b8df30bd040f8d0324ae273422f29f33a74f8cc306e42dbe6681af3a58074781",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.532109,
+      13.761837,
+      100.538356,
+      13.767027
+    ],
+    "bboxWSEN": [
+      100.532109,
+      13.761837,
+      100.538356,
+      13.767027
+    ],
+    "centroid": {
+      "lon": 100.5352,
+      "lat": 13.764452,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 14
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C15"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

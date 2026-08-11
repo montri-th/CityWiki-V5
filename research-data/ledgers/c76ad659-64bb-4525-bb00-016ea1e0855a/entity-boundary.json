@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "c76ad659-64bb-4525-bb00-016ea1e0855a",
+  "locale": {
+    "rank": 74,
+    "slug": "bang-ki-kang-west",
+    "preferredNameTh": "บางขี้แก้ง-ตะวันตก",
+    "preferredNameEn": "Bang Ki Kang-West"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางขี้แก้ง-ตะวันตก",
+    "preferredNameEn": "Bang Ki Kang-West",
+    "aliases": [
+      "Bang Khi Kaeng-West",
+      "คลองบางขี้แก้งฝั่งตะวันตก"
+    ],
+    "semanticFeature": "directional internal label over a named canal, separately recorded branch channel, road endpoints and drainage segments",
+    "sameNameConfusions": [
+      "Official project pages use both บางขี้เก้ง and บางขี้แก้ง; preserve the source-specific spelling until local name ownership is resolved.",
+      "The canal project and its branch channel are different infrastructure grains.",
+      "Project endpoints do not establish an entrance or a west-side community.",
+      "Dated maintenance and plan listings do not establish present conditions."
+    ],
+    "status": "unresolved_directional_split_requires_current_field_validation",
+    "evidenceSourceIds": [
+      "bkgw-src-canal",
+      "bkgw-src-branch",
+      "bkgw-src-setthakit",
+      "bkgw-src-road",
+      "bkgw-src-plan"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:c76ad659-64bb-4525-bb00-016ea1e0855a",
+    "geometryPath": "../../boundaries/c76ad659-64bb-4525-bb00-016ea1e0855a.geojson",
+    "geometrySha256": "12403db8e0c1197cdcf10b6d79a4365d047b3c3b8e5a615686d86bf10b211548",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.364979,
+      13.711009,
+      100.378035,
+      13.727344
+    ],
+    "bboxWSEN": [
+      100.364979,
+      13.711009,
+      100.378035,
+      13.727344
+    ],
+    "centroid": {
+      "lon": 100.372933,
+      "lat": 13.720178,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 282
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C13"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

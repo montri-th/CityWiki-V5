@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "ace339cf-74c1-430e-919e-480934a78c6f",
+  "locale": {
+    "rank": 10,
+    "slug": "wang-lang",
+    "preferredNameTh": "วังหลัง",
+    "preferredNameEn": "Wang Lang"
+  },
+  "entityResolution": {
+    "preferredNameTh": "วังหลัง",
+    "preferredNameEn": "Wang Lang",
+    "aliases": [
+      "วังหลัง",
+      "ตลาดวังหลัง",
+      "ท่าวังหลัง",
+      "ศิริราช",
+      "Wang Lang",
+      "Wang Lang Market"
+    ],
+    "semanticFeature": "river-edge market, hospital-facing circulation and learning institutions between Wang Lang pier, Siriraj and Wat Rakhang inside the supplied reference polygon",
+    "sameNameConfusions": [
+      "The name may refer to the market, lane, pier or wider Siriraj river edge; those uses overlap but are not identical.",
+      "Siriraj hospital, its museums, the current Thonburi station and the former station museum are separate institutions with different access rules."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "wang-src-siriraj-market",
+      "wang-src-siriraj-directions",
+      "wang-src-siriraj-museum-contact"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+    "geometryPath": "../../boundaries/ace339cf-74c1-430e-919e-480934a78c6f.geojson",
+    "geometrySha256": "7c37694900148a3a8f89afe2701e53fa64f2cbe9261d770b8fe8cf34c3846508",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.482458,
+      13.746906,
+      100.48776,
+      13.76103
+    ],
+    "bboxWSEN": [
+      100.482458,
+      13.746906,
+      100.48776,
+      13.76103
+    ],
+    "centroid": {
+      "lon": 100.484984,
+      "lat": 13.754597,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference polygon is not an administrative, cadastral, legal or community-consensus boundary.",
+    "Market, pier, hospital, museum and current railway-station senses must remain distinct.",
+    "The current Thonburi station is an unselected controlled spillover and not part of the short route."
+  ]
+}

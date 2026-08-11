@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "7fa1b232-c721-4e58-b599-2ca8dac81ca2",
+  "locale": {
+    "rank": 90,
+    "slug": "la-salle",
+    "preferredNameTh": "ลาซาล",
+    "preferredNameEn": "La Salle"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ลาซาล",
+    "preferredNameEn": "La Salle",
+    "aliases": [
+      "Lasalle",
+      "La Salle Road",
+      "สถานีศรีลาซาล",
+      "ย่านลาซาล-บางนา"
+    ],
+    "semanticFeature": "unresolved overlap among road, numbered sois, school, rail station and event-framed district",
+    "sameNameConfusions": [
+      "La Salle Road, La Salle School and Si La Salle station are distinct entities.",
+      "One event’s “La Salle–Bang Na” framing is not an official or collectively accepted boundary."
+    ],
+    "status": "unresolved_multiple_public_grains_reference_shape_has_no_confirmed_owner",
+    "evidenceSourceIds": [
+      "ls-src-bma-2022",
+      "ls-src-school",
+      "ls-src-mrta",
+      "ls-src-guru-2024"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:7fa1b232-c721-4e58-b599-2ca8dac81ca2",
+    "geometryPath": "../../boundaries/7fa1b232-c721-4e58-b599-2ca8dac81ca2.geojson",
+    "geometrySha256": "4aa36e862a7be85e6854df125af0cb621857bb3a0da4c4383f962d42cfc60886",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.606035,
+      13.648579,
+      100.650668,
+      13.667323
+    ],
+    "bboxWSEN": [
+      100.606035,
+      13.648579,
+      100.650668,
+      13.667323
+    ],
+    "centroid": {
+      "lon": 100.627515,
+      "lat": 13.658171,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 2,
+      "holeCount": 1,
+      "coordinateCount": 465
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C15"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity.",
+    "Geometry has 1 interior ring; all point checks must be ring-aware."
+  ]
+}

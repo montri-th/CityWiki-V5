@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+  "conflicts": [
+    {
+      "conflictId": "its-conflict-station-vs-route-access",
+      "topic": "station facilities versus end-to-end accessibility",
+      "positions": [
+        {
+          "sourceIds": [
+            "its-src-bem"
+          ],
+          "statement": "BEM lists escalators, lifts and ramps at both station exits."
+        },
+        {
+          "sourceIds": [
+            "its-src-bike-study"
+          ],
+          "statement": "The corridor evidence is a study/recommendation, not an as-built continuity record."
+        }
+      ],
+      "resolution": "State station support only; withhold continuous step-free and crossing claims.",
+      "status": "resolved_by_geographic_grain_cap"
+    },
+    {
+      "conflictId": "its-conflict-road-grain",
+      "topic": "road-wide community context versus station-centred story",
+      "positions": [
+        {
+          "sourceIds": [
+            "its-src-sac-banmon"
+          ],
+          "statement": "Ban Mon point lies beyond the selected story area."
+        },
+        {
+          "sourceIds": [
+            "its-src-bem",
+            "its-src-wd-wathong",
+            "its-src-wd-watratch"
+          ],
+          "statement": "Station, Wat Hong and Wat Ratch points define the in-area seam."
+        }
+      ],
+      "resolution": "Use Ban Mon as attributed contextual spillover only.",
+      "status": "resolved_by_spatial_scope"
+    }
+  ]
+}

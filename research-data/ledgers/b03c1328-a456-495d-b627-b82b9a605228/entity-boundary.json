@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+  "locale": {
+    "rank": 4,
+    "slug": "chula",
+    "preferredNameTh": "จุฬา",
+    "preferredNameEn": "Chula"
+  },
+  "entityResolution": {
+    "preferredNameTh": "จุฬา",
+    "preferredNameEn": "Chula",
+    "aliases": [
+      "จุฬา",
+      "Chula",
+      "Chulalongkorn University area",
+      "รั้วจามจุรี"
+    ],
+    "semanticFeature": "Locale Insight reference locale used for CityWiki content containment; not an administrative, cadastral or legal unit",
+    "sameNameConfusions": [
+      "จุฬาอาจหมายถึงมหาวิทยาลัยในฐานะสถาบัน แต่ product locale รวม campus และรอยต่อเมืองตาม Locale Insight geometry",
+      "ไม่ควรเหมารวมพื้นที่พาณิชย์ PMCU ทุกแห่งหรือย่านบรรทัดทองทั้งหมดเป็น campus",
+      "ไม่ใช่แขวงหรือเขตปกครอง"
+    ],
+    "status": "resolved_for_product_locale",
+    "evidenceSourceIds": [
+      "chula-src-map",
+      "chula-src-visit-policy",
+      "chula-src-highlight"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:b03c1328-a456-495d-b627-b82b9a605228",
+    "geometryPath": "../../boundaries/b03c1328-a456-495d-b627-b82b9a605228.geojson",
+    "geometrySha256": "9739bee08affb5a9fc1ab8559fb1bb0d7c0d453651341a3b436556fe6daccb71",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.52436,
+      13.726297,
+      100.545958,
+      13.747211
+    ],
+    "bboxWSEN": [
+      100.52436,
+      13.726297,
+      100.545958,
+      13.747211
+    ],
+    "centroid": {
+      "lon": 100.534535,
+      "lat": 13.737054,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight locale boundary for CityWiki reference and point containment",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "EPSG:4326 was inferred and owner-accepted rather than declared by the generator.",
+    "Coordinates represent places/entrances, not parcels.",
+    "End-to-end accessible route geometry has not been field-audited."
+  ]
+}

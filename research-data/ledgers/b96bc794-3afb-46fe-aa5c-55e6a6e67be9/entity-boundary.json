@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+  "locale": {
+    "rank": 23,
+    "slug": "bang-yi-kan-north",
+    "preferredNameTh": "บางยี่ขัน-เหนือ",
+    "preferredNameEn": "Bang Yi Kan-North"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางยี่ขัน-เหนือ",
+    "preferredNameEn": "Bang Yi Kan-North",
+    "aliases": [
+      "บางยี่ขัน-เหนือ",
+      "Bang Yi Kan-North",
+      "Bang Yi Khan North"
+    ],
+    "semanticFeature": "unresolved directional product label over a broader officially named Bang Yi Khan and several specific community records",
+    "sameNameConfusions": [
+      "Bang Yi Khan station and khwaeng are not an entity named North.",
+      "Ban Pun and Wat Dao Duengsaram are specific community records, not substitutes for the whole product cell."
+    ],
+    "status": "entity_resolution_required_north_suffix_and_boundary_regeneration",
+    "evidenceSourceIds": [
+      "byk-src-bem",
+      "byk-src-mrta",
+      "byk-src-bma-map",
+      "byk-src-sac-bang"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+    "geometryPath": "../../boundaries/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.geojson",
+    "geometrySha256": "898c801060c29f0791fbf39903ef8c57a6ddc14fa6fdc48d2c8e6b54b4e1870c",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.485319,
+      13.766817,
+      100.507279,
+      13.790582
+    ],
+    "bboxWSEN": [
+      100.485319,
+      13.766817,
+      100.507279,
+      13.790582
+    ],
+    "centroid": {
+      "lon": 100.494743,
+      "lat": 13.777083,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "REGENERATE_REQUIRED",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Registry status is REGENERATE_REQUIRED.",
+    "The tested station point is outside the supplied line by approximately 151 m and is not an anchor."
+  ]
+}

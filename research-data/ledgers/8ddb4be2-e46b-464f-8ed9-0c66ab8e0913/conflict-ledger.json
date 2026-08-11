@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+  "conflicts": [
+    {
+      "conflictId": "deves-conflict-south-name",
+      "topic": "broad Thewet versus product-defined south cell",
+      "positions": [
+        {
+          "sourceIds": [
+            "deves-src-sac-community",
+            "deves-src-finearts-history",
+            "deves-src-chula-thesis"
+          ],
+          "statement": "institutional sources use broad Thewet"
+        },
+        {
+          "sourceIds": [],
+          "statement": "the dataset adds a South qualifier without an opened authority definition"
+        }
+      ],
+      "resolution": "Do not make the qualifier a public fact; field-check signs and local usage and obtain a product naming decision.",
+      "status": "unresolved_field_semantics"
+    },
+    {
+      "conflictId": "deves-conflict-history-present",
+      "topic": "historic market development versus present frontage",
+      "positions": [
+        {
+          "sourceIds": [
+            "deves-src-finearts-history"
+          ],
+          "statement": "historical publication traces the market/road/water network"
+        },
+        {
+          "sourceIds": [
+            "deves-src-rmutp-workshop"
+          ],
+          "statement": "dated university activity shows a contemporary institutional layer"
+        }
+      ],
+      "resolution": "Keep historical and dated-present layers separate; require a current field inventory before any route.",
+      "status": "resolved_by_time_grain"
+    },
+    {
+      "conflictId": "deves-conflict-traffic",
+      "topic": "dated traffic count versus current pedestrian advice",
+      "positions": [
+        {
+          "sourceIds": [
+            "deves-src-bma-traffic"
+          ],
+          "statement": "official observation is limited to September 2022"
+        }
+      ],
+      "resolution": "Use it to select survey points, never to promise present safety or ease.",
+      "status": "resolved_as_field_task"
+    }
+  ]
+}

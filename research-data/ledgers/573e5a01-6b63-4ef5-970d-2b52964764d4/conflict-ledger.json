@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "573e5a01-6b63-4ef5-970d-2b52964764d4",
+  "conflicts": [
+    {
+      "conflictId": "kao-conflict-open-banner",
+      "topic": "former-zoo closure versus stale platform banner",
+      "positions": [
+        {
+          "sourceIds": [
+            "kao-src-commons-category"
+          ],
+          "statement": "category metadata records closure on 30 September 2018"
+        },
+        {
+          "sourceIds": [
+            "kao-src-wongnai"
+          ],
+          "statement": "platform page presents a current-style open banner while visible reviews are from 2018"
+        }
+      ],
+      "resolution": "Treat Wongnai as stale counter-signal; do not publish present opening/access state without an authoritative current source.",
+      "status": "omit_pending"
+    },
+    {
+      "conflictId": "kao-conflict-two-sites",
+      "topic": "former Bangkok site versus Khlong 6 replacement project",
+      "positions": [
+        {
+          "sourceIds": [
+            "kao-src-prd-newzoo-2024"
+          ],
+          "statement": "official account locates replacement project at Khlong 6, Pathum Thani"
+        },
+        {
+          "sourceIds": [
+            "kao-src-zpo-history",
+            "kao-src-commons-category"
+          ],
+          "statement": "historic Khao Din/Dusit Zoo is the Bangkok site"
+        }
+      ],
+      "resolution": "Keep the two geographies separate in every claim and map.",
+      "status": "resolved_geographically"
+    },
+    {
+      "conflictId": "kao-conflict-opening-forecast",
+      "topic": "older versus newer project opening forecasts",
+      "positions": [
+        {
+          "sourceIds": [
+            "kao-src-prd-newzoo-2024"
+          ],
+          "statement": "older account expected initial opening 2569/full 2571"
+        },
+        {
+          "sourceIds": [
+            "kao-src-prd-progress-2025"
+          ],
+          "statement": "newer update forecasts partial opening 2570"
+        }
+      ],
+      "resolution": "Use only the newer dated forecast with “expected” language; never present it as an achieved opening.",
+      "status": "resolved_with_newer_forecast_cap"
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 17,
+    "attemptedCount": 17,
+    "openedAttemptCount": 10,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 10,
+    "openedResultRecordCount": 10,
+    "linkedSourceCount": 7,
+    "sourceLedgerCount": 7,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sang-hee-r1-01",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-operator-schedule; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en",
+              "finalUrl": "https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-operator-schedule",
+              "candidateIds": [
+                "sgh-cand-3",
+                "sgh-cand-4",
+                "sgh-cand-5",
+                "sgh-cand-12"
+              ],
+              "claimIds": [
+                "sgh-claim-schedule-cap",
+                "sgh-claim-synthesis"
+              ],
+              "title": "Chao Phraya Express Boat schedule",
+              "publisher": "Chao Phraya Express Boat",
+              "evidenceLocator": "schedule effective 24 June 2026; orange daily and other services by weekday on the opened page",
+              "independenceGroup": "chaophraya_express_boat_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-02",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://www.chaophrayaexpressboat.com/directory?lang=en",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-operator-directory; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chaophrayaexpressboat.com/directory?lang=en",
+              "finalUrl": "https://www.chaophrayaexpressboat.com/directory?lang=en",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-operator-directory",
+              "candidateIds": [
+                "sgh-cand-1",
+                "sgh-cand-2",
+                "sgh-cand-12"
+              ],
+              "claimIds": [
+                "sgh-claim-two-names",
+                "sgh-claim-operator-directory",
+                "sgh-claim-synthesis"
+              ],
+              "title": "Chao Phraya Express Boat directory",
+              "publisher": "Chao Phraya Express Boat",
+              "evidenceLocator": "directory row Krung Thon Bridge (Sang Hee)",
+              "independenceGroup": "chaophraya_express_boat_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-03",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://www.otp.go.th/post/view/5604",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-otp-reopen; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.otp.go.th/post/view/5604",
+              "finalUrl": "https://www.otp.go.th/post/view/5604",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-otp-reopen",
+              "candidateIds": [
+                "sgh-cand-6"
+              ],
+              "claimIds": [
+                "sgh-claim-reopening-history",
+                "sgh-claim-synthesis"
+              ],
+              "title": "เปิดใช้ท่าเรือสะพานกรุงธนด้านเหนืออีกครั้ง",
+              "publisher": "สำนักงานนโยบายและแผนการขนส่งและจราจร",
+              "evidenceLocator": "24 February 2022 reopening notice for north-side pier",
+              "independenceGroup": "otp_pier_reopening_notice",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-04",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://md.go.th/wp-content/uploads/2023/05/PDF%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B8%AA%E0%B8%A1%E0%B8%9A%E0%B8%B9%E0%B8%A3%E0%B8%93%E0%B9%8C-%E0%B8%9E%E0%B8%B6%E0%B8%87%E0%B8%9E%E0%B8%AD%E0%B9%83%E0%B8%88%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD2566.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-marine-survey; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://md.go.th/wp-content/uploads/2023/05/PDF%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B8%AA%E0%B8%A1%E0%B8%9A%E0%B8%B9%E0%B8%A3%E0%B8%93%E0%B9%8C-%E0%B8%9E%E0%B8%B6%E0%B8%87%E0%B8%9E%E0%B8%AD%E0%B9%83%E0%B8%88%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD2566.pdf",
+              "finalUrl": "https://md.go.th/wp-content/uploads/2023/05/PDF%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B8%AA%E0%B8%A1%E0%B8%9A%E0%B8%B9%E0%B8%A3%E0%B8%93%E0%B9%8C-%E0%B8%9E%E0%B8%B6%E0%B8%87%E0%B8%9E%E0%B8%AD%E0%B9%83%E0%B8%88%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD2566.pdf",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-marine-survey",
+              "candidateIds": [
+                "sgh-cand-7",
+                "sgh-cand-8"
+              ],
+              "claimIds": [
+                "sgh-claim-survey",
+                "sgh-claim-synthesis"
+              ],
+              "title": "รายงานสำรวจความพึงพอใจผู้ใช้ท่าเรือ 2566",
+              "publisher": "กรมเจ้าท่า",
+              "evidenceLocator": "P30 row: ท่าสะพานกรุงธน (ท่าซังฮี้) (ด้านใต้), n=2 and scored items",
+              "independenceGroup": "marine_department_pier_survey_2023",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-05",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://www.thaipbs.or.th/news/content/342507",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-thaipbs-disruption; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/news/content/342507",
+              "finalUrl": "https://www.thaipbs.or.th/news/content/342507",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-thaipbs-disruption",
+              "candidateIds": [
+                "sgh-cand-9"
+              ],
+              "claimIds": [],
+              "title": "ปิดการจราจรทางน้ำชั่วคราวระหว่างการฝึกขบวนพยุหยาตราทางชลมารค",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "30 July 2024 temporary closure report",
+              "independenceGroup": "thai_pbs_river_news_2024",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-06",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-07",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"Krung Thon pier 2025 monthly repair\" Marine Department",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact 2025 monthly Krung Thon repair line was recovered; no current repair or completion claim is made.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r1-08",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"Bang Phlat old plan\" BMA district PDF",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Unreadable exact result rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5-receipt-09-01",
+              "resultUrl": "https://webportal.bangkok.go.th/upload/user/00000052/plan/pattanaket/row3/blangpad.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/upload/user/00000052/plan/pattanaket/row3/blangpad.pdf",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact PDF fetch failed; district context was not reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "sang-hee-r2-01",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://www.royalriverhotel.com/surrounding/29/",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-hotel-discovery; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.royalriverhotel.com/surrounding/29/",
+              "finalUrl": "https://www.royalriverhotel.com/surrounding/29/",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-hotel-discovery",
+              "candidateIds": [
+                "sgh-cand-10"
+              ],
+              "claimIds": [],
+              "title": "N16 Krung Thon Bridge pier",
+              "publisher": "Royal River Hotel",
+              "evidenceLocator": "commercial surrounding page calls pier N16 and describes a five-minute hotel walk",
+              "independenceGroup": "royal_river_hotel_commercial",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sang-hee-r3-01",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable exact readable result was retained; no review, hour, route or coordinate claim is reconstructed.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r3-02",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "An attraction-style result was rejected because it could not govern pier operations.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/attractions/krung-thon-bridge",
+              "finalUrl": "https://www.wongnai.com/attractions/krung-thon-bridge",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Tourism/place discovery does not establish pier service, bank or access.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r3-03",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r3-04",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r3-05",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r3-06",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"ซังฮี้ Sang Hee Krung Thon Bridge\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Search surfaced older bridge/pier videos but no exact readable result was retained for a factual claim.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sang-hee-r4_5-01",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "https://commons.wikimedia.org/wiki/File%3AKrung_Thong_Bridge_05499.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sgh-src-commons-2009; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKrung_Thong_Bridge_05499.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKrung_Thong_Bridge_05499.jpg",
+              "disposition": "selected_source",
+              "sourceId": "sgh-src-commons-2009",
+              "candidateIds": [
+                "sgh-cand-11"
+              ],
+              "claimIds": [],
+              "title": "Krung Thong Bridge 05499.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "file page: 8 January 2009, dsin_travel, 1280×960, CC BY 2.0; exact original reopened and visually inspected",
+              "independenceGroup": "wikimedia_commons_file_krung_thon_05499",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sang-hee-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sang-hee-r4_5-02",
+          "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+          "query": "\"Krung Thon Bridge alternate 2019\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact alternate page reopened and rejected; selected hero uses a different exact file.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5-receipt-10-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKrung_Thon_Bridge_%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B8%98%E0%B8%99_%28%E0%B8%8B%E0%B8%B1%E0%B8%87%E0%B8%AE%E0%B8%B5%E0%B9%89%29_by_Trisorn_Triboon_1111_09.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKrung_Thon_Bridge_%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B8%98%E0%B8%99_%28%E0%B8%8B%E0%B8%B1%E0%B8%87%E0%B8%AE%E0%B8%B5%E0%B9%89%29_by_Trisorn_Triboon_1111_09.jpg",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Rights and pixels were readable, but camera location and night-scene story fit were unresolved.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 17,
+    "executedQueryAttempts": 17,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 17,
+    "openedCanonicalSources": 7,
+    "independentOriginGroups": 6,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 11,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no visit CTA",
+      "no step-free promise",
+      "no bridge-walk recommendation"
+    ],
+    "unresolvedGaps": [
+      "exact N-number and route for intended trip",
+      "boarding side and return side",
+      "crossing, ramps, surfaces and staff assistance",
+      "weather and suspension plan",
+      "last return and alternative exit"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "17 strict relational receipt rows and 10 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

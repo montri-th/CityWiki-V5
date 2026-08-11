@@ -1,0 +1,405 @@
+{
+  "locale": {
+    "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+    "rank": 77,
+    "slug": "bang-ken-srt",
+    "name": {
+      "th": "บางเขน SRT",
+      "en": "Bang Ken SRT"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "bang-ken-srt-primitive-01",
+      "name": "หน้าสถานีบางเขนยืนยันจุดตัดกำแพงเพชร 6–งามวงศ์วาน แต่ข้อมูลปี 2565ไม่รับรองทางเข้าวันนี้",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_station_date_cap",
+      "sourceIds": [
+        "bksrt-src-bangkhen"
+      ],
+      "claimIds": [
+        "bksrt-claim-bangkhen"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound station_date_cap editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-02",
+      "name": "สถานีวัดเสมียนนารีอยู่คนละจุดในลาดยาว จตุจักร แม้จะอยู่บนแนวเดียวกัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_separate_station",
+      "sourceIds": [
+        "bksrt-src-wat"
+      ],
+      "claimIds": [
+        "bksrt-claim-wat"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound separate_station editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-03",
+      "name": "ผังเส้นทางปัจจุบันวางวัดเสมียนนารีก่อนบางเขน—ชื่อทั้งสองจึงไม่ใช่ทางเข้าเดียวกัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_operator_sequence",
+      "sourceIds": [
+        "bksrt-src-route"
+      ],
+      "claimIds": [
+        "bksrt-claim-route"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound operator_sequence editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-04",
+      "name": "MOCA ระบุที่อยู่กำแพงเพชร 6 ของตนเอง เป็นสถาบันอีกแห่ง ไม่ใช่ขอบเขตสถานี",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_institution_threshold",
+      "sourceIds": [
+        "bksrt-src-moca"
+      ],
+      "claimIds": [
+        "bksrt-claim-moca"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound institution_threshold editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-05",
+      "name": "หน้ามหาวิทยาลัยระบุ “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” ส่วนหน้าสถานีปี 2565 ระบุประตู 7 และ 8 ไปวิทยาเขต—เป็นความสัมพันธ์ที่มีต้นทาง ไม่ใช่ขอบเขตเดียวกัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_institution_collision",
+      "sourceIds": [
+        "bksrt-src-campus",
+        "bksrt-src-bangkhen"
+      ],
+      "claimIds": [
+        "bksrt-claim-campus"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound institution_collision editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-06",
+      "name": "SRT ช่วยชี้ว่ากำลังพูดเรื่องรถไฟ แต่ยังไม่บอกว่าหมายถึงอาคารสถานี ชานชาลา หรือพื้นที่รอบสถานี",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_suffix_scope",
+      "sourceIds": [
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-route",
+        "bksrt-src-moca",
+        "bksrt-src-campus"
+      ],
+      "claimIds": [
+        "bksrt-claim-gap"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound suffix_scope editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-07",
+      "name": "Bang Ken ในชุดข้อมูลกับ Bang Khen ของผู้ให้บริการต้องผูกด้วยชื่อสถานีเต็ม ไม่ใช่เดาว่าเป็นพื้นที่เดียวกัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_spelling_resolution",
+      "sourceIds": [
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-route",
+        "bksrt-src-moca",
+        "bksrt-src-campus"
+      ],
+      "claimIds": [
+        "bksrt-claim-bangkhen",
+        "bksrt-claim-gap"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound spelling_resolution editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-08",
+      "name": "พิพิธภัณฑ์ มหาวิทยาลัย และสถานีมีผู้ดูแลคนละราย แม้ใช้ถนนเส้นเดียวกันหรือมีทางออกสถานีอ้างถึงสถาบัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_stewardship",
+      "sourceIds": [
+        "bksrt-src-moca",
+        "bksrt-src-campus",
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-route"
+      ],
+      "claimIds": [
+        "bksrt-claim-moca",
+        "bksrt-claim-campus",
+        "bksrt-claim-gap"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound stewardship editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-09",
+      "name": "เริ่มจากข้อเท็จจริงเล็กแต่ตัดสินใจได้: แผนผังผู้ให้บริการแยกวัดเสมียนนารีกับบางเขนเป็นคนละสถานี",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_bksrt-spine-two-stations",
+      "sourceIds": [
+        "bksrt-src-route",
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat"
+      ],
+      "claimIds": [
+        "bksrt-claim-route",
+        "bksrt-claim-bangkhen",
+        "bksrt-claim-wat"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for bksrt-spine-two-stations; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-10",
+      "name": "อ่านถนนกำแพงเพชร 6 เป็นแนวที่มีสถานีและสถาบันหลายแห่ง โดยไม่ทำให้แนวถนนเป็นพื้นที่ชื่อ Bang Ken SRT",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_bksrt-spine-corridor",
+      "sourceIds": [
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-moca"
+      ],
+      "claimIds": [
+        "bksrt-claim-bangkhen",
+        "bksrt-claim-wat",
+        "bksrt-claim-moca"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for bksrt-spine-corridor; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-11",
+      "name": "ให้คำต่อท้าย SRT จำกัดคำถามไปที่รถไฟ แต่ยังต้องเลือกระหว่างตัวสถานี พื้นที่รับส่ง และบริเวณรอบสถานี",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_bksrt-spine-suffix",
+      "sourceIds": [
+        "bksrt-src-route",
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-moca",
+        "bksrt-src-campus"
+      ],
+      "claimIds": [
+        "bksrt-claim-route",
+        "bksrt-claim-gap"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for bksrt-spine-suffix; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "bang-ken-srt-primitive-12",
+      "name": "Unresolved owner-and-grain decision boundary",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "decision_boundary",
+      "sourceIds": [
+        "bksrt-src-bangkhen",
+        "bksrt-src-wat",
+        "bksrt-src-route",
+        "bksrt-src-moca",
+        "bksrt-src-campus"
+      ],
+      "claimIds": [
+        "bksrt-claim-bangkhen",
+        "bksrt-claim-wat",
+        "bksrt-claim-route",
+        "bksrt-claim-moca",
+        "bksrt-claim-campus",
+        "bksrt-claim-gap"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Records the editorial decision that blocks route, duration and access promises.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/3b120005-eb97-4244-b635-579c3abdfaa6/candidate-ledger.json"
+  }
+}

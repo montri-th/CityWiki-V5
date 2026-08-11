@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+  "claims": [
+    {
+      "claimId": "wac-claim-road-grain",
+      "atomicClaim": "แผนของสำนักงานเขตใช้วชิรธรรมสาธิตเป็นชื่อถนนสุขุมวิท 101/1 ขณะที่ระเบียนอื่นใช้ชื่อนี้ในที่อยู่สถาบันและซอยย่อย จึงยังไม่ใช่ชื่อพื้นที่เดียวที่มีขอบเขตชัด",
+      "publicWording": "แผนของสำนักงานเขตใช้วชิรธรรมสาธิตเป็นชื่อถนนสุขุมวิท 101/1 ขณะที่ระเบียนอื่นใช้ชื่อนี้ในที่อยู่สถาบันและซอยย่อย จึงยังไม่ใช่ชื่อพื้นที่เดียวที่มีขอบเขตชัด",
+      "claimType": "road_and_address_grain",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road-name context"
+        },
+        {
+          "sourceId": "wac-src-library",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institutional address"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "road and address records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "name usage only; no unified entity",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wac-claim-institutions",
+      "atomicClaim": "ชื่อเดียวกันสัมพันธ์กับห้องสมุดเพื่อการเรียนรู้และวัดวชิรธรรมสาธิตวรวิหารซึ่งเป็นคนละสถาบัน การอยู่บนแนวถนนเดียวกันไม่ได้ทำให้เป็นสถานที่เดียวกัน",
+      "publicWording": "ชื่อเดียวกันสัมพันธ์กับห้องสมุดเพื่อการเรียนรู้และวัดวชิรธรรมสาธิตวรวิหารซึ่งเป็นคนละสถาบัน การอยู่บนแนวถนนเดียวกันไม่ได้ทำให้เป็นสถานที่เดียวกัน",
+      "claimType": "institution_collision",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-library",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "library entity"
+        },
+        {
+          "sourceId": "wac-src-onab",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "temple entity"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two institutions",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "entity distinction; no access implication",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wac-claim-temple-event",
+      "atomicClaim": "ระเบียนปี 2569 บันทึกกิจกรรมตามวันที่ที่วัดวชิรธรรมสาธิตวรวิหาร ข้อมูลนี้กล่าวถึงวัดและเหตุการณ์นั้น ไม่ใช่เวลาเปิดถาวรหรือจังหวะของพื้นที่โดยรอบ",
+      "publicWording": "ระเบียนปี 2569 บันทึกกิจกรรมตามวันที่ที่วัดวชิรธรรมสาธิตวรวิหาร ข้อมูลนี้กล่าวถึงวัดและเหตุการณ์นั้น ไม่ใช่เวลาเปิดถาวรหรือจังหวะของพื้นที่โดยรอบ",
+      "claimType": "dated_temple_activity",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-temple-project",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated activity rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one temple event",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated activity only; no permanent access",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wac-claim-roadwork-cap",
+      "atomicClaim": "สำนักงานเขตมีรายการปรับปรุงซอยแยกวชิรธรรมสาธิต 21 แต่ชื่อรายการยังไม่บอกว่างานอยู่ตรงใด เสร็จแล้วหรือยัง หรือว่าทางเท้า การระบายน้ำ และการผ่านในวันนี้เป็นอย่างไร",
+      "publicWording": "สำนักงานเขตมีรายการปรับปรุงซอยแยกวชิรธรรมสาธิต 21 แต่ชื่อรายการยังไม่บอกว่างานอยู่ตรงใด เสร็จแล้วหรือยัง หรือว่าทางเท้า การระบายน้ำ และการผ่านในวันนี้เป็นอย่างไร",
+      "claimType": "current_project_lead",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-procurement",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named contract/index item"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "branch-soi project lead",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project discovery only; no condition claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wac-claim-market-plurality",
+      "atomicClaim": "ระเบียนกรุงเทพมหานครแยกชื่อตลาดตามที่อยู่วชิรธรรมสาธิต 70 และ 76 แสดงว่าชื่อถนนถูกใช้กับกิจการหลายจุด แต่ข้อมูลตลาดไม่ควรถูกนำไปนิยามคนทั้งพื้นที่หรือความปลอดภัย",
+      "publicWording": "ระเบียนกรุงเทพมหานครแยกชื่อตลาดตามที่อยู่วชิรธรรมสาธิต 70 และ 76 แสดงว่าชื่อถนนถูกใช้กับกิจการหลายจุด แต่ข้อมูลตลาดไม่ควรถูกนำไปนิยามคนทั้งพื้นที่หรือความปลอดภัย",
+      "claimType": "market_address_plurality",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-market-monitor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate market records"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "separate market/address points",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "address plurality only; no operation, safety or identity claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wac-claim-synthesis",
+      "atomicClaim": "วชิรธรรมสาธิตใช้เป็นทั้งชื่อถนนและส่วนหนึ่งของชื่อสถาบัน วัด ห้องสมุด และที่อยู่ตลาดหลายแห่ง จึงต้องระบุปลายทางให้เต็มก่อนเลือกจุดนัด ทางเข้า ทางไปกลับ หรือกติกาของสถานที่นั้น",
+      "publicWording": "วชิรธรรมสาธิตใช้เป็นทั้งชื่อถนนและส่วนหนึ่งของชื่อสถาบัน วัด ห้องสมุด และที่อยู่ตลาดหลายแห่ง จึงต้องระบุปลายทางให้เต็มก่อนเลือกจุดนัด ทางเข้า ทางไปกลับ หรือกติกาของสถานที่นั้น",
+      "claimType": "entity_resolution_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wac-src-plan",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "road grain"
+        },
+        {
+          "sourceId": "wac-src-library",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "library point"
+        },
+        {
+          "sourceId": "wac-src-temple-project",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "temple referent"
+        },
+        {
+          "sourceId": "wac-src-market-monitor",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "market points"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution agenda only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

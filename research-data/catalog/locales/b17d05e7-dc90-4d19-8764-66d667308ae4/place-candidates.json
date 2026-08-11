@@ -1,0 +1,409 @@
+{
+  "locale": {
+    "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+    "rank": 55,
+    "slug": "krung-thep-aphiwat-central-terminal",
+    "name": {
+      "th": "สถานีกลางกรุงเทพอภิวัฒน์",
+      "en": "Krung Thep Aphiwat Central Terminal"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "kta-cand-terminal-core",
+      "name": "โถงสถานีกลางกรุงเทพอภิวัฒน์",
+      "candidateClass": "terminal_core",
+      "basket": "identity",
+      "sourceIds": [
+        "kta-src-srt-faq",
+        "kta-src-srtet-station"
+      ],
+      "coordinates": {
+        "lat": 13.80482,
+        "lon": 100.53992,
+        "source": "official terminal identity cross-checked against the reference polygon",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "establish the multi-system decision space",
+      "visitorUse": "arrive early and confirm system before following signs",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 30.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-ticket-board",
+      "name": "ตั๋วและกระดานประกาศขบวน",
+      "candidateClass": "live_decision_interface",
+      "basket": "departure",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ],
+      "coordinates": {
+        "lat": 13.80491,
+        "lon": 100.5402,
+        "source": "terminal concourse reference point; exact board can change",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "replace memorised platform advice with a live decision",
+      "visitorUse": "confirm train, platform and boarding zone from same-day information",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 6.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-red-line",
+      "name": "จุดตัดสินใจรถไฟสายสีแดง",
+      "candidateClass": "network_branch_interface",
+      "basket": "suburban_rail",
+      "sourceIds": [
+        "kta-src-srtet-current",
+        "kta-src-srtet-station"
+      ],
+      "coordinates": {
+        "lat": 13.80469,
+        "lon": 100.54048,
+        "source": "operator station context within terminal footprint",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "separate Rangsit and Taling Chan branch intent",
+      "visitorUse": "check branch destination before fare gate",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 30.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-mrt-bl11",
+      "name": "ทางเชื่อม MRT บางซื่อ BL11",
+      "candidateClass": "cross_system_transfer",
+      "basket": "mrt_transfer",
+      "sourceIds": [
+        "kta-src-mrta-blue",
+        "kta-src-bem-bl11"
+      ],
+      "coordinates": {
+        "lat": 13.80356,
+        "lon": 100.54012,
+        "source": "operator station identity and entrance cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "make the system boundary visible",
+      "visitorUse": "follow BL11/Bang Sue signs, not an assumed platform number",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 40.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-meeting-point",
+      "name": "จุดนัดหมายที่ระบุระบบ–ชั้น–จุดสังเกต",
+      "candidateClass": "coordination_primitive",
+      "basket": "meeting",
+      "sourceIds": [
+        "kta-src-srtet-station"
+      ],
+      "coordinates": {
+        "lat": 13.8051,
+        "lon": 100.54005,
+        "source": "planning primitive located within the terminal footprint",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "turn building scale into a practical rendezvous rule",
+      "visitorUse": "send a three-part meeting description and screenshot",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 29,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-return-decision",
+      "name": "จุดตัดสินใจขากลับก่อนเข้าประตูค่าโดยสาร",
+      "candidateClass": "return_primitive",
+      "basket": "return",
+      "sourceIds": [
+        "kta-src-srtet-current",
+        "kta-src-bem-bl11"
+      ],
+      "coordinates": {
+        "lat": 13.80442,
+        "lon": 100.54031,
+        "source": "network-interface planning point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "give the reader a reversible decision",
+      "visitorUse": "confirm next system and branch before committing",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 24.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-mrt-lift",
+      "name": "จุดลิฟต์ตามหน้า BEM",
+      "candidateClass": "access_facility",
+      "basket": "access",
+      "sourceIds": [
+        "kta-src-bem-bl11"
+      ],
+      "coordinates": {
+        "lat": 13.80347,
+        "lon": 100.54028,
+        "source": "operator-listed facility context; exact entrance must be checked live",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "accessibility is an operational check, not a decorative icon",
+      "visitorUse": "check lift state before relying on the route",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 60.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-area-d",
+      "name": "โถง Area D",
+      "candidateClass": "wayfinding_zone",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "kta-src-commons-concourse",
+        "kta-src-srt-faq"
+      ],
+      "coordinates": {
+        "lat": 13.80502,
+        "lon": 100.53966,
+        "source": "exact Commons depiction and terminal footprint cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "show that zones matter inside the terminal",
+      "visitorUse": "use zone labels as secondary orientation, never as a permanent departure promise",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 64.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-bus-interface",
+      "name": "แนวเชื่อมต่อรถโดยสาร",
+      "candidateClass": "surface_transfer_lead",
+      "basket": "surface_transfer",
+      "sourceIds": [
+        "kta-src-gazette-bus"
+      ],
+      "coordinates": {
+        "lat": 13.80534,
+        "lon": 100.54102,
+        "source": "regulatory endpoint context; exact stop intentionally not asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "show a possible surface layer without promising service",
+      "visitorUse": "verify operator, stop and frequency on the day",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 58.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-bang-sue-junction",
+      "name": "สถานีรถไฟชุมทางบางซื่อ",
+      "candidateClass": "same_name_confusion",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ],
+      "coordinates": {
+        "lat": 13.80405,
+        "lon": 100.54232,
+        "source": "same-name entity cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "prevent wrong-station assumptions",
+      "visitorUse": "do not substitute this name for the central terminal without checking the ticket",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 241.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-hua-lamphong",
+      "name": "สถานีกรุงเทพ (หัวลำโพง)",
+      "candidateClass": "controlled_spillover_confusion",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "kta-src-srt-faq"
+      ],
+      "coordinates": {
+        "lat": 13.73794,
+        "lon": 100.51666,
+        "source": "official service distinction; outside reference boundary",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "contrast only in text, never as a route anchor",
+      "visitorUse": "read the station name on the ticket",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 7029.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kta-cand-staff-help",
+      "name": "เจ้าหน้าที่ของระบบที่คุณกำลังใช้",
+      "candidateClass": "human_service_layer",
+      "basket": "assistance",
+      "sourceIds": [
+        "kta-src-srtet-townhall",
+        "kta-src-srt-faq"
+      ],
+      "coordinates": {
+        "lat": 13.80478,
+        "lon": 100.54013,
+        "source": "terminal planning primitive; no person-specific location asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "recognise staff as part of navigation",
+      "visitorUse": "ask the operator for the relevant system, not a generic nearby worker",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 7.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/b17d05e7-dc90-4d19-8764-66d667308ae4/candidate-ledger.json"
+  }
+}

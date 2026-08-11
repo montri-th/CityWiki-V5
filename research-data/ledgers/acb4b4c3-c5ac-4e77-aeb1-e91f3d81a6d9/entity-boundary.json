@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "acb4b4c3-c5ac-4e77-aeb1-e91f3d81a6d9",
+  "locale": {
+    "rank": 3,
+    "slug": "ta-chang",
+    "nameTh": "ท่าช้าง",
+    "nameEn": "Ta Chang",
+    "productEntityType": "locale_insight_reference_locale"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ท่าช้าง",
+    "preferredNameEn": "Ta Chang",
+    "aliases": [
+      "Ta Chang",
+      "Tha Chang",
+      "ท่าช้างวังหลวง",
+      "Tha Chang Wang Luang"
+    ],
+    "semanticFeature": "ย่านริมน้ำและจุดเปลี่ยนถ่ายการเดินทางบริเวณปลายถนนหน้าพระลาน–ถนนมหาราช ไม่ใช่เพียงโป๊ะเรือจุดเดียว",
+    "sameNameConfusions": [
+      {
+        "name": "Tha Chang Bar / ท่าช้างบางลำพู",
+        "resolution": "different nightlife business on Khao San Road",
+        "relation": "outside_do_not_include",
+        "evidenceSourceIds": [
+          "tc-src-wongnai-collision"
+        ]
+      },
+      {
+        "name": "Tha Tien",
+        "resolution": "different Chao Phraya pier and neighborhood south of the Grand Palace",
+        "relation": "outside_do_not_include",
+        "evidenceSourceIds": [
+          "tc-src-touristboat"
+        ]
+      }
+    ],
+    "status": "resolved",
+    "evidenceSourceIds": [
+      "tc-src-sac",
+      "tc-src-su-rattanakosin",
+      "tc-src-marine-port",
+      "tc-src-owner"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:acb4b4c3-c5ac-4e77-aeb1-e91f3d81a6d9",
+    "geometryPath": "../../boundaries/acb4b4c3-c5ac-4e77-aeb1-e91f3d81a6d9.geojson",
+    "geometrySha256": "1880691da1b589ee47c2c5737ed47d83cacfad4f1134d843470d345cd1253680",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.488285,
+      13.746359,
+      100.495369,
+      13.761293
+    ],
+    "bboxWSEN": [
+      100.488285,
+      13.746359,
+      100.495369,
+      13.761293
+    ],
+    "centroid": {
+      "lon": 100.491156,
+      "lat": 13.755266,
+      "inside": true
+    },
+    "inventoryCopiedExactly": true,
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "REFERENCE_ONLY_CURRENT_BOUNDARY",
+    "topologyPassed": true,
+    "workingCrs": "EPSG:4326",
+    "crsStatus": "inferred_owner_accepted_not_generator_declared",
+    "sourceBoundaryStatus": "current",
+    "sourceRegistryOperationalStatus": "READY"
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight reference boundary for story scope, discovery and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "public access or route"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "zero selected anchors in this cohort"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold, property rights or collective place identity."
+  ]
+}

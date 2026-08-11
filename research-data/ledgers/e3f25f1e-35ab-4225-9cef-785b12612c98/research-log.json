@@ -1,0 +1,2550 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "roundId": "R1",
+          "query": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+              "finalUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.srt_outbound_2026",
+              "candidateIds": [
+                "kts.cand.halt",
+                "kts.cand.live_matrix",
+                "kts.cand.ticketing_note"
+              ],
+              "claimIds": [
+                "kts.claim.halt_identity_sequence",
+                "kts.claim.live_matrix_shell",
+                "kts.claim.cached_sparse_pattern",
+                "kts.claim.ticketing_note"
+              ],
+              "title": "SRT Timetable Matrix — Wongwian Yai–Mahachai outbound",
+              "publisher": "State Railway of Thailand",
+              "evidenceLocator": "Canonical page reopened 2026-08-09 and exposed the dynamic timetable shell plus “Update: 2026”; the indexed row/times seen in the pilot cache were not visible in the fresh open.",
+              "independenceGroup": "state_railway_of_thailand",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.srt_outbound_2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-01",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th&trip=2",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th&trip=2",
+              "finalUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th&trip=2",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.srt_inbound_2026",
+              "candidateIds": [
+                "kts.cand.live_matrix"
+              ],
+              "claimIds": [
+                "kts.claim.live_matrix_shell",
+                "kts.claim.cached_sparse_pattern"
+              ],
+              "title": "SRT Timetable Matrix — Mahachai–Wongwian Yai inbound",
+              "publisher": "State Railway of Thailand",
+              "evidenceLocator": "Canonical page reopened 2026-08-09 and exposed the dynamic timetable shell plus “Update: 2026”; the indexed row/times seen in the pilot cache were not visible in the fresh open.",
+              "independenceGroup": "state_railway_of_thailand",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.srt_inbound_2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-02",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://ttsview.railway.co.th/SRT_Schedule2022.php?line=5&ln=th&trip=2",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://ttsview.railway.co.th/SRT_Schedule2022.php?line=5&ln=th&trip=2",
+              "finalUrl": "https://ttsview.railway.co.th/SRT_Schedule2022.php?line=5&ln=th&trip=2",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.srt_legacy_2022",
+              "candidateIds": [
+                "kts.cand.halt"
+              ],
+              "claimIds": [
+                "kts.claim.halt_identity_sequence"
+              ],
+              "title": "กำหนดเวลาเดินรถ - สายวงเวียนใหญ่ - มหาชัย",
+              "publisher": "State Railway of Thailand",
+              "evidenceLocator": "Legacy operator URL confirms the same inbound sequence and carries a recheck-with-station warning.",
+              "independenceGroup": "state_railway_of_thailand",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.srt_legacy_2022; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-03",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.bts.co.th/btsroutes/btsroutes.pdf?funnel_id=WP_1000033&funnel_source=content_article",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf?funnel_id=WP_1000033&funnel_source=content_article",
+              "finalUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf?funnel_id=WP_1000033&funnel_source=content_article",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bts_map",
+              "candidateIds": [
+                "kts.cand.bts_wutthakat"
+              ],
+              "claimIds": [
+                "kts.claim.bts_separate_labels"
+              ],
+              "title": "BTS SkyTrain Route Map",
+              "publisher": "BTS SkyTrain",
+              "evidenceLocator": "One-page operator map labels BTS Wutthakat S11 and separately labels Wutthakat Train Stop in the wider transport network.",
+              "independenceGroup": "bts_operator_map",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-04-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bts_map; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-04",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.bts.co.th/library/system-structuer.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/library/system-structuer.html",
+              "finalUrl": "https://www.bts.co.th/library/system-structuer.html",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bts_structure",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Structure and Stations : Routes",
+              "publisher": "BTS SkyTrain",
+              "evidenceLocator": "Operator description says the Silom Line extension follows Ratchaphruek through the Wutthakat intersection on elevated viaduct.",
+              "independenceGroup": "bts_operator_structure",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-05-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bts_structure; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-05",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.bts.co.th/eng/suggestion/suggestion-02.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/eng/suggestion/suggestion-02.html",
+              "finalUrl": "https://www.bts.co.th/eng/suggestion/suggestion-02.html",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bts_lift",
+              "candidateIds": [
+                "kts.cand.bts_lift"
+              ],
+              "claimIds": [
+                "kts.claim.bts_lift"
+              ],
+              "title": "BTS suggestion — elevator use",
+              "publisher": "BTS SkyTrain",
+              "evidenceLocator": "Operator guidance specifically instructs Wutthakat passengers to use arrow buttons to contact BTS staff for elevator access.",
+              "independenceGroup": "bts_operator_accessibility",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-06-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bts_lift; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-06",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.bts.co.th/routemap.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/routemap.html",
+              "finalUrl": "https://www.bts.co.th/routemap.html",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bts_route",
+              "candidateIds": [
+                "kts.cand.bts_wutthakat"
+              ],
+              "claimIds": [],
+              "title": "BTS Route Map",
+              "publisher": "BTS SkyTrain",
+              "evidenceLocator": "Current operator route/fare interface identifies Wutthakat as S11 on the Silom Line.",
+              "independenceGroup": "bts_operator_route_interface",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-07-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bts_route; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-07",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.finearts.go.th/archae/view/54674",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.finearts.go.th/archae/view/54674",
+              "finalUrl": "https://www.finearts.go.th/archae/view/54674",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.finearts_ratcha",
+              "candidateIds": [
+                "kts.cand.wat_ratcha"
+              ],
+              "claimIds": [
+                "kts.claim.wat_ratcha_khlong"
+              ],
+              "title": "กองโบราณคดี - วัดราชโอรสาราม",
+              "publisher": "Fine Arts Department",
+              "evidenceLocator": "Official history and architectural/site description of Wat Ratcha Orasaram, including its relation to Khlong Dan and Khlong Bang Wa.",
+              "independenceGroup": "fine_arts_wat_ratcha",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-08-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.finearts_ratcha; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-08",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.finearts.go.th/infofa/view/63257-%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%B6%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.finearts.go.th/infofa/view/63257-%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%B6%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3",
+              "finalUrl": "https://www.finearts.go.th/infofa/view/63257-%E0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%B6%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.finearts_inscriptions",
+              "candidateIds": [
+                "kts.cand.wat_ratcha",
+                "kts.cand.medicinal_inscriptions"
+              ],
+              "claimIds": [
+                "kts.claim.medicinal_inscriptions"
+              ],
+              "title": "จารึกตำรายาวัดราชโอรสารามราชวรวิหาร",
+              "publisher": "Fine Arts Department",
+              "evidenceLocator": "Fine Arts record identifies medicinal-recipe inscriptions at Wat Ratcha Orasaram.",
+              "independenceGroup": "fine_arts_inscriptions",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-09-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.finearts_inscriptions; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-09",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://3dheritage.finearts.go.th/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://3dheritage.finearts.go.th/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/",
+              "finalUrl": "https://3dheritage.finearts.go.th/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.finearts_wat_sai",
+              "candidateIds": [
+                "kts.cand.wat_sai"
+              ],
+              "claimIds": [
+                "kts.claim.wat_sai_waterway"
+              ],
+              "title": "3D Heritage — วัดไทร",
+              "publisher": "Fine Arts Department",
+              "evidenceLocator": "Fine Arts 3D Heritage record identifies Wat Sai and documents its Khlong Dan water-route and heritage context.",
+              "independenceGroup": "fine_arts_3d_wat_sai",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-10-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.finearts_wat_sai; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-10",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21326/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21326/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+              "finalUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21326/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.health29_history",
+              "candidateIds": [
+                "kts.cand.health29_history"
+              ],
+              "claimIds": [
+                "kts.claim.health29_history"
+              ],
+              "title": "ประวัติความเป็นมา — ศูนย์บริการสาธารณสุข 29 ช่วง นุชเนตร",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "BMA page gives address 27/21 Wutthakat near Soi 49, Bang Kho; records opening as a สุขศาลา in 1949, renaming in 1960, and operation in a rebuilt six-storey building since 9 Nov 2003.",
+              "independenceGroup": "bma_health_center_29_history",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-11-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.health29_history; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-11",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21350/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21350/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99",
+              "finalUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/21350/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.health29_school",
+              "candidateIds": [
+                "kts.cand.health_outreach"
+              ],
+              "claimIds": [
+                "kts.claim.health_outreach"
+              ],
+              "title": "งานอนามัยโรงเรียน — ศูนย์บริการสาธารณสุข 29",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "Current BMA service page describes school-health outreach, food sanitation with Chom Thong district, food-handler checks, mosquito surveys and home visits.",
+              "independenceGroup": "bma_health_center_29_school_work",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-12-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.health29_school; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-12",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/healthcenter29/page/sub/31882/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/0/info/474814/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/31882/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/0/info/474814/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3",
+              "finalUrl": "https://webportal.bangkok.go.th/healthcenter29/page/sub/31882/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3/0/info/474814/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.health29_wat_sai_branch",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "สาขาวัดไทร — ศูนย์บริการสาธารณสุข 29",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "BMA page identifies the Wat Sai branch of Health Center 29 and gives the Wutthakat 49 address context.",
+              "independenceGroup": "bma_health_center_29_wat_sai_branch",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-13-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.health29_wat_sai_branch; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-13",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/chomthong/page/sub/18566/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/chomthong/page/sub/18566/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87",
+              "finalUrl": "https://webportal.bangkok.go.th/chomthong/page/sub/18566/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_community_list",
+              "candidateIds": [
+                "kts.cand.communities"
+              ],
+              "claimIds": [
+                "kts.claim.community_inventory"
+              ],
+              "title": "ชุมชนในเขตจอมทอง",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "BMA list records 48 Chom Thong communities and 11 in Bang Kho, including Rim Khlong Bang Kho, Wutthakat 46 and Wat Nang Nong.",
+              "independenceGroup": "bma_chom_thong_community_inventory",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-14-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_community_list; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-14",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50360000&PSTATUS3=0&r=site%2Findexprojreportlist3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50360000&PSTATUS3=0&r=site%2Findexprojreportlist3",
+              "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50360000&PSTATUS3=0&r=site%2Findexprojreportlist3",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_monitor_current",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ระบบติดตามโครงการ กทม. — เขตจอมทอง ปี 2569",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "Current BMA district monitor exposes dated 2026 project/activity rows, including school-lunch monitoring, and indexes district service work such as food support, older-person programming and drainage.",
+              "independenceGroup": "bma_chom_thong_monitor_2026",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-15-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_monitor_current; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-15",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=11000000&PSTATUS=1&_tog1149016d=all&r=site%2Findexprojlist1",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=11000000&PSTATUS=1&_tog1149016d=all&r=site%2Findexprojlist1",
+              "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=11000000&PSTATUS=1&_tog1149016d=all&r=site%2Findexprojlist1",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_canal_dredging",
+              "candidateIds": [
+                "kts.cand.canal_project"
+              ],
+              "claimIds": [
+                "kts.claim.canal_project"
+              ],
+              "title": "ระบบติดตามโครงการ กทม. — ขุดลอกคลองบางค้อ",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "2026 project row names dredging Khlong Bang Kho from Khlong Bang Sakae to Khlong Dan; displayed 80%, budget 4,006,000 baht, work begun, last activity 17 Apr 2026.",
+              "independenceGroup": "bma_khlong_bang_kho_dredging_2026",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-16-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_canal_dredging; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-16",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://policy.bangkok.go.th/checkintraffy/frontend/web/index.php?Traffyfondue25692Search%5Bdistrict%5D=%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87&Traffyfondue25692Search%5Bowner_type%5D=%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95&r=traffyfondue25692%2Findex&sort=state",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/checkintraffy/frontend/web/index.php?Traffyfondue25692Search%5Bdistrict%5D=%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87&Traffyfondue25692Search%5Bowner_type%5D=%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95&r=traffyfondue25692%2Findex&sort=state",
+              "finalUrl": "https://policy.bangkok.go.th/checkintraffy/frontend/web/index.php?Traffyfondue25692Search%5Bdistrict%5D=%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87&Traffyfondue25692Search%5Bowner_type%5D=%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87_%E0%B9%80%E0%B8%82%E0%B8%95&r=traffyfondue25692%2Findex&sort=state",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_lighting_complaint",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ติดตาม Traffy Fondue — ไฟฟ้าส่องสว่าง เขตจอมทอง",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "Dated record 30 Sep 2025 reports four failed LED lamps on a bridge by the named temple area at Wutthakat 42; last activity 1 Oct 2025 and status forwarded/new in the opened snapshot.",
+              "independenceGroup": "bma_traffy_lighting_2025",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-17-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_lighting_complaint; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-17",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=54881&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=54881&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=54881&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_youth_story",
+              "candidateIds": [
+                "kts.cand.youth_story"
+              ],
+              "claimIds": [
+                "kts.claim.youth_story"
+              ],
+              "title": "กิจกรรมเยาวชนเล่าเรื่องเส้นทางคลอง เขตจอมทอง",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "BMA activity dated 21 Jun 2025 records more than 30 young participants from Wat Nang Nong and Wat Sai schools and communities including Rim Khlong Bang Kho learning to interpret a boat route through temples, communities and local shops.",
+              "independenceGroup": "bma_youth_storytelling_2025",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-18-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_youth_story; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-18",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/map%202564/1035%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/map%202564/1035%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/map%202564/1035%20%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_district_map",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "แผนที่เขตจอมทอง 2564",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "Official BMA district map supplies administrative and named-feature context for Chom Thong/Bang Kho.",
+              "independenceGroup": "bma_chom_thong_map_2021",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-19-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_district_map; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-19",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.bma_tourism_study",
+              "candidateIds": [
+                "kts.cand.tourism_boundary_caution"
+              ],
+              "claimIds": [
+                "kts.claim.tourism_boundary_caution"
+              ],
+              "title": "การศึกษาย่านหรือชุมชนเพื่อการท่องเที่ยวฝั่งตะวันตกของกรุงเทพมหานคร",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "September 2024 BMA study lists a Wat Ratcha Orasaram tourism area and explicitly says tourism-district boundaries could not be defined precisely.",
+              "independenceGroup": "bma_tourism_study_2024",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-20-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.bma_tourism_study; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-20",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/khlongsarn/page/sub/25917",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/khlongsarn/page/sub/25917",
+              "finalUrl": "https://webportal.bangkok.go.th/khlongsarn/page/sub/25917",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.khlongsan_admin",
+              "candidateIds": [
+                "kts.cand.same_name_khlongsan"
+              ],
+              "claimIds": [
+                "kts.claim.same_name_resolution"
+              ],
+              "title": "ข้อมูลแขวงคลองต้นไทร เขตคลองสาน",
+              "publisher": "Bangkok Metropolitan Administration",
+              "evidenceLocator": "Official Khlong San page documents the same-name Khlong Ton Sai administrative geography west of the Chao Phraya.",
+              "independenceGroup": "bma_khlong_san_admin",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-21-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.khlongsan_admin; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-21",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://www.dailynews.co.th/news/5081466/",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.dailynews.co.th/news/5081466/",
+              "finalUrl": "https://www.dailynews.co.th/news/5081466/",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.dailynews_rail_walkway_2025",
+              "candidateIds": [
+                "kts.cand.rail_walkway"
+              ],
+              "claimIds": [
+                "kts.claim.rail_walkway_conflict"
+              ],
+              "title": "SRT asks asphalt work between Wutthakat and Khlong Ton Sai to stop — 4 Sep 2025",
+              "publisher": "Daily News",
+              "evidenceLocator": "Opened lines 347–354: dated 4 Sep 2025; reports SRT said asphalt work at km 4/17–5/1 was unauthorized and could endanger railway operations.",
+              "independenceGroup": "srt_railside_asphalt_statement_2025_09_04",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-22-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.dailynews_rail_walkway_2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-22",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R1",
+          "query": "https://mgronline.com/business/detail/9680000084571",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://mgronline.com/business/detail/9680000084571",
+              "finalUrl": "https://mgronline.com/business/detail/9680000084571",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.mgr_rail_walkway_2025",
+              "candidateIds": [
+                "kts.cand.rail_walkway"
+              ],
+              "claimIds": [
+                "kts.claim.rail_walkway_conflict"
+              ],
+              "title": "Manager Online report on Wutthakat–Khlong Ton Sai rail-asphalt dispute",
+              "publisher": "Manager Online",
+              "evidenceLocator": "Canonical page reopened 2026-08-09; headline and report concern the same unauthorized asphalt work and SRT warning.",
+              "independenceGroup": "srt_railside_asphalt_statement_2025_09_04",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-23-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.mgr_rail_walkway_2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R1-23",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open academic, archive and community context",
+      "language": "th-en",
+      "attempts": [
+        {
+          "roundId": "R2",
+          "query": "https://so01.tci-thaijo.org/index.php/ajnu/article/view/252437",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so01.tci-thaijo.org/index.php/ajnu/article/view/252437",
+              "finalUrl": "https://so01.tci-thaijo.org/index.php/ajnu/article/view/252437",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.ajnu_corridor",
+              "candidateIds": [
+                "kts.cand.corridor_study"
+              ],
+              "claimIds": [
+                "kts.claim.corridor_study"
+              ],
+              "title": "แนวทางการพัฒนาพื้นที่ตามแนวรถไฟวงเวียนใหญ่–มหาชัย",
+              "publisher": "Art and Architecture Journal, Naresuan University",
+              "evidenceLocator": "Peer-reviewed institutional article, published 28 Dec 2023, studies the corridor including Wutthakat, Khlong Ton Sai, Chom Thong, Wat Sai and Wat Sing through secondary research and onsite survey; notes vacant spaces, dispersed cycle facilities and many canals; proposals explicitly need further impact study.",
+              "independenceGroup": "ajnu_corridor_study_2023",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.ajnu_corridor; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-01",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R2",
+          "query": "https://wikicommunity.sac.or.th/community/1796",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/1796",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/1796",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.sac_khlongsan",
+              "candidateIds": [
+                "kts.cand.same_name_khlongsan"
+              ],
+              "claimIds": [
+                "kts.claim.same_name_resolution"
+              ],
+              "title": "ชุมชนคลองต้นไทร เขตคลองสาน",
+              "publisher": "Princess Maha Chakri Sirindhorn Anthropology Centre",
+              "evidenceLocator": "Institutional community profile concerns Khlong Ton Sai in Khlong San and confirms the search collision.",
+              "independenceGroup": "sac_khlong_san_community",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.sac_khlongsan; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-02",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R2",
+          "query": "https://sociallab.kmutt.ac.th/uploads/excise/35/1730192130a.pdf",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://sociallab.kmutt.ac.th/uploads/excise/35/1730192130a.pdf",
+              "finalUrl": "https://sociallab.kmutt.ac.th/uploads/excise/35/1730192130a.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.kmutt_chom_thong_settlement_history",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประวัติการตั้งถิ่นฐาน และสถานที่สำคัญ เขตจอมทอง (ย่านจอมทอง–คลองบางขุนเทียน)",
+              "publisher": "KMUTT Social Lab / Arsom Silp Institute",
+              "evidenceLocator": "Opened PDF lines 27–35, 126–180: describes Khlong Dan/Sanam Chai relations, rail/market history and the shift toward road-based settlement.",
+              "independenceGroup": "kmutt_arsom_silp_chom_thong_history",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.kmutt_chom_thong_settlement_history; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-03",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R2",
+          "query": "https://urbancreature.co/chom-thong/",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://urbancreature.co/chom-thong/",
+              "finalUrl": "https://urbancreature.co/chom-thong/",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.urban_creature_chom_thong_2023",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Urban Eyes 33/50 เขตจอมทอง",
+              "publisher": "Urban Creature",
+              "evidenceLocator": "Opened lines 75–109: dated photo observations at Wat Sai floating-market area and other Chom Thong locations.",
+              "independenceGroup": "urban_creature_chom_thong_2023",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-04-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.urban_creature_chom_thong_2023; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-04",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R2",
+          "query": "https://wikicommunity.sac.or.th/community/1394",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/1394",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/1394",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.wikicommunity_wat_nang_2024",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "วัดหนังราชวรวิหาร — WikiCommunity",
+              "publisher": "Princess Maha Chakri Sirindhorn Anthropology Centre WikiCommunity",
+              "evidenceLocator": "Opened lines 77–130: contributor/date, name วัดหนัง, address/coordinates, and a distinction among Wat Nang, Wat Nang Nong and Wat Ratcha Orasaram.",
+              "independenceGroup": "sac_wikicommunity_wat_nang_2024",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-05-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.wikicommunity_wat_nang_2024; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R2-05",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "record discovery outcomes without promoting map, review or social snippets",
+      "language": "th-en",
+      "attempts": [
+        {
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Wutthakat_BTS_Station_20230728-1.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Wutthakat_BTS_Station_20230728-1.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Wutthakat_BTS_Station_20230728-1.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.commons_bts_wutthakat",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Wutthakat BTS Station 20230728-1.jpg",
+              "publisher": "Wikimedia Commons contributors",
+              "evidenceLocator": "Commons file page records own-work creator Suikotei, CC BY-SA 4.0, and 2880×2160 original dimensions.",
+              "independenceGroup": "commons_commons_bts_wutthakat",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.commons_bts_wutthakat; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-01",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Wat_Ratcha_Orasaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_2019_22.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Wat_Ratcha_Orasaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_2019_22.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Wat_Ratcha_Orasaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B9%82%E0%B8%AD%E0%B8%A3%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_2019_22.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.commons_wat_ratcha",
+              "candidateIds": [
+                "kts.cand.wat_ratcha"
+              ],
+              "claimIds": [
+                "kts.claim.wat_ratcha_spillover"
+              ],
+              "title": "File:Wat Ratcha Orasaram วัดราชโอรสาราม 2019 22.jpg",
+              "publisher": "Wikimedia Commons contributors",
+              "evidenceLocator": "Commons file page records own-work creator Chainwit., CC BY-SA 4.0, and 4032×3024 original dimensions.",
+              "independenceGroup": "commons_commons_wat_ratcha",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.commons_wat_ratcha; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-02",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(20).jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(20).jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(20).jpg",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.commons_wat_nang_nong",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:วัดนางนองวรวิหาร เขตจอมทอง กรุงเทพมหานคร (20).jpg",
+              "publisher": "Wikimedia Commons contributors",
+              "evidenceLocator": "Commons file page records own-work creator กสิณธร ราชโอรส, CC BY-SA 4.0, and 4592×3448 original dimensions.",
+              "independenceGroup": "commons_commons_wat_nang_nong",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.commons_wat_nang_nong; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-03",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).JPG",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).JPG",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A3_%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).JPG",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.commons_wat_sai",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:วัดไทร เขตจอมทอง กรุงเทพมหานคร (2).JPG",
+              "publisher": "Wikimedia Commons contributors",
+              "evidenceLocator": "Commons file page records own-work creator กสิณธร ราชโอรส, CC BY-SA 4.0, and 3216×4288 original dimensions.",
+              "independenceGroup": "commons_commons_wat_sai",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-04-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.commons_wat_sai; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-04",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.commons_khlong_dan",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:(2023) คลองด่าน กรุงเทพมหานคร (2).jpg",
+              "publisher": "Wikimedia Commons contributors",
+              "evidenceLocator": "Commons file page records own-work creator กสิณธร ราชโอรส, CC BY-SA 4.0, and 3448×4592 original dimensions.",
+              "independenceGroup": "commons_commons_khlong_dan",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-05-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.commons_khlong_dan; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R4.5-05",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "record discovery outcomes without promoting map, review or social snippets",
+      "language": "th-en",
+      "attempts": [
+        {
+          "roundId": "R3",
+          "query": "https://www.wikidata.org/wiki/Q13015613",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q13015613",
+              "finalUrl": "https://www.wikidata.org/wiki/Q13015613",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.wikidata_halt",
+              "candidateIds": [
+                "kts.cand.halt"
+              ],
+              "claimIds": [
+                "kts.claim.halt_coordinate_containment"
+              ],
+              "title": "Khlong Ton Sai railway station — Wikidata coordinate seed",
+              "publisher": "Wikidata contributors",
+              "evidenceLocator": "Opened coordinate statement: 13°42′25″N, 100°28′11″E (13.706944, 100.469722); item also names Bang Kho and adjacent rail stops, with weak/imported references.",
+              "independenceGroup": "wikidata_khlong_ton_sai_halt",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.wikidata_halt; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-01",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "https://www.wikidata.org/wiki/Q137785620",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q137785620",
+              "finalUrl": "https://www.wikidata.org/wiki/Q137785620",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.wikidata_wutthakat_halt",
+              "candidateIds": [],
+              "claimIds": [
+                "kts.claim.wutthakat_outside"
+              ],
+              "title": "Wutthakat railway halt — Wikidata coordinate seed",
+              "publisher": "Wikidata contributors",
+              "evidenceLocator": "Opened coordinate statement: 13°42′45.122″N, 100°28′21.533″E (13.712534, 100.472648).",
+              "independenceGroup": "wikidata_wutthakat_halt",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.wikidata_wutthakat_halt; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-02",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "https://www.wikidata.org/wiki/Q1519293",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q1519293",
+              "finalUrl": "https://www.wikidata.org/wiki/Q1519293",
+              "disposition": "selected_source",
+              "sourceId": "kts.src.wikidata_wat_ratcha",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Wat Ratcha-orasaram — Wikidata coordinate seed",
+              "publisher": "Wikidata contributors",
+              "evidenceLocator": "Opened coordinate statement 13°42′8″N, 100°27′54″E and multiple English aliases; item has weak location referencing.",
+              "independenceGroup": "wikidata_wat_ratcha",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kts.src.wikidata_wat_ratcha; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-03",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-04",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-05",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-06",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-07",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-08",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-09",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ Klong Ton Sai-South\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-10",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "roundId": "R3",
+          "query": "\"คลองต้นไทรใต้ exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/node/4659143529",
+              "finalUrl": "https://www.openstreetmap.org/node/4659143529",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองต้นไทร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/way/375034558",
+              "finalUrl": "https://www.openstreetmap.org/way/375034558",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วันนางนองวรวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/way/377894779",
+              "finalUrl": "https://www.openstreetmap.org/way/377894779",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วัดมงคลวราราม (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/way/1193318048",
+              "finalUrl": "https://www.openstreetmap.org/way/1193318048",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/way/140488410",
+              "finalUrl": "https://www.openstreetmap.org/way/140488410",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/way/980128243",
+              "finalUrl": "https://www.openstreetmap.org/way/980128243",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/way/980128245",
+              "finalUrl": "https://www.openstreetmap.org/way/980128245",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/node/4659155415",
+              "finalUrl": "https://www.openstreetmap.org/node/4659155415",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "จอมทอง (outside_near_edge) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/30754512",
+              "finalUrl": "https://www.openstreetmap.org/way/30754512",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองบางค้อ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/30754806",
+              "finalUrl": "https://www.openstreetmap.org/way/30754806",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองต้นไทร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/way/830066273",
+              "finalUrl": "https://www.openstreetmap.org/way/830066273",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองบางค้อ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e3f25f1e-35ab-4225-9cef-785b12612c98-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/way/830066274",
+              "finalUrl": "https://www.openstreetmap.org/way/830066274",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองบางค้อ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary meaning or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records. Names, categories, operators and addresses remain discovery seeds with zero source, claim, route or identity promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "attemptId": "e3f25f1e-35ab-4225-9cef-785b12612c98-R3-11",
+          "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "retained public records only within their authority scope"
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_unavailable_or_opened",
+      "note": "dynamic material was never promoted without an inspectable canonical result"
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "used for the service, venue or institution governed by that operator"
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "findings kept at the study sample, date and geographic grain"
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_where_relevant",
+      "note": "dated context remains subordinate to owner and official records"
+    },
+    {
+      "channel": "news",
+      "status": "attempted_where_relevant",
+      "note": "dated events are not treated as permanent place character"
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_discovery_only",
+      "note": "map rows supplied search terms only"
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_discovery_only",
+      "note": "reviews did not govern current operation or whole-place meaning"
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "named community or institutional records retain their stated scope"
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_unavailable_or_discovery_only",
+      "note": "no anonymous post is sole support for a high-risk claim"
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_unavailable_or_discovery_only",
+      "note": "video snippets were not promoted as factual support"
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_where_relevant",
+      "note": "no image is selected in this cohort"
+    },
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "seeded questions and searches without becoming a public factual source"
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 44,
+    "executedQueryAttempts": 44,
+    "openedCanonicalSources": 36,
+    "resultRecords": 48,
+    "candidates": 17,
+    "claims": 21
+  },
+  "researchLazinessFailure": false,
+  "saturation": {
+    "reached": false,
+    "allAccessibleChannelsExhausted": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "reason": "Exact source openings and named-platform outcomes are represented at result level, while field access, owner answers and current conditions remain open."
+  },
+  "stopDecision": "Stop this deterministic rebuild after every retained source is linked and all named discovery channels are receipted; do not claim saturation.",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 44,
+    "attemptedCount": 44,
+    "openedAttemptCount": 37,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 48,
+    "openedResultRecordCount": 48,
+    "linkedSourceCount": 36,
+    "sourceLedgerCount": 36,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 17,
+    "linkedClaimCount": 21,
+    "countReconciliationPassed": true
+  }
+}

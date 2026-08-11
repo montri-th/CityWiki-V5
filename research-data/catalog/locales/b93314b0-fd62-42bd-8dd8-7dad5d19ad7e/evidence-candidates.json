@@ -1,0 +1,2405 @@
+{
+  "locale": {
+    "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+    "rank": 91,
+    "slug": "ladkrabang-30",
+    "name": {
+      "th": "ลาดกระบัง 30",
+      "en": "Ladkrabang 30"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json",
+    "researchLog": "research-data/ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json",
+    "claimLedger": "research-data/ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "lk30-src-bma-flood",
+      "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+      "title": "รายงานสถานการณ์น้ำท่วมถนน 3 พฤศจิกายน 2568",
+      "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อซอยลาดกระบัง 30/1 ในรายงานเหตุวันที่ 3 พฤศจิกายน 2568",
+        "en": "official use of Soi 30/1 at a road segment"
+      }
+    },
+    {
+      "id": "lk30-src-premier",
+      "publisher": "Premier Automation Center",
+      "title": "ติดต่อ Premier Automation Center",
+      "url": "https://www.premier-ac.co.th/contact/",
+      "sourceType": "grade_B__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ที่อยู่บนซอยลาดกระบัง 30 สายหลัก",
+        "en": "parent Soi 30 address usage"
+      }
+    },
+    {
+      "id": "lk30-src-toolsoutlet",
+      "publisher": "ToolsOutlet",
+      "title": "ติดต่อบริษัท ทูลส์เอาท์เล็ท จำกัด",
+      "url": "https://www.toolsoutlet.co.th/contact-us/",
+      "sourceType": "grade_B__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ที่อยู่บนซอยแยกลาดกระบัง 30/5",
+        "en": "branch Soi 30/5 address usage"
+      }
+    },
+    {
+      "id": "lk30-src-wongnai",
+      "publisher": "Wongnai",
+      "title": "Angthong Restaurant",
+      "url": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+      "sourceType": "grade_C__review_platform__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อซอยลาดกระบัง 30/1 ในที่อยู่ร้านหนึ่งแห่ง",
+        "en": "commercial use of branch Soi 30/1"
+      }
+    },
+    {
+      "id": "lk30-src-yellowpages",
+      "publisher": "Thailand YellowPages",
+      "title": "บริษัท ไฟเบอร์เทค จำกัด",
+      "url": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+      "sourceType": "grade_C__review_platform__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ที่อยู่ชื่อคล้ายกันในราชาเทวะ บางพลี สมุทรปราการ",
+        "en": "cross-jurisdiction same-label collision"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "lk30-claim-flood-date",
+      "claimText": "สำนักการระบายน้ำบันทึกเหตุวันที่ 3 พฤศจิกายน 2568 ที่ “ถนนลาดกระบัง ช่วง ซ.ลาดกระบัง 30/1” เหตุหนึ่งวันไม่บอกว่าน้ำท่วมซ้ำหรือสภาพวันนี้ หากฝนหนักควรเช็กประกาศปัจจุบันก่อนเดินทาง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-bma-flood"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lk30-claim-parent-soi",
+      "claimText": "Premier Automation ใช้ที่อยู่ “ซอยลาดกระบัง 30” ในแขวงและเขตลาดกระบัง นี่เป็นที่อยู่ของสถานประกอบการหนึ่งแห่ง ไม่ใช่ชื่อชุมชนหรือคำอนุญาตให้เข้า",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-premier"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lk30-claim-branch-305",
+      "claimText": "ToolsOutlet ใช้ที่อยู่ “ซอยลาดกระบัง 30/5” บนถนนลาดกระบัง เครื่องหมาย /5 หมายถึงแขนย่อยที่ต่างจากซอย 30 และข้อมูลติดต่อของพนักงานไม่จำเป็นต่อการหาปลายทาง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-toolsoutlet"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lk30-claim-branch-301",
+      "claimText": "ที่อยู่ของร้านหนึ่งบน Wongnai ใช้ “ลาดกระบัง ซอย 30/1” จึงควรอ่านเลข /1 เป็นแขนย่อย ไม่ใช้รีวิวหรือสถานะของร้านเดียวตัดสินคุณภาพและจังหวะของทั้งซอย",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-wongnai"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lk30-claim-samutprakan-collision",
+      "claimText": "Thailand YellowPages ยังแสดง “ซอยลาดกระบัง 30/1” คู่กับราชาเทวะ บางพลี สมุทรปราการ ถ้าที่อยู่มีเพียงเลขซอยเดียวกัน ควรเช็กแขวง เขต และจังหวัดให้ครบก่อนออกเดินทาง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-yellowpages"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "lk30-claim-unresolved",
+      "claimText": "ซอย 30, 30/1 และ 30/5 เป็นเลขที่อยู่คนละระดับ และชื่อ 30/1 ยังปรากฏในสมุทรปราการด้วย “ลาดกระบัง 30” อย่างเดียวจึงยังไม่พอ—ขอเลขแขน แขวง เขต และจังหวัดเต็มก่อนเดินทาง",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "lk30-src-premier",
+        "lk30-src-toolsoutlet",
+        "lk30-src-bma-flood",
+        "lk30-src-yellowpages"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e:id:lk30-src-bma-flood",
+      "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+      "sourceId": "lk30-src-bma-flood",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e\nlk30-src-bma-flood\nhttps://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+          "raw": {
+            "sourceId": "lk30-src-bma-flood",
+            "canonicalUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+            "title": "รายงานสถานการณ์น้ำท่วมถนน 3 พฤศจิกายน 2568",
+            "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal incident row and named road segment",
+            "evidenceLocator": "3 November 2025 row: Lat Krabang Road around Soi Lat Krabang 30/1, Lat Krabang district",
+            "geographicScope": "one dated segment around Soi 30/1",
+            "temporalScope": "dated 2025 incident only",
+            "independenceGroup": "bma_dds_flood_2030",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_incident_location"
+            ],
+            "supports": [
+              "official use of Soi 30/1 at a road segment"
+            ],
+            "limitations": [
+              "not a recurring flood, current safety condition or area boundary"
+            ],
+            "publishedDate": "2025-11-03",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+          "raw": {
+            "sourceId": "lk30-src-bma-flood",
+            "canonicalUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+            "title": "รายงานสถานการณ์น้ำท่วมถนน 3 พฤศจิกายน 2568",
+            "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal incident row and named road segment",
+            "evidenceLocator": "3 November 2025 row: Lat Krabang Road around Soi Lat Krabang 30/1, Lat Krabang district",
+            "geographicScope": "one dated segment around Soi 30/1",
+            "temporalScope": "dated 2025 incident only",
+            "independenceGroup": "bma_dds_flood_2030",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_incident_location"
+            ],
+            "supports": [
+              "official use of Soi 30/1 at a road segment"
+            ],
+            "limitations": [
+              "not a recurring flood, current safety condition or area boundary"
+            ],
+            "publishedDate": "2025-11-03",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+          "raw": {
+            "id": "lk30-src-bma-flood",
+            "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "title": "รายงานสถานการณ์น้ำท่วมถนน 3 พฤศจิกายน 2568",
+            "url": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อซอยลาดกระบัง 30/1 ในรายงานเหตุวันที่ 3 พฤศจิกายน 2568",
+              "en": "official use of Soi 30/1 at a road segment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e:id:lk30-src-premier",
+      "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+      "sourceId": "lk30-src-premier",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e\nlk30-src-premier\nhttps://www.premier-ac.co.th/contact/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.premier-ac.co.th/contact/",
+          "raw": {
+            "sourceId": "lk30-src-premier",
+            "canonicalUrl": "https://www.premier-ac.co.th/contact/",
+            "title": "ติดต่อ Premier Automation Center",
+            "publisher": "Premier Automation Center",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published office address wording",
+            "evidenceLocator": "address: 87 Soi Lat Krabang 30, Lat Krabang khwaeng and district, Bangkok",
+            "geographicScope": "one company address at parent Soi 30",
+            "temporalScope": "live contact page reopened 2026-08-10; operation not inferred",
+            "independenceGroup": "premier_automation_owner",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "self_reported_address_only"
+            ],
+            "supports": [
+              "parent Soi 30 address usage"
+            ],
+            "limitations": [
+              "not public access, hours, neighbourhood identity or route; contact details omitted"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.premier-ac.co.th/contact/",
+          "raw": {
+            "sourceId": "lk30-src-premier",
+            "canonicalUrl": "https://www.premier-ac.co.th/contact/",
+            "title": "ติดต่อ Premier Automation Center",
+            "publisher": "Premier Automation Center",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published office address wording",
+            "evidenceLocator": "address: 87 Soi Lat Krabang 30, Lat Krabang khwaeng and district, Bangkok",
+            "geographicScope": "one company address at parent Soi 30",
+            "temporalScope": "live contact page reopened 2026-08-10; operation not inferred",
+            "independenceGroup": "premier_automation_owner",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "self_reported_address_only"
+            ],
+            "supports": [
+              "parent Soi 30 address usage"
+            ],
+            "limitations": [
+              "not public access, hours, neighbourhood identity or route; contact details omitted"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.premier-ac.co.th/contact/",
+          "raw": {
+            "id": "lk30-src-premier",
+            "publisher": "Premier Automation Center",
+            "title": "ติดต่อ Premier Automation Center",
+            "url": "https://www.premier-ac.co.th/contact/",
+            "sourceType": "grade_B__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ที่อยู่บนซอยลาดกระบัง 30 สายหลัก",
+              "en": "parent Soi 30 address usage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e:id:lk30-src-toolsoutlet",
+      "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+      "sourceId": "lk30-src-toolsoutlet",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e\nlk30-src-toolsoutlet\nhttps://www.toolsoutlet.co.th/contact-us/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.toolsoutlet.co.th/contact-us/",
+          "raw": {
+            "sourceId": "lk30-src-toolsoutlet",
+            "canonicalUrl": "https://www.toolsoutlet.co.th/contact-us/",
+            "title": "ติดต่อบริษัท ทูลส์เอาท์เล็ท จำกัด",
+            "publisher": "ToolsOutlet",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published company address wording",
+            "evidenceLocator": "location block: 850/16 Soi Lat Krabang 30/5, Lat Krabang Road, Lat Krabang, Bangkok",
+            "geographicScope": "one company address at branch Soi 30/5",
+            "temporalScope": "live page reopened 2026-08-10; operation not inferred",
+            "independenceGroup": "toolsoutlet_owner",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "self_reported_address_only"
+            ],
+            "supports": [
+              "branch Soi 30/5 address usage"
+            ],
+            "limitations": [
+              "not public access, hours or wider place identity; phone and email omitted"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.toolsoutlet.co.th/contact-us/",
+          "raw": {
+            "sourceId": "lk30-src-toolsoutlet",
+            "canonicalUrl": "https://www.toolsoutlet.co.th/contact-us/",
+            "title": "ติดต่อบริษัท ทูลส์เอาท์เล็ท จำกัด",
+            "publisher": "ToolsOutlet",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published company address wording",
+            "evidenceLocator": "location block: 850/16 Soi Lat Krabang 30/5, Lat Krabang Road, Lat Krabang, Bangkok",
+            "geographicScope": "one company address at branch Soi 30/5",
+            "temporalScope": "live page reopened 2026-08-10; operation not inferred",
+            "independenceGroup": "toolsoutlet_owner",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "self_reported_address_only"
+            ],
+            "supports": [
+              "branch Soi 30/5 address usage"
+            ],
+            "limitations": [
+              "not public access, hours or wider place identity; phone and email omitted"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.toolsoutlet.co.th/contact-us/",
+          "raw": {
+            "id": "lk30-src-toolsoutlet",
+            "publisher": "ToolsOutlet",
+            "title": "ติดต่อบริษัท ทูลส์เอาท์เล็ท จำกัด",
+            "url": "https://www.toolsoutlet.co.th/contact-us/",
+            "sourceType": "grade_B__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ที่อยู่บนซอยแยกลาดกระบัง 30/5",
+              "en": "branch Soi 30/5 address usage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e:id:lk30-src-wongnai",
+      "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+      "sourceId": "lk30-src-wongnai",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e\nlk30-src-wongnai\nhttps://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+          "raw": {
+            "sourceId": "lk30-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+            "title": "Angthong Restaurant",
+            "publisher": "Wongnai",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "volatile commercial address-language discovery only",
+            "evidenceLocator": "listing address using Lat Krabang Soi 30/1",
+            "geographicScope": "one commercial listing address",
+            "temporalScope": "volatile listing reopened 2026-08-10; operation unverified",
+            "independenceGroup": "wongnai_3268582",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "address_discovery_only"
+            ],
+            "supports": [
+              "commercial use of branch Soi 30/1"
+            ],
+            "limitations": [
+              "not current operation, quality, hours, coordinate or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+          "raw": {
+            "sourceId": "lk30-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+            "title": "Angthong Restaurant",
+            "publisher": "Wongnai",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "volatile commercial address-language discovery only",
+            "evidenceLocator": "listing address using Lat Krabang Soi 30/1",
+            "geographicScope": "one commercial listing address",
+            "temporalScope": "volatile listing reopened 2026-08-10; operation unverified",
+            "independenceGroup": "wongnai_3268582",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "address_discovery_only"
+            ],
+            "supports": [
+              "commercial use of branch Soi 30/1"
+            ],
+            "limitations": [
+              "not current operation, quality, hours, coordinate or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+          "raw": {
+            "id": "lk30-src-wongnai",
+            "publisher": "Wongnai",
+            "title": "Angthong Restaurant",
+            "url": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+            "sourceType": "grade_C__review_platform__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อซอยลาดกระบัง 30/1 ในที่อยู่ร้านหนึ่งแห่ง",
+              "en": "commercial use of branch Soi 30/1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e:id:lk30-src-yellowpages",
+      "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+      "sourceId": "lk30-src-yellowpages",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e\nlk30-src-yellowpages\nhttps://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+          "raw": {
+            "sourceId": "lk30-src-yellowpages",
+            "canonicalUrl": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+            "title": "บริษัท ไฟเบอร์เทค จำกัด",
+            "publisher": "Thailand YellowPages",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "directory address-language counter-signal",
+            "evidenceLocator": "displayed address uses Soi Lat Krabang 30/1 with Racha Thewa, Bang Phli, Samut Prakan",
+            "geographicScope": "a same-name address record in Samut Prakan context",
+            "temporalScope": "volatile directory reopened 2026-08-10; entity and operation unverified",
+            "independenceGroup": "yellowpages_fibertech",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "wrong_geography_address_counter_signal"
+            ],
+            "supports": [
+              "cross-jurisdiction same-label collision"
+            ],
+            "limitations": [
+              "not coordinate truth, current operation, Bangkok target or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c15-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+          "raw": {
+            "sourceId": "lk30-src-yellowpages",
+            "canonicalUrl": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+            "title": "บริษัท ไฟเบอร์เทค จำกัด",
+            "publisher": "Thailand YellowPages",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "directory address-language counter-signal",
+            "evidenceLocator": "displayed address uses Soi Lat Krabang 30/1 with Racha Thewa, Bang Phli, Samut Prakan",
+            "geographicScope": "a same-name address record in Samut Prakan context",
+            "temporalScope": "volatile directory reopened 2026-08-10; entity and operation unverified",
+            "independenceGroup": "yellowpages_fibertech",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "wrong_geography_address_counter_signal"
+            ],
+            "supports": [
+              "cross-jurisdiction same-label collision"
+            ],
+            "limitations": [
+              "not coordinate truth, current operation, Bangkok target or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+          "raw": {
+            "id": "lk30-src-yellowpages",
+            "publisher": "Thailand YellowPages",
+            "title": "บริษัท ไฟเบอร์เทค จำกัด",
+            "url": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+            "sourceType": "grade_C__review_platform__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ที่อยู่ชื่อคล้ายกันในราชาเทวะ บางพลี สมุทรปราการ",
+              "en": "cross-jurisdiction same-label collision"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record \"ลาดกระบัง 30 Ladkrabang 30\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The structured context yielded no public-provenance fact beyond a search label and reference geometry; neither was used as historical or civic proof.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "ladkrabang-30-source-result-01",
+            "resultUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+            "finalUrl": "https://dds.bangkok.go.th/flood_report_search_result.php?floodid=2030",
+            "disposition": "selected_source",
+            "sourceId": "lk30-src-bma-flood",
+            "candidateIds": [
+              "ladkrabang-30-primitive-02",
+              "ladkrabang-30-primitive-11",
+              "ladkrabang-30-primitive-12"
+            ],
+            "claimIds": [
+              "lk30-claim-flood-date"
+            ],
+            "createdCandidateIds": [
+              "ladkrabang-30-primitive-02",
+              "ladkrabang-30-primitive-11",
+              "ladkrabang-30-primitive-12"
+            ],
+            "createdClaimIds": [
+              "lk30-claim-flood-date"
+            ],
+            "title": "รายงานสถานการณ์น้ำท่วมถนน 3 พฤศจิกายน 2568",
+            "publisher": "สำนักการระบายน้ำ กรุงเทพมหานคร",
+            "evidenceLocator": "3 November 2025 row: Lat Krabang Road around Soi Lat Krabang 30/1, Lat Krabang district",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://www.premier-ac.co.th/contact/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "ladkrabang-30-source-result-02",
+            "resultUrl": "https://www.premier-ac.co.th/contact/",
+            "finalUrl": "https://www.premier-ac.co.th/contact/",
+            "disposition": "selected_source",
+            "sourceId": "lk30-src-premier",
+            "candidateIds": [
+              "ladkrabang-30-primitive-03",
+              "ladkrabang-30-primitive-07",
+              "ladkrabang-30-primitive-08",
+              "ladkrabang-30-primitive-09",
+              "ladkrabang-30-primitive-10"
+            ],
+            "claimIds": [
+              "lk30-claim-parent-soi",
+              "lk30-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "ladkrabang-30-primitive-03",
+              "ladkrabang-30-primitive-07",
+              "ladkrabang-30-primitive-08",
+              "ladkrabang-30-primitive-09",
+              "ladkrabang-30-primitive-10"
+            ],
+            "createdClaimIds": [
+              "lk30-claim-parent-soi",
+              "lk30-claim-unresolved"
+            ],
+            "title": "ติดต่อ Premier Automation Center",
+            "publisher": "Premier Automation Center",
+            "evidenceLocator": "address: 87 Soi Lat Krabang 30, Lat Krabang khwaeng and district, Bangkok",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 5,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 5,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://www.toolsoutlet.co.th/contact-us/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "ladkrabang-30-source-result-03",
+            "resultUrl": "https://www.toolsoutlet.co.th/contact-us/",
+            "finalUrl": "https://www.toolsoutlet.co.th/contact-us/",
+            "disposition": "selected_source",
+            "sourceId": "lk30-src-toolsoutlet",
+            "candidateIds": [
+              "ladkrabang-30-primitive-01",
+              "ladkrabang-30-primitive-04"
+            ],
+            "claimIds": [
+              "lk30-claim-branch-305"
+            ],
+            "createdCandidateIds": [
+              "ladkrabang-30-primitive-01",
+              "ladkrabang-30-primitive-04"
+            ],
+            "createdClaimIds": [
+              "lk30-claim-branch-305"
+            ],
+            "title": "ติดต่อบริษัท ทูลส์เอาท์เล็ท จำกัด",
+            "publisher": "ToolsOutlet",
+            "evidenceLocator": "location block: 850/16 Soi Lat Krabang 30/5, Lat Krabang Road, Lat Krabang, Bangkok",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:go.th \"ลาดกระบัง 30 Ladkrabang 30\" additional official record",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page added a distinct claim within its authority scope.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page resolved the intended entity, current threshold, hours or end-to-end access.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" ข่าว 2568 2569",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current access, route or recurring-pattern claim.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" official social recent photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location; no image was carried forward.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "JSR Lat Krabang 30/5 exact owner page",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The optional owner candidate did not add a distinct canonically verified claim beyond the opened owner pages.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" site:ac.th OR site:tci-thaijo.org",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened academic origin changed the entity decision.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" long-form local editorial",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form page survived entity-grain and claim-cap review.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" local webboard account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with verifiable authorship and place grain was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable community account with verifiable date, authorship and scope was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "review_platform",
+        "query": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "ladkrabang-30-source-result-04",
+            "resultUrl": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+            "finalUrl": "https://www.wongnai.com/restaurants/3268582Qt-angthong-restaurant",
+            "disposition": "selected_source",
+            "sourceId": "lk30-src-wongnai",
+            "candidateIds": [
+              "ladkrabang-30-primitive-05"
+            ],
+            "claimIds": [
+              "lk30-claim-branch-301"
+            ],
+            "createdCandidateIds": [
+              "ladkrabang-30-primitive-05"
+            ],
+            "createdClaimIds": [
+              "lk30-claim-branch-301"
+            ],
+            "title": "Angthong Restaurant",
+            "publisher": "Wongnai",
+            "evidenceLocator": "listing address using Lat Krabang Soi 30/1",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "review_platform",
+        "query": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "ladkrabang-30-source-result-05",
+            "resultUrl": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+            "finalUrl": "https://www.yellowpages.co.th/profile/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B9%84%E0%B8%9F%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%97%E0%B8%84-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94-ulLAcX38",
+            "disposition": "selected_source",
+            "sourceId": "lk30-src-yellowpages",
+            "candidateIds": [
+              "ladkrabang-30-primitive-06"
+            ],
+            "claimIds": [
+              "lk30-claim-samutprakan-collision"
+            ],
+            "createdCandidateIds": [
+              "ladkrabang-30-primitive-06"
+            ],
+            "createdClaimIds": [
+              "lk30-claim-samutprakan-collision"
+            ],
+            "title": "บริษัท ไฟเบอร์เทค จำกัด",
+            "publisher": "Thailand YellowPages",
+            "evidenceLocator": "displayed address uses Soi Lat Krabang 30/1 with Racha Thewa, Bang Phli, Samut Prakan",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not provide a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours or access.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical Wongnai result added a claim beyond any explicitly opened listing already recorded for this place.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated post with sufficient entity scope and consent context was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated video suitable for a factual claim was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated video with independently verifiable place grain and claim scope was retained.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic social surface did not yield a stable canonical post with sufficient authorship, date and entity scope.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, coordinate, route or accessibility assertion.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" current entrance crossing toilet seating",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified an arrival, threshold, crossing, toilet, seating and return together.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/3/attempts/13",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Traveloka Lat Krabang 30 exact place page",
+        "channel": "review_platform",
+        "platform": "Traveloka",
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact page did not open canonically; snippets were excluded.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b93314b0-fd62-42bd-8dd8-7dad5d19ad7e/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "ladkrabang-30-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wikimedia Commons fresh media search",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact reusable original could be tied to the still-unresolved entity and verified camera point inside the reference geometry.",
+        "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record \"ลาดกระบัง 30 Ladkrabang 30\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The structured context yielded no public-provenance fact beyond a search label and reference geometry; neither was used as historical or civic proof."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "site:go.th \"ลาดกระบัง 30 Ladkrabang 30\" additional official record",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page added a distinct claim within its authority scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page resolved the intended entity, current threshold, hours or end-to-end access."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" site:ac.th OR site:tci-thaijo.org",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened academic origin changed the entity decision."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" long-form local editorial",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form page survived entity-grain and claim-cap review."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" ข่าว 2568 2569",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current access, route or recurring-pattern claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not provide a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours or access."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical Wongnai result added a claim beyond any explicitly opened listing already recorded for this place."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Governance and currentness could not be validated through the login/dynamic surface; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated post with sufficient entity scope and consent context was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical, dated video suitable for a factual claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated video with independently verifiable place grain and claim scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic social surface did not yield a stable canonical post with sufficient authorship, date and entity scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, coordinate, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" local webboard account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with verifiable authorship and place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable community account with verifiable date, authorship and scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" current entrance crossing toilet seating",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified an arrival, threshold, crossing, toilet, seating and return together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" Wikimedia Commons fresh media search",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact reusable original could be tied to the still-unresolved entity and verified camera point inside the reference geometry."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "\"ลาดกระบัง 30 Ladkrabang 30\" official social recent photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location; no image was carried forward."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "Traveloka Lat Krabang 30 exact place page",
+        "channel": "review_platform",
+        "platform": "Traveloka",
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact page did not open canonically; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c15-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "JSR Lat Krabang 30/5 exact owner page",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The optional owner candidate did not add a distinct canonically verified claim beyond the opened owner pages."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

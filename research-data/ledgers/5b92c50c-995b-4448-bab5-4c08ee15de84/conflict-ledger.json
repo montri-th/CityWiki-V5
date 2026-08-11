@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+  "conflicts": [
+    {
+      "conflictId": "pak-conflict-hours",
+      "dimension": "meaning of 24-hour operation",
+      "propositions": [
+        {
+          "sourceIds": [
+            "pak-src-am2026",
+            "pak-src-bem"
+          ],
+          "proposition": "Official visitor/operator pages describe a market active day and night/24 hours."
+        },
+        {
+          "sourceIds": [
+            "pak-src-bma-district"
+          ],
+          "proposition": "Operating times vary by seller/market component."
+        },
+        {
+          "sourceIds": [
+            "pak-src-market-organization"
+          ],
+          "proposition": "Contact page lists office hours."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Use 24-hour as system-level rhythm; state seller schedules vary; label office hours as office only.",
+      "rationale": "the apparent conflict disappears at correct grain",
+      "readerWording": "ตลาดมีชีวิตตลอดวัน แต่ร้านแต่ละรายไม่ได้เปิดพร้อมกัน และเวลาสำนักงานไม่ใช่เวลาตลาด",
+      "fieldTask": "recheck intended stop/market component on visit day"
+    },
+    {
+      "conflictId": "pak-conflict-largest",
+      "dimension": "market superlative",
+      "propositions": [
+        {
+          "sourceIds": [
+            "pak-src-bem"
+          ],
+          "proposition": "BEM calls it one of Thailand’s largest fresh markets."
+        },
+        {
+          "sourceIds": [
+            "pak-src-bma-district"
+          ],
+          "proposition": "BMA describes named component markets without a ranked superlative."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Omit all largest/biggest superlatives; identity and system matter more.",
+      "rationale": "no comparable current dataset and wording differs",
+      "readerWording": "ระบบตลาดสดและดอกไม้หลายส่วนใจกลางเมือง",
+      "fieldTask": "none; superlative unnecessary"
+    },
+    {
+      "conflictId": "pak-conflict-crowd-sales",
+      "dimension": "festival visual activity versus trader outcome",
+      "propositions": [
+        {
+          "sourceIds": [
+            "pak-src-thaipbs-valentine-2024"
+          ],
+          "proposition": "Valentine reporting shows visible market activity."
+        },
+        {
+          "sourceIds": [
+            "pak-src-thaitabloid-valentine-2026"
+          ],
+          "proposition": "2026 trader comments say sales did not rise with the crowd."
+        }
+      ],
+      "status": "publish_both_attributed",
+      "resolution": "Use as a dated counterpoint: crowd is not a sales metric.",
+      "rationale": "different years and outcomes; not truly comparable as a trend",
+      "readerWording": "เทศกาลทำให้ภาพตลาดคึกคัก แต่ผลต่อผู้ค้าไม่เหมือนกันทุกปี",
+      "fieldTask": "do not infer current sales"
+    },
+    {
+      "conflictId": "pak-conflict-wet-surface",
+      "dimension": "surface safety",
+      "propositions": [
+        {
+          "sourceIds": [
+            "pak-src-am2026"
+          ],
+          "proposition": "Official guide cautions wet/slippery floors 02:00–07:00."
+        },
+        {
+          "sourceIds": [],
+          "proposition": "No current field or owner-level accessibility audit was found."
+        }
+      ],
+      "status": "field_verify",
+      "resolution": "Keep out of publishable factual prose until field check; retain as planning caution in draft notes.",
+      "rationale": "high-risk safety/access claim has one guide source",
+      "readerWording": "เช็กสภาพพื้นและใส่รองเท้ายึดเกาะดีหากมาเช้ามืด",
+      "fieldTask": "field-audit wet surfaces, curb ramps and cart conflict by daypart"
+    }
+  ]
+}

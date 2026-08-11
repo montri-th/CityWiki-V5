@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d60c3fef-11aa-4fc6-9c30-137ba2493bfe",
+  "locale": {
+    "rank": 21,
+    "slug": "tha-pra",
+    "preferredNameTh": "ท่าพระ",
+    "preferredNameEn": "Tha Pra"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ท่าพระ",
+    "preferredNameEn": "Tha Pra",
+    "aliases": [
+      "ท่าพระ",
+      "Tha Phra",
+      "Tha Pra BL01"
+    ],
+    "semanticFeature": "station-and-intersection decision point whose reader value lies in choosing a side before descending",
+    "sameNameConfusions": [
+      "The station, road junction, district grain, temple and mall are different entities.",
+      "Station-installed access equipment is not end-to-end access."
+    ],
+    "status": "resolved_station_intersection_story_route_withheld",
+    "evidenceSourceIds": [
+      "tha-src-bem-station",
+      "tha-src-mrta",
+      "tha-src-police"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:d60c3fef-11aa-4fc6-9c30-137ba2493bfe",
+    "geometryPath": "../../boundaries/d60c3fef-11aa-4fc6-9c30-137ba2493bfe.geojson",
+    "geometrySha256": "e7d19e4df9e473fe2e848b74114e18f30296eeed0ad11f0348dc4b5d69e68133",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.464524,
+      13.722482,
+      100.485727,
+      13.743372
+    ],
+    "bboxWSEN": [
+      100.464524,
+      13.722482,
+      100.485727,
+      13.743372
+    ],
+    "centroid": {
+      "lon": 100.473216,
+      "lat": 13.730813,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The supplied line contains the station research point but does not define an administrative or lived neighbourhood boundary."
+  ]
+}

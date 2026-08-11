@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d60c3fef-11aa-4fc6-9c30-137ba2493bfe",
+  "claims": [
+    {
+      "claimId": "tha-claim-exits",
+      "atomicClaim": "หน้าสถานีของ BEM แยกท่าพระเป็นห้าทางออก โดยทางออก 1, 2A, 2B, 3 และ 4 ชี้ไปคนละฝั่งของถนนและคนละกลุ่มสถานที่",
+      "publicWording": "หน้าสถานีของ BEM แยกท่าพระเป็นห้าทางออก โดยทางออก 1, 2A, 2B, 3 และ 4 ชี้ไปคนละฝั่งของถนนและคนละกลุ่มสถานที่",
+      "claimType": "station_wayfinding",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tha-src-bem-station",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL01 exit list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BL01_station_exits",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "named exit orientation only",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tha-claim-facilities",
+      "atomicClaim": "BEM ระบุบันไดเลื่อนที่ทางออก 1, 2B, 3 และ 4 และระบุลิฟต์กับทางลาดที่ทางออก 1, 3 และ 4 รายการนี้ครอบคลุมอุปกรณ์ในสถานี ส่วนทางเท้าหลังประตูต้องดูแยกต่างหาก",
+      "publicWording": "BEM ระบุบันไดเลื่อนที่ทางออก 1, 2B, 3 และ 4 และระบุลิฟต์กับทางลาดที่ทางออก 1, 3 และ 4 รายการนี้ครอบคลุมอุปกรณ์ในสถานี ส่วนทางเท้าหลังประตูต้องดูแยกต่างหาก",
+      "claimType": "station_access_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tha-src-bem-station",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL01 facilities rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_installed_facilities",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station only; no end-to-end accessibility",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tha-claim-temple-distance",
+      "atomicClaim": "หน้าสถานที่ยอดนิยมของ BEM วางวัดท่าพระไว้ห่างทางออก 1 ประมาณ 500 เมตร ระยะนี้ไม่ได้บอกผิวทาง ทางข้าม เวลาเปิด หรือมารยาทการถ่ายภาพพิธี",
+      "publicWording": "หน้าสถานที่ยอดนิยมของ BEM วางวัดท่าพระไว้ห่างทางออก 1 ประมาณ 500 เมตร ระยะนี้ไม่ได้บอกผิวทาง ทางข้าม เวลาเปิด หรือมารยาทการถ่ายภาพพิธี",
+      "claimType": "operator_distance_with_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tha-src-bem-temple",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "approximately 500 m from exit 1"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator_described_station_to_temple_lead",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "distance lead only; practical and worship conditions unknown",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tha-claim-police-list",
+      "atomicClaim": "หน้าสถานีตำรวจนครบาลท่าพระลงวันที่บริบทประชากรเดือนเมษายน 2568 และเรียก MRT ท่าพระ วัดท่าพระ และวัดประดู่ฉิมพลีว่าเป็นสถานที่สำคัญในเขตรับผิดชอบ รายชื่อนี้ไม่ใช่เส้นทางท่องเที่ยว",
+      "publicWording": "หน้าสถานีตำรวจนครบาลท่าพระลงวันที่บริบทประชากรเดือนเมษายน 2568 และเรียก MRT ท่าพระ วัดท่าพระ และวัดประดู่ฉิมพลีว่าเป็นสถานที่สำคัญในเขตรับผิดชอบ รายชื่อนี้ไม่ใช่เส้นทางท่องเที่ยว",
+      "claimType": "dated_official_place_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tha-src-police",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "important-place list and April 2025 context"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "police_jurisdiction",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated place naming; no route endorsement",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tha-claim-luangpho-event",
+      "atomicClaim": "ข่าวสำนักงานเขตบางกอกใหญ่วันที่ 15 เมษายน 2565 บันทึกงานนมัสการ ปิดทอง และแห่ผ้าไตรถวายหลวงพ่อเกษรตามวันนั้น เหตุการณ์ชิ้นนี้ไม่ใช่ตารางพิธีประจำวันหรือสิทธิ์เข้าวัด",
+      "publicWording": "ข่าวสำนักงานเขตบางกอกใหญ่วันที่ 15 เมษายน 2565 บันทึกงานนมัสการ ปิดทอง และแห่ผ้าไตรถวายหลวงพ่อเกษรตามวันนั้น เหตุการณ์ชิ้นนี้ไม่ใช่ตารางพิธีประจำวันหรือสิทธิ์เข้าวัด",
+      "claimType": "dated_official_event",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tha-src-bma-luangpho-event",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "page heading and publication date"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single_bangkok_yai_district_event",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "event title and date only; no recurrence, opening or access promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tha-claim-decision",
+      "atomicClaim": "ท่าพระจึงเหมาะกับการเลือกหนึ่งฝั่งก่อนลง มากกว่าการพยายามเก็บตลาด วัด สำนักงานเขต และศูนย์การค้าในคราวเดียว",
+      "publicWording": "ท่าพระจึงเหมาะกับการเลือกหนึ่งฝั่งก่อนลง มากกว่าการพยายามเก็บตลาด วัด สำนักงานเขต และศูนย์การค้าในคราวเดียว",
+      "claimType": "evidence_bound_story_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tha-src-bem-station",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "exit list"
+        },
+        {
+          "sourceId": "tha-src-mrta",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "BL01 station inventory"
+        },
+        {
+          "sourceId": "tha-src-wongnai-mall",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "commercial-cluster discovery"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "station_decision_frame",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "editorial synthesis; no itinerary",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,3064 @@
+{
+  "locale": {
+    "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+    "rank": 62,
+    "slug": "uttayan-east",
+    "name": {
+      "th": "อุทยาน-ตะวันออก",
+      "en": "Uttayan-East"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json",
+    "researchLog": "research-data/ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json",
+    "claimLedger": "research-data/ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "ue-src-bma-road",
+      "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+      "title": "ถนนอุทยาน",
+      "url": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "สำนักงานเขตทวีวัฒนาอธิบายถนนอุทยานหรืออักษะตลอดแนวระหว่างพุทธมณฑลสาย 3 กับสาย 4",
+        "en": "Uttayan/Aksa road identity; whole-road Sai 3–Sai 4 frame"
+      }
+    },
+    {
+      "id": "ue-src-bma-maintenance",
+      "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+      "title": "จ้างเหมาเอกชนดูแลและบำรุงรักษาต้นไม้ถนนอุทยาน",
+      "url": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ประกาศงานดูแลต้นไม้ใช้ถนนอุทยานเป็นขอบเขตงานและระบุสำนักงานเขตที่ซอยอุทยาน 5",
+        "en": "BMA uses Uttayan Road as maintenance scope"
+      }
+    },
+    {
+      "id": "ue-src-chula",
+      "publisher": "Chulalongkorn University Unisearch",
+      "title": "โครงการปรับปรุงภูมิทัศน์ถนนอุทยาน",
+      "url": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "บทความโครงการภูมิทัศน์กล่าวถึงแนวถนนอุทยานจากสาย 4 ถึงสาย 3 ในช่วงเวลาหนึ่ง",
+        "en": "whole-road landscape design frame"
+      }
+    },
+    {
+      "id": "ue-src-policy",
+      "publisher": "กรุงเทพมหานคร",
+      "title": "โครงการปรับปรุงภูมิทัศน์บริเวณแยกถนนอุทยานตัดถนนพุทธมณฑลสาย 3",
+      "url": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าโครงการของกรุงเทพมหานครระบุงานหนึ่งจุดที่แยกถนนอุทยานตัดพุทธมณฑลสาย 3",
+        "en": "one municipal project at Sai 3 end"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "ue-claim-road",
+      "claimText": "สำนักงานเขตทวีวัฒนาอธิบายถนนอุทยาน หรือชื่อที่คนคุ้นว่าอักษะ เป็นถนนทั้งเส้นเชื่อมพุทธมณฑลสาย 3 กับสาย 4 ชื่อและปลายถนนนี้ไม่ได้แบ่งหน่วยชื่ออุทยาน-ตะวันออก",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "ue-src-bma-road"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "ue-claim-maintenance",
+      "claimText": "ประกาศปี 2566 ใช้ชื่อถนนอุทยานกับงานดูแลต้นไม้ และระบุสำนักงานเขตที่ซอยอุทยาน 5 งานบำรุงรักษานี้ไม่ได้บอกว่าการหยุด เดิน หรือข้ามถนนทำได้ตลอดแนว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "ue-src-bma-maintenance"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "ue-claim-landscape",
+      "claimText": "บทความของจุฬาฯ เล่าโครงการปรับภูมิทัศน์ถนนอุทยานจากสาย 4 ถึงสาย 3 เป็นเรื่องของถนนทั้งเส้นและงานออกแบบในเวลาหนึ่ง ไม่ใช่รายงานสภาพพื้น จุดข้าม หรือร่มเงาของวันนี้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "ue-src-chula"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "ue-claim-policy",
+      "claimText": "โครงการของกรุงเทพมหานครที่แยกถนนอุทยานตัดพุทธมณฑลสาย 3 ระบุงานหนึ่งจุดที่ปลายถนนด้านสาย 3 แต่ชื่อโครงการไม่ได้ประกาศว่าพื้นที่ครึ่งนั้นมีชื่อทางการว่า “ตะวันออก”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "ue-src-policy"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "ue-claim-unresolved",
+      "claimText": "“อุทยาน-ตะวันออก” อาจหมายถึงปลายสาย 3 ด้านหนึ่งของถนน หรือส่วนที่เจ้าของชื่อแบ่งไว้เอง แต่แหล่งทางการที่พบยังใช้กรอบถนนทั้งเส้น สำหรับจุดนัดจึงควรระบุสาย 3 หรือสาย 4 ซอย ฝั่งถนน และปลายทางเต็ม",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "ue-src-bma-road",
+        "ue-src-bma-maintenance",
+        "ue-src-policy"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-bma-maintenance",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-bma-maintenance",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5d23d51b-af54-4bed-b6bd-5595782155d2\nue-src-bma-maintenance\nhttps://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/0/info/364804"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/0/info/364804",
+          "raw": {
+            "sourceId": "ue-src-bma-maintenance",
+            "canonicalUrl": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+            "title": "จ้างเหมาเอกชนดูแลและบำรุงรักษาต้นไม้ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated procurement title and agency address",
+            "evidenceLocator": "lines 369–416: dated 6 September 2023, tree maintenance on Uttayan Road; district office at Soi Uttayan 5",
+            "geographicScope": "road-maintenance procurement and district-office address",
+            "temporalScope": "dated 2023-09-06",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "maintenance_contract_title",
+              "agency_address"
+            ],
+            "supports": [
+              "BMA uses Uttayan Road as maintenance scope"
+            ],
+            "limitations": [
+              "does not verify present surface, crossing, stopping or an east area"
+            ],
+            "publishedDate": "2023-09-06",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/0/info/364804",
+          "raw": {
+            "sourceId": "ue-src-bma-maintenance",
+            "canonicalUrl": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+            "title": "จ้างเหมาเอกชนดูแลและบำรุงรักษาต้นไม้ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated procurement title and agency address",
+            "evidenceLocator": "lines 369–416: dated 6 September 2023, tree maintenance on Uttayan Road; district office at Soi Uttayan 5",
+            "geographicScope": "road-maintenance procurement and district-office address",
+            "temporalScope": "dated 2023-09-06",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "maintenance_contract_title",
+              "agency_address"
+            ],
+            "supports": [
+              "BMA uses Uttayan Road as maintenance scope"
+            ],
+            "limitations": [
+              "does not verify present surface, crossing, stopping or an east area"
+            ],
+            "publishedDate": "2023-09-06",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5d23d51b-af54-4bed-b6bd-5595782155d2.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2/0/info/364804",
+          "raw": {
+            "id": "ue-src-bma-maintenance",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "title": "จ้างเหมาเอกชนดูแลและบำรุงรักษาต้นไม้ถนนอุทยาน",
+            "url": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ประกาศงานดูแลต้นไม้ใช้ถนนอุทยานเป็นขอบเขตงานและระบุสำนักงานเขตที่ซอยอุทยาน 5",
+              "en": "BMA uses Uttayan Road as maintenance scope"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-bma-road",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-bma-road",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5d23d51b-af54-4bed-b6bd-5595782155d2\nue-src-bma-road\nhttps://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+          "raw": {
+            "sourceId": "ue-src-bma-road",
+            "canonicalUrl": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+            "title": "ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official road name, former/popular name, endpoints and opening history",
+            "evidenceLocator": "PDF pages 0–2, lines 0–23: Uttayan/Aksa, Sai 3–Sai 4 relation and 27 February 1999 opening",
+            "geographicScope": "whole Uttayan Road between Bangkok and Nakhon Pathom endpoints",
+            "temporalScope": "historical road page reopened 2026-08-10",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "road_name",
+              "aliases",
+              "endpoints",
+              "dated_opening"
+            ],
+            "supports": [
+              "Uttayan/Aksa road identity",
+              "whole-road Sai 3–Sai 4 frame"
+            ],
+            "limitations": [
+              "superlative wording excluded; no east unit, current path or stopping conditions"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+          "raw": {
+            "sourceId": "ue-src-bma-road",
+            "canonicalUrl": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+            "title": "ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official road name, former/popular name, endpoints and opening history",
+            "evidenceLocator": "PDF pages 0–2, lines 0–23: Uttayan/Aksa, Sai 3–Sai 4 relation and 27 February 1999 opening",
+            "geographicScope": "whole Uttayan Road between Bangkok and Nakhon Pathom endpoints",
+            "temporalScope": "historical road page reopened 2026-08-10",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "road_name",
+              "aliases",
+              "endpoints",
+              "dated_opening"
+            ],
+            "supports": [
+              "Uttayan/Aksa road identity",
+              "whole-road Sai 3–Sai 4 frame"
+            ],
+            "limitations": [
+              "superlative wording excluded; no east unit, current path or stopping conditions"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5d23d51b-af54-4bed-b6bd-5595782155d2.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+          "raw": {
+            "id": "ue-src-bma-road",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "title": "ถนนอุทยาน",
+            "url": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "สำนักงานเขตทวีวัฒนาอธิบายถนนอุทยานหรืออักษะตลอดแนวระหว่างพุทธมณฑลสาย 3 กับสาย 4",
+              "en": "Uttayan/Aksa road identity; whole-road Sai 3–Sai 4 frame"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-chula",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-chula",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5d23d51b-af54-4bed-b6bd-5595782155d2\nue-src-chula\nhttps://digital.car.chula.ac.th/unisearch/vol2/iss1/4/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+          "raw": {
+            "sourceId": "ue-src-chula",
+            "canonicalUrl": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+            "title": "โครงการปรับปรุงภูมิทัศน์ถนนอุทยาน",
+            "publisher": "Chulalongkorn University Unisearch",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "authored project summary for whole-road landscape restoration",
+            "evidenceLocator": "article describes landscape restoration from Sai 4 to Sai 3",
+            "geographicScope": "whole Uttayan Road design project",
+            "temporalScope": "historical project article reopened 2026-08-10",
+            "independenceGroup": "chula_unisearch",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "landscape_project_scope"
+            ],
+            "supports": [
+              "whole-road landscape design frame"
+            ],
+            "limitations": [
+              "not current condition, east unit, route or stopping permission"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+          "raw": {
+            "sourceId": "ue-src-chula",
+            "canonicalUrl": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+            "title": "โครงการปรับปรุงภูมิทัศน์ถนนอุทยาน",
+            "publisher": "Chulalongkorn University Unisearch",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "authored project summary for whole-road landscape restoration",
+            "evidenceLocator": "article describes landscape restoration from Sai 4 to Sai 3",
+            "geographicScope": "whole Uttayan Road design project",
+            "temporalScope": "historical project article reopened 2026-08-10",
+            "independenceGroup": "chula_unisearch",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "landscape_project_scope"
+            ],
+            "supports": [
+              "whole-road landscape design frame"
+            ],
+            "limitations": [
+              "not current condition, east unit, route or stopping permission"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5d23d51b-af54-4bed-b6bd-5595782155d2.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+          "raw": {
+            "id": "ue-src-chula",
+            "publisher": "Chulalongkorn University Unisearch",
+            "title": "โครงการปรับปรุงภูมิทัศน์ถนนอุทยาน",
+            "url": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "บทความโครงการภูมิทัศน์กล่าวถึงแนวถนนอุทยานจากสาย 4 ถึงสาย 3 ในช่วงเวลาหนึ่ง",
+              "en": "whole-road landscape design frame"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-commons",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-commons",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+          "raw": {
+            "sourceId": "ue-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+            "title": "Category:Thanon Utthayan",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only category, file list and displayed point",
+            "evidenceLocator": "lines 99–209: alias Aksa, eighteen files, many older images; category last edited 7 July 2024",
+            "geographicScope": "whole-road media category",
+            "temporalScope": "mostly historical/undated file mix; reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_discovery_only"
+            ],
+            "supports": [
+              "road alias and media-search counter-signal"
+            ],
+            "limitations": [
+              "category description and old files do not prove current east segment, safe stopping or hero fit"
+            ],
+            "publishedDate": null,
+            "language": "en-th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+          "raw": {
+            "sourceId": "ue-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+            "title": "Category:Thanon Utthayan",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only category, file list and displayed point",
+            "evidenceLocator": "lines 99–209: alias Aksa, eighteen files, many older images; category last edited 7 July 2024",
+            "geographicScope": "whole-road media category",
+            "temporalScope": "mostly historical/undated file mix; reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_discovery_only"
+            ],
+            "supports": [
+              "road alias and media-search counter-signal"
+            ],
+            "limitations": [
+              "category description and old files do not prove current east segment, safe stopping or hero fit"
+            ],
+            "publishedDate": null,
+            "language": "en-th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-policy",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-policy",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5d23d51b-af54-4bed-b6bd-5595782155d2\nue-src-policy\nhttps://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+          "raw": {
+            "sourceId": "ue-src-policy",
+            "canonicalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+            "title": "โครงการปรับปรุงภูมิทัศน์บริเวณแยกถนนอุทยานตัดถนนพุทธมณฑลสาย 3",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal project name and point scope",
+            "evidenceLocator": "project ID 18187, displayed update 2 December 2024, names Uttayan Road × Phutthamonthon Sai 3 junction",
+            "geographicScope": "one junction project point",
+            "temporalScope": "displayed 2024-12-02",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "project_point",
+              "junction_name"
+            ],
+            "supports": [
+              "one municipal project at Sai 3 end"
+            ],
+            "limitations": [
+              "project point does not create an east-area name or verify current access"
+            ],
+            "publishedDate": "2024-12-02",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+          "raw": {
+            "sourceId": "ue-src-policy",
+            "canonicalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+            "title": "โครงการปรับปรุงภูมิทัศน์บริเวณแยกถนนอุทยานตัดถนนพุทธมณฑลสาย 3",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal project name and point scope",
+            "evidenceLocator": "project ID 18187, displayed update 2 December 2024, names Uttayan Road × Phutthamonthon Sai 3 junction",
+            "geographicScope": "one junction project point",
+            "temporalScope": "displayed 2024-12-02",
+            "independenceGroup": "bma_official",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "project_point",
+              "junction_name"
+            ],
+            "supports": [
+              "one municipal project at Sai 3 end"
+            ],
+            "limitations": [
+              "project point does not create an east-area name or verify current access"
+            ],
+            "publishedDate": "2024-12-02",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5d23d51b-af54-4bed-b6bd-5595782155d2.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+          "raw": {
+            "id": "ue-src-policy",
+            "publisher": "กรุงเทพมหานคร",
+            "title": "โครงการปรับปรุงภูมิทัศน์บริเวณแยกถนนอุทยานตัดถนนพุทธมณฑลสาย 3",
+            "url": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าโครงการของกรุงเทพมหานครระบุงานหนึ่งจุดที่แยกถนนอุทยานตัดพุทธมณฑลสาย 3",
+              "en": "one municipal project at Sai 3 end"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-wongnai",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-wongnai",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+          "raw": {
+            "sourceId": "ue-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+            "title": "รีวิวถนนอุทยาน",
+            "publisher": "Wongnai user contributor",
+            "channel": "review_platform",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated subjective visit account for question generation only",
+            "evidenceLocator": "review displayed roughly 11 months old and recommends stopping/walking along the road",
+            "geographicScope": "author-claimed road visit without verified point coverage",
+            "temporalScope": "displayed recent review; reopened 2026-08-10",
+            "independenceGroup": "wongnai_ugc",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "information_need_only"
+            ],
+            "supports": [
+              "stopping and walking questions"
+            ],
+            "limitations": [
+              "cannot establish safe stopping, footpath continuity, current traffic or consensus"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+          "raw": {
+            "sourceId": "ue-src-wongnai",
+            "canonicalUrl": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+            "title": "รีวิวถนนอุทยาน",
+            "publisher": "Wongnai user contributor",
+            "channel": "review_platform",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated subjective visit account for question generation only",
+            "evidenceLocator": "review displayed roughly 11 months old and recommends stopping/walking along the road",
+            "geographicScope": "author-claimed road visit without verified point coverage",
+            "temporalScope": "displayed recent review; reopened 2026-08-10",
+            "independenceGroup": "wongnai_ugc",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "information_need_only"
+            ],
+            "supports": [
+              "stopping and walking questions"
+            ],
+            "limitations": [
+              "cannot establish safe stopping, footpath continuity, current traffic or consensus"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5d23d51b-af54-4bed-b6bd-5595782155d2:id:ue-src-youtube",
+      "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+      "sourceId": "ue-src-youtube",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=RtemukyAc00",
+          "raw": {
+            "sourceId": "ue-src-youtube",
+            "canonicalUrl": "https://www.youtube.com/watch?v=RtemukyAc00",
+            "title": "ขับรถถนนอุทยาน พุทธมณฑลสาย 4 ไปสาย 3",
+            "publisher": "YouTube uploader",
+            "channel": "video_ugc",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated drive-video title and direction for discovery only",
+            "evidenceLocator": "video dated 23 November 2024, title indicates Sai 4 to Sai 3 drive",
+            "geographicScope": "road corridor claimed by uploader",
+            "temporalScope": "dated 2024-11-23",
+            "independenceGroup": "youtube_ugc",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "route_discovery_only"
+            ],
+            "supports": [
+              "whole-road direction search terms"
+            ],
+            "limitations": [
+              "cannot prove current condition, pedestrian access, permission or east identity"
+            ],
+            "publishedDate": "2024-11-23",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=RtemukyAc00",
+          "raw": {
+            "sourceId": "ue-src-youtube",
+            "canonicalUrl": "https://www.youtube.com/watch?v=RtemukyAc00",
+            "title": "ขับรถถนนอุทยาน พุทธมณฑลสาย 4 ไปสาย 3",
+            "publisher": "YouTube uploader",
+            "channel": "video_ugc",
+            "grade": "D",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated drive-video title and direction for discovery only",
+            "evidenceLocator": "video dated 23 November 2024, title indicates Sai 4 to Sai 3 drive",
+            "geographicScope": "road corridor claimed by uploader",
+            "temporalScope": "dated 2024-11-23",
+            "independenceGroup": "youtube_ugc",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "route_discovery_only"
+            ],
+            "supports": [
+              "whole-road direction search terms"
+            ],
+            "limitations": [
+              "cannot prove current condition, pedestrian access, permission or east identity"
+            ],
+            "publishedDate": "2024-11-23",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "uttayan-east-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record Uttayan-East Bangkok อุทยาน-ตะวันออก",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-01",
+            "resultUrl": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+            "finalUrl": "https://webportal.bangkok.go.th/upload/user/00000060/about/travel/11.1june63/5.pdf",
+            "disposition": "selected_source",
+            "sourceId": "ue-src-bma-road",
+            "candidateIds": [
+              "uttayan-east-primitive-01",
+              "uttayan-east-primitive-02",
+              "uttayan-east-primitive-06",
+              "uttayan-east-primitive-07",
+              "uttayan-east-primitive-08",
+              "uttayan-east-primitive-09",
+              "uttayan-east-primitive-10",
+              "uttayan-east-primitive-12"
+            ],
+            "claimIds": [
+              "ue-claim-road",
+              "ue-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "uttayan-east-primitive-01",
+              "uttayan-east-primitive-02",
+              "uttayan-east-primitive-06",
+              "uttayan-east-primitive-07",
+              "uttayan-east-primitive-08",
+              "uttayan-east-primitive-09",
+              "uttayan-east-primitive-10",
+              "uttayan-east-primitive-12"
+            ],
+            "createdClaimIds": [
+              "ue-claim-road",
+              "ue-claim-unresolved"
+            ],
+            "title": "ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "evidenceLocator": "PDF pages 0–2, lines 0–23: Uttayan/Aksa, Sai 3–Sai 4 relation and 27 February 1999 opening",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 8 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 8,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 8,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-02",
+            "resultUrl": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+            "finalUrl": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/24837/ประกาศผู้ชนะการเสนอราคา/0/info/364804",
+            "disposition": "selected_source",
+            "sourceId": "ue-src-bma-maintenance",
+            "candidateIds": [
+              "uttayan-east-primitive-03",
+              "uttayan-east-primitive-11"
+            ],
+            "claimIds": [
+              "ue-claim-maintenance"
+            ],
+            "createdCandidateIds": [
+              "uttayan-east-primitive-03",
+              "uttayan-east-primitive-11"
+            ],
+            "createdClaimIds": [
+              "ue-claim-maintenance"
+            ],
+            "title": "จ้างเหมาเอกชนดูแลและบำรุงรักษาต้นไม้ถนนอุทยาน",
+            "publisher": "สำนักงานเขตทวีวัฒนา กรุงเทพมหานคร",
+            "evidenceLocator": "lines 369–416: dated 6 September 2023, tree maintenance on Uttayan Road; district office at Soi Uttayan 5",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-04",
+            "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+            "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=18187&r=site%2Fprojectview",
+            "disposition": "selected_source",
+            "sourceId": "ue-src-policy",
+            "candidateIds": [
+              "uttayan-east-primitive-05"
+            ],
+            "claimIds": [
+              "ue-claim-policy"
+            ],
+            "createdCandidateIds": [
+              "uttayan-east-primitive-05"
+            ],
+            "createdClaimIds": [
+              "ue-claim-policy"
+            ],
+            "title": "โครงการปรับปรุงภูมิทัศน์บริเวณแยกถนนอุทยานตัดถนนพุทธมณฑลสาย 3",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "project ID 18187, displayed update 2 December 2024, names Uttayan Road × Phutthamonthon Sai 3 junction",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana District Office official",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana District Office operator maintenance",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-29",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana District current official exact result",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-gate-result-29-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://webportal.bangkok.go.th/thawiwatthana",
+            "finalUrl": "https://webportal.bangkok.go.th/thawiwatthana",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "The current district home page gives the office address at 1 Soi Utthayan 5 and current site navigation; one office address does not define Uttayan-East, prove a public stop or verify road conditions.",
+            "title": "สำนักงานเขตทวีวัฒนา",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "The current district home page gives the office address at 1 Soi Utthayan 5 and current site navigation; one office address does not define Uttayan-East, prove a public stop or verify road conditions."
+          }
+        ],
+        "outcome": "Opened the live district page and recorded its one-address scope without promoting it into an entity, anchor or route.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/13",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-30",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/905/45/info/402117/",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The dated 15-minute-park lead did not reopen in the research reader. No current operation, coordinate, hours, access, shade or toilet claim was created.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/14",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-31",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=60615&r=site%2Fprojectview",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The named 2026 project lead returned a cache/fetch failure. No risk-point, walkway completion, coordinate or present path condition was inferred.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/1/attempts/15",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "uttayan-east-gate-32",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=60488&r=site%2Fprojectview",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The named road-evaluation lead returned a cache/fetch failure. No work limit, outcome, current surface or link to Uttayan-East was inferred.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "academic_archive",
+        "query": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-03",
+            "resultUrl": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+            "finalUrl": "https://digital.car.chula.ac.th/unisearch/vol2/iss1/4/",
+            "disposition": "selected_source",
+            "sourceId": "ue-src-chula",
+            "candidateIds": [
+              "uttayan-east-primitive-04"
+            ],
+            "claimIds": [
+              "ue-claim-landscape"
+            ],
+            "createdCandidateIds": [
+              "uttayan-east-primitive-04"
+            ],
+            "createdClaimIds": [
+              "ue-claim-landscape"
+            ],
+            "title": "โครงการปรับปรุงภูมิทัศน์ถนนอุทยาน",
+            "publisher": "Chulalongkorn University Unisearch",
+            "evidenceLocator": "article describes landscape restoration from Sai 4 to Sai 3",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "uttayan-east-gate-27",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana academic landscape",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "review_platform",
+        "query": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-05",
+            "resultUrl": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+            "finalUrl": "https://www.wongnai.com/reviews/c3af4dd1890f44b98a97f7a327576fe0",
+            "disposition": "retained_counter_signal",
+            "sourceId": "ue-src-wongnai",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "รีวิวถนนอุทยาน",
+            "publisher": "Wongnai user contributor",
+            "evidenceLocator": "review displayed roughly 11 months old and recommends stopping/walking along the road",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-source-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "video_ugc",
+        "query": "https://www.youtube.com/watch?v=RtemukyAc00",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-06",
+            "resultUrl": "https://www.youtube.com/watch?v=RtemukyAc00",
+            "finalUrl": "https://www.youtube.com/watch?v=RtemukyAc00",
+            "disposition": "retained_counter_signal",
+            "sourceId": "ue-src-youtube",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "ขับรถถนนอุทยาน พุทธมณฑลสาย 4 ไปสาย 3",
+            "publisher": "YouTube uploader",
+            "evidenceLocator": "video dated 23 November 2024, title indicates Sai 4 to Sai 3 drive",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/3/attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "uttayan-east-gate-28",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Utthayan Road Thawi Watthana Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "uttayan-east-source-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "media_repository",
+        "query": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "uttayan-east-source-result-07",
+            "resultUrl": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+            "finalUrl": "https://commons.wikimedia.org/wiki/Category:Thanon_Utthayan",
+            "disposition": "retained_counter_signal",
+            "sourceId": "ue-src-commons",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Category:Thanon Utthayan",
+            "publisher": "Wikimedia Commons contributors",
+            "evidenceLocator": "lines 99–209: alias Aksa, eighteen files, many older images; category last edited 7 July 2024",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "uttayan-east-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5d23d51b-af54-4bed-b6bd-5595782155d2/research-log.json#/rounds/4/attempts/2",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "uttayan-east-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero.",
+        "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record Uttayan-East Bangkok อุทยาน-ตะวันออก",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "Uttayan-East Bangkok อุทยาน-ตะวันออก Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana District Office official",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana District Office operator maintenance",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/26",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana academic landscape",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/27",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/28",
+      "roundId": null,
+      "raw": {
+        "query": "Utthayan Road Thawi Watthana District current official exact result",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/thawiwatthana",
+            "finalUrl": "https://webportal.bangkok.go.th/thawiwatthana",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "The current district home page gives the office address at 1 Soi Utthayan 5 and current site navigation; one office address does not define Uttayan-East, prove a public stop or verify road conditions.",
+            "title": "สำนักงานเขตทวีวัฒนา",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "The current district home page gives the office address at 1 Soi Utthayan 5 and current site navigation; one office address does not define Uttayan-East, prove a public stop or verify road conditions."
+          }
+        ],
+        "outcome": "Opened the live district page and recorded its one-address scope without promoting it into an entity, anchor or route."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/29",
+      "roundId": null,
+      "raw": {
+        "query": "https://webportal.bangkok.go.th/thawiwatthana/page/sub/905/45/info/402117/",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The dated 15-minute-park lead did not reopen in the research reader. No current operation, coordinate, hours, access, shade or toilet claim was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/30",
+      "roundId": null,
+      "raw": {
+        "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=60615&r=site%2Fprojectview",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The named 2026 project lead returned a cache/fetch failure. No risk-point, walkway completion, coordinate or present path condition was inferred."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/31",
+      "roundId": null,
+      "raw": {
+        "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=60488&r=site%2Fprojectview",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The named road-evaluation lead returned a cache/fetch failure. No work limit, outcome, current surface or link to Uttayan-East was inferred."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

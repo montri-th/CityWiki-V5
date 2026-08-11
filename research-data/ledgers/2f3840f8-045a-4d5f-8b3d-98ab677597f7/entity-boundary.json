@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+  "locale": {
+    "rank": 94,
+    "slug": "liap-klong-song",
+    "preferredNameTh": "เลียบคลอง 2",
+    "preferredNameEn": "Liap Klong Song"
+  },
+  "entityResolution": {
+    "preferredNameTh": "เลียบคลอง 2",
+    "preferredNameEn": "Liap Klong Song",
+    "aliases": [
+      "เลียบคลองสอง",
+      "ถนนเลียบคลองสอง",
+      "Liap Khlong Song"
+    ],
+    "semanticFeature": "unresolved dataset label spanning a road, numbered sois, addresses and separately scoped municipal project segments",
+    "sameNameConfusions": [
+      "Liap Khlong Song road/sois in Khlong Sam Wa must not be merged with similarly named Khlong 2 places in Pathum Thani.",
+      "A project segment is not the whole road, canal-side area or a collectively accepted neighbourhood."
+    ],
+    "status": "entity_resolution_required_scope_and_name_owner_unverified",
+    "evidenceSourceIds": [
+      "lks-src-road-project",
+      "lks-src-small-project",
+      "lks-src-health64",
+      "lks-src-wongnai-address",
+      "lks-src-district-plan-2568"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+    "geometryPath": "../../boundaries/2f3840f8-045a-4d5f-8b3d-98ab677597f7.geojson",
+    "geometrySha256": "f62a54832a72f9a772e32f104fb5b11d7ba3cd890f0c1415067323d58b53abfc",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.692936,
+      13.84312,
+      100.722597,
+      13.863906
+    ],
+    "bboxWSEN": [
+      100.692936,
+      13.84312,
+      100.722597,
+      13.863906
+    ],
+    "centroid": {
+      "lon": 100.70784,
+      "lat": 13.853948,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 1,
+      "holeCount": 0,
+      "coordinateCount": 156
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C16"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity."
+  ]
+}

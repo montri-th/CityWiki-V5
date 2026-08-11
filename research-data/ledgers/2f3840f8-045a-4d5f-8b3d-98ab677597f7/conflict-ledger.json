@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "2f3840f8-045a-4d5f-8b3d-98ab677597f7",
+  "conflicts": [
+    {
+      "conflictId": "lks-conflict-grain",
+      "topic": "road, soi, address and project-segment grains",
+      "positions": [
+        {
+          "sourceIds": [
+            "lks-src-road-project"
+          ],
+          "statement": "One city project uses a 3.5 km road scope."
+        },
+        {
+          "sourceIds": [
+            "lks-src-small-project"
+          ],
+          "statement": "Another city project isolates a 0.13 km segment."
+        },
+        {
+          "sourceIds": [
+            "lks-src-health64",
+            "lks-src-wongnai-address"
+          ],
+          "statement": "Address pages use the name at individual premises."
+        }
+      ],
+      "resolution": "Do not treat the dataset label as a resolved visitor place; recover label provenance and intended grain.",
+      "status": "open"
+    }
+  ]
+}

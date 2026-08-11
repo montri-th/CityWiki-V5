@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+  "locale": {
+    "rank": 68,
+    "slug": "talat-phlu-north",
+    "preferredNameTh": "ตลาดพลูเหนือ",
+    "preferredNameEn": "Talat Phlu North"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ตลาดพลูเหนือ",
+    "preferredNameEn": "Talat Phlu North",
+    "aliases": [
+      "ตลาดพลูเหนือ",
+      "Talat Phlu North",
+      "ตลาดพลู",
+      "Talat Phlu"
+    ],
+    "semanticFeature": "unverified north-qualified product cell within the broad Talat Phlu landscape and supplied reference boundary",
+    "sameNameConfusions": [
+      "Public sources overwhelmingly describe broad Talat Phlu without a north/south split.",
+      "Talat Phlu SRT station, BTS Talat Phlu station, historic market lanes and community records are related but not interchangeable boundaries."
+    ],
+    "status": "field_verification_required_for_north_qualifier",
+    "evidenceSourceIds": [
+      "tpn-src-sac",
+      "tpn-src-bma-fieldwork",
+      "tpn-src-chula",
+      "tpn-src-srt",
+      "tpn-src-bts-guide"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+    "geometryPath": "../../boundaries/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.geojson",
+    "geometrySha256": "0a1bbcb3e048de0276288ec49da841ba1c17f7c0d5afa3a15f8c6d985e07bb18",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.469288,
+      13.717637,
+      100.482472,
+      13.723473
+    ],
+    "bboxWSEN": [
+      100.469288,
+      13.717637,
+      100.482472,
+      13.723473
+    ],
+    "centroid": {
+      "lon": 100.475324,
+      "lat": 13.720928,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference polygon is an internal study boundary, not evidence of local north usage.",
+    "Broad public sources cross or exceed the supplied boundary.",
+    "Transport station names cannot define the neighborhood cell."
+  ]
+}

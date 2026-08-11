@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+  "claims": [
+    {
+      "claimId": "bksrt-claim-bangkhen",
+      "atomicClaim": "หน้าผู้ให้บริการที่อัปเดต 25 สิงหาคม 2565 วางสถานีบางเขนที่ถนนกำแพงเพชร 6 ตัดถนนงามวงศ์วาน ส่วนเวลา ทางเข้า และลิฟต์ยังต้องเช็กในวันเดินทาง",
+      "publicWording": "หน้าผู้ให้บริการที่อัปเดต 25 สิงหาคม 2565 วางสถานีบางเขนที่ถนนกำแพงเพชร 6 ตัดถนนงามวงศ์วาน ส่วนเวลา ทางเข้า และลิฟต์ยังต้องเช็กในวันเดินทาง",
+      "claimType": "dated_operator_station_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bksrt-src-bangkhen",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station identity, location and update date"
+        }
+      ],
+      "geographicGrain": "single station node",
+      "freshnessStatus": "dated_2022_operator_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated station identity and location only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bksrt-claim-wat",
+      "atomicClaim": "หน้าผู้ให้บริการแยกสถานีวัดเสมียนนารีไว้บนถนนกำแพงเพชร 6 ในแขวงลาดยาว เขตจตุจักร และอัปเดต 26 สิงหาคม 2565 จึงเป็นอีกโหนดหนึ่ง ไม่ใช่ทางเข้าเดียวกับสถานีบางเขน",
+      "publicWording": "หน้าผู้ให้บริการแยกสถานีวัดเสมียนนารีไว้บนถนนกำแพงเพชร 6 ในแขวงลาดยาว เขตจตุจักร และอัปเดต 26 สิงหาคม 2565 จึงเป็นอีกโหนดหนึ่ง ไม่ใช่ทางเข้าเดียวกับสถานีบางเขน",
+      "claimType": "dated_adjacent_station_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bksrt-src-wat",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate station identity and location"
+        }
+      ],
+      "geographicGrain": "single separate station node",
+      "freshnessStatus": "dated_2022_operator_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated station identity and location only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bksrt-claim-route",
+      "atomicClaim": "แผนที่ผู้ให้บริการแยกวัดเสมียนนารีกับบางเขนเป็นคนละสถานีที่อยู่ต่อเนื่องกัน การเลือกชื่อสถานีให้ครบจึงมาก่อนการเลือกจุดลง ส่วนทางเดินรอบสถานียังต้องเช็กในวันเดินทาง",
+      "publicWording": "แผนที่ผู้ให้บริการแยกวัดเสมียนนารีกับบางเขนเป็นคนละสถานีที่อยู่ต่อเนื่องกัน การเลือกชื่อสถานีให้ครบจึงมาก่อนการเลือกจุดลง ส่วนทางเดินรอบสถานียังต้องเช็กในวันเดินทาง",
+      "claimType": "current_operator_network_distinction",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bksrt-src-route",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate consecutive station names"
+        }
+      ],
+      "geographicGrain": "rail-network station sequence",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station distinction and sequence only",
+      "jsonPointers": [
+        "/body/publicSeed/whyResolutionMattersTh",
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bksrt-claim-moca",
+      "atomicClaim": "MOCA Bangkok หรือพิพิธภัณฑ์ศิลปะไทยร่วมสมัยระบุที่อยู่ 499 ถนนกำแพงเพชร 6 แขวงลาดยาว เขตจตุจักร พิพิธภัณฑ์มีผู้ดูแลของตนเอง ไม่ใช่ขอบเขตสถานี และทางจากรถไฟยังต้องเช็กแยก",
+      "publicWording": "MOCA Bangkok หรือพิพิธภัณฑ์ศิลปะไทยร่วมสมัยระบุที่อยู่ 499 ถนนกำแพงเพชร 6 แขวงลาดยาว เขตจตุจักร พิพิธภัณฑ์มีผู้ดูแลของตนเอง ไม่ใช่ขอบเขตสถานี และทางจากรถไฟยังต้องเช็กแยก",
+      "claimType": "institutional_address_distinction",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bksrt-src-moca",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official institution address"
+        }
+      ],
+      "geographicGrain": "single museum institution",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "name and address only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bksrt-claim-campus",
+      "atomicClaim": "มหาวิทยาลัยเกษตรศาสตร์ใช้ชื่อ “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” กับที่อยู่แขวงลาดยาว เขตจตุจักร ส่วนหน้าสถานีบางเขนปี 2565 เชื่อมประตู 7 และ 8 กับวิทยาเขตบางเขนในรายการทางออกของปีนั้น วิทยาเขตยังเป็นคนละส่วนกับสถานี พื้นที่รับส่ง และทางเดินสาธารณะ",
+      "publicWording": "มหาวิทยาลัยเกษตรศาสตร์ใช้ชื่อ “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” กับที่อยู่แขวงลาดยาว เขตจตุจักร ส่วนหน้าสถานีบางเขนปี 2565 เชื่อมประตู 7 และ 8 กับวิทยาเขตบางเขนในรายการทางออกของปีนั้น วิทยาเขตยังเป็นคนละส่วนกับสถานี พื้นที่รับส่ง และทางเดินสาธารณะ",
+      "claimType": "institutional_name_and_dated_station_exit_relationship",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bksrt-src-campus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Thai campus name and address"
+        },
+        {
+          "sourceId": "bksrt-src-bangkhen",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated exits 7 and 8 reference the campus"
+        }
+      ],
+      "geographicGrain": "one university campus and one dated station-exit reference",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "institution name/address and dated operator-listed exit relationship only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 2
+    },
+    {
+      "claimId": "bksrt-claim-gap",
+      "atomicClaim": "รอบสถานีบางเขนมีสถานีวัดเสมียนนารี พิพิธภัณฑ์ศิลปะไทยร่วมสมัย และมหาวิทยาลัยเกษตรศาสตร์ บางเขนเป็นคนละจุดหมาย คำต่อท้าย SRT จึงบอกได้เพียงว่าหัวข้อเกี่ยวกับรถไฟ ยังต้องระบุสถานี ฝั่งรับส่ง หรือสถาบันให้ครบก่อนเลือกจุดมาถึง",
+      "publicWording": "รอบสถานีบางเขนมีสถานีวัดเสมียนนารี พิพิธภัณฑ์ศิลปะไทยร่วมสมัย และมหาวิทยาลัยเกษตรศาสตร์ บางเขนเป็นคนละจุดหมาย คำต่อท้าย SRT จึงบอกได้เพียงว่าหัวข้อเกี่ยวกับรถไฟ ยังต้องระบุสถานี ฝั่งรับส่ง หรือสถาบันให้ครบก่อนเลือกจุดมาถึง",
+      "claimType": "rail_suffix_resolution_gap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bksrt-src-bangkhen",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Bang Khen station node"
+        },
+        {
+          "sourceId": "bksrt-src-wat",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate Wat Samian Nari node"
+        },
+        {
+          "sourceId": "bksrt-src-route",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station sequence"
+        },
+        {
+          "sourceId": "bksrt-src-moca",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate institution"
+        },
+        {
+          "sourceId": "bksrt-src-campus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate campus"
+        }
+      ],
+      "geographicGrain": "cross-source entity-resolution conclusion",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution question and withholding decision only",
+      "jsonPointers": [
+        "/body/publicSeed/labelInDatasetTh",
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 5
+    }
+  ]
+}

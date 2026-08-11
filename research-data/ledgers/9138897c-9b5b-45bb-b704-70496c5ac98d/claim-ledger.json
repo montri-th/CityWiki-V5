@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9138897c-9b5b-45bb-b704-70496c5ac98d",
+  "claims": [
+    {
+      "claimId": "lan-claim-road",
+      "atomicClaim": "ประกาศสำนักงานเขตที่ลงวันที่ใช้ชื่อ “ถนนหลานหลวง” กับงานเก็บขยะของเมือง ข้อความนี้บอกการใช้ชื่อถนนในงานบริการครั้งนั้น ส่วนประวัติและเส้นทางเดินยังเป็นคนละคำถาม",
+      "publicWording": "ประกาศสำนักงานเขตที่ลงวันที่ใช้ชื่อ “ถนนหลานหลวง” กับงานเก็บขยะของเมือง ข้อความนี้บอกการใช้ชื่อถนนในงานบริการครั้งนั้น ส่วนประวัติและเส้นทางเดินยังเป็นคนละคำถาม",
+      "claimType": "dated_municipal_signal",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lan-src-bma-waste",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "page title and dated service notice"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_road_service_notice",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "road-name use and dated service only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "lan-claim-community",
+      "atomicClaim": "ระเบียนชุมชนของ ศมส. เชื่อมตลาดนางเลิ้ง ศาลาเฉลิมธานี และสถานที่วัฒนธรรมหลายจุดในเรื่องของนางเลิ้ง แต่ไม่ได้ทำให้ทุกจุดเป็นส่วนหนึ่งของหลานหลวงโดยอัตโนมัติ",
+      "publicWording": "ระเบียนชุมชนของ ศมส. เชื่อมตลาดนางเลิ้ง ศาลาเฉลิมธานี และสถานที่วัฒนธรรมหลายจุดในเรื่องของนางเลิ้ง แต่ไม่ได้ทำให้ทุกจุดเป็นส่วนหนึ่งของหลานหลวงโดยอัตโนมัติ",
+      "claimType": "community_record_scope",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lan-src-sac",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named-place sections"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "sac_documented_nang_loeng",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed community record; no automatic geographic transfer",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "lan-claim-year-conflict",
+      "atomicClaim": "กรมการค้าภายในระบุว่าตลาดนางเลิ้งเปิดเมื่อ 29 มีนาคม พ.ศ. 2443 ขณะที่สำนักงานพระคลังข้างที่ระบุวันที่ 29 มีนาคม พ.ศ. 2442; ฉบับนี้จึงเก็บความต่างไว้ตามเจ้าของข้อมูลและไม่เลือกปีเดียว",
+      "publicWording": "กรมการค้าภายในระบุว่าตลาดนางเลิ้งเปิดเมื่อ 29 มีนาคม พ.ศ. 2443 ขณะที่สำนักงานพระคลังข้างที่ระบุวันที่ 29 มีนาคม พ.ศ. 2442; ฉบับนี้จึงเก็บความต่างไว้ตามเจ้าของข้อมูลและไม่เลือกปีเดียว",
+      "claimType": "unresolved_historical_conflict",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "lan-src-dit",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "ประวัติความเป็นมาและข้อมูลทั่วไป: วันที่ 29 มีนาคม 2443"
+        },
+        {
+          "sourceId": "lan-src-privy",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "ชื่อหน้าและย่อหน้าเปิด: วันที่ 29 มีนาคม 2442"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "market_opening_year",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed disagreement; no reconciliation",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "lan-claim-market-live",
+      "atomicClaim": "หน้าตลาดของกรมการค้าภายในระบุชื่อตลาดนางเลิ้งกับที่ตั้ง ส่วนร้านที่เปิด ทางเดินที่ใช้ได้ และระยะห่างจากงานขายให้ดูจากสภาพจริงโดยไม่กีดขวางคนทำงาน",
+      "publicWording": "หน้าตลาดของกรมการค้าภายในระบุชื่อตลาดนางเลิ้งกับที่ตั้ง ส่วนร้านที่เปิด ทางเดินที่ใช้ได้ และระยะห่างจากงานขายให้ดูจากสภาพจริงโดยไม่กีดขวางคนทำงาน",
+      "claimType": "operation_and_dignity_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "lan-src-dit",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official market identity and location"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "market_and_vendor_leads",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity/discovery only; current field verification required",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "lan-claim-sala",
+      "atomicClaim": "จดหมายข่าวหอภาพยนตร์ให้บริบทการบูรณะและกิจกรรมของศาลาเฉลิมธานีตามช่วงเวลา แต่ไม่ใช่ตารางเปิดเข้าชมประจำ",
+      "publicWording": "จดหมายข่าวหอภาพยนตร์ให้บริบทการบูรณะและกิจกรรมของศาลาเฉลิมธานีตามช่วงเวลา แต่ไม่ใช่ตารางเปิดเข้าชมประจำ",
+      "claimType": "dated_cultural_venue_context",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "lan-src-filmarchive",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Sala Chalerm Thani article"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_operator_newsletter",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "dated context only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "lan-claim-research-cap",
+      "atomicClaim": "งานวิชาการและวิดีโอช่วยตั้งคำถามเรื่องประวัติ การแสดง และอาหารได้ แต่ต้องตรวจสถานที่ ความยินยอม และสภาพปัจจุบันก่อนเปลี่ยนเป็นคำแนะนำต่อผู้อ่าน",
+      "publicWording": "งานวิชาการและวิดีโอช่วยตั้งคำถามเรื่องประวัติ การแสดง และอาหารได้ แต่ต้องตรวจสถานที่ ความยินยอม และสภาพปัจจุบันก่อนเปลี่ยนเป็นคำแนะนำต่อผู้อ่าน",
+      "claimType": "research_to_field_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lan-src-silpakorn",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "study conclusions"
+        },
+        {
+          "sourceId": "lan-src-tsri",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "study findings"
+        },
+        {
+          "sourceId": "lan-src-thaipbs",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "dated episode"
+        },
+        {
+          "sourceId": "lan-src-youtube-food",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "dated visual lead"
+        },
+        {
+          "sourceId": "lan-src-youtube-performance",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "named talk lead"
+        }
+      ],
+      "independenceCount": 5,
+      "geographicGrain": "cross_source_research_leads",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "question formation only; no itinerary",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    }
+  ]
+}

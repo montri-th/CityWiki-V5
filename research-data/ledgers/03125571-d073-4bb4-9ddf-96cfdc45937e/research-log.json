@@ -1,0 +1,1619 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 29,
+    "attemptedCount": 24,
+    "openedAttemptCount": 22,
+    "zeroResultAttemptCount": 2,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 22,
+    "openedResultRecordCount": 22,
+    "linkedSourceCount": 22,
+    "sourceLedgerCount": 22,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 10,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "03125571-d073-4bb4-9ddf-96cfdc45937e-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "The prior aggregate note is disclosed for provenance only; it contributes no attempt, result, source, candidate, claim, adequacy or saturation count.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-kun-prom-r1-01",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.bot.or.th/th/our-services/bank-of-thailand-learning-center.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-bot-overview; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bot.or.th/th/our-services/bank-of-thailand-learning-center.html",
+              "finalUrl": "https://www.bot.or.th/th/our-services/bank-of-thailand-learning-center.html",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-bot-overview",
+              "candidateIds": [
+                "bkp-cand-centre",
+                "bkp-cand-vault",
+                "bkp-cand-river-view",
+                "bkp-cand-library",
+                "bkp-cand-archive"
+              ],
+              "claimIds": [],
+              "title": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "publisher": "ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "overview sections naming the former first banknote-printing building, BOT Museum, Prince Vivadhanajaya Library, archives and recreation space",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-02",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/museum/service",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-botlc-service; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/museum/service",
+              "finalUrl": "https://www.botlc.or.th/museum/service",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-botlc-service",
+              "candidateIds": [
+                "bkp-cand-library",
+                "bkp-cand-access-split"
+              ],
+              "claimIds": [
+                "bkp-claim-separate",
+                "bkp-claim-conflict",
+                "bkp-claim-accessibility"
+              ],
+              "title": "บริการพิพิธภัณฑ์และการเข้าชมวังบางขุนพรหม",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "museum service, guided-tour, accessibility and palace sections including stale suspension note",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-03",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/news",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-botlc-news; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/news",
+              "finalUrl": "https://www.botlc.or.th/news",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-botlc-news",
+              "candidateIds": [
+                "bkp-cand-palace",
+                "bkp-cand-reservation"
+              ],
+              "claimIds": [
+                "bkp-claim-reopen",
+                "bkp-claim-conflict",
+                "bkp-claim-ugc"
+              ],
+              "title": "ข่าวและกิจกรรม ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "4 July 2026 palace reopening entry and 16 July 2026 temporary registration-point entry for 18–19 July",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-04",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/museum",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-botlc-museum; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/museum",
+              "finalUrl": "https://www.botlc.or.th/museum",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-botlc-museum",
+              "candidateIds": [
+                "bkp-cand-museum"
+              ],
+              "claimIds": [
+                "bkp-claim-reuse",
+                "bkp-claim-2018"
+              ],
+              "title": "พิพิธภัณฑ์ธนาคารแห่งประเทศไทย",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "museum introduction and 2018 move into converted first banknote-printing building",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-05",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://services.botlc.or.th/PhysicalDistancing/Register/BangKhunphromPalace",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-reservation; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://services.botlc.or.th/PhysicalDistancing/Register/BangKhunphromPalace",
+              "finalUrl": "https://services.botlc.or.th/PhysicalDistancing/Register/BangKhunphromPalace",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-reservation",
+              "candidateIds": [
+                "bkp-cand-palace",
+                "bkp-cand-reservation"
+              ],
+              "claimIds": [
+                "bkp-claim-reopen",
+                "bkp-claim-conflict",
+                "bkp-claim-form",
+                "bkp-claim-ugc"
+              ],
+              "title": "ลงทะเบียนเข้าชมวังบางขุนพรหม",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "date/time/capacity fields and dress/photography rule links; form not submitted",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-06",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/item/news/00000000470",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-closure-2025; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/item/news/00000000470",
+              "finalUrl": "https://www.botlc.or.th/item/news/00000000470",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-closure-2025",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประกาศปิดเข้าชมวังบางขุนพรหมชั่วคราว",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "20 October 2025 notice and closure-through-April-2026 wording",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-07",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/item/news/00000000443",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-partial-2025; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/item/news/00000000443",
+              "finalUrl": "https://www.botlc.or.th/item/news/00000000443",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-partial-2025",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประกาศปิดบางส่วนเพื่อซ่อมแซม",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "1 May 2025 notice",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-08",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.bot.or.th/th/about-us/history.html",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-bot-history; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bot.or.th/th/about-us/history.html",
+              "finalUrl": "https://www.bot.or.th/th/about-us/history.html",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-bot-history",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประวัติธนาคารแห่งประเทศไทย",
+              "publisher": "ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "institutional history sections",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-08-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-09",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/museum/about",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-about; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/museum/about",
+              "finalUrl": "https://www.botlc.or.th/museum/about",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-about",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ความเป็นมาพิพิธภัณฑ์และวังบางขุนพรหม",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "museum background and named-space sections",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-09-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-10",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/archives/story/00000000006",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-archive-story; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/archives/story/00000000006",
+              "finalUrl": "https://www.botlc.or.th/archives/story/00000000006",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-archive-story",
+              "candidateIds": [
+                "bkp-cand-archive"
+              ],
+              "claimIds": [],
+              "title": "กว่าจะได้วังบางขุนพรหม",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "archive story sections and cited institutional sequence",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-10-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-11",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.botlc.or.th/contact",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-contact; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.botlc.or.th/contact",
+              "finalUrl": "https://www.botlc.or.th/contact",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-contact",
+              "candidateIds": [
+                "bkp-cand-centre"
+              ],
+              "claimIds": [],
+              "title": "ติดต่อศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "publisher": "ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "contact and arrival sections",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-11-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-12",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.bot.or.th/th/faqs/faqs-06.html",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-faq; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bot.or.th/th/faqs/faqs-06.html",
+              "finalUrl": "https://www.bot.or.th/th/faqs/faqs-06.html",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-faq",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "คำถามที่พบบ่อย ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย",
+              "publisher": "ธนาคารแห่งประเทศไทย",
+              "evidenceLocator": "Tuesday–Sunday service wording; weekend palace slots; reserve seven days ahead fields",
+              "independenceGroup": "bank_of_thailand_owner_origin",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-12-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-13",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://webportal.bangkok.go.th/upload/user/00000354/plan/report/09.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-bma-inventory; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/upload/user/00000354/plan/report/09.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/upload/user/00000354/plan/report/09.pdf",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-bma-inventory",
+              "candidateIds": [
+                "bkp-cand-centre",
+                "bkp-cand-museum"
+              ],
+              "claimIds": [
+                "bkp-claim-edge"
+              ],
+              "title": "บัญชีพิพิธภัณฑ์ในกรุงเทพมหานคร",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "BOT Learning Center entry with 13.767813/100.498438",
+              "independenceGroup": "bma_museum_inventory",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r1-13-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-14",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"BOT Learning Center official\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The official site exposes a Facebook link, but no post was opened or needed to override the canonical 4 July 2026 news; no social-post claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r1-15",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"BOT Learning Center official\" Instagram",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonically opened governed Instagram page added evidence beyond owner pages.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "bang-kun-prom-r2-01",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://archaeology.sac.or.th/archaeology/781",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-sac; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://archaeology.sac.or.th/archaeology/781",
+              "finalUrl": "https://archaeology.sac.or.th/archaeology/781",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-sac",
+              "candidateIds": [
+                "bkp-cand-palace"
+              ],
+              "claimIds": [],
+              "title": "วังบางขุนพรหม",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "site identity, coordinates and heritage-description fields",
+              "independenceGroup": "sac_bang_khun_phrom_archaeology",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r2-02",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.wikidata.org/wiki/Q16140705",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-wd-palace; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q16140705",
+              "finalUrl": "https://www.wikidata.org/wiki/Q16140705",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-wd-palace",
+              "candidateIds": [
+                "bkp-cand-palace",
+                "bkp-cand-interior-photo"
+              ],
+              "claimIds": [
+                "bkp-claim-edge"
+              ],
+              "title": "Bang Khun Phrom Palace (Q16140705)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°46′6″N 100°30′0″E",
+              "independenceGroup": "wikidata_bang_khun_phrom_palace",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r2-03",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.museumthailand.com/th/museum/Bank-of-Thailand-Learning-Center",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened bkp-src-museumth; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.museumthailand.com/th/museum/Bank-of-Thailand-Learning-Center",
+              "finalUrl": "https://www.museumthailand.com/th/museum/Bank-of-Thailand-Learning-Center",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-museumth",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Bank of Thailand Learning Center",
+              "publisher": "Museum Thailand",
+              "evidenceLocator": "museum listing fields",
+              "independenceGroup": "museum_thailand_listing",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-kun-prom-r3-01",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://www.reddit.com/r/ThailandTourism/comments/1q25xux/bkk_bang_khun_phrom_palace/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-reddit; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/ThailandTourism/comments/1q25xux/bkk_bang_khun_phrom_palace/",
+              "finalUrl": "https://www.reddit.com/r/ThailandTourism/comments/1q25xux/bkk_bang_khun_phrom_palace/",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-reddit",
+              "candidateIds": [],
+              "claimIds": [
+                "bkp-claim-ugc"
+              ],
+              "title": "BKK Bang Khun Phrom Palace?",
+              "publisher": "Reddit user thread",
+              "evidenceLocator": "question about current opening",
+              "independenceGroup": "reddit_palace_question",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r3-02",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"บางขุนพรหม ศูนย์การเรียนรู้ ธปท.\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable per-result Google Maps receipt was preserved; municipal/Wikidata/Commons points are used and no map-review claim is reconstructed.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r3-03",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"บางขุนพรหม ศูนย์การเรียนรู้ ธปท.\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Wongnai result was preserved; no review-platform coverage claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r3-04",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"Bang Khun Phrom Palace\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Michelin result was preserved; no Michelin claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r3-05",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"BOT Learning Center official\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonically opened governed TikTok page added evidence beyond owner pages.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r3-06",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "\"BOT Learning Center official\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The official site exposes a YouTube link, but no exact video page was opened or used; no video claim is reconstructed.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-kun-prom-r4_5-01",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_2017-09-26_main_residence_front.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-commons-front; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_2017-09-26_main_residence_front.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_2017-09-26_main_residence_front.jpg",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-commons-front",
+              "candidateIds": [
+                "bkp-cand-front-photo"
+              ],
+              "claimIds": [],
+              "title": "Bang Khun Phrom Palace main residence front",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "3264×1846; 26 September 2017; Paul_012; camera 13.768189/100.499957",
+              "independenceGroup": "commons_palace_front_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-kun-prom-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r4_5-02",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_interior_%281%29.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-commons-interior; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_interior_%281%29.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ABang_Khun_Phrom_Palace_interior_%281%29.jpg",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-commons-interior",
+              "candidateIds": [
+                "bkp-cand-interior-photo"
+              ],
+              "claimIds": [],
+              "title": "Bang Khun Phrom Palace interior (1)",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Kriengsak Jirasirirojanakorn; CC BY-SA 4.0; 6000×4000; 18 February 2023",
+              "independenceGroup": "commons_palace_interior_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r4_5-03",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://commons.wikimedia.org/wiki/File%3AKnowledge_Vault%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-commons-vault; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKnowledge_Vault%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKnowledge_Vault%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-commons-vault",
+              "candidateIds": [
+                "bkp-cand-vault"
+              ],
+              "claimIds": [
+                "bkp-claim-vault"
+              ],
+              "title": "Knowledge Vault, Bank of Thailand Learning Center, December 2024",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Paul_012; CC BY-SA 4.0; 4032×3024; 21 December 2024; 13.7679/100.4979; former strong room now journal collection",
+              "independenceGroup": "commons_knowledge_vault_exact",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-kun-prom-r4_5-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r4_5-04",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://commons.wikimedia.org/wiki/File%3APhra_Siam_Devadhiraj%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-commons-phra; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3APhra_Siam_Devadhiraj%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3APhra_Siam_Devadhiraj%2C_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-commons-phra",
+              "candidateIds": [
+                "bkp-cand-phra"
+              ],
+              "claimIds": [],
+              "title": "Phra Siam Devadhiraj, BOT Learning Center, December 2024",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "CC BY-SA 4.0; 1920×1920; 13.767869/100.4986",
+              "independenceGroup": "commons_phra_siam_exact",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r4_5-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-kun-prom-r4_5-05",
+          "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+          "query": "https://commons.wikimedia.org/wiki/File%3ARama_VIII_Bridge_from_the_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened bkp-src-commons-rama8; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ARama_VIII_Bridge_from_the_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ARama_VIII_Bridge_from_the_Bank_of_Thailand_Learning_Center%2C_December_2024.jpg",
+              "disposition": "selected_source",
+              "sourceId": "bkp-src-commons-rama8",
+              "candidateIds": [
+                "bkp-cand-river-view"
+              ],
+              "claimIds": [],
+              "title": "Rama VIII Bridge from BOT Learning Center, December 2024",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "CC BY-SA 4.0; 3788×2526; 13.768/100.4982",
+              "independenceGroup": "commons_rama8_view_exact",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-kun-prom-r4_5-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 29,
+    "executedQueryAttempts": 24,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 29,
+    "openedCanonicalSources": 22,
+    "independentOriginGroups": 11,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no palace walk-in promise",
+      "stale closure conflict preserved",
+      "museum and palace accessibility separated",
+      "edge/spillover explicit",
+      "interior palace image rejected",
+      "media withheld"
+    ],
+    "unresolvedGaps": [
+      "same-day service status",
+      "palace slot availability and rules",
+      "exact public arrival/return path",
+      "facility-by-facility step-free access, seating and toilets",
+      "current river-view access",
+      "final media crop/privacy/story-fit approval"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "24 strict relational receipt rows and 22 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

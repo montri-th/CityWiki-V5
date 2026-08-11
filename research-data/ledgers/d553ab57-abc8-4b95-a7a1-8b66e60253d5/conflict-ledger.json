@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+  "conflicts": [
+    {
+      "conflictId": "ktm-conflict-hours",
+      "topic": "catalog hours versus incomplete/conflicting metadata",
+      "positions": [
+        {
+          "sourceIds": [
+            "ktm-src-dit-catalog"
+          ],
+          "statement": "Catalog text says 24 hours but also reports zero size and a conflicting establishment/promotion field."
+        },
+        {
+          "sourceIds": [
+            "ktm-src-gov-lease"
+          ],
+          "statement": "Government lease page names the operator and contract but gives no consumer hours."
+        }
+      ],
+      "resolution": "Withhold hours and require current operator confirmation.",
+      "status": "omit_pending"
+    },
+    {
+      "conflictId": "ktm-conflict-frontage",
+      "topic": "dated change versus current passage",
+      "positions": [
+        {
+          "sourceIds": [
+            "ktm-src-district-cleanup",
+            "ktm-src-standard-sidewalk"
+          ],
+          "statement": "March 2025 records show removal, cleanup and a plan."
+        }
+      ],
+      "resolution": "Treat as change history only; current clearance remains a direct observation task.",
+      "status": "omit_pending"
+    }
+  ]
+}

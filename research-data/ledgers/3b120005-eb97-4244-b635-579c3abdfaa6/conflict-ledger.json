@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+  "conflicts": [
+    {
+      "conflictId": "bksrt-conflict-scope",
+      "topic": "rail suffix versus exact station or catchment",
+      "positions": [
+        {
+          "sourceIds": [
+            "bksrt-src-bangkhen",
+            "bksrt-src-route"
+          ],
+          "statement": "The operator defines a Bang Khen station node."
+        },
+        {
+          "sourceIds": [
+            "bksrt-src-wat",
+            "bksrt-src-route"
+          ],
+          "statement": "Wat Samian Nari is a separate adjacent station."
+        },
+        {
+          "sourceIds": [
+            "bksrt-src-moca",
+            "bksrt-src-campus"
+          ],
+          "statement": "Nearby institutions have their own names, addresses and stewards."
+        }
+      ],
+      "resolution": "Use the full station name and withhold catchment, route and duration until the intended arrival side is confirmed.",
+      "status": "open_entity"
+    }
+  ]
+}

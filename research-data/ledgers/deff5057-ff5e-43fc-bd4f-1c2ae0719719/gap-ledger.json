@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "citywiki-gap-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "deff5057-ff5e-43fc-bd4f-1c2ae0719719",
+  "outputType": "entity_resolution_pack",
+  "failedGateCodes": [
+    "ENTITY_SCOPE_UNRESOLVED",
+    "LABEL_OWNER_UNVERIFIED",
+    "END_TO_END_PATH_UNVERIFIED",
+    "MEDIA_GAP"
+  ],
+  "documentedDowngrades": [
+    "zero anchors",
+    "no route",
+    "no duration",
+    "no visit instruction",
+    "no CTA",
+    "no hero"
+  ],
+  "gapCount": 3,
+  "openGapCount": 3,
+  "saturationReached": false,
+  "gaps": [
+    {
+      "gapId": "lak-song-gap-01",
+      "statement": "owner and intended grain of Lak Song label",
+      "status": "open",
+      "resolutionMethod": "direct_label_owner_and_multi_voice_local_naming_validation_at_the_intended_scale",
+      "blocks": [
+        "entity_resolution",
+        "public_anchor",
+        "route",
+        "duration"
+      ],
+      "linkedClaimIds": [
+        "ls-claim-unresolved"
+      ],
+      "linkedSourceIds": [
+        "ls-src-mrta",
+        "ls-src-police",
+        "ls-src-bangkhae"
+      ],
+      "publicProjectionResponse": "withheld_or_explicitly_qualified_without_inference",
+      "saturationEffect": "keeps_saturation_false"
+    },
+    {
+      "gapId": "lak-song-gap-02",
+      "statement": "current exact crossing surface and return",
+      "status": "open",
+      "resolutionMethod": "same_day_end_to_end_field_observation_plus_responsible_operator_confirmation_where_available",
+      "blocks": [
+        "access_assurance",
+        "route",
+        "duration"
+      ],
+      "linkedClaimIds": [
+        "ls-claim-unresolved"
+      ],
+      "linkedSourceIds": [
+        "ls-src-mrta",
+        "ls-src-police",
+        "ls-src-bangkhae"
+      ],
+      "publicProjectionResponse": "withheld_or_explicitly_qualified_without_inference",
+      "saturationEffect": "keeps_saturation_false"
+    },
+    {
+      "gapId": "lak-song-gap-03",
+      "statement": "media exact-file and entity-fit review",
+      "status": "open",
+      "resolutionMethod": "exact_original_file_rights_camera_location_currentness_dignity_and_story_fit_review",
+      "blocks": [
+        "hero",
+        "public_media"
+      ],
+      "linkedClaimIds": [],
+      "linkedSourceIds": [],
+      "publicProjectionResponse": "withheld_or_explicitly_qualified_without_inference",
+      "saturationEffect": "keeps_saturation_false"
+    }
+  ]
+}

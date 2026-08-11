@@ -1,0 +1,1794 @@
+{
+  "locale": {
+    "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+    "rank": 68,
+    "slug": "talat-phlu-north",
+    "name": {
+      "th": "ตลาดพลูเหนือ",
+      "en": "Talat Phlu North"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "not_import_safe_or_transformer_only",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json",
+    "researchLog": "research-data/ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json",
+    "claimLedger": "research-data/ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "tpn-src-sac",
+      "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+      "title": "ชุมชนตลาดพลู — ฐานข้อมูลชุมชน ศมส.",
+      "url": "https://wikicommunity.sac.or.th/community/1360",
+      "sourceType": "grade_B__community_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "ข้อมูลชุมชนตลาดพลูในระดับกว้างและจุดอ้างอิงหนึ่งจุด",
+        "en": "Broad Talat Phlu community record with one reference point"
+      }
+    },
+    {
+      "id": "tpn-src-bma-education",
+      "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+      "title": "ย่านตลาดพลู ธนบุรี — สำนักการศึกษา กรุงเทพมหานคร",
+      "url": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "การใช้ชื่อตลาดพลูในเนื้อหาหน่วยงานกรุงเทพมหานคร",
+        "en": "Municipal use of the wider Talat Phlu name"
+      }
+    },
+    {
+      "id": "tpn-src-chula",
+      "publisher": "Chulalongkorn University Digital Collections",
+      "title": "Urban morphology and change in Talat Phlu — Chulalongkorn University thesis",
+      "url": "https://digital.car.chula.ac.th/chulaetd/71392/",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "งานวิชาการเรื่องโครงเมืองตลาดพลูในระดับย่านกว้าง",
+        "en": "Academic work on wider Talat Phlu urban form"
+      }
+    },
+    {
+      "id": "tpn-src-bma-fieldwork",
+      "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+      "title": "สวพ.ลงพื้นที่ย่านตลาดพลูเพื่อจัดทำแผนที่ย่าน — กรุงเทพมหานคร",
+      "url": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "ข่าวลงพื้นที่ทำแผนที่ย่านแบบมีส่วนร่วมปี 2569",
+        "en": "A 2026 municipal record of participatory neighbourhood mapping"
+      }
+    },
+    {
+      "id": "tpn-src-srt",
+      "publisher": "การรถไฟแห่งประเทศไทย",
+      "title": "ตารางเดินรถสายวงเวียนใหญ่–มหาชัย — การรถไฟแห่งประเทศไทย",
+      "url": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "เครื่องมือตารางเดินรถของการรถไฟฯ ซึ่งไม่กำหนดขอบเขตย่าน",
+        "en": "Railway timetable tool that does not define a neighbourhood boundary"
+      }
+    },
+    {
+      "id": "tpn-src-bts-guide",
+      "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+      "title": "BTS Travel Guide and Map",
+      "url": "https://www.bts.co.th/travelguideandmap.pdf",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "สถานี BTS ตลาดพลูในฐานะหน่วยขนส่งที่ผู้ให้บริการตั้งชื่อ",
+        "en": "BTS Talat Phlu as an operator-defined transport entity"
+      }
+    },
+    {
+      "id": "tpn-src-dru-food",
+      "publisher": "วารสารวิจัยราชภัฏธนบุรี",
+      "title": "การถอดรหัสพหุวัฒนธรรมอาหารท้องถิ่นย่านตลาดพลูผ่านการเล่าเรื่อง — วารสาร มรธ.",
+      "url": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "งานวิจัยอาหารปี 2568 ในระดับตลาดพลูกว้าง",
+        "en": "A 2025 food study at the wider Talat Phlu grain"
+      }
+    },
+    {
+      "id": "tpn-src-tat-2025",
+      "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+      "title": "ตลาดพลู: สวรรค์ของคนรักอาหารและบรรยากาศย้อนยุค — การท่องเที่ยวแห่งประเทศไทย",
+      "url": "https://thai.tourismthailand.org/Articles/talat-phlu",
+      "sourceType": "grade_B__reputable_editorial__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-09",
+      "supports": {
+        "th": "บทความปี 2568 เรื่องตลาดพลูในความหมายกว้างและทางมาสองระบบ",
+        "en": "A 2025 wider-area article describing two transport approaches"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "tpn-claim-broad-name",
+      "claimText": "หน้าสถาบันและหน่วยงานที่เปิดอ่านสำหรับฉบับนี้ใช้ชื่อ “ตลาดพลู” กับชุมชนหรือย่านในความหมายกว้าง ส่วน “ตลาดพลูเหนือ” ยังคงเป็นป้ายอ้างอิงของ CityWiki ไม่ใช่ชื่อพื้นที่สาธารณะที่หน้าเหล่านั้นกำหนดไว้แยกต่างหาก",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-sac",
+        "tpn-src-bma-education",
+        "tpn-src-chula"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "tpn-claim-sac-point",
+      "claimText": "ฐานข้อมูลชุมชน ศมส. ให้จุดอ้างอิงของชุมชนตลาดพลูหนึ่งจุด แต่จุดเดียวไม่สามารถแบ่งเหนือ–ใต้หรือแทนขอบเขตชุมชนได้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-sac"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "tpn-claim-bma-fieldwork",
+      "claimText": "ในปี 2569 สำนักการวางผังฯ ลงพื้นที่ตลาดพลูเพื่อจัดทำแผนที่ย่านแบบมีส่วนร่วม แสดงว่างานกำหนดความหมายเชิงพื้นที่ยังต้องอาศัยการลงพื้นที่และเสียงคนในย่าน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-bma-fieldwork"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "tpn-claim-transport-entities",
+      "claimText": "สถานีรถไฟตลาดพลูและ BTS ตลาดพลูเป็นหน่วยขนส่งที่มีชื่อของตนเอง แต่ชื่อสถานีไม่ควรถูกใช้แทนขอบเขตตลาดประวัติศาสตร์หรือพื้นที่ “เหนือ” โดยอัตโนมัติ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-srt",
+        "tpn-src-bts-guide"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "tpn-claim-food-broad",
+      "claimText": "งานวิจัยปี 2568 มองอาหารตลาดพลูผ่านเรื่องพหุวัฒนธรรมในระดับย่านกว้าง จึงไม่ได้ชี้เฉพาะร้านหรือจุดภายใน “ตลาดพลูเหนือ”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-dru-food"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "tpn-claim-tat-access-limit",
+      "claimText": "บทความ ททท. ปี 2568 วางสถานีรถไฟและ BTS เป็นคนละแนวทางเข้าถึงตลาดพลู แต่ไม่ได้ให้เส้นทางย่อยหรือสถานะร้านที่เปิดอยู่ในพื้นที่เหนือ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "tpn-src-tat-2025"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-bma-education",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-bma-education",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-bma-education\nhttps://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+          "raw": {
+            "sourceId": "tpn-src-bma-education",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+            "title": "ย่านตลาดพลู ธนบุรี — สำนักการศึกษา กรุงเทพมหานคร",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "official educational treatment of Talat Phlu district identity and named heritage context",
+            "evidenceLocator": "opened text lines 523-545: official landing page for a Talat Phlu neighborhood learning resource; the embedded book was not extracted in this pass",
+            "geographicScope": "broad Talat Phlu, Thon Buri",
+            "temporalScope": "educational page reopened 2026-08-09; operational details not retained",
+            "independenceGroup": "bma_official_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "broad_district_identity",
+              "educational_context"
+            ],
+            "supports": [
+              "official use of broad name Talat Phlu"
+            ],
+            "limitations": [
+              "does not define a northern sub-area for this product"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+          "raw": {
+            "id": "tpn-src-bma-education",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "title": "ย่านตลาดพลู ธนบุรี — สำนักการศึกษา กรุงเทพมหานคร",
+            "url": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "การใช้ชื่อตลาดพลูในเนื้อหาหน่วยงานกรุงเทพมหานคร",
+              "en": "Municipal use of the wider Talat Phlu name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-bma-fieldwork",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-bma-fieldwork",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-bma-fieldwork\nhttps://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+          "raw": {
+            "sourceId": "tpn-src-bma-fieldwork",
+            "canonicalUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+            "title": "สวพ.ลงพื้นที่ย่านตลาดพลูเพื่อจัดทำแผนที่ย่าน — กรุงเทพมหานคร",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "dated official account of participatory neighborhood-mapping fieldwork",
+            "evidenceLocator": "opened text lines 328-329: current fieldwork toward a participatory tourism and cultural-heritage neighborhood map; Talat Phlu is among six pilots",
+            "geographicScope": "Talat Phlu district fieldwork area",
+            "temporalScope": "2026 dated activity",
+            "independenceGroup": "bma_official_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_fieldwork",
+              "participatory_mapping_need"
+            ],
+            "supports": [
+              "BMA fieldwork for a neighborhood map",
+              "continued need for local participation"
+            ],
+            "limitations": [
+              "does not publish a finished north-cell boundary or authorize product geometry"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+          "raw": {
+            "id": "tpn-src-bma-fieldwork",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "title": "สวพ.ลงพื้นที่ย่านตลาดพลูเพื่อจัดทำแผนที่ย่าน — กรุงเทพมหานคร",
+            "url": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "ข่าวลงพื้นที่ทำแผนที่ย่านแบบมีส่วนร่วมปี 2569",
+              "en": "A 2026 municipal record of participatory neighbourhood mapping"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-bma-public-space",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-bma-public-space",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://publicspace.bangkok.go.th/Spaces/Info/43164C7B-8143-4C29-834B-7BAE4B111C91",
+          "raw": {
+            "sourceId": "tpn-src-bma-public-space",
+            "canonicalUrl": "https://publicspace.bangkok.go.th/Spaces/Info/43164C7B-8143-4C29-834B-7BAE4B111C91",
+            "title": "ตลาดพลู — Bangkok Public Space",
+            "publisher": "Bangkok Public Space — กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "official named public-space record",
+            "evidenceLocator": "opened text lines 6-20 and 56-100: BMA-managed public-space record under Thon Buri district and filming/use rules including no obstruction",
+            "geographicScope": "a named Talat Phlu public-space point",
+            "temporalScope": "current record reopened 2026-08-09; condition requires field check",
+            "independenceGroup": "bma_official_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "named_public_space",
+              "discovery_point"
+            ],
+            "supports": [
+              "official broad Talat Phlu place point"
+            ],
+            "limitations": [
+              "does not define the north qualifier or current usability"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-bts-guide",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-bts-guide",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-bts-guide\nhttps://www.bts.co.th/travelguideandmap.pdf"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/8",
+          "exactCurrentMatch": true,
+          "url": "https://www.bts.co.th/travelguideandmap.pdf",
+          "raw": {
+            "sourceId": "tpn-src-bts-guide",
+            "canonicalUrl": "https://www.bts.co.th/travelguideandmap.pdf",
+            "title": "BTS Travel Guide and Map",
+            "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "operator travel-guide and network context",
+            "evidenceLocator": "opened text lines 29-40 and network listing: BTS Talat Phlu is a named BTS station entity",
+            "geographicScope": "BTS network and Talat Phlu station context",
+            "temporalScope": "guide reopened 2026-08-09; exact service and onward route require live check",
+            "independenceGroup": "bts_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "bts_station_identity",
+              "network_context"
+            ],
+            "supports": [
+              "BTS Talat Phlu is an operator-defined station entity"
+            ],
+            "limitations": [
+              "station name does not define the historic market or the product’s north cell"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://www.bts.co.th/travelguideandmap.pdf",
+          "raw": {
+            "id": "tpn-src-bts-guide",
+            "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+            "title": "BTS Travel Guide and Map",
+            "url": "https://www.bts.co.th/travelguideandmap.pdf",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "สถานี BTS ตลาดพลูในฐานะหน่วยขนส่งที่ผู้ให้บริการตั้งชื่อ",
+              "en": "BTS Talat Phlu as an operator-defined transport entity"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-chula",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-chula",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-chula\nhttps://digital.car.chula.ac.th/chulaetd/71392/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/chulaetd/71392/",
+          "raw": {
+            "sourceId": "tpn-src-chula",
+            "canonicalUrl": "https://digital.car.chula.ac.th/chulaetd/71392/",
+            "title": "Urban morphology and change in Talat Phlu — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University Digital Collections",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "academic thesis on Talat Phlu urban morphology and change",
+            "evidenceLocator": "opened abstract at line 56: fine-grained urban fabric, dead-end lanes, water- and road-based commerce, and transit/place tensions",
+            "geographicScope": "broad Talat Phlu study area",
+            "temporalScope": "historical/analytical study; not a current shop or access source",
+            "independenceGroup": "chula_etd_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "urban_morphology_context",
+              "broad_area_change"
+            ],
+            "supports": [
+              "Talat Phlu as a broad urban fabric"
+            ],
+            "limitations": [
+              "does not allocate evidence to a supplied north-qualified polygon"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/chulaetd/71392/",
+          "raw": {
+            "id": "tpn-src-chula",
+            "publisher": "Chulalongkorn University Digital Collections",
+            "title": "Urban morphology and change in Talat Phlu — Chulalongkorn University thesis",
+            "url": "https://digital.car.chula.ac.th/chulaetd/71392/",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "งานวิชาการเรื่องโครงเมืองตลาดพลูในระดับย่านกว้าง",
+              "en": "Academic work on wider Talat Phlu urban form"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-dru-food",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-dru-food",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-dru-food\nhttps://so02.tci-thaijo.org/index.php/human_dru/article/view/279261"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/7",
+          "exactCurrentMatch": true,
+          "url": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+          "raw": {
+            "sourceId": "tpn-src-dru-food",
+            "canonicalUrl": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+            "title": "การถอดรหัสพหุวัฒนธรรมอาหารท้องถิ่นย่านตลาดพลูผ่านการเล่าเรื่อง — วารสาร มรธ.",
+            "publisher": "วารสารวิจัยราชภัฏธนบุรี",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "peer-reviewed 2025 research on decoding multicultural local food through storytelling",
+            "evidenceLocator": "opened text lines 23-37 and 82-124: 2025 peer-reviewed qualitative/participatory study, abstract on food symbols, preparation, ingredients, history and community validation; publication and review metadata",
+            "geographicScope": "broad Talat Phlu food landscape",
+            "temporalScope": "2025 research; not current vendor availability",
+            "independenceGroup": "dru_talat_phlu_food_research",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "food_storytelling_research",
+              "broad_cultural_context"
+            ],
+            "supports": [
+              "food is studied as multicultural storytelling material"
+            ],
+            "limitations": [
+              "does not resolve the north qualifier, current sellers or opening hours"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/6",
+          "exactCurrentMatch": true,
+          "url": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+          "raw": {
+            "id": "tpn-src-dru-food",
+            "publisher": "วารสารวิจัยราชภัฏธนบุรี",
+            "title": "การถอดรหัสพหุวัฒนธรรมอาหารท้องถิ่นย่านตลาดพลูผ่านการเล่าเรื่อง — วารสาร มรธ.",
+            "url": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "งานวิจัยอาหารปี 2568 ในระดับตลาดพลูกว้าง",
+              "en": "A 2025 food study at the wider Talat Phlu grain"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-sac",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-sac",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-sac\nhttps://wikicommunity.sac.or.th/community/1360"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/1360",
+          "raw": {
+            "sourceId": "tpn-src-sac",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/1360",
+            "title": "ชุมชนตลาดพลู — ฐานข้อมูลชุมชน ศมส.",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "institutional community identity, broad geography and community-record point",
+            "evidenceLocator": "opened page lines 126 and 161 onward: institutional community profile with name/history, traditions and editorial verification metadata",
+            "geographicScope": "broad Talat Phlu community, not a north-qualified cell",
+            "temporalScope": "record created 2023 and reviewed 2024; reopened 2026-08-09",
+            "independenceGroup": "sac_wikicommunity_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "broad_community_identity",
+              "community_point",
+              "named_context"
+            ],
+            "supports": [
+              "broad Talat Phlu community identity"
+            ],
+            "limitations": [
+              "does not use or define “Talat Phlu North” and is not a legal/product boundary"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/1360",
+          "raw": {
+            "id": "tpn-src-sac",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "title": "ชุมชนตลาดพลู — ฐานข้อมูลชุมชน ศมส.",
+            "url": "https://wikicommunity.sac.or.th/community/1360",
+            "sourceType": "grade_B__community_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "ข้อมูลชุมชนตลาดพลูในระดับกว้างและจุดอ้างอิงหนึ่งจุด",
+              "en": "Broad Talat Phlu community record with one reference point"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-srt",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-srt",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-srt\nhttps://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+          "raw": {
+            "sourceId": "tpn-src-srt",
+            "canonicalUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+            "title": "ตารางเดินรถสายวงเวียนใหญ่–มหาชัย — การรถไฟแห่งประเทศไทย",
+            "publisher": "การรถไฟแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "official dynamic timetable tool and railway-line context",
+            "evidenceLocator": "opened dynamic page (21 extractable lines); search/open result identifies the Mahachai line and Talat Phlu station at 1.78 km",
+            "geographicScope": "Wongwian Yai–Maha Chai line including Talat Phlu context",
+            "temporalScope": "dynamic page reopened 2026-08-09; rendered departures were not extractable and are not claimed",
+            "independenceGroup": "srt_timetable_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "official_tool_existence",
+              "line_context"
+            ],
+            "supports": [
+              "official dynamic timetable tool exists for line 5"
+            ],
+            "limitations": [
+              "no departure time, service state or station access promoted from unrendered dynamic content"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+          "raw": {
+            "id": "tpn-src-srt",
+            "publisher": "การรถไฟแห่งประเทศไทย",
+            "title": "ตารางเดินรถสายวงเวียนใหญ่–มหาชัย — การรถไฟแห่งประเทศไทย",
+            "url": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "เครื่องมือตารางเดินรถของการรถไฟฯ ซึ่งไม่กำหนดขอบเขตย่าน",
+              "en": "Railway timetable tool that does not define a neighbourhood boundary"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7:id:tpn-src-tat-2025",
+      "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+      "sourceId": "tpn-src-tat-2025",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7\ntpn-src-tat-2025\nhttps://thai.tourismthailand.org/Articles/talat-phlu"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/source-ledger.json#/sources/6",
+          "exactCurrentMatch": true,
+          "url": "https://thai.tourismthailand.org/Articles/talat-phlu",
+          "raw": {
+            "sourceId": "tpn-src-tat-2025",
+            "canonicalUrl": "https://thai.tourismthailand.org/Articles/talat-phlu",
+            "title": "ตลาดพลู: สวรรค์ของคนรักอาหารและบรรยากาศย้อนยุค — การท่องเที่ยวแห่งประเทศไทย",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "channel": "reputable_editorial",
+            "grade": "B",
+            "retrievedAt": "2026-08-09",
+            "accessStatus": "opened",
+            "authorityScope": "dated official-tourism article naming broad Talat Phlu anchors and transport approaches",
+            "evidenceLocator": "opened text lines 11-44: article dated 2025-03-10, access options, SRT station adjacent to market, rail-side shophouses, small-road caution; lines 45-74 list named food businesses and hours requiring current recheck",
+            "geographicScope": "broad Talat Phlu visitor district",
+            "temporalScope": "2025 article reopened 2026-08-09; current vendors and transport require live checks",
+            "independenceGroup": "tourism_authority_talat_phlu",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "broad_anchor_names",
+              "published_access_context"
+            ],
+            "supports": [
+              "broad Talat Phlu visitor framing",
+              "rail and BTS approaches are distinct"
+            ],
+            "limitations": [
+              "promotional framing; does not define north cell or prove current opening/access"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "canonicalPageOpened": true,
+            "receiptOrigin": "saved_canonical_opening_2026-08-09"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7.json#/evidence/sources/7",
+          "exactCurrentMatch": true,
+          "url": "https://thai.tourismthailand.org/Articles/talat-phlu",
+          "raw": {
+            "id": "tpn-src-tat-2025",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "title": "ตลาดพลู: สวรรค์ของคนรักอาหารและบรรยากาศย้อนยุค — การท่องเที่ยวแห่งประเทศไทย",
+            "url": "https://thai.tourismthailand.org/Articles/talat-phlu",
+            "sourceType": "grade_B__reputable_editorial__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-09",
+            "supports": {
+              "th": "บทความปี 2568 เรื่องตลาดพลูในความหมายกว้างและทางมาสองระบบ",
+              "en": "A 2025 wider-area article describing two transport approaches"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "talat-phlu-north-r2-01",
+        "roundId": "R2",
+        "query": "https://wikicommunity.sac.or.th/community/1360",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/1360",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/1360",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-sac",
+            "candidateIds": [
+              "tpn-cand-sac-point",
+              "tpn-cand-north-threshold"
+            ],
+            "claimIds": [
+              "tpn-claim-broad-name",
+              "tpn-claim-sac-point"
+            ],
+            "title": "ชุมชนตลาดพลู — ฐานข้อมูลชุมชน ศมส.",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "opened page lines 126 and 161 onward: institutional community profile with name/history, traditions and editorial verification metadata",
+            "independenceGroup": "sac_wikicommunity_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r2-01-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-sac; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/0/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "talat-phlu-north-r2-02",
+        "roundId": "R2",
+        "query": "https://digital.car.chula.ac.th/chulaetd/71392/",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://digital.car.chula.ac.th/chulaetd/71392/",
+            "finalUrl": "https://digital.car.chula.ac.th/chulaetd/71392/",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-chula",
+            "candidateIds": [],
+            "claimIds": [
+              "tpn-claim-broad-name"
+            ],
+            "title": "Urban morphology and change in Talat Phlu — Chulalongkorn University thesis",
+            "publisher": "Chulalongkorn University Digital Collections",
+            "evidenceLocator": "opened abstract at line 56: fine-grained urban fabric, dead-end lanes, water- and road-based commerce, and transit/place tensions",
+            "independenceGroup": "chula_etd_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r2-02-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-chula; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/0/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "talat-phlu-north-r2-03",
+        "roundId": "R2",
+        "query": "https://thai.tourismthailand.org/Articles/talat-phlu",
+        "channel": "reputable_editorial",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://thai.tourismthailand.org/Articles/talat-phlu",
+            "finalUrl": "https://thai.tourismthailand.org/Articles/talat-phlu",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-tat-2025",
+            "candidateIds": [
+              "tpn-cand-srt-context",
+              "tpn-cand-bts-context"
+            ],
+            "claimIds": [
+              "tpn-claim-tat-access-limit"
+            ],
+            "title": "ตลาดพลู: สวรรค์ของคนรักอาหารและบรรยากาศย้อนยุค — การท่องเที่ยวแห่งประเทศไทย",
+            "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+            "evidenceLocator": "opened text lines 11-44: article dated 2025-03-10, access options, SRT station adjacent to market, rail-side shophouses, small-road caution; lines 45-74 list named food businesses and hours requiring current recheck",
+            "independenceGroup": "tourism_authority_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r2-03-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-tat-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/0/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "talat-phlu-north-r2-04",
+        "roundId": "R2",
+        "query": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+        "channel": "academic_archive",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+            "finalUrl": "https://so02.tci-thaijo.org/index.php/human_dru/article/view/279261",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-dru-food",
+            "candidateIds": [
+              "tpn-cand-food-interviews"
+            ],
+            "claimIds": [
+              "tpn-claim-food-broad"
+            ],
+            "title": "การถอดรหัสพหุวัฒนธรรมอาหารท้องถิ่นย่านตลาดพลูผ่านการเล่าเรื่อง — วารสาร มรธ.",
+            "publisher": "วารสารวิจัยราชภัฏธนบุรี",
+            "evidenceLocator": "opened text lines 23-37 and 82-124: 2025 peer-reviewed qualitative/participatory study, abstract on food symbols, preparation, ingredients, history and community validation; publication and review metadata",
+            "independenceGroup": "dru_talat_phlu_food_research",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r2-04-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-dru-food; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "talat-phlu-north-r1-01",
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+            "finalUrl": "https://webportal.bangkok.go.th/bangkokeducation/page/sub/29345/%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9-%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-bma-education",
+            "candidateIds": [],
+            "claimIds": [
+              "tpn-claim-broad-name"
+            ],
+            "title": "ย่านตลาดพลู ธนบุรี — สำนักการศึกษา กรุงเทพมหานคร",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "evidenceLocator": "opened text lines 523-545: official landing page for a Talat Phlu neighborhood learning resource; the embedded book was not extracted in this pass",
+            "independenceGroup": "bma_official_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r1-01-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-bma-education; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "talat-phlu-north-r1-02",
+        "roundId": "R1",
+        "query": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+            "finalUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514134/-%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A5%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%98%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%B3%E0%B9%84%E0%B8%9B%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%97%E0%B8%B3%E2%80%9C%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E2%80%9D%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A2%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%A2%E0%B8%B7%E0%B8%99",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-bma-fieldwork",
+            "candidateIds": [
+              "tpn-cand-reference-centroid",
+              "tpn-cand-north-threshold"
+            ],
+            "claimIds": [
+              "tpn-claim-bma-fieldwork"
+            ],
+            "title": "สวพ.ลงพื้นที่ย่านตลาดพลูเพื่อจัดทำแผนที่ย่าน — กรุงเทพมหานคร",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "evidenceLocator": "opened text lines 328-329: current fieldwork toward a participatory tourism and cultural-heritage neighborhood map; Talat Phlu is among six pilots",
+            "independenceGroup": "bma_official_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r1-02-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-bma-fieldwork; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "talat-phlu-north-r1-03",
+        "roundId": "R1",
+        "query": "https://publicspace.bangkok.go.th/Spaces/Info/43164C7B-8143-4C29-834B-7BAE4B111C91",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://publicspace.bangkok.go.th/Spaces/Info/43164C7B-8143-4C29-834B-7BAE4B111C91",
+            "finalUrl": "https://publicspace.bangkok.go.th/Spaces/Info/43164C7B-8143-4C29-834B-7BAE4B111C91",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-bma-public-space",
+            "candidateIds": [
+              "tpn-cand-public-space"
+            ],
+            "claimIds": [],
+            "title": "ตลาดพลู — Bangkok Public Space",
+            "publisher": "Bangkok Public Space — กรุงเทพมหานคร",
+            "evidenceLocator": "opened text lines 6-20 and 56-100: BMA-managed public-space record under Thon Buri district and filming/use rules including no obstruction",
+            "independenceGroup": "bma_official_talat_phlu",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r1-03-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-bma-public-space; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "talat-phlu-north-r1-04",
+        "roundId": "R1",
+        "query": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+            "finalUrl": "https://ttsview.railway.co.th/timetable_modern.php?line=5&ln=th",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-srt",
+            "candidateIds": [
+              "tpn-cand-srt-context"
+            ],
+            "claimIds": [
+              "tpn-claim-transport-entities"
+            ],
+            "title": "ตารางเดินรถสายวงเวียนใหญ่–มหาชัย — การรถไฟแห่งประเทศไทย",
+            "publisher": "การรถไฟแห่งประเทศไทย",
+            "evidenceLocator": "opened dynamic page (21 extractable lines); search/open result identifies the Mahachai line and Talat Phlu station at 1.78 km",
+            "independenceGroup": "srt_timetable_operator",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r1-04-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-srt; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "talat-phlu-north-r1-05",
+        "roundId": "R1",
+        "query": "https://www.bts.co.th/travelguideandmap.pdf",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.bts.co.th/travelguideandmap.pdf",
+            "finalUrl": "https://www.bts.co.th/travelguideandmap.pdf",
+            "disposition": "selected_source",
+            "sourceId": "tpn-src-bts-guide",
+            "candidateIds": [
+              "tpn-cand-bts-context"
+            ],
+            "claimIds": [
+              "tpn-claim-transport-entities"
+            ],
+            "title": "BTS Travel Guide and Map",
+            "publisher": "บริษัท ระบบขนส่งมวลชนกรุงเทพ จำกัด (มหาชน)",
+            "evidenceLocator": "opened text lines 29-40 and network listing: BTS Talat Phlu is a named BTS station entity",
+            "independenceGroup": "bts_operator",
+            "receiptOrigin": "saved_canonical_opening_2026-08-09",
+            "verifiedAt": "2026-08-10",
+            "resultId": "talat-phlu-north-r1-05-result-01"
+          }
+        ],
+        "outcome": "Reopened tpn-src-bts-guide; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-01",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+        "platform": "Google Maps",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-02",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+        "platform": "Wongnai",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-03",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+        "platform": "Michelin",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-04",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+        "platform": "Facebook",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-05",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Visual discovery was not factual support.",
+        "platform": "Instagram",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-06",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Dynamic video discovery was not factual support.",
+        "platform": "TikTok",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-07",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ Talat Phlu North\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Video discovery did not replace an authority page or field observation.",
+        "platform": "YouTube",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7/research-log.json#/rounds/2/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "talat-phlu-north-r3-08",
+        "roundId": "R3",
+        "query": "\"ตลาดพลูเหนือ exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-01",
+            "resultUrl": "https://www.openstreetmap.org/node/674670328",
+            "finalUrl": "https://www.openstreetmap.org/node/674670328",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ตลาดพลู (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-02",
+            "resultUrl": "https://www.openstreetmap.org/way/1352128456",
+            "finalUrl": "https://www.openstreetmap.org/way/1352128456",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "โรงเรียนธนบุรีวรเทพีพลารักษ์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-03",
+            "resultUrl": "https://www.openstreetmap.org/node/13457459907",
+            "finalUrl": "https://www.openstreetmap.org/node/13457459907",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ตลาดพลู (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-04",
+            "resultUrl": "https://www.openstreetmap.org/way/376675939",
+            "finalUrl": "https://www.openstreetmap.org/way/376675939",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "วัดจันทารามวรวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-05",
+            "resultUrl": "https://www.openstreetmap.org/way/376675942",
+            "finalUrl": "https://www.openstreetmap.org/way/376675942",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "วัดราชคฤห์วรวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-06",
+            "resultUrl": "https://www.openstreetmap.org/way/376675944",
+            "finalUrl": "https://www.openstreetmap.org/way/376675944",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "วัดวรามาตยภัณฑสาราราม (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-07",
+            "resultUrl": "https://www.openstreetmap.org/relation/18567052",
+            "finalUrl": "https://www.openstreetmap.org/relation/18567052",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "โรงเรียนวัดราชคฤห์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-08",
+            "resultUrl": "https://www.openstreetmap.org/relation/20086912",
+            "finalUrl": "https://www.openstreetmap.org/relation/20086912",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ตลาดพลู (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-09",
+            "resultUrl": "https://www.openstreetmap.org/way/980128238",
+            "finalUrl": "https://www.openstreetmap.org/way/980128238",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-10",
+            "resultUrl": "https://www.openstreetmap.org/way/980128239",
+            "finalUrl": "https://www.openstreetmap.org/way/980128239",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-11",
+            "resultUrl": "https://www.openstreetmap.org/way/980128253",
+            "finalUrl": "https://www.openstreetmap.org/way/980128253",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "ทางรถไฟสายแม่กลอง (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          },
+          {
+            "resultId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7-receipt-08-12",
+            "resultUrl": "https://www.openstreetmap.org/way/1352128455",
+            "finalUrl": "https://www.openstreetmap.org/way/1352128455",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "โรงเรียนวัดขุนจันทร์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+        "platform": "OpenStreetMap / Overpass",
+        "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+        "resultCount": 12,
+        "openedCount": 12,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 12,
+            "openedCount": 12,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

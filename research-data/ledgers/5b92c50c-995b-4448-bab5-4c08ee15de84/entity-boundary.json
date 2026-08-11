@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+  "locale": {
+    "rank": 6,
+    "slug": "pak-klong-talat",
+    "preferredNameTh": "ปากคลองตลาด",
+    "preferredNameEn": "Pak Klong Talat"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ปากคลองตลาด",
+    "preferredNameEn": "Pak Klong Talat",
+    "aliases": [
+      "ปากคลองตลาด",
+      "Pak Khlong Talat",
+      "Pak Klong Talat",
+      "ตลาดดอกไม้ปากคลอง"
+    ],
+    "semanticFeature": "Locale Insight reference locale used for CityWiki content containment; not an administrative, cadastral or legal unit",
+    "sameNameConfusions": [
+      "ปากคลองตลาดเป็นระบบตลาดหลายส่วน ไม่ใช่อาคารตลาดเดี่ยว",
+      "คำว่า flower market ทำให้มองข้ามผัก ผลไม้ การขนส่ง และแรงงาน",
+      "product locale ไม่ใช่แขวงวังบูรพาภิรมย์หรือเขตพระนครตามกฎหมาย"
+    ],
+    "status": "resolved_for_product_locale",
+    "evidenceSourceIds": [
+      "pak-src-bma-district",
+      "pak-src-market-organization",
+      "pak-src-bem"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:5b92c50c-995b-4448-bab5-4c08ee15de84",
+    "geometryPath": "../../boundaries/5b92c50c-995b-4448-bab5-4c08ee15de84.geojson",
+    "geometrySha256": "d9aca9ef275732861ee11f5dcd6604fe3dc6ce94fdc45839833ceead1578c9a6",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.489813,
+      13.739255,
+      100.50264,
+      13.748496
+    ],
+    "bboxWSEN": [
+      100.489813,
+      13.739255,
+      100.50264,
+      13.748496
+    ],
+    "centroid": {
+      "lon": 100.496309,
+      "lat": 13.743962,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight locale boundary for CityWiki reference and point containment",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "EPSG:4326 was inferred and owner-accepted rather than declared by the generator.",
+    "Coordinates represent places/entrances, not parcels.",
+    "End-to-end accessible route geometry has not been field-audited."
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+  "claims": [
+    {
+      "claimId": "pak-claim-three-markets",
+      "atomicClaim": "สำนักงานเขตพระนครอธิบายปากคลองตลาดเป็นระบบอย่างน้อยสามส่วนที่มีชื่อแยกกัน ไม่ใช่ตลาดอาคารเดียว",
+      "publicWording": "สำนักงานเขตพระนครอธิบายปากคลองตลาดเป็นระบบอย่างน้อยสามส่วนที่มีชื่อแยกกัน ไม่ใช่ตลาดอาคารเดียว",
+      "claimType": "spatial_identity",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-bma-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "three named market components"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Pak Khlong Talat area",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "direct_official",
+      "claimCap": "Do not infer ownership or identical hours across components.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-branch-logistics",
+      "atomicClaim": "หน้าองค์การตลาดแสดงโครงสร้างรับส่งสินค้า อาคาร แผงค้า ท่าเทียบ และรถเข็น ซึ่งอยู่เบื้องหลังภาพดอกไม้ที่ผู้มาเยือนเห็น",
+      "publicWording": "หน้าองค์การตลาดแสดงโครงสร้างรับส่งสินค้า อาคาร แผงค้า ท่าเทียบ และรถเข็น ซึ่งอยู่เบื้องหลังภาพดอกไม้ที่ผู้มาเยือนเห็น",
+      "claimType": "operator_infrastructure",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-market-organization",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "branch figures and logistics description"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Market Organization branch",
+      "freshnessStatus": "undated",
+      "storyEvidenceStatus": "direct_owner_dated_counts",
+      "claimCap": "Attribute numeric figures to the branch record and flag for current confirmation.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-exit4-route",
+      "atomicClaim": "BEM และ รฟม. ระบุสถานีสนามไชยทางออก 4 สำหรับปากคลองตลาด โดย BEM อธิบายแนวถนนราชินีถึงถนนจักรเพชรราว 250 เมตร แต่ไม่ได้บอกสภาพทางเดินตลอดช่วง",
+      "publicWording": "BEM และ รฟม. ระบุสถานีสนามไชยทางออก 4 สำหรับปากคลองตลาด โดย BEM อธิบายแนวถนนราชินีถึงถนนจักรเพชรราว 250 เมตร แต่ไม่ได้บอกสภาพทางเดินตลอดช่วง",
+      "claimType": "current_access",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pak-src-bem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 181–183"
+        },
+        {
+          "sourceId": "pak-src-mrta",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "Sanam Chai Exit 4 destination"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "station-to-destination route",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "operator_plus_authority",
+      "claimCap": "Recheck within 90 days; no closest/best-gateway or accessible-surface claim.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-pre-dawn-rhythm",
+      "atomicClaim": "คู่มือทางการสำหรับปี 2569 อธิบายว่าปากคลองตลาดเคลื่อนไหวตลอดวันและเสนอช่วงเช้ามืดสำหรับการมองเห็นงานค้าส่งและรับส่งสินค้า",
+      "publicWording": "คู่มือทางการสำหรับปี 2569 อธิบายว่าปากคลองตลาดเคลื่อนไหวตลอดวันและเสนอช่วงเช้ามืดสำหรับการมองเห็นงานค้าส่งและรับส่งสินค้า",
+      "claimType": "daypart_operation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pak-src-am2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "24-hour and pre-dawn section opened 2026-08-09"
+        },
+        {
+          "sourceId": "pak-src-bem",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "day-and-night market description"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "market system",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "official_corroborated",
+      "claimCap": "Do not promise every shop is open; seller schedules vary.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-seller-hours-vary",
+      "atomicClaim": "คำว่าเปิดตลอดวันอธิบายระบบตลาด ไม่ได้หมายความว่าผู้ขายทุกแผงเปิดพร้อมกัน",
+      "publicWording": "คำว่าเปิดตลอดวันอธิบายระบบตลาด ไม่ได้หมายความว่าผู้ขายทุกแผงเปิดพร้อมกัน",
+      "claimType": "operation_guardrail",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pak-src-bma-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "seller-dependent time wording"
+        },
+        {
+          "sourceId": "pak-src-am2026",
+          "role": "counterevidence",
+          "directness": "direct",
+          "locator": "24-hour place rhythm"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "market system versus seller",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "grain_resolved",
+      "claimCap": "Never publish a unified seller timetable.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-wet-floor-caution",
+      "atomicClaim": "The 2025 official guide cautions that floors can be wet and slippery during 02:00–07:00 activity.",
+      "publicWording": "ช่วงเช้ามืดอาจมีพื้นเปียกและลื่นจากงานตลาด—ใส่รองเท้ายึดเกาะดีและอย่าเร่งเดิน",
+      "claimType": "safety_friction",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pak-src-am2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "02:00–07:00 wet/slippery caution"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "market circulation",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "official_guide_single_source",
+      "claimCap": "Recheck/field verify; phrase as possibility, not universal condition.",
+      "jsonPointers": [
+        "/practical/friction",
+        "/content/routeSpine/frictions/0"
+      ],
+      "status": "field_verify",
+      "publishable": false
+    },
+    {
+      "claimId": "pak-claim-retail-bouquets",
+      "atomicClaim": "งานศึกษาเชิงคุณภาพปี 2568 จากผู้ให้ข้อมูล 7 คนรายงานการเพิ่มช่อขนาดเล็ก คาเฟ่ และกิจกรรมที่เชื่อมกับสื่อสังคม โดยข้อค้นพบอยู่ในขนาดกลุ่มตัวอย่างนั้น",
+      "publicWording": "งานศึกษาเชิงคุณภาพปี 2568 จากผู้ให้ข้อมูล 7 คนรายงานการเพิ่มช่อขนาดเล็ก คาเฟ่ และกิจกรรมที่เชื่อมกับสื่อสังคม โดยข้อค้นพบอยู่ในขนาดกลุ่มตัวอย่างนั้น",
+      "claimType": "study_attributed_change",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-academic-media-2025",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "methods and findings"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "seven study participants/Pak Khlong Talat",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "study_attributed",
+      "claimCap": "Always mention study/small sample; do not claim universal causation.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-purchase-survey",
+      "atomicClaim": "งานสำรวจผู้ซื้อ 153 คนพบว่าราคา สินค้า และความสะดวกสัมพันธ์กับการเลือกซื้อดอกไม้สดในกลุ่มตัวอย่าง ไม่ใช่ความสวยเพียงอย่างเดียว",
+      "publicWording": "งานสำรวจผู้ซื้อ 153 คนพบว่าราคา สินค้า และความสะดวกสัมพันธ์กับการเลือกซื้อดอกไม้สดในกลุ่มตัวอย่าง ไม่ใช่ความสวยเพียงอย่างเดียว",
+      "claimType": "study_attributed_sample",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-academic-purchase-2025",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "sample and findings"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "153 survey respondents",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "study_attributed",
+      "claimCap": "No demographic persona or market-wide behavior claim.",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-seasonal-shifts",
+      "atomicClaim": "รายงานวันแม่ปี 2567 และวาเลนไทน์ปี 2567–2569 บันทึกสินค้า ราคา และจังหวะคนในวันเฉพาะ จึงใช้แทนวันปกติไม่ได้",
+      "publicWording": "รายงานวันแม่ปี 2567 และวาเลนไทน์ปี 2567–2569 บันทึกสินค้า ราคา และจังหวะคนในวันเฉพาะ จึงใช้แทนวันปกติไม่ได้",
+      "claimType": "seasonal_economy",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-dit-mothersday-2024",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Mother’s Day field check"
+        },
+        {
+          "sourceId": "pak-src-thaipbs-valentine-2024",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "Valentine report"
+        },
+        {
+          "sourceId": "pak-src-thaitabloid-valentine-2026",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "2026 crowd/sales counter-signal"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "dated festival market conditions",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "multi_event_context",
+      "claimCap": "No current price or normal-day baseline.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/7/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-crowd-not-sales",
+      "atomicClaim": "รายงานวาเลนไทน์ปี 2569 บันทึกว่าคนแน่นไม่ได้ทำให้ยอดขายของผู้ค้าที่ให้ข้อมูลเพิ่มตามไปด้วย",
+      "publicWording": "รายงานวาเลนไทน์ปี 2569 บันทึกว่าคนแน่นไม่ได้ทำให้ยอดขายของผู้ค้าที่ให้ข้อมูลเพิ่มตามไปด้วย",
+      "claimType": "dated_counter_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-thaitabloid-valentine-2026",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "crowd and trader-sales comments"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Valentine 2026 event and interviewed traders",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "news_attributed",
+      "claimCap": "Attribute and do not generalize to all traders or dates.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/8/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-marigold-adaptation",
+      "atomicClaim": "ข่าวเดือนกรกฎาคม 2568 เล่าการลดลงของยอดดาวเรืองและการปรับตัวผ่านเสียงผู้ค้าหนึ่งราย จึงเป็นเหตุการณ์ตามวันที่และผู้ให้ข้อมูลนั้น",
+      "publicWording": "ข่าวเดือนกรกฎาคม 2568 เล่าการลดลงของยอดดาวเรืองและการปรับตัวผ่านเสียงผู้ค้าหนึ่งราย จึงเป็นเหตุการณ์ตามวันที่และผู้ให้ข้อมูลนั้น",
+      "claimType": "dated_market_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-thaipbs-marigold-2025",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated report and one trader interview"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one dated market episode and one interviewed trader",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "news_attributed",
+      "claimCap": "No permanent trend; one trader is not the whole market.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/9/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-office-hours-not-market",
+      "atomicClaim": "เวลา 08:30–16:30 บนหน้าติดต่อเป็นเวลาสำนักงานองค์การตลาด ไม่ใช่เวลาปิดของระบบตลาดปากคลองตลาด",
+      "publicWording": "เวลา 08:30–16:30 บนหน้าติดต่อเป็นเวลาสำนักงานองค์การตลาด ไม่ใช่เวลาปิดของระบบตลาดปากคลองตลาด",
+      "claimType": "misinformation_guardrail",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pak-src-market-organization",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "contact/office-hours context"
+        },
+        {
+          "sourceId": "pak-src-am2026",
+          "role": "counterevidence",
+          "directness": "direct",
+          "locator": "market rhythm"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "branch office versus market system",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "grain_resolved",
+      "claimCap": "Keep office and market hours separate.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/10/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-public-way-history",
+      "atomicClaim": "เอกสารกรุงเทพมหานครปี 2559 บันทึกการจัดระเบียบพื้นที่ในช่วงนั้น ไม่ได้บอกสภาพทางสาธารณะในวันนี้",
+      "publicWording": "เอกสารกรุงเทพมหานครปี 2559 บันทึกการจัดระเบียบพื้นที่ในช่วงนั้น ไม่ได้บอกสภาพทางสาธารณะในวันนี้",
+      "claimType": "dated_policy_context",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pak-src-bma-reorg-2016",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2016 reorganization record"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "public way and receiving markets in 2016",
+      "freshnessStatus": "stale",
+      "storyEvidenceStatus": "historical_only",
+      "claimCap": "No present-vendor or current-sidewalk claim.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/11/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-sign-visual",
+      "atomicClaim": "A 2019 Commons photograph depicts a Sanam Chai sign assigning Exit 4 to Pak Khlong Talat and Exit 5 to Rajini Pier.",
+      "publicWording": "ป้ายปี 2019 ช่วยให้เห็นทางเลือกตลาดกับท่าเรือ แต่ข้อมูลเดินทางปัจจุบันยึด BEM และ MRTA เป็นหลัก",
+      "claimType": "dated_wayfinding_visual",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "pak-src-commons-exit-sign",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "summary/caption"
+        },
+        {
+          "sourceId": "pak-src-bem",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "current Exit 4 route"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "Sanam Chai station sign",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "media_plus_operator",
+      "claimCap": "Use image as dated visual, not sole current access proof.",
+      "jsonPointers": [],
+      "status": "held_until_media_projection",
+      "publishable": false
+    },
+    {
+      "claimId": "pak-claim-work-before-photo",
+      "atomicClaim": "ข้อมูลจากสำนักงานเขต องค์การตลาด และงานศึกษาช่วยให้มองรถเข็น ท่ารับส่ง และการจัดดอกไม้เป็นงานก่อนมองเป็นฉากถ่ายภาพ",
+      "publicWording": "ข้อมูลจากสำนักงานเขต องค์การตลาด และงานศึกษาช่วยให้มองรถเข็น ท่ารับส่ง และการจัดดอกไม้เป็นงานก่อนมองเป็นฉากถ่ายภาพ",
+      "claimType": "editorial_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "pak-src-market-organization",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "logistics infrastructure"
+        },
+        {
+          "sourceId": "pak-src-academic-media-2025",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "wholesale-to-retail transformation"
+        },
+        {
+          "sourceId": "pak-src-bma-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "market components"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "Locale Insight product locale",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "evidence_synthesis",
+      "claimCap": "No romanticized labor or inferred worker voice.",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/12/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "pak-claim-ugc-event-variability",
+      "atomicClaim": "Recent Wongnai reviews signal that visitor experience changes around special events.",
+      "publicWording": "รีวิวล่าสุดช่วยเตือนว่าปากคลองตลาดในวันงานพิเศษไม่เหมือนวันปกติ แต่ไม่ใช้รีวิวแทนข้อมูลเวลาและความปลอดภัย",
+      "claimType": "recent_friction_signal",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "pak-src-wongnai-2025",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "recent review entries"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "individual visits",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "ugc_attributed_only",
+      "claimCap": "No broad crowd, safety or operation claim.",
+      "jsonPointers": [
+        "/practical/liveChecks/1"
+      ],
+      "status": "attributed_only",
+      "publishable": false
+    }
+  ]
+}

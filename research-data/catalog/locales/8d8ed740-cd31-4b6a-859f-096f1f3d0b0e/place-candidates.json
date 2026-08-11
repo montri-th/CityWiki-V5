@@ -1,0 +1,555 @@
+{
+  "locale": {
+    "localeId": "8d8ed740-cd31-4b6a-859f-096f1f3d0b0e",
+    "rank": 12,
+    "slug": "siam",
+    "name": {
+      "th": "สยาม",
+      "en": "Siam"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "si-cand-soi7",
+      "name": "Siam Square Walking Street — ซอย 7",
+      "candidateClass": "pedestrian_street_anchor",
+      "basket": "street_and_public_life",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-commons-soi7",
+        "si-src-tat-japan"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.744167,
+        "lon": 100.534006,
+        "source": "si-src-commons-soi7",
+        "precision": "geotagged_camera_point_on_named_lane"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 43,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "The clearest street-scale correction to the idea that Siam is only enclosed malls.",
+      "visitorUse": "PMCU currently posts Friday–Sunday Walking Street use; recheck day-of-visit and do not expect an event.",
+      "risks": [
+        "One 2025 image does not prove current crowd",
+        "Walking Street schedule can change"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-bts-siam",
+      "name": "สถานี BTS สยาม",
+      "candidateClass": "mobility_interchange_anchor",
+      "basket": "arrival_and_orientation",
+      "sourceIds": [
+        "si-src-bts",
+        "si-src-wikidata-bts",
+        "si-src-commons-bts"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.745611,
+        "lon": 100.534194,
+        "source": "si-src-wikidata-bts",
+        "precision": "station_entity_coordinate"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 164,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "The interchange is the hinge joining elevated movement to the street/mall/art layers.",
+      "visitorUse": "Use operator schedule and last-train table; recheck travel day.",
+      "risks": [
+        "Dynamic timetable",
+        "Do not claim every connected route is barrier-free"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-bacc",
+      "name": "หอศิลปวัฒนธรรมแห่งกรุงเทพมหานคร (BACC)",
+      "candidateClass": "civic_art_anchor",
+      "basket": "culture_and_civic_space",
+      "sourceIds": [
+        "si-src-bacc-visit",
+        "si-src-bacc-about",
+        "si-src-commons-bacc"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.74631,
+        "lon": 100.530697,
+        "source": "si-src-commons-bacc",
+        "precision": "geotagged_exterior_viewpoint"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon_plus_official_address_match",
+        "distanceToBoundaryM": 103,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Adds a civic/public-art counterweight to the commercial street without pretending culture and commerce are separate worlds.",
+      "visitorUse": "Official page posts Tue–Sun hours, general free admission and building accessibility features; special programs can differ.",
+      "risks": [
+        "No current exhibition claim without event page",
+        "Wheelchair loan may require request"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-lido",
+      "name": "Lido Connect",
+      "candidateClass": "adaptive_reuse_culture_anchor",
+      "basket": "culture_and_adaptation",
+      "sourceIds": [
+        "si-src-lido-about",
+        "si-src-lido-contact",
+        "si-src-map-lido",
+        "si-src-commons-lido"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.74541,
+        "lon": 100.53252,
+        "source": "si-src-map-lido",
+        "precision": "building_feature_centroid"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 149,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A former cinema carrying film/live/creative uses into the current street fabric.",
+      "visitorUse": "Owner directs visitors from BTS Exit 2; check a specific program before planning around one.",
+      "risks": [
+        "Owner narrative",
+        "No guaranteed show or screening"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-busking-space",
+      "name": "จุดแสดงดนตรีสาธารณะด้านหน้าสยามพารากอน",
+      "candidateClass": "bookable_public_space_anchor",
+      "basket": "street_and_public_life",
+      "sourceIds": [
+        "si-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.7469,
+        "lon": 100.5348,
+        "source": "si-src-bma-publicspace",
+        "precision": "official_location_approximation"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon_plus_official_location_match",
+        "distanceToBoundaryM": 121,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Shows programmed public expression at the mall edge, with explicit limits and no performance guarantee.",
+      "visitorUse": "Treat listed windows as bookable capacity, not an event calendar.",
+      "risks": [
+        "No guaranteed performers",
+        "Approximate parcel point"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-siam-square",
+      "name": "Siam Square core",
+      "candidateClass": "managed_open_air_district",
+      "basket": "urban_form",
+      "sourceIds": [
+        "si-src-pmcu-square",
+        "si-src-chula-paper",
+        "si-src-tat-japan"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "managed_area_and_polygon_overlap",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Define Siam Square as the low-rise street system within the wider Siam locale, not a synonym for every mall.",
+      "visitorUse": "Use as the orientation frame around selected anchors.",
+      "risks": [
+        "Owner geography differs from product polygon",
+        "Do not imply every lane is pedestrian-only"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-gridded-form",
+      "name": "โครงถนนตารางและอาคารแนวราบของสยามสแควร์",
+      "candidateClass": "urban_morphology_primitive",
+      "basket": "urban_form",
+      "sourceIds": [
+        "si-src-chula-paper",
+        "si-src-pmcu-square"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "scholarly_and_owner_area_match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "The spatial reason Siam can feel like streets even beside mega-retail buildings.",
+      "visitorUse": "Encourages block-by-block reading rather than mall checklist movement.",
+      "risks": [
+        "Do not infer current land use of every lot from an older morphology paper"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-event-space-system",
+      "name": "เครือข่ายพื้นที่จัดกิจกรรมของ PMCU",
+      "candidateClass": "managed_programming_system",
+      "basket": "events_and_change",
+      "sourceIds": [
+        "si-src-pmcu-events"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "named_space_inventory",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Shows that several lanes/buildings are designed to host programming, while the online calendar itself is not trustworthy enough for events.",
+      "visitorUse": "Open a specific verified event page; ignore generic calendar placeholders.",
+      "risks": [
+        "Calendar data quality failure",
+        "Space availability is not activity"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-siam-center",
+      "name": "Siam Center",
+      "candidateClass": "retail_layer",
+      "basket": "retail_context",
+      "sourceIds": [
+        "si-src-siam-center"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "owner_address_and_polygon match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "One dated retail layer (1973 owner date), not the locale hero.",
+      "visitorUse": "Indoor fallback context; verify hours.",
+      "risks": [
+        "Commercial source",
+        "Do not over-list tenants"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-siam-discovery",
+      "name": "Siam Discovery",
+      "candidateClass": "retail_layer",
+      "basket": "retail_context",
+      "sourceIds": [
+        "si-src-siam-discovery"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "owner_address_and_polygon match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A later retail/remodel layer useful for chronology, not the place definition.",
+      "visitorUse": "Indoor fallback context; verify hours.",
+      "risks": [
+        "Commercial source"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-origin-year-conflict",
+      "name": "ปีเริ่มต้นสยามสแควร์: 1964 vs 1975",
+      "candidateClass": "historical_conflict",
+      "basket": "history_and_change",
+      "sourceIds": [
+        "si-src-pmcu-history",
+        "si-src-chula-paper"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "same_named_managed_area",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Use 'developed in the 1960s according to PMCU' only if attribution is necessary; preferred draft omits an exact origin year.",
+      "visitorUse": "None.",
+      "risks": [
+        "Unresolved phase/year discrepancy"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-festival-crowd",
+      "name": "Songkran Siam 2026 crowd conditions",
+      "candidateClass": "special_event_friction",
+      "basket": "events_and_change",
+      "sourceIds": [
+        "si-src-nation-songkran"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "named_event_area",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A warning that special-event Siam is a different planning problem from ordinary Siam.",
+      "visitorUse": "Check event-day closures/crowds separately; never treat 1.53m cumulative attendance as daily norm.",
+      "risks": [
+        "Cumulative six-day figure",
+        "Reported official number"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-bacc-access",
+      "name": "BACC accessibility features",
+      "candidateClass": "building_access_primitive",
+      "basket": "accessibility",
+      "sourceIds": [
+        "si-src-bacc-visit"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "selected BACC anchor inherited",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "One anchor where building-level accessibility is explicitly documented.",
+      "visitorUse": "Official page lists wheelchair on request, accessible toilets, elevators and BTS-side lift; contact ahead for critical needs.",
+      "risks": [
+        "Does not prove accessible journey across the whole locale"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-public-art-commerce-seam",
+      "name": "รอยต่อพื้นที่ศิลปะสาธารณะกับถนนพาณิชย์",
+      "candidateClass": "story_system",
+      "basket": "culture_and_civic_space",
+      "sourceIds": [
+        "si-src-bacc-about",
+        "si-src-pmcu-square",
+        "si-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "multiple contained anchors",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Primary story system: a civic art center, open-air commercial lanes and a bookable performance edge coexist without collapsing into one institution.",
+      "visitorUse": "Choose one culture anchor and one street anchor rather than trying to cover every mall.",
+      "risks": [
+        "Do not claim causality between institutions"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-live-recheck",
+      "name": "ชุดตรวจสด: BTS, BACC, Walking Street และ event page",
+      "candidateClass": "planning_guardrail",
+      "basket": "practical_planning",
+      "sourceIds": [
+        "si-src-bts",
+        "si-src-bacc-visit",
+        "si-src-pmcu-square",
+        "si-src-pmcu-events"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "contained source pages",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Keeps dynamic facts out of timeless prose and places them in a reader checklist.",
+      "visitorUse": "Recheck train, opening hours, lane schedule and specific event separately.",
+      "risks": [
+        "Different operators update on different cycles"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-walking-scale-friction",
+      "name": "สัญญาณรีวิวปี 2026 ว่าพื้นที่กว้างและเดินเยอะ",
+      "candidateClass": "recent_friction_signal",
+      "basket": "practical_planning",
+      "sourceIds": [
+        "si-src-tripadvisor"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "reviewer-defined area",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Supports the need to narrow the trip, not an exact walking-distance claim.",
+      "visitorUse": "Offer a choose-two-anchors trip shape.",
+      "risks": [
+        "Individual reviews",
+        "No measured distance"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-performance-signal",
+      "name": "สัญญาณรีวิวเรื่องการแสดงบนถนน",
+      "candidateClass": "ugc_activity_signal",
+      "basket": "street_and_public_life",
+      "sourceIds": [
+        "si-src-wanderlog",
+        "si-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "named walking-street/public-space context",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "No performance claim; official source proves capacity only.",
+      "visitorUse": "Check a specific event or booking if performance matters.",
+      "risks": [
+        "Small review sample",
+        "Availability is not occurrence"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-change-signal",
+      "name": "ความทรงจำผู้ใช้ Reddit เรื่องการเปลี่ยนเป็น Walking Street",
+      "candidateClass": "ugc_change_signal",
+      "basket": "history_and_change",
+      "sourceIds": [
+        "si-src-reddit-change"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "named Siam Square comments",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Question for oral history, not a fact or causal claim.",
+      "visitorUse": "None.",
+      "risks": [
+        "Anecdotal memory",
+        "Demographic assertions unsupported"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "si-cand-event-calendar-reject",
+      "name": "PMCU event calendar placeholder rows",
+      "candidateClass": "rejected_data_quality",
+      "basket": "evidence_safety",
+      "sourceIds": [
+        "si-src-pmcu-events"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "owner interface",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "None; use only to prevent event hallucination.",
+      "visitorUse": "None.",
+      "risks": [
+        "Repeated placeholder-like entries such as 'Daily each 3 days'"
+      ],
+      "experiencePrimitive": true
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/8d8ed740-cd31-4b6a-859f-096f1f3d0b0e/candidate-ledger.json"
+  }
+}

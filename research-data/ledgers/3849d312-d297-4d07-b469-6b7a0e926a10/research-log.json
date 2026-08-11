@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 13,
+    "attemptedCount": 13,
+    "openedAttemptCount": 10,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 10,
+    "openedResultRecordCount": 10,
+    "linkedSourceCount": 8,
+    "sourceLedgerCount": 8,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 11,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-01",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "CityMETER structured locale_id 3849d312-d297-4d07-b469-6b7a0e926a10",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Read structured identity and contextual signals only to seed questions; no generated persona, rhythm or causal story was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-02",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "reference boundary polygon 3849d312-d297-4d07-b469-6b7a0e926a10 containment",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Loaded the exact versioned MultiPolygon for evidence search and point checks only; it was not treated as an administrative, cadastral, legal or community-consensus boundary.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-03",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" exact entity official",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Resolved the government compound and the adjacent documented public Nang Loeng relationship while preserving access and community-extent limits.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-04",
+      "roundId": "R0",
+      "channel": "community_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" aliases same-name ambiguity",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened institutional records and kept their stated naming scope.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-05",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" official current page",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened a canonical authority page and capped retained statements to its publisher, geography and date.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-06",
+      "roundId": "R1",
+      "channel": "operator_or_owner",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" owner operator access",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened owner/operator material; volatile access remains a same-day check.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-07",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" official operational update 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained only explicitly dated operating or institutional signals.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-08",
+      "roundId": "R1",
+      "channel": "official_social",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" official Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 4,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Located a named official presence; login-wall and snippet text were not promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-09",
+      "roundId": "R1",
+      "channel": "news",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" latest news 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened dated reporting to test present-tense claims; retained facts remain explicitly date-bounded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-10",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" วิจัย วิทยานิพนธ์",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional or peer-reviewed record and retained findings only at the study grain.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-11",
+      "roundId": "R2",
+      "channel": "community_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" ชุมชน ประวัติ ความหมาย",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional community or cultural record; history remains attributed and scoped.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-12",
+      "roundId": "R2",
+      "channel": "reputable_editorial",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" practical guide route",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained named visitor leads only where stronger sources govern plan-changing facts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-13",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" local agency ordinary use",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained bounded evidence of work, learning, worship or community agency without turning people into scenery.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-14",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Google Maps",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 6,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Used exact-place search for discovery and coordinate cross-check only; reviews, hours and access were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-15",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Wongnai",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 8,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Opened an exact or nearby page for discovery/counter-signal only; it did not prove current operation.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-16",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Michelin Guide",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No exact destination result; honest no-result recorded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-17",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named lead; social content was not sole support for history, safety, access or hours.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-18",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Instagram",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named visual lead; no post text was promoted without canonical access.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-19",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" TikTok",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video lead; no high-risk fact was retained.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-20",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" YouTube",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 7,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video result; used only as discovery or a dated counter-signal.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-21",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Apple Maps place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Map result was used only to challenge coordinates and naming; no volatile field was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-22",
+      "roundId": "R3",
+      "channel": "media_repository",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" Wikimedia Commons exact place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an exact file page and inspected creator, licence, dimensions, capture date and place fit.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-23",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" access walking barrier elderly",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained bounded friction evidence and named what still needs live or field verification.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-24",
+      "roundId": "R4",
+      "channel": "community_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" local economy ordinary work",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained named work, service, worship or learning details without universalising a lived pattern.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-25",
+      "roundId": "R4",
+      "channel": "operator_or_owner",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" return route last mile operator",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Built arrival and return decisions from operator evidence with live-check caveats.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-26",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" dignity consent respect",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Placed worship, learning, work or resident constraints beside the scene they change.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-27",
+      "roundId": "R4.5",
+      "channel": "reputable_editorial",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" exact local object sign detail",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Tested small factual details for charm; only source-linked atoms survived.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-28",
+      "roundId": "R4.5",
+      "channel": "media_repository",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" image rights location privacy crop",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Completed rights, location and privacy review; display remains withheld pending final crop and story fit.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-29",
+      "roundId": "R2",
+      "channel": "operator_or_owner",
+      "query": "ศาลาเฉลิมธานี 26 เมษายน 2568 26 มกราคม 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 3,
+        "newCandidateCount": 2
+      },
+      "outcomeNote": "Opened operator and public-media records for two separate dated openings; no recurrence was inferred.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-30",
+      "roundId": "R6",
+      "channel": "news",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" current contradiction counter-signal",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Counter-signals narrowed wording and kept currentness caveats beside plan-changing details.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-31",
+      "roundId": "R6",
+      "channel": "operator_or_owner",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" exact anchor owner page final gap",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No new unique anchor after deduplication; operational recheck remains a live task.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-32",
+      "roundId": "R6",
+      "channel": "official_web",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" exact boundary-qualified result final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No further independent high-authority candidate; adequacy thresholds and saturation reached.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "3849d312-d297-4d07-b469-6b7a0e926a10-legacy-33",
+      "roundId": "R6",
+      "channel": "public_social_ugc",
+      "query": "\"บ้านพิษณุโลก นางเลิ้ง\" exact social corroboration final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No additional canonically opened fact; snippets and login walls were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ban-pitsanulok-r1-01",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://archives.thaigov.go.th/th/house/phitsanulok-mansion",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 6,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-gov; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://archives.thaigov.go.th/th/house/phitsanulok-mansion",
+              "finalUrl": "https://archives.thaigov.go.th/th/house/phitsanulok-mansion",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-gov",
+              "candidateIds": [
+                "ban-cand-house-gate",
+                "ban-cand-road-edge",
+                "ban-cand-main-building",
+                "ban-cand-support-buildings",
+                "ban-cand-transition"
+              ],
+              "claimIds": [
+                "ban-claim-name",
+                "ban-claim-style",
+                "ban-claim-stair",
+                "ban-claim-use",
+                "ban-claim-steward",
+                "ban-claim-no-open"
+              ],
+              "title": "บ้านพิษณุโลก",
+              "publisher": "E-Museum ทำเนียบรัฐบาล สำนักเลขาธิการนายกรัฐมนตรี",
+              "evidenceLocator": "sections on former name, location, main building, stair, government acquisition, APEC restoration, caretaker and area",
+              "independenceGroup": "thai_government_archive",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 6
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r1-02",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5-%E0%B8%87/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-dit; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5-%E0%B8%87/",
+              "finalUrl": "https://www.dit.go.th/th/market/2383/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5-%E0%B8%87/",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-dit",
+              "candidateIds": [
+                "ban-cand-market",
+                "ban-cand-nakhon-sawan"
+              ],
+              "claimIds": [
+                "ban-claim-market"
+              ],
+              "title": "ตลาดนางเลิ้ง",
+              "publisher": "กรมการค้าภายใน กระทรวงพาณิชย์",
+              "evidenceLocator": "market identity on Nakhon Sawan Road and opening hours shown as 10.00-23.00",
+              "independenceGroup": "department_of_internal_trade_market_page",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r1-03",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://www.fapot.or.th/main/information/article2/view/160",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-fapot-info; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.fapot.or.th/main/information/article2/view/160",
+              "finalUrl": "https://www.fapot.or.th/main/information/article2/view/160",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-fapot-info",
+              "candidateIds": [
+                "ban-cand-sala"
+              ],
+              "claimIds": [
+                "ban-claim-sala-history"
+              ],
+              "title": "ศาลาเฉลิมธานี",
+              "publisher": "หอภาพยนตร์ (องค์การมหาชน)",
+              "evidenceLocator": "overview states Privy Purse care, registered historic building, restoration, 1918 first screening and 1993 closure",
+              "independenceGroup": "thai_film_archive_sala",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r1-04",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://www.fapot.or.th/main/news/1062",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-fapot-2025; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.fapot.or.th/main/news/1062",
+              "finalUrl": "https://www.fapot.or.th/main/news/1062",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-fapot-2025",
+              "candidateIds": [
+                "ban-cand-sala"
+              ],
+              "claimIds": [
+                "ban-claim-sala-2025"
+              ],
+              "title": "ศาลาเฉลิมธานี เปิดบ้านหนึ่งวัน 26 เมษายน 2568",
+              "publisher": "หอภาพยนตร์ (องค์การมหาชน)",
+              "evidenceLocator": "event text for 26 April 2025, one-day opening, community stalls and limited parking",
+              "independenceGroup": "thai_film_archive_sala",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r1-05",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/108028",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-thaipbs-2025; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/108028",
+              "finalUrl": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/108028",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-thaipbs-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "ban-claim-sala-2025"
+              ],
+              "title": "ศาลาเฉลิมธานี: จากภายนอกสู่การเปิดอาคารชั่วคราว",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "episode synopsis describes decades of exterior-only viewing followed by one event opening",
+              "independenceGroup": "thai_pbs_arts_reporting",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r1-06",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/112921",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-thaipbs-2026; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/112921",
+              "finalUrl": "https://www.thaipbs.or.th/program/ArtandCultureThaiPBS/episodes/112921",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-thaipbs-2026",
+              "candidateIds": [
+                "ban-cand-sala"
+              ],
+              "claimIds": [
+                "ban-claim-sala-2026"
+              ],
+              "title": "ฉายภาพยนตร์ภายในศาลาเฉลิมธานีในเทศกาลกรุงเทพกลางแปลง",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "episode page dated 26 January 2026 describing the festival screening moved inside Sala Chalerm Thani",
+              "independenceGroup": "thai_pbs_arts_reporting",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "ban-pitsanulok-r2-01",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://wikicommunity.sac.or.th/community/786",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 6,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-sac; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/786",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/786",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-sac",
+              "candidateIds": [
+                "ban-cand-market",
+                "ban-cand-trok-lakhon",
+                "ban-cand-art",
+                "ban-cand-shophouse",
+                "ban-cand-nakhon-sawan",
+                "ban-cand-transition"
+              ],
+              "claimIds": [
+                "ban-claim-community-links"
+              ],
+              "title": "ชุมชนนางเลิ้ง",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "data checked 2023; sections naming Nang Loeng Market, Sala Chalerm Thani, Nang Loeng Art and Trok Lakhon",
+              "independenceGroup": "sac_nang_loeng_community_record",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "ban-pitsanulok-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 6,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ban-pitsanulok-r3-01",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "\"บ้านพิษณุโลก\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The fresh exact-name search returned no canonically readable Bangkok mansion map result; no map snippet or volatile field was promoted.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r3-02",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "\"บ้านพิษณุโลก\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Fresh Wongnai discovery produced a same-name provincial false positive, which was opened and rejected rather than used as Bangkok evidence.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "3849d312-d297-4d07-b469-6b7a0e926a10-fresh-search-01",
+              "resultUrl": "https://www.wongnai.com/restaurants/668393Si-the-8-in-house-%E0%B8%9E%E0%B8%B4%E0%B8%A9%E0%B8%93%E0%B8%B8%E0%B9%82%E0%B8%A5%E0%B8%81",
+              "finalUrl": "https://www.wongnai.com/restaurants/668393Si-the-8-in-house-%E0%B8%9E%E0%B8%B4%E0%B8%A9%E0%B8%93%E0%B8%B8%E0%B9%82%E0%B8%A5%E0%B8%81",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "The page is a restaurant in Phitsanulok province, not Phitsanulok Mansion in Bangkok; the homonym collision is explicit.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r3-03",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "\"บ้านพิษณุโลก\" Facebook Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact canonically readable official or local social page survived the fresh search; login-wall snippets were excluded.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r3-04",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "\"บ้านพิษณุโลก\" TikTok YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "A fresh exact-name video result was opened as a counter-test and rejected because its sensational framing could not support CityWiki claims.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "3849d312-d297-4d07-b469-6b7a0e926a10-fresh-search-01",
+              "resultUrl": "https://www.youtube.com/watch?v=W5RHFbUGYC4",
+              "finalUrl": "https://www.youtube.com/watch?v=W5RHFbUGYC4",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "The video centres an attributed supernatural/haunting frame that is not usable as historical, access or visitor-planning evidence.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "ban-pitsanulok-r3-05",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "\"บ้านพิษณุโลก\" Michelin Guide",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact Michelin destination result was found for Ban Pitsanulok; no nearby restaurant listing was used as compound or access evidence.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "ban-pitsanulok-r4_5-01",
+          "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+          "query": "https://commons.wikimedia.org/wiki/File%3APhap_Mueang_Thai_%281943%2C_p_074%29.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row ban-src-commons; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3APhap_Mueang_Thai_%281943%2C_p_074%29.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3APhap_Mueang_Thai_%281943%2C_p_074%29.jpg",
+              "disposition": "selected_source",
+              "sourceId": "ban-src-commons",
+              "candidateIds": [
+                "ban-cand-historic-view"
+              ],
+              "claimIds": [],
+              "title": "File:Phap Mueang Thai (1943, p 074).jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "file page: Office of the Prime Minister source/author, 1943, 2220×1500, public domain in Thailand",
+              "independenceGroup": "wikimedia_commons_ban_pitsanulok_media",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "ban-pitsanulok-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 13,
+    "executedQueryAttempts": 13,
+    "legacyAttemptRowsExcluded": 33,
+    "broadCandidateAttempts": 13,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 6,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 8,
+    "charmClasses": 8,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "restricted compound remains exterior-only",
+      "Sala Chalerm Thani interior omitted unless a current operator programme exists",
+      "DIT-listed market hours treated as an as-retrieved field requiring a current check",
+      "historic image withheld from public display"
+    ],
+    "unresolvedGaps": [
+      "same-day public transport and crossings",
+      "end-to-end surface, shade, seating and step-free field audit",
+      "current Sala Chalerm Thani programme/permission",
+      "current market operating conditions",
+      "final media crop/privacy/story-fit approval"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "13 strict relational receipt rows and 10 result records were verified; 33 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

@@ -1,0 +1,1626 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 26,
+    "attemptedCount": 26,
+    "openedAttemptCount": 19,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 30,
+    "openedResultRecordCount": 30,
+    "linkedSourceCount": 18,
+    "sourceLedgerCount": 18,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 14,
+    "linkedClaimCount": 16,
+    "countReconciliationPassed": true
+  },
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "5b92c50c-995b-4448-bab5-4c08ee15de84-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "pak-klong-talat-r1-01",
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/pranakorn/page/sub/22136/%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/pranakorn/page/sub/22136/%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94",
+              "finalUrl": "https://webportal.bangkok.go.th/pranakorn/page/sub/22136/%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-bma-district",
+              "candidateIds": [
+                "pak-cand-market-organization",
+                "pak-cand-yodpiman-market",
+                "pak-cand-thai-agri-market",
+                "pak-cand-memorial-bridge"
+              ],
+              "claimIds": [
+                "pak-claim-three-markets",
+                "pak-claim-seller-hours-vary",
+                "pak-claim-work-before-photo"
+              ],
+              "title": "ปากคลองตลาด",
+              "publisher": "สำนักงานเขตพระนคร กรุงเทพมหานคร",
+              "evidenceLocator": "main content listing Organization Market, Yodpiman Market and Thai Agricultural Promotion Market plus seller-dependent times",
+              "independenceGroup": "bma_phra_nakhon_district",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-bma-district; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-02",
+          "roundId": "R1",
+          "query": "https://www.market-organization.or.th/contact/contact_pakklong.php",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.market-organization.or.th/contact/contact_pakklong.php",
+              "finalUrl": "https://www.market-organization.or.th/contact/contact_pakklong.php",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-market-organization",
+              "candidateIds": [
+                "pak-cand-market-organization",
+                "pak-cand-asadang-unloading",
+                "pak-cand-flower-detail"
+              ],
+              "claimIds": [
+                "pak-claim-branch-logistics",
+                "pak-claim-office-hours-not-market",
+                "pak-claim-work-before-photo"
+              ],
+              "title": "องค์การตลาด สาขาปากคลองตลาด",
+              "publisher": "องค์การตลาด กระทรวงมหาดไทย",
+              "evidenceLocator": "branch history and figures: established 1953, 14 buildings, 1,513 stalls, 665 traders, unloading pier and cart logistics",
+              "independenceGroup": "market_organization_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-market-organization; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-03",
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/citylaw/page/sub/3651/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%81%E0%B8%B4%E0%B8%88/83/info/31403/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/citylaw/page/sub/3651/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%81%E0%B8%B4%E0%B8%88/83/info/31403/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/citylaw/page/sub/3651/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%81%E0%B8%B4%E0%B8%88/83/info/31403/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-bma-reorg-2016",
+              "candidateIds": [
+                "pak-cand-asadang-unloading"
+              ],
+              "claimIds": [
+                "pak-claim-public-way-history"
+              ],
+              "title": "การจัดระเบียบผู้ค้าปากคลองตลาด พ.ศ. 2559",
+              "publisher": "สำนักเทศกิจ กรุงเทพมหานคร",
+              "evidenceLocator": "2016 item describing receiving markets and road/sidewalk conflict",
+              "independenceGroup": "bma_city_law_2016",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-bma-reorg-2016; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-04",
+          "roundId": "R1",
+          "query": "https://www.market-organization.or.th/news_event/news_event.php",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.market-organization.or.th/news_event/news_event.php",
+              "finalUrl": "https://www.market-organization.or.th/news_event/news_event.php",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-market-news",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ข่าวกิจกรรมองค์การตลาด",
+              "publisher": "องค์การตลาด กระทรวงมหาดไทย",
+              "evidenceLocator": "index entry dated 14 Jul 2026 for Pak Khlong Talat model-market evaluation",
+              "independenceGroup": "market_organization_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-04-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-market-news; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-05",
+          "roundId": "R1",
+          "query": "https://www.am2026thailand.go.th/th/explore-bangkok/pak-khlong-talad",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.am2026thailand.go.th/th/explore-bangkok/pak-khlong-talad",
+              "finalUrl": "https://www.am2026thailand.go.th/th/explore-bangkok/pak-khlong-talad",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-am2026",
+              "candidateIds": [
+                "pak-cand-rajini-pier",
+                "pak-cand-yodpiman-pier",
+                "pak-cand-yodpiman-river-walk"
+              ],
+              "claimIds": [
+                "pak-claim-pre-dawn-rhythm",
+                "pak-claim-seller-hours-vary",
+                "pak-claim-wet-floor-caution",
+                "pak-claim-office-hours-not-market"
+              ],
+              "title": "ปากคลองตลาด",
+              "publisher": "Thailand 2026 Annual Meetings official guide",
+              "evidenceLocator": "published 15 Aug 2025; 24-hour/pre-dawn framing, 02:00–07:00 wet/slippery caution, MRT exits 4/5 and pier routes",
+              "independenceGroup": "thailand_am2026_official_guide",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-05-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-am2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-06",
+          "roundId": "R1",
+          "query": "https://www.tatnews.org/2019/07/tat-welcomes-new-mrt-stations-that-make-bangkoks-old-town-more-accessible-than-ever/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.tatnews.org/2019/07/tat-welcomes-new-mrt-stations-that-make-bangkoks-old-town-more-accessible-than-ever/",
+              "finalUrl": "https://www.tatnews.org/2019/07/tat-welcomes-new-mrt-stations-that-make-bangkoks-old-town-more-accessible-than-ever/",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-tat-mrt-2019",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "TAT welcomes new MRT stations that make Bangkok’s Old Town more accessible",
+              "publisher": "TAT Newsroom",
+              "evidenceLocator": "Sanam Chai section naming walking access to the flower market",
+              "independenceGroup": "tat_newsroom_2019",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-06-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-tat-mrt-2019; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-07",
+          "roundId": "R1",
+          "query": "https://www.dit.go.th/FILE/CONTENT_FILE/256708091608134027284.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.dit.go.th/FILE/CONTENT_FILE/256708091608134027284.pdf",
+              "finalUrl": "https://www.dit.go.th/FILE/CONTENT_FILE/256708091608134027284.pdf",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-dit-mothersday-2024",
+              "candidateIds": [
+                "pak-cand-yodpiman-market",
+                "pak-cand-seasonal-price-check"
+              ],
+              "claimIds": [
+                "pak-claim-seasonal-shifts"
+              ],
+              "title": "ตรวจสอบสถานการณ์ราคาดอกไม้ช่วงวันแม่ 2567",
+              "publisher": "กรมการค้าภายใน",
+              "evidenceLocator": "Mother’s Day 2024 field check at Pak Khlong Talat and Yodpiman",
+              "independenceGroup": "dit_mothersday_2024",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-07-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-dit-mothersday-2024; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-08",
+          "roundId": "R1",
+          "query": "https://www.thaipbs.or.th/news/content/354114",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/news/content/354114",
+              "finalUrl": "https://www.thaipbs.or.th/news/content/354114",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-thaipbs-marigold-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "pak-claim-marigold-adaptation"
+              ],
+              "title": "ดอกดาวเรืองยอดขายตก ผู้ค้าปากคลองตลาดปรับตัว",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "news dated 10 Jul 2025 on marigold demand and adaptation",
+              "independenceGroup": "thaipbs_marigold_report",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-08-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-thaipbs-marigold-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-09",
+          "roundId": "R1",
+          "query": "https://www.thaipbs.or.th/news/content/337000",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/news/content/337000",
+              "finalUrl": "https://www.thaipbs.or.th/news/content/337000",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-thaipbs-valentine-2024",
+              "candidateIds": [
+                "pak-cand-seasonal-price-check"
+              ],
+              "claimIds": [
+                "pak-claim-seasonal-shifts"
+              ],
+              "title": "บรรยากาศปากคลองตลาดช่วงวาเลนไทน์ 2567",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "Valentine 2024 market activity report",
+              "independenceGroup": "thaipbs_valentine_2024",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-09-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-thaipbs-valentine-2024; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-10",
+          "roundId": "R1",
+          "query": "https://thaitabloid.com/archives/277906",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thaitabloid.com/archives/277906",
+              "finalUrl": "https://thaitabloid.com/archives/277906",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-thaitabloid-valentine-2026",
+              "candidateIds": [
+                "pak-cand-flower-bouquets",
+                "pak-cand-seasonal-price-check"
+              ],
+              "claimIds": [
+                "pak-claim-seasonal-shifts",
+                "pak-claim-crowd-not-sales"
+              ],
+              "title": "วาเลนไทน์ 2569 ปากคลองตลาดคึกคัก แต่ยอดขายไม่ได้พุ่งตามคน",
+              "publisher": "Thai Tabloid",
+              "evidenceLocator": "14 Feb 2026 report on crowds, smaller bouquets and sales nuance",
+              "independenceGroup": "thai_tabloid_valentine_2026",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-10-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-thaitabloid-valentine-2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-11",
+          "roundId": "R1",
+          "query": "https://metro.bemplc.co.th/Popular-Place-Detail?pid=135",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Popular-Place-Detail?pid=135",
+              "finalUrl": "https://metro.bemplc.co.th/Popular-Place-Detail?pid=135",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-bem",
+              "candidateIds": [
+                "pak-cand-sanam-chai-exit4",
+                "pak-cand-chak-phet-frontage",
+                "pak-cand-wat-ratchaburana"
+              ],
+              "claimIds": [
+                "pak-claim-exit4-route",
+                "pak-claim-pre-dawn-rhythm",
+                "pak-claim-sign-visual"
+              ],
+              "title": "ปากคลองตลาด",
+              "publisher": "Bangkok Expressway and Metro (BEM)",
+              "evidenceLocator": "lines 160–183: Sanam Chai Exit 4, Rachini Road to Chak Phet, approximately 250 m",
+              "independenceGroup": "bem_operator",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-11-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-bem; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r1-12",
+          "roundId": "R1",
+          "query": "https://www.mrta.co.th/en/mrt-chaloem-ratchamongkhon",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/en/mrt-chaloem-ratchamongkhon",
+              "finalUrl": "https://www.mrta.co.th/en/mrt-chaloem-ratchamongkhon",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-mrta",
+              "candidateIds": [
+                "pak-cand-sanam-chai-exit4"
+              ],
+              "claimIds": [
+                "pak-claim-exit4-route"
+              ],
+              "title": "Chaloem Ratchamongkhon Line",
+              "publisher": "Mass Rapid Transit Authority of Thailand",
+              "evidenceLocator": "Sanam Chai station section naming Exit 4 destination",
+              "independenceGroup": "mrta_authority",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r1-12-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-mrta; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language local, academic and community evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "pak-klong-talat-r2-01",
+          "roundId": "R2",
+          "query": "https://so04.tci-thaijo.org/index.php/socku/article/download/274587/188852/1212452",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so04.tci-thaijo.org/index.php/socku/article/download/274587/188852/1212452",
+              "finalUrl": "https://so04.tci-thaijo.org/index.php/socku/article/download/274587/188852/1212452",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-academic-media-2025",
+              "candidateIds": [
+                "pak-cand-chak-phet-frontage",
+                "pak-cand-flower-bouquets",
+                "pak-cand-flower-detail"
+              ],
+              "claimIds": [
+                "pak-claim-retail-bouquets",
+                "pak-claim-work-before-photo"
+              ],
+              "title": "ปากคลองตลาด: จากตลาดปลาสู่การเป็นตลาดดอกไม้ยอดนิยมผ่านบทบาทของสื่อ",
+              "publisher": "Journal of Social Sciences and Humanities, Kasetsart University",
+              "evidenceLocator": "2025 paper, seven interviews conducted Jan 2024; retail bouquets, social media, cafés and activities",
+              "independenceGroup": "ku_media_market_study",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r2-01-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-academic-media-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r2-02",
+          "roundId": "R2",
+          "query": "https://so12.tci-thaijo.org/index.php/jams/article/view/1732",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so12.tci-thaijo.org/index.php/jams/article/view/1732",
+              "finalUrl": "https://so12.tci-thaijo.org/index.php/jams/article/view/1732",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-academic-purchase-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "pak-claim-purchase-survey"
+              ],
+              "title": "ปัจจัยส่วนประสมทางการตลาดที่มีผลต่อการซื้อดอกไม้สดในปากคลองตลาด",
+              "publisher": "Journal of Applied Management Studies via ThaiJO",
+              "evidenceLocator": "2025 article reporting 153 respondents and marketing-mix findings",
+              "independenceGroup": "flower_purchase_survey_153",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r2-02-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-academic-purchase-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r2-03",
+          "roundId": "R2",
+          "query": "https://www.wongnai.com/articles/shopping-guide-pak-klong-market",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/articles/shopping-guide-pak-klong-market",
+              "finalUrl": "https://www.wongnai.com/articles/shopping-guide-pak-klong-market",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-wongnai-old-guide",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "คู่มือเดินปากคลองตลาด",
+              "publisher": "Wongnai",
+              "evidenceLocator": "legacy shopping guide and route suggestions",
+              "independenceGroup": "wongnai_legacy_guide",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r2-03-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-wongnai-old-guide; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph across maps, reviews and route sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "pak-klong-talat-r3-01",
+          "roundId": "R3",
+          "query": "https://www.wongnai.com/reviews/930b09c3503f4519a8172d6372e407c7",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/reviews/930b09c3503f4519a8172d6372e407c7",
+              "finalUrl": "https://www.wongnai.com/reviews/930b09c3503f4519a8172d6372e407c7",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-wongnai-2025",
+              "candidateIds": [
+                "pak-cand-chak-phet-frontage"
+              ],
+              "claimIds": [
+                "pak-claim-ugc-event-variability"
+              ],
+              "title": "รีวิวปากคลองตลาด",
+              "publisher": "Wongnai",
+              "evidenceLocator": "verified-user entries dated 2 Dec 2025 and 10 Mar 2025",
+              "independenceGroup": "wongnai_individual_pak_reviews",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r3-01-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-wongnai-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-02",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-03",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-04",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-05",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-06",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-07",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-08",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด Pak Klong Talat\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r3-09",
+          "roundId": "R3",
+          "query": "\"ปากคลองตลาด exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/node/14038808477",
+              "finalUrl": "https://www.openstreetmap.org/node/14038808477",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Flower Market (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/way/1423814928",
+              "finalUrl": "https://www.openstreetmap.org/way/1423814928",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ปากคลองตลาด (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/way/349647339",
+              "finalUrl": "https://www.openstreetmap.org/way/349647339",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนสวนกุหลาบวิทยาลัย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/way/616310543",
+              "finalUrl": "https://www.openstreetmap.org/way/616310543",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วิทยาลัยเพาะช่าง มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/node/4789463224",
+              "finalUrl": "https://www.openstreetmap.org/node/4789463224",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ปากคลองตลาด (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/way/178329997",
+              "finalUrl": "https://www.openstreetmap.org/way/178329997",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ท่าเรืออัษฎางค์ (ปากคลองตลาด) (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/node/12803915077",
+              "finalUrl": "https://www.openstreetmap.org/node/12803915077",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สนามไชย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/relation/11169995",
+              "finalUrl": "https://www.openstreetmap.org/relation/11169995",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วัดพระเชตุพนวิมลมังคลารามราชวรมหาวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/549268594",
+              "finalUrl": "https://www.openstreetmap.org/way/549268594",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ศูนย์บริการสาธารณสุข 1 (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1255671351",
+              "finalUrl": "https://www.openstreetmap.org/way/1255671351",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "กรมที่ดิน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/relation/20583464",
+              "finalUrl": "https://www.openstreetmap.org/relation/20583464",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนราชินี (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "5b92c50c-995b-4448-bab5-4c08ee15de84-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/way/228099647",
+              "finalUrl": "https://www.openstreetmap.org/way/228099647",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วัดราชบุรณราชวรวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test charm atoms and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "pak-klong-talat-r4_5-01",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:MRT_Sanamchai_exit_sign_for_entrance_4_and_5.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:MRT_Sanamchai_exit_sign_for_entrance_4_and_5.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:MRT_Sanamchai_exit_sign_for_entrance_4_and_5.jpg",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-commons-exit-sign",
+              "candidateIds": [
+                "pak-cand-sanam-chai-exit4",
+                "pak-cand-rajini-pier"
+              ],
+              "claimIds": [
+                "pak-claim-sign-visual"
+              ],
+              "title": "File:MRT Sanamchai exit sign for entrance 4 and 5.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary: Exit 4 Pak Klong Talad and Exit 5 Rajini Pier; own work; CC BY-SA 4.0",
+              "independenceGroup": "commons_rachasak_exit_sign",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r4_5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-commons-exit-sign; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "pak-klong-talat-r4_5-02",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Pak_Khlong_Talat_roses.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Pak_Khlong_Talat_roses.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Pak_Khlong_Talat_roses.jpg",
+              "disposition": "selected_source",
+              "sourceId": "pak-src-commons-roses",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Pak Khlong Talat roses.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and Licensing: 2012 roses photograph, CC BY-SA 2.0",
+              "independenceGroup": "commons_fischerfotos_roses",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "pak-klong-talat-r4_5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened pak-src-commons-roses; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "5b92c50c-995b-4448-bab5-4c08ee15de84",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "retained current and dated official sources within authority scope"
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_unavailable",
+      "note": "direct post verification unavailable; no factual claims retained"
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "used for access and venue/market operations"
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "study findings kept at published grain and sample"
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened",
+      "note": "operations capped; owner sources preferred"
+    },
+    {
+      "channel": "news",
+      "status": "attempted_where_relevant",
+      "note": "dated events attributed and never treated as permanent pattern"
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_unavailable",
+      "note": "canonical Google Maps pages/short links could not be reliably opened; no map-platform claim retained"
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_opened",
+      "note": "UGC retained only as recent friction, fit or counter-signal"
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "institutional community records preferred over anonymous claims"
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "never used as sole high-risk proof"
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_unavailable",
+      "note": "video pages were not opened canonically; discovery only"
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "rights checked independently on file pages"
+    },
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "seeded searches and coordinates; no public citation or causal claim"
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 26,
+    "executedQueryAttempts": 26,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 18,
+    "independentOriginGroups": 17,
+    "broadCandidateAttempts": 26,
+    "rawSearchResultObservations": 30,
+    "retainedSupportedCandidates": 14,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 14,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "zero published route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "geometry POIs retained as discovery-only search leads"
+    ],
+    "unresolvedGaps": [
+      "independent exact reader review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "continue_or_hold_at_current_evidence_cap",
+    "reason": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved.",
+    "r5Triggered": false,
+    "r5Reason": "Strict result-level receipts are complete for retained sources, but unresolved owner and field questions prohibit a saturation claim."
+  }
+}

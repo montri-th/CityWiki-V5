@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b216747d-9d0c-4e7d-a30f-bcfcaa3b4663",
+  "locale": {
+    "rank": 26,
+    "slug": "wat-mangkorn",
+    "preferredNameTh": "วัดมังกร",
+    "preferredNameEn": "Wat Mangkorn"
+  },
+  "entityResolution": {
+    "preferredNameTh": "วัดมังกร",
+    "preferredNameEn": "Wat Mangkorn",
+    "aliases": [
+      "วัดมังกร",
+      "วัดมังกรกมลาวาส",
+      "Wat Mangkon",
+      "Wat Mangkorn"
+    ],
+    "semanticFeature": "edge arrival where rail infrastructure, active worship, ritual-goods work and managed public performance meet",
+    "sameNameConfusions": [
+      "Wat Mangkon station and Wat Mangkon Kamalawat are distinct entities.",
+      "Yaowarat-wide food framing is broader than this evidence-bound seam.",
+      "Festival scenes do not describe ordinary days."
+    ],
+    "status": "resolved_station_temple_seam_route_withheld",
+    "evidenceSourceIds": [
+      "wat-src-bem",
+      "wat-src-mrta",
+      "wat-src-tourism",
+      "wat-src-sac"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:b216747d-9d0c-4e7d-a30f-bcfcaa3b4663",
+    "geometryPath": "../../boundaries/b216747d-9d0c-4e7d-a30f-bcfcaa3b4663.geojson",
+    "geometrySha256": "08ddf1b8e707f093ec1bdf75b35cbc63ba8ca3ae9daed9ff5241924178dd6d74",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.506732,
+      13.741019,
+      100.511741,
+      13.747419
+    ],
+    "bboxWSEN": [
+      100.506732,
+      13.741019,
+      100.511741,
+      13.747419
+    ],
+    "centroid": {
+      "lon": 100.509684,
+      "lat": 13.744598,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The station category point sits at the story edge and is treated as arrival context, not a hidden inside anchor."
+  ]
+}

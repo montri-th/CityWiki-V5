@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+  "conflicts": [
+    {
+      "conflictId": "rce-conflict-arrival",
+      "topic": "which station or corridor represents the directional name",
+      "positions": [
+        {
+          "sourceIds": [
+            "rce-src-mrta-stations"
+          ],
+          "statement": "Five distinct stations and exits appear along the relevant corridor."
+        },
+        {
+          "sourceIds": [
+            "rce-src-dindaeng-roads",
+            "rce-src-huaikhwang-info"
+          ],
+          "statement": "Official place descriptions use named roads and district contexts rather than the directional label."
+        }
+      ],
+      "resolution": "No station, subarea or route is selected until the name is traced and the path observed.",
+      "status": "field_verification_required"
+    }
+  ]
+}

@@ -1,0 +1,2516 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 41,
+    "attemptedCount": 41,
+    "openedAttemptCount": 12,
+    "zeroResultAttemptCount": 24,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 25,
+    "openedResultRecordCount": 25,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 9,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "tung-wat-don-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"ทุ่งวัดดอน Thung Wat Don\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "tung-wat-don-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/healthcenter63/page/sub/5253/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-01",
+              "resultUrl": "https://webportal.bangkok.go.th/healthcenter63/page/sub/5253/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+              "finalUrl": "https://webportal.bangkok.go.th/healthcenter63/page/sub/5253/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-health",
+              "candidateIds": [
+                "tung-wat-don-primitive-01",
+                "tung-wat-don-primitive-02",
+                "tung-wat-don-primitive-07",
+                "tung-wat-don-primitive-09",
+                "tung-wat-don-primitive-12"
+              ],
+              "claimIds": [
+                "twd-claim-health",
+                "twd-claim-gap"
+              ],
+              "createdCandidateIds": [
+                "tung-wat-don-primitive-01",
+                "tung-wat-don-primitive-02",
+                "tung-wat-don-primitive-07",
+                "tung-wat-don-primitive-09",
+                "tung-wat-don-primitive-12"
+              ],
+              "createdClaimIds": [
+                "twd-claim-health",
+                "twd-claim-gap"
+              ],
+              "title": "ประวัติศูนย์บริการสาธารณสุข 63 สมาคมแต้จิ๋วแห่งประเทศไทย",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "page states Thung Wat Don address, opening on 15 December 1995, upgrade on 21 August 2000, and continuing association ownership of land/buildings under agreement",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/sathon/page/sub/4159/%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B8%B5",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-02",
+              "resultUrl": "https://webportal.bangkok.go.th/sathon/page/sub/4159/%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B8%B5",
+              "finalUrl": "https://webportal.bangkok.go.th/sathon/page/sub/4159/%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B8%B5",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-district",
+              "candidateIds": [
+                "tung-wat-don-primitive-05",
+                "tung-wat-don-primitive-11"
+              ],
+              "claimIds": [
+                "twd-claim-district"
+              ],
+              "createdCandidateIds": [
+                "tung-wat-don-primitive-05",
+                "tung-wat-don-primitive-11"
+              ],
+              "createdClaimIds": [
+                "twd-claim-district"
+              ],
+              "title": "แหล่งของดีเขตสาทร",
+              "publisher": "สำนักงานเขตสาทร กรุงเทพมหานคร",
+              "evidenceLocator": "district material connects Wat Prok/Wat Don with named historical community layers",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/100/Annouce/ITA67/O5plan.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-03",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/100/Annouce/ITA67/O5plan.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/100/Annouce/ITA67/O5plan.pdf",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-plan",
+              "candidateIds": [],
+              "claimIds": [
+                "twd-claim-admin"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "twd-claim-admin"
+              ],
+              "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2567 เขตสาทร",
+              "publisher": "สำนักงานเขตสาทร กรุงเทพมหานคร",
+              "evidenceLocator": "district plan identifies Thung Wat Don as a khwaeng of Sathon",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=62449&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-08",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=62449&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=62449&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-community-2026",
+              "candidateIds": [
+                "tung-wat-don-primitive-08"
+              ],
+              "claimIds": [
+                "twd-claim-community-2026"
+              ],
+              "createdCandidateIds": [
+                "tung-wat-don-primitive-08"
+              ],
+              "createdClaimIds": [
+                "twd-claim-community-2026"
+              ],
+              "title": "กิจกรรมเปิดเวทีประชาคมโครงการชุมชนเข้มแข็ง เขตสาทร",
+              "publisher": "สำนักงานเขตสาทร กรุงเทพมหานคร",
+              "evidenceLocator": "22 May 2026 update lists seven separate participating communities, including Kusal Thong",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=7062&r=site%2Fprojectview",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-09",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=7062&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=7062&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-cycle-survey",
+              "candidateIds": [],
+              "claimIds": [
+                "twd-claim-cycle-survey"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "twd-claim-cycle-survey"
+              ],
+              "title": "ข้อมูลโครงการทางจักรยาน เขตสาทร",
+              "publisher": "สำนักงานเขตสาทร กรุงเทพมหานคร",
+              "evidenceLocator": "2023 survey sequence names Kusal Thong community, Yawa Mosque and the Teochew garden among many distinct places",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"ทุ่งวัดดอน Thung Wat Don\" exact public entity",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"ทุ่งวัดดอน Thung Wat Don\"",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-27",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" official social recent reusable photo",
+          "channel": "official_social",
+          "platform": "Facebook/Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "tung-wat-don-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "academic_archive",
+          "query": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/15106/BA_Pornchira_Sukthawat.pdf?isAllowed=y&sequence=1",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-04",
+              "resultUrl": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/15106/BA_Pornchira_Sukthawat.pdf?isAllowed=y&sequence=1",
+              "finalUrl": "https://sure.su.ac.th/xmlui/bitstream/handle/123456789/15106/BA_Pornchira_Sukthawat.pdf?isAllowed=y&sequence=1",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-study",
+              "candidateIds": [
+                "tung-wat-don-primitive-03",
+                "tung-wat-don-primitive-06",
+                "tung-wat-don-primitive-10"
+              ],
+              "claimIds": [
+                "twd-claim-study"
+              ],
+              "createdCandidateIds": [
+                "tung-wat-don-primitive-03",
+                "tung-wat-don-primitive-06",
+                "tung-wat-don-primitive-10"
+              ],
+              "createdClaimIds": [
+                "twd-claim-study"
+              ],
+              "title": "จากสุสานสู่การเป็นพื้นที่สาธารณะของคนในสังคมเมือง",
+              "publisher": "มหาวิทยาลัยศิลปากร",
+              "evidenceLocator": "study identifies 1/1 Soi Don Kuson, Thung Wat Don and maps the cemetery; methods and study date govern interpretation",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "academic_archive",
+          "query": "https://sac-research.sac.or.th/file_thb/394-ch2.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-05",
+              "resultUrl": "https://sac-research.sac.or.th/file_thb/394-ch2.pdf",
+              "finalUrl": "https://sac-research.sac.or.th/file_thb/394-ch2.pdf",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-sac",
+              "candidateIds": [],
+              "claimIds": [
+                "twd-claim-sac"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "twd-claim-sac"
+              ],
+              "title": "บทวิจัยประวัติศาสตร์ชุมชนในพื้นที่สาทร",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร",
+              "evidenceLocator": "chapter discusses named Dawei and other community histories in Sathon context",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "reputable_editorial",
+          "query": "https://thestandard.co/life/teochew-cemetery-park/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-06",
+              "resultUrl": "https://thestandard.co/life/teochew-cemetery-park/",
+              "finalUrl": "https://thestandard.co/life/teochew-cemetery-park/",
+              "disposition": "selected_source",
+              "sourceId": "twd-src-standard",
+              "candidateIds": [
+                "tung-wat-don-primitive-04"
+              ],
+              "claimIds": [
+                "twd-claim-feature"
+              ],
+              "createdCandidateIds": [
+                "tung-wat-don-primitive-04"
+              ],
+              "createdClaimIds": [
+                "twd-claim-feature"
+              ],
+              "title": "สุสานแต้จิ๋ว พื้นที่สุขภาพกลางเมือง",
+              "publisher": "The Standard Life",
+              "evidenceLocator": "2023 feature describes several exercise/public-space uses while preserving the cemetery setting",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-source-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "community_web",
+          "query": "https://www.bkkarchive.com/archive/teochew-cemetery",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-source-result-07",
+              "resultUrl": "https://www.bkkarchive.com/archive/teochew-cemetery",
+              "finalUrl": "https://www.bkkarchive.com/archive/teochew-cemetery",
+              "disposition": "retained_counter_signal",
+              "sourceId": "twd-src-archive",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "Teochew Cemetery archive entry",
+              "publisher": "Bangkok Archive",
+              "evidenceLocator": "archive entry for Teochew Cemetery; provenance and dates retained per item only",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" long-form local editorial history",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" local webboard resident worker account",
+          "channel": "community_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Thai National Library archive",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Internet Archive historic page",
+          "channel": "community_web",
+          "platform": "Internet Archive",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "tung-wat-don-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Google Street View latest",
+          "channel": "map_platform",
+          "platform": "Google Street View",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Apple Maps exact place",
+          "channel": "map_platform",
+          "platform": "Apple Maps",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Tripadvisor",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review result was retained for quality, hours, access or shared place character.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" TikTok recent",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated video suitable for a factual claim was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" YouTube recent",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" current entrance crossing toilet seating return",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" current opening access official",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-28",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" commercial neighbourhood guide",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-30",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Google Maps Teochew Cemetery current hours",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-gate-result-30-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.google.com/maps",
+              "finalUrl": "https://www.google.com/maps",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Map hours cannot replace the current owner/operator across cemetery, exercise space and health-centre thresholds.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No opening or route claim created.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-31",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Teochew Cemetery Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-gate-result-31-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.instagram.com/",
+              "finalUrl": "https://www.instagram.com/",
+              "disposition": "rejected_rights_or_privacy",
+              "rejectionReason": "No post with governed access, exact place scope, consent and reuse rights was retained.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No factual or media claim created.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-32",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "OpenStreetMap Overpass geometry-ring POI discovery for ทุ่งวัดดอน / Tung Wat Don; exact MultiPolygon containment, holes/components and 300m near-edge spillover; locale-index SHA-256 25872c1d70f951f8a1afa85c2077aec1272f3628b7765254fff2bd23b6f8b44d",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap via Overpass API",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/852220889",
+              "finalUrl": "https://www.openstreetmap.org/way/852220889",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ทางน้ำชุมชลกุศลทอง",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/852220889; representative coordinate 13.7131355,100.5324899; relation inside_polygon; nearest edge 4.6 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/852220889",
+              "keywordSeeds": [
+                "ทางน้ำชุมชลกุศลทอง",
+                "Kusonthong Community Waterway",
+                "ถนนนราธิวาสราชนครินทร์ ทุ่งวัดดอน 10120",
+                "ถนนนราธิวาสราชนครินทร์",
+                "ทุ่งวัดดอน",
+                "10120",
+                "waterway",
+                "canal"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 4.6,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-02",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/295950405",
+              "finalUrl": "https://www.openstreetmap.org/way/295950405",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ศาลเจ้าปึงเถ่ากง",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/295950405; representative coordinate 13.7120079,100.5269199; relation inside_polygon; nearest edge 423.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/295950405",
+              "keywordSeeds": [
+                "ศาลเจ้าปึงเถ่ากง",
+                "Pung Tao Kong Shrine",
+                "ทุ่งวัดดอน สาทร 10120",
+                "ทุ่งวัดดอน",
+                "สาทร",
+                "10120",
+                "institution",
+                "place_of_worship",
+                "taoist"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 423.7,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-03",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/40069335",
+              "finalUrl": "https://www.openstreetmap.org/way/40069335",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ศาลเจ้าพ่อกวนอู",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/40069335; representative coordinate 13.7095617,100.5336445; relation inside_polygon; nearest edge 38.3 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/40069335",
+              "keywordSeeds": [
+                "ศาลเจ้าพ่อกวนอู",
+                "ทุ่งวัดดอน สาทร 10120",
+                "ทุ่งวัดดอน",
+                "สาทร",
+                "10120",
+                "institution",
+                "place_of_worship",
+                "taoist"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 38.3,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-04",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/929686452",
+              "finalUrl": "https://www.openstreetmap.org/way/929686452",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยหลังชุมชนกุศลทอง",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/929686452; representative coordinate 13.7129396,100.5321385; relation inside_polygon; nearest edge 48.3 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/929686452",
+              "keywordSeeds": [
+                "ซอยหลังชุมชนกุศลทอง",
+                "ถนนนราธิวาสราชนครินทร์ ทุ่งวัดดอน",
+                "ถนนนราธิวาสราชนครินทร์",
+                "ทุ่งวัดดอน",
+                "road_or_path",
+                "path"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 48.3,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-05",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/4279629291",
+              "finalUrl": "https://www.openstreetmap.org/node/4279629291",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "Yong Chieng Pharmacy",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/4279629291; representative coordinate 13.7141342,100.5132286; relation inside_polygon; nearest edge 2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:node/4279629291",
+              "keywordSeeds": [
+                "Yong Chieng Pharmacy",
+                "Western Drugstore and Chinese Drugstore",
+                "1677/8 Charoen Krung 63 10120",
+                "1677/8",
+                "Charoen Krung 63",
+                "10120",
+                "institution",
+                "pharmacy",
+                "Western Drugstore and Chinese Drugstore at entrance of Chareon Krung 63 Alley, 500 m. from BTS Saphan Taksin Station (S6), Chareon Krung Road Yannawa, Sathorn, Bangkok, Thailand [public contact details removed from team export]"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-06",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/39728050",
+              "finalUrl": "https://www.openstreetmap.org/way/39728050",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วิทยาลัยเซนต์หลุยส์",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/39728050; representative coordinate 13.7171498,100.5222942; relation inside_polygon; nearest edge 56 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/39728050",
+              "keywordSeeds": [
+                "วิทยาลัยเซนต์หลุยส์",
+                "Saint Louis College",
+                "โรงเรียนเซนต์ไมเกิ้ล",
+                "19 ถนนสาทรใต้ ยานนาวา สาทร 10120",
+                "19",
+                "ถนนสาทรใต้",
+                "ยานนาวา",
+                "สาทร",
+                "10120",
+                "institution",
+                "school"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 56,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-07",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/relation/21069010",
+              "finalUrl": "https://www.openstreetmap.org/relation/21069010",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ศาลเจ้าไต้ฮงกงหยกขาว",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:relation/21069010; representative coordinate 13.7152568,100.5189205; relation inside_polygon; nearest edge 152.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:relation/21069010",
+              "keywordSeeds": [
+                "ศาลเจ้าไต้ฮงกงหยกขาว",
+                "White Jade Tai Hong Gong Shrine",
+                "ศาลเจ้าไต้ฮงกงหยกขาว เฉลิมพระเกียรติ 72 พรรษา",
+                "88 ถนนเจริญราษฎร์ ยานนาวา สาทร 10120",
+                "88",
+                "ถนนเจริญราษฎร์",
+                "ยานนาวา",
+                "สาทร",
+                "10120",
+                "institution",
+                "place_of_worship",
+                "chinese_folk"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 152.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-08",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/138127526",
+              "finalUrl": "https://www.openstreetmap.org/way/138127526",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ท็อปส์ เซ็นต์หลุย",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/138127526; representative coordinate 13.7064862,100.5270943; relation outside_near_edge; nearest edge 34.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/138127526",
+              "keywordSeeds": [
+                "Tops",
+                "ท็อปส์ เซ็นต์หลุย",
+                "ท็อปส์",
+                "ทุ่งวัดดอน สาทร 10120",
+                "ทุ่งวัดดอน",
+                "สาทร",
+                "10120",
+                "market_or_retail",
+                "supermarket"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 34.4,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-09",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1193823642",
+              "finalUrl": "https://www.openstreetmap.org/way/1193823642",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "มัสยิดยะวา",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1193823642; representative coordinate 13.7158144,100.5221136; relation inside_polygon; nearest edge 192.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/1193823642",
+              "keywordSeeds": [
+                "มัสยิดยะวา",
+                "Jawa Mosque",
+                "ยานนาวา สาทร 10120",
+                "ยานนาวา",
+                "สาทร",
+                "10120",
+                "institution",
+                "place_of_worship",
+                "muslim",
+                "sunni"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 192.4,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-10",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/5287090922",
+              "finalUrl": "https://www.openstreetmap.org/node/5287090922",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "มูลนิธิเพื่อเด็กยากจนลุ่มแม่น้ำโขงแห่งประเทศไทย",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/5287090922; representative coordinate 13.7170239,100.5246619; relation inside_polygon; nearest edge 143.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:node/5287090922",
+              "keywordSeeds": [
+                "มูลนิธิเพื่อเด็กยากจนลุ่มแม่น้ำโขงแห่งประเทศไทย",
+                "Enfants du Mékong",
+                "86 สาทร 13 10120",
+                "86",
+                "สาทร 13",
+                "10120",
+                "institution",
+                "ngo"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 143.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-11",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/7259955703",
+              "finalUrl": "https://www.openstreetmap.org/node/7259955703",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ศูนย์บริการสาธารณสุข 63 สมาคมแต้จิ๋วแห่งประเทศไทย",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/7259955703; representative coordinate 13.7122863,100.5246176; relation inside_polygon; nearest edge 511.3 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:node/7259955703",
+              "keywordSeeds": [
+                "ศูนย์บริการสาธารณสุข 63 สมาคมแต้จิ๋วแห่งประเทศไทย",
+                "Public Health Center 63 The Tio Chew Association of Thailand",
+                "1/1 Yen Chit Road 10120",
+                "1/1",
+                "Yen Chit Road",
+                "10120",
+                "institution",
+                "doctors"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 511.3,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-12",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/485865239",
+              "finalUrl": "https://www.openstreetmap.org/node/485865239",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ทุ่งวัดดอน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/485865239; representative coordinate 13.712446,100.5214426; relation inside_polygon; nearest edge 419.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:node/485865239",
+              "keywordSeeds": [
+                "ทุ่งวัดดอน",
+                "Thung Wat Don",
+                "แขวงทุ่งวัดดอน",
+                "Thung Wat Don Subdistrict",
+                "named_place",
+                "quarter"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 419.4,
+                  "componentIndex": 0,
+                  "ringIndex": 1,
+                  "ringRole": "hole"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-13",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/4782438624",
+              "finalUrl": "https://www.openstreetmap.org/node/4782438624",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "JAM",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/4782438624; representative coordinate 13.7171049,100.5203613; relation outside_near_edge; nearest edge 0.2 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:node/4782438624",
+              "keywordSeeds": [
+                "JAM",
+                "other_named_feature"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 0.2,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "tung-wat-don-geometry-poi-result-14",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1541330262",
+              "finalUrl": "https://www.openstreetmap.org/way/1541330262",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "โรงเรียนวัดดอน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1541330262; representative coordinate 13.7137963,100.5169838; relation inside_hole_excluded; nearest edge 30.7 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+              "discoveryCandidateId": "osm:way/1541330262",
+              "keywordSeeds": [
+                "โรงเรียนวัดดอน",
+                "Wat Don School",
+                "กรุงทเพมหานคร",
+                "23 ถนนเจริญกรุง ยานนาวา สาทร 10120",
+                "23",
+                "ถนนเจริญกรุง",
+                "ยานนาวา",
+                "สาทร",
+                "10120",
+                "institution",
+                "school",
+                "buddhist"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_hole_excluded",
+                "componentIndex": 0,
+                "ringIndex": 1,
+                "nearestEdge": {
+                  "distanceMetres": 30.7,
+                  "componentIndex": 0,
+                  "ringIndex": 1,
+                  "ringRole": "hole"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            }
+          ],
+          "outcome": "Geometry-ring POI discovery opened 14 exact OSM element records after bbox enumeration and exact representative-point MultiPolygon classification. Names, operators, addresses and categories were retained only as follow-up keyword seeds; zero source, claim, public anchor, route, hour or access fact was promoted. Full locale index: working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/f7a3d414-68df-4183-9f1a-cadbc938136b.json",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 14,
+          "openedCount": 14,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 14,
+              "openedCount": 14,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "tung-wat-don-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"ทุ่งวัดดอน Thung Wat Don\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "tung-wat-don-gate-29",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:openverse.org \"Thung Wat Don\" Bangkok exact reusable photo",
+          "channel": "media_repository",
+          "platform": "Openverse",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The exact-name repository search returned no result; no file, rights, coordinate or story-fit claim was created.",
+          "localeId": "f7a3d414-68df-4183-9f1a-cadbc938136b",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 41,
+    "executedQueryAttempts": 41,
+    "broadCandidateAttempts": 41,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 9,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit instruction",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "current cemetery and exercise-space operator",
+      "current threshold opening and ceremony conditions",
+      "end-to-end respectful arrival and return",
+      "plural present-day community validation",
+      "media exact-file rights dignity and privacy review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_source_limited_draft",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

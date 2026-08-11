@@ -1,0 +1,457 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "228edb69-6e1a-42f7-8001-f3eed7ee016d",
+  "candidates": [
+    {
+      "candidateId": "ratch-cand-chitlom",
+      "name": "ขอบสถานีชิดลม",
+      "candidateClass": "public_transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "ratch-src-rsta",
+        "ratch-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.7441749,
+        "lon": 100.5420051,
+        "source": "RSTA connection description plus OSM point cross-check fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 8.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start by testing which level and exit are usable",
+      "visitorUse": "choose ground or elevated route after live check",
+      "risks": [
+        "lift, exit and onward surface unverified; edge lies just beyond the reference polygon"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-gaysorn",
+      "name": "เกษรวิลเลจและจุดตัดสินใจ R-Walk",
+      "candidateClass": "commercial_network_node",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "ratch-src-rsta",
+        "ratch-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.7450995,
+        "lon": 100.5407263,
+        "source": "association network plus OSM centroid and attributed UGC signal",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 83.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make naming ambiguity visible without calling the network a failure",
+      "visitorUse": "pause at a non-blocking decision point",
+      "risks": [
+        "private-property hours and signs may change"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-overlook",
+      "name": "ขอบทางเชื่อมเหนือแยกราชประสงค์",
+      "candidateClass": "elevated_public_edge",
+      "basket": "urban_relationship",
+      "sourceIds": [
+        "ratch-src-rsta",
+        "ratch-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.7445215,
+        "lon": 100.5402624,
+        "source": "network description plus intersection point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 4.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compare ground and elevated circulation without claiming universal access",
+      "visitorUse": "observe from permitted circulation space",
+      "risks": [
+        "crowding and event controls vary"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-erawan",
+      "name": "ขอบศาลท้าวมหาพรหมเอราวัณ",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "ratch-src-erawan",
+        "ratch-src-tat"
+      ],
+      "coordinates": {
+        "lat": 13.7443205,
+        "lon": 100.5404211,
+        "source": "owner page, dated TAT route and OSM shrine point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 9.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "treat worship as primary use and tourism as secondary",
+      "visitorUse": "stop outside active worship flow",
+      "risks": [
+        "ceremony, offering and photography rules vary"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-wat",
+      "name": "ขอบวัดปทุมวนาราม",
+      "candidateClass": "worship_edge",
+      "basket": "quiet_institution",
+      "sourceIds": [
+        "ratch-src-wat",
+        "ratch-src-bma-district"
+      ],
+      "coordinates": {
+        "lat": 13.7452928,
+        "lon": 100.5366237,
+        "source": "temple and district pages plus OSM point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 19.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end by changing pace and respecting an active temple",
+      "visitorUse": "exterior-first; enter only under current rules",
+      "risks": [
+        "ceremonies and access unverified"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-centralworld",
+      "name": "ขอบเซ็นทรัลเวิลด์",
+      "candidateClass": "commercial_network_node",
+      "basket": "commerce",
+      "sourceIds": [
+        "ratch-src-rsta"
+      ],
+      "coordinates": {
+        "lat": 13.7465769,
+        "lon": 100.5390414,
+        "source": "association network plus OSM centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 206.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain a network anchor without turning the route into shopping list",
+      "visitorUse": "optional orientation",
+      "risks": []
+    },
+    {
+      "candidateId": "ratch-cand-park",
+      "name": "สวนปทุมวนานุรักษ์",
+      "candidateClass": "public_green_edge",
+      "basket": "public_space",
+      "sourceIds": [
+        "ratch-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.7486392,
+        "lon": 100.5386727,
+        "source": "OSM point cross-check used only as a spatial candidate with wider city study context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 89.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold as a future field-verified quiet edge",
+      "visitorUse": "not selected without current city source",
+      "risks": []
+    },
+    {
+      "candidateId": "ratch-cand-pratunam-link",
+      "name": "แนวทางเชื่อมสู่ประตูน้ำ",
+      "candidateClass": "network_segment",
+      "basket": "wider_network",
+      "sourceIds": [
+        "ratch-src-bma-study",
+        "ratch-src-rsta"
+      ],
+      "coordinates": {
+        "lat": 13.74802,
+        "lon": 100.54012,
+        "source": "BMA two-segment description plus boundary-relative point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 145.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mark the second segment without stretching core loop",
+      "visitorUse": "not part of short route",
+      "risks": []
+    },
+    {
+      "candidateId": "ratch-cand-siam-link",
+      "name": "แนวทางเชื่อมสู่สยาม",
+      "candidateClass": "network_segment",
+      "basket": "wider_network",
+      "sourceIds": [
+        "ratch-src-bma-study",
+        "ratch-src-rsta"
+      ],
+      "coordinates": {
+        "lat": 13.74272,
+        "lon": 100.53845,
+        "source": "BMA two-segment description plus edge point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 175.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mark the first segment as wider context",
+      "visitorUse": "not part of short route",
+      "risks": []
+    },
+    {
+      "candidateId": "ratch-cand-ground-crossing",
+      "name": "จุดข้ามระดับถนน",
+      "candidateClass": "crossing_question",
+      "basket": "access",
+      "sourceIds": [
+        "ratch-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.74443,
+        "lon": 100.54063,
+        "source": "BMA public-realm study and intersection point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 30.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "field-test the price of changing levels",
+      "visitorUse": "unselected until crossing audit",
+      "risks": [
+        "signal timing and kerbs unverified"
+      ]
+    },
+    {
+      "candidateId": "ratch-cand-gaysorn-amarin",
+      "name": "เกษรอัมรินทร์",
+      "candidateClass": "named_wayfinding_node",
+      "basket": "naming",
+      "sourceIds": [
+        "ratch-src-wongnai",
+        "ratch-src-rsta"
+      ],
+      "coordinates": {
+        "lat": 13.74455,
+        "lon": 100.54132,
+        "source": "attributed UGC naming signal plus OSM place point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 61.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep distinct from Gaysorn Village",
+      "visitorUse": "use only as a wayfinding label",
+      "risks": []
+    },
+    {
+      "candidateId": "ratch-cand-shrine-network",
+      "name": "บริบทเส้นทางศาลแปดแห่งปี 2560",
+      "candidateClass": "dated_tourism_network",
+      "basket": "dated_route",
+      "sourceIds": [
+        "ratch-src-tat"
+      ],
+      "coordinates": {
+        "lat": 13.74468,
+        "lon": 100.53986,
+        "source": "TAT itinerary area point, not a new shrine pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:228edb69-6e1a-42f7-8001-f3eed7ee016d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 14.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain the dated network without collecting worship sites",
+      "visitorUse": "not a route instruction",
+      "risks": []
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "wayfinding",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "urban_relationship",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "belief",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "quiet_institution",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "commerce",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "public_space",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "wider_network",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "access",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "naming",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "dated_route",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

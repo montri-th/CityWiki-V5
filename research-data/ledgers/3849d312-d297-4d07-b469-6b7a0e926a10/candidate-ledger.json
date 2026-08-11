@@ -1,0 +1,437 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "3849d312-d297-4d07-b469-6b7a0e926a10",
+  "candidates": [
+    {
+      "candidateId": "ban-cand-house-gate",
+      "name": "ขอบประตูบ้านพิษณุโลก",
+      "candidateClass": "restricted_government_edge",
+      "basket": "identity",
+      "sourceIds": [
+        "ban-src-gov"
+      ],
+      "coordinates": {
+        "lat": 13.75924,
+        "lon": 100.52038,
+        "source": "official street context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start with the ethical limit: a significant house read from public space",
+      "visitorUse": "public-road edge only; never imply entry",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 46.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-road-edge",
+      "name": "แนวถนนพิษณุโลกหน้าบ้าน",
+      "candidateClass": "public_street_edge",
+      "basket": "city_relation",
+      "sourceIds": [
+        "ban-src-gov"
+      ],
+      "coordinates": {
+        "lat": 13.75862,
+        "lon": 100.51947,
+        "source": "official location and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "turn from inaccessible compound toward ordinary city fabric",
+      "visitorUse": "public footway observation; obey security directions",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 21.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-main-building",
+      "name": "ตึกใหญ่บ้านพิษณุโลก",
+      "candidateClass": "restricted_architecture",
+      "basket": "architecture",
+      "sourceIds": [
+        "ban-src-gov"
+      ],
+      "coordinates": {
+        "lat": 13.75978,
+        "lon": 100.52055,
+        "source": "official compound description and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "architectural reading from documentary evidence",
+      "visitorUse": "no physical access implied",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 4.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-support-buildings",
+      "name": "อาคารบริวารบ้านพิษณุโลก",
+      "candidateClass": "restricted_architecture",
+      "basket": "architecture",
+      "sourceIds": [
+        "ban-src-gov"
+      ],
+      "coordinates": {
+        "lat": 13.75948,
+        "lon": 100.51993,
+        "source": "official compound description and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that the compound was designed as a system of roles",
+      "visitorUse": "documentary context only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-historic-view",
+      "name": "มุมภาพประวัติศาสตร์ พ.ศ. 2486",
+      "candidateClass": "historic_media_view",
+      "basket": "time_layer",
+      "sourceIds": [
+        "ban-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.75966,
+        "lon": 100.52012,
+        "source": "historic subject match placed at compound point, not a recreated camera coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compare document time without claiming current appearance",
+      "visitorUse": "research/media layer only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 0.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-market",
+      "name": "ตลาดนางเลิ้ง",
+      "candidateClass": "working_market",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "ban-src-sac",
+        "ban-src-dit"
+      ],
+      "coordinates": {
+        "lat": 13.759265,
+        "lon": 100.512143,
+        "source": "SAC published community coordinate and official market identity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "move from state architecture to a market that still requires room for work",
+      "visitorUse": "public market aisle/edge; recheck current hours and do not block trade",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 142.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-sala",
+      "name": "ศาลาเฉลิมธานี",
+      "candidateClass": "event_only_cinema_heritage",
+      "basket": "cinema_memory",
+      "sourceIds": [
+        "ban-src-fapot-info",
+        "ban-src-fapot-2025",
+        "ban-src-thaipbs-2026"
+      ],
+      "coordinates": {
+        "lat": 13.75913,
+        "lon": 100.51264,
+        "source": "institutional venue identity and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show how a closed cinema can reappear through dated programmes",
+      "visitorUse": "exterior by default; enter only under a current operator-posted programme",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 117,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-trok-lakhon",
+      "name": "แนวตรอกละคร",
+      "candidateClass": "performing_arts_memory_lane",
+      "basket": "performance_memory",
+      "sourceIds": [
+        "ban-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.75947,
+        "lon": 100.51306,
+        "source": "SAC named-place relationship and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "let one lane connect performance memory to the market",
+      "visitorUse": "public lane only; homes and ordinary movement have priority",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 58.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-art",
+      "name": "นางเลิ้งอาร์ต",
+      "candidateClass": "documented_performance_anchor",
+      "basket": "performance_memory",
+      "sourceIds": [
+        "ban-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.75931,
+        "lon": 100.51282,
+        "source": "SAC community record and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "research how contemporary performance relates to older theatre memory",
+      "visitorUse": "access and programme require direct current confirmation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 89.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-shophouse",
+      "name": "แนวตึกแถวรอบตลาด",
+      "candidateClass": "inhabited_urban_fabric",
+      "basket": "urban_fabric",
+      "sourceIds": [
+        "ban-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.75976,
+        "lon": 100.51318,
+        "source": "community urban-fabric description and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read a market as street fabric, not only as food",
+      "visitorUse": "observe from public space; do not photograph residents through thresholds",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 25.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-nakhon-sawan",
+      "name": "แนวถนนนครสวรรค์",
+      "candidateClass": "public_street_connector",
+      "basket": "arrival_return",
+      "sourceIds": [
+        "ban-src-dit",
+        "ban-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.76018,
+        "lon": 100.51282,
+        "source": "official market address and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make the market connection legible",
+      "visitorUse": "arrival/return lead; crossings need field verification",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 17.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ban-cand-transition",
+      "name": "ช่วงเปลี่ยนจากถนนพิษณุโลกสู่นางเลิ้ง",
+      "candidateClass": "editorial_connector",
+      "basket": "arrival_return",
+      "sourceIds": [
+        "ban-src-gov",
+        "ban-src-sac"
+      ],
+      "coordinates": {
+        "lat": 13.75905,
+        "lon": 100.51536,
+        "source": "polygon-guided public-street connector between independently sourced anchors",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold the contrast between guarded compound and working quarter",
+      "visitorUse": "editorial connection only; no accessibility guarantee",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:3849d312-d297-4d07-b469-6b7a0e926a10",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 82.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "identity",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "city_relation",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "architecture",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "time_layer",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "ordinary_work",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "cinema_memory",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "performance_memory",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "urban_fabric",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "arrival_return",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

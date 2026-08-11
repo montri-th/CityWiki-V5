@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+  "conflicts": [
+    {
+      "conflictId": "brk-conflict-source-date",
+      "topic": "current practical information versus older context",
+      "positions": [
+        {
+          "sourceIds": [
+            "brk-src-learning"
+          ],
+          "statement": "Current BMA page lists identity, address and hours."
+        },
+        {
+          "sourceIds": [
+            "brk-src-district"
+          ],
+          "statement": "Older district page supplies building context but is dated 2018."
+        }
+      ],
+      "resolution": "Use the current page for listed practical information and the older page only for attributed context.",
+      "status": "resolved_with_cap"
+    },
+    {
+      "conflictId": "brk-conflict-hero",
+      "topic": "large postal landmark versus selected small-house story",
+      "positions": [
+        {
+          "sourceIds": [
+            "brk-src-commons-prior"
+          ],
+          "statement": "Prior hero depicts the Grand Postal Building."
+        },
+        {
+          "sourceIds": [
+            "brk-src-commons-museum"
+          ],
+          "statement": "Replacement depicts the exact museum entrance with 2026 capture and coordinates."
+        }
+      ],
+      "resolution": "Withhold the prior hero and select the exact museum file after full revalidation.",
+      "status": "resolved_with_replacement"
+    }
+  ]
+}

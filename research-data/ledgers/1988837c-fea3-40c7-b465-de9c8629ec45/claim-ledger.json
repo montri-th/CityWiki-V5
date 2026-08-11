@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "1988837c-fea3-40c7-b465-de9c8629ec45",
+  "claims": [
+    {
+      "claimId": "pps-claim-station",
+      "atomicClaim": "เอกสารผู้ให้บริการใช้ตัวสะกด “Phrom Phong” และรหัสสถานี E5 แต่เป็นตารางเดินรถที่มีผลตั้งแต่ 3 เมษายน 2563 จึงใช้ระบุชื่อสถานีได้เท่านั้น ไม่ใช้บอกเวลา ทางออก ลิฟต์ หรือบริการวันนี้",
+      "publicWording": "เอกสารผู้ให้บริการใช้ตัวสะกด “Phrom Phong” และรหัสสถานี E5 แต่เป็นตารางเดินรถที่มีผลตั้งแต่ 3 เมษายน 2563 จึงใช้ระบุชื่อสถานีได้เท่านั้น ไม่ใช้บอกเวลา ทางออก ลิฟต์ หรือบริการวันนี้",
+      "claimType": "stale_operator_station_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "pps-src-bts",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station list and effective date"
+        }
+      ],
+      "geographicGrain": "single BTS station",
+      "freshnessStatus": "stale",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator spelling and code only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "pps-claim-admin",
+      "atomicClaim": "สำนักงานเขตคลองเตยระบุสามแขวงคือคลองเตย คลองตัน และพระโขนง และอธิบายขอบเขตเขตด้านเหนือไว้ตามแนวถนนสุขุมวิท แต่ไม่มีหน่วยปกครองชื่อ “พร้อมพงษ์-ใต้”",
+      "publicWording": "สำนักงานเขตคลองเตยระบุสามแขวงคือคลองเตย คลองตัน และพระโขนง และอธิบายขอบเขตเขตด้านเหนือไว้ตามแนวถนนสุขุมวิท แต่ไม่มีหน่วยปกครองชื่อ “พร้อมพงษ์-ใต้”",
+      "claimType": "official_admin_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "pps-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "khwaeng list and northern boundary description"
+        }
+      ],
+      "geographicGrain": "district and khwaeng",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "official administrative names only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "pps-claim-commercial",
+      "atomicClaim": "คู่มืออสังหาริมทรัพย์และหน้าค้นร้านใช้คำว่าพร้อมพงษ์กับพื้นที่การค้ากว้างคนละแบบ ขอบเขตเพื่อขายหรือค้นร้านไม่ได้บอกว่าคนอยู่มอง “พร้อมพงษ์-ใต้” เป็นชุมชนเดียวกัน",
+      "publicWording": "คู่มืออสังหาริมทรัพย์และหน้าค้นร้านใช้คำว่าพร้อมพงษ์กับพื้นที่การค้ากว้างคนละแบบ ขอบเขตเพื่อขายหรือค้นร้านไม่ได้บอกว่าคนอยู่มอง “พร้อมพงษ์-ใต้” เป็นชุมชนเดียวกัน",
+      "claimType": "commercial_catchment_counter_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pps-src-propertyscout",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "broad property catchment and persona"
+        },
+        {
+          "sourceId": "pps-src-wongnai",
+          "role": "corroborating",
+          "directness": "direct",
+          "locator": "dynamic restaurant-region filter"
+        }
+      ],
+      "geographicGrain": "two volatile commercial catchments",
+      "freshnessStatus": "volatile",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "commercial language only; no community or demographic inference",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 2
+    },
+    {
+      "claimId": "pps-claim-soi-comments",
+      "atomicClaim": "ในกระทู้ที่แสดงว่าใหม่ราวสามเดือน ความเห็นหนึ่งมองทางเท้าซอย 24 ว่าไม่ดี ขณะที่อีกความเห็นบอกว่าซอย 26 ดีขึ้น ความเห็นที่ไม่ตรงกันนี้ใช้ตั้งคำถามตรวจรายซอยได้ แต่ใช้ตัดสินทางเท้าทั้งฝั่งหรือทั้งย่านไม่ได้",
+      "publicWording": "ในกระทู้ที่แสดงว่าใหม่ราวสามเดือน ความเห็นหนึ่งมองทางเท้าซอย 24 ว่าไม่ดี ขณะที่อีกความเห็นบอกว่าซอย 26 ดีขึ้น ความเห็นที่ไม่ตรงกันนี้ใช้ตั้งคำถามตรวจรายซอยได้ แต่ใช้ตัดสินทางเท้าทั้งฝั่งหรือทั้งย่านไม่ได้",
+      "claimType": "fresh_localized_ugc_disagreement",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pps-src-reddit-sois",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "localized Soi 24/26 comments"
+        }
+      ],
+      "geographicGrain": "two unverified soi-level comments",
+      "freshnessStatus": "fresh_ugc_unverified",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "field question only; no condition claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "pps-claim-sidewalk-posts",
+      "atomicClaim": "อีกกระทู้ถกเถียงเรื่องเสาบนทางเท้ารอบพร้อมพงษ์และผลต่อวีลแชร์หรือรถเข็น ตำแหน่งและสภาพวันนี้จึงต้องดูตรงจุด ไม่ควรขยายคำบอกเล่านี้เป็นคำเตือนแทนทางเท้าทั้งพื้นที่",
+      "publicWording": "อีกกระทู้ถกเถียงเรื่องเสาบนทางเท้ารอบพร้อมพงษ์และผลต่อวีลแชร์หรือรถเข็น ตำแหน่งและสภาพวันนี้จึงต้องดูตรงจุด ไม่ควรขยายคำบอกเล่านี้เป็นคำเตือนแทนทางเท้าทั้งพื้นที่",
+      "claimType": "ugc_mobility_question",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "pps-src-reddit-posts",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "sidewalk-post and mobility discussion"
+        }
+      ],
+      "geographicGrain": "unverified unspecified sidewalk points",
+      "freshnessStatus": "dated_ugc_unverified",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification question only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "pps-claim-unresolved",
+      "atomicClaim": "“Prompong-South” ยังอาจหมายถึงด้านใต้ของสถานี ซอยเลขคู่ พื้นที่ในเขตคลองเตย หรือขอบเขตการตลาดที่กว้างกว่านั้น ก่อนใช้นัดหมายจึงต้องระบุทางออก ซอย แขวง และจุดหมายเต็ม และก่อนใช้เล่าเรื่องต้องรู้ว่าใครเป็นเจ้าของคำว่า “ใต้”",
+      "publicWording": "“Prompong-South” ยังอาจหมายถึงด้านใต้ของสถานี ซอยเลขคู่ พื้นที่ในเขตคลองเตย หรือขอบเขตการตลาดที่กว้างกว่านั้น ก่อนใช้นัดหมายจึงต้องระบุทางออก ซอย แขวง และจุดหมายเต็ม และก่อนใช้เล่าเรื่องต้องรู้ว่าใครเป็นเจ้าของคำว่า “ใต้”",
+      "claimType": "unresolved_directional_label",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "pps-src-bts",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station identity"
+        },
+        {
+          "sourceId": "pps-src-bma-admin",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "administrative grains"
+        },
+        {
+          "sourceId": "pps-src-propertyscout",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "commercial catchment"
+        },
+        {
+          "sourceId": "pps-src-wongnai",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "directory region"
+        }
+      ],
+      "geographicGrain": "cross-source synthesis over station, administrative and commercial grains",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution conclusion; no community-consensus or station-side equivalence",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 4
+    }
+  ]
+}

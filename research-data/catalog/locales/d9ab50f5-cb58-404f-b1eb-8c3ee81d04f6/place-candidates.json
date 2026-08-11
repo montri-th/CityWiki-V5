@@ -1,0 +1,687 @@
+{
+  "locale": {
+    "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+    "rank": 98,
+    "slug": "wat-paknam-phasi-charoen",
+    "name": {
+      "th": "วัดปากน้ำภาษีเจริญ",
+      "en": "Wat Paknam Phasi Charoen"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "wat-cand-public-entry",
+      "name": "ทางเข้าสาธารณะของวัด",
+      "candidateClass": "worship_entry",
+      "basket": "orientation",
+      "sourceIds": [
+        "wat-src-history",
+        "wat-src-school-home"
+      ],
+      "coordinates": {
+        "lat": 13.72112,
+        "lon": 100.46974,
+        "source": "owner address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "enter by recognizing worship and study before the monumental image",
+      "visitorUse": "public temple entry subject to current signs and ceremonies",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 139.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-school-edge",
+      "name": "ขอบพื้นที่สำนักเรียนวัดปากน้ำ",
+      "candidateClass": "active_learning_edge",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-school-home",
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72078,
+        "lon": 100.46912,
+        "source": "school address context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make active education visible without treating classrooms as exhibits",
+      "visitorUse": "edge/context only; no entry into learning or examination space implied",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 160.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-bhavana",
+      "name": "โรงเรียนพระปริยัติธรรมภาวนานุสนธิ์",
+      "candidateClass": "active_school_building",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72098,
+        "lon": 100.46936,
+        "source": "school building identity and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect the 1950–1954 building to continuing study",
+      "visitorUse": "exterior/context unless the school explicitly permits access",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 148.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-library",
+      "name": "ห้องสมุดมงคลสิริ",
+      "candidateClass": "manuscript_holding",
+      "basket": "knowledge_memory",
+      "sourceIds": [
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72068,
+        "lon": 100.46952,
+        "source": "school-stated named library and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "small true thing: manuscripts are part of the institution’s memory",
+      "visitorUse": "research context only; no public access promise",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 127.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-ubosot",
+      "name": "พระอุโบสถ",
+      "candidateClass": "active_worship_space",
+      "basket": "worship",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-history"
+      ],
+      "coordinates": {
+        "lat": 13.72122,
+        "lon": 100.47008,
+        "source": "municipal study attraction list and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place worship before photography",
+      "visitorUse": "enter only where current temple signs permit; ceremonies have priority",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 119.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-luangpho",
+      "name": "พื้นที่ระลึกถึงหลวงพ่อสด",
+      "candidateClass": "devotional_memory",
+      "basket": "worship",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-history"
+      ],
+      "coordinates": {
+        "lat": 13.72104,
+        "lon": 100.47031,
+        "source": "municipal study and owner-history relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold institutional lineage without claiming universal devotion",
+      "visitorUse": "worship etiquette; no photography of people without consent",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 87.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-chedi",
+      "name": "พระมหาเจดีย์มหารัชมงคล",
+      "candidateClass": "monumental_religious_structure",
+      "basket": "monument",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-event"
+      ],
+      "coordinates": {
+        "lat": 13.72153,
+        "lon": 100.47037,
+        "source": "municipal study, dated district event and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "move from school scale to the 80-metre structure without erasing worship",
+      "visitorUse": "check current permitted areas and opening before entering",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 111.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-buddha",
+      "name": "พระพุทธธรรมกายเทพมงคล",
+      "candidateClass": "monumental_religious_image",
+      "basket": "monument",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-event"
+      ],
+      "coordinates": {
+        "lat": 13.72182,
+        "lon": 100.47078,
+        "source": "official named structure relation and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place the 69-metre image after school and worship, not before them",
+      "visitorUse": "devotional space; check current circulation and ceremonies",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 76.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-confluence",
+      "name": "แนวจุดบรรจบคลองใกล้วัด",
+      "candidateClass": "urban_water_relation",
+      "basket": "water_system",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-water"
+      ],
+      "coordinates": {
+        "lat": 13.71972,
+        "lon": 100.46874,
+        "source": "municipal study/project geography and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "return the monumental complex to the canal system",
+      "visitorUse": "public-edge observation only; bank access and surfaces require field check",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 134.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-water-control",
+      "name": "ชั้นข้อมูลโครงสร้างควบคุมน้ำ",
+      "candidateClass": "dated_infrastructure_layer",
+      "basket": "water_system",
+      "sourceIds": [
+        "wat-src-bma-water"
+      ],
+      "coordinates": {
+        "lat": 13.71948,
+        "lon": 100.46833,
+        "source": "dated municipal project context; exact public viewing point unresolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that water is managed infrastructure, not scenery alone",
+      "visitorUse": "research layer; no access recommendation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 156.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-canal-edge",
+      "name": "แนวคลองภาษีเจริญ",
+      "candidateClass": "public_water_edge",
+      "basket": "city_relation",
+      "sourceIds": [
+        "wat-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.71891,
+        "lon": 100.46761,
+        "source": "study waterway context and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the temple in relation to movement and water",
+      "visitorUse": "edge observation; route surface and safety require field verification",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 190.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "wat-cand-mrta-arrival",
+      "name": "สถานีบางไผ่ BL33",
+      "candidateClass": "transport_arrival_lead",
+      "basket": "arrival_return",
+      "sourceIds": [
+        "wat-src-mrta"
+      ],
+      "coordinates": {
+        "lat": 13.72416,
+        "lon": 100.46491,
+        "source": "MRTA station page and exact station map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "arrival decision with an explicit unresolved last mile",
+      "visitorUse": "controlled spillover arrival lead only; service and walking route require live check",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 344.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "wat-cand-public-entry",
+      "name": "ทางเข้าสาธารณะของวัด",
+      "candidateClass": "worship_entry",
+      "basket": "orientation",
+      "sourceIds": [
+        "wat-src-history",
+        "wat-src-school-home"
+      ],
+      "coordinates": {
+        "lat": 13.72112,
+        "lon": 100.46974,
+        "source": "owner address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "enter by recognizing worship and study before the monumental image",
+      "visitorUse": "public temple entry subject to current signs and ceremonies",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "wat-cand-school-edge",
+      "name": "ขอบพื้นที่สำนักเรียนวัดปากน้ำ",
+      "candidateClass": "active_learning_edge",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-school-home",
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72078,
+        "lon": 100.46912,
+        "source": "school address context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make active education visible without treating classrooms as exhibits",
+      "visitorUse": "edge/context only; no entry into learning or examination space implied",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "wat-cand-bhavana",
+      "name": "โรงเรียนพระปริยัติธรรมภาวนานุสนธิ์",
+      "candidateClass": "active_school_building",
+      "basket": "learning",
+      "sourceIds": [
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72098,
+        "lon": 100.46936,
+        "source": "school building identity and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect the 1950–1954 building to continuing study",
+      "visitorUse": "exterior/context unless the school explicitly permits access",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-library",
+      "name": "ห้องสมุดมงคลสิริ",
+      "candidateClass": "manuscript_holding",
+      "basket": "knowledge_memory",
+      "sourceIds": [
+        "wat-src-school-about"
+      ],
+      "coordinates": {
+        "lat": 13.72068,
+        "lon": 100.46952,
+        "source": "school-stated named library and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "small true thing: manuscripts are part of the institution’s memory",
+      "visitorUse": "research context only; no public access promise",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-ubosot",
+      "name": "พระอุโบสถ",
+      "candidateClass": "active_worship_space",
+      "basket": "worship",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-history"
+      ],
+      "coordinates": {
+        "lat": 13.72122,
+        "lon": 100.47008,
+        "source": "municipal study attraction list and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place worship before photography",
+      "visitorUse": "enter only where current temple signs permit; ceremonies have priority",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "wat-cand-luangpho",
+      "name": "พื้นที่ระลึกถึงหลวงพ่อสด",
+      "candidateClass": "devotional_memory",
+      "basket": "worship",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-history"
+      ],
+      "coordinates": {
+        "lat": 13.72104,
+        "lon": 100.47031,
+        "source": "municipal study and owner-history relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold institutional lineage without claiming universal devotion",
+      "visitorUse": "worship etiquette; no photography of people without consent",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-chedi",
+      "name": "พระมหาเจดีย์มหารัชมงคล",
+      "candidateClass": "monumental_religious_structure",
+      "basket": "monument",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-event"
+      ],
+      "coordinates": {
+        "lat": 13.72153,
+        "lon": 100.47037,
+        "source": "municipal study, dated district event and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "move from school scale to the 80-metre structure without erasing worship",
+      "visitorUse": "check current permitted areas and opening before entering",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "wat-cand-buddha",
+      "name": "พระพุทธธรรมกายเทพมงคล",
+      "candidateClass": "monumental_religious_image",
+      "basket": "monument",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-event"
+      ],
+      "coordinates": {
+        "lat": 13.72182,
+        "lon": 100.47078,
+        "source": "official named structure relation and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "place the 69-metre image after school and worship, not before them",
+      "visitorUse": "devotional space; check current circulation and ceremonies",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "wat-cand-confluence",
+      "name": "แนวจุดบรรจบคลองใกล้วัด",
+      "candidateClass": "urban_water_relation",
+      "basket": "water_system",
+      "sourceIds": [
+        "wat-src-bma-study",
+        "wat-src-bma-water"
+      ],
+      "coordinates": {
+        "lat": 13.71972,
+        "lon": 100.46874,
+        "source": "municipal study/project geography and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "return the monumental complex to the canal system",
+      "visitorUse": "public-edge observation only; bank access and surfaces require field check",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-water-control",
+      "name": "ชั้นข้อมูลโครงสร้างควบคุมน้ำ",
+      "candidateClass": "dated_infrastructure_layer",
+      "basket": "water_system",
+      "sourceIds": [
+        "wat-src-bma-water"
+      ],
+      "coordinates": {
+        "lat": 13.71948,
+        "lon": 100.46833,
+        "source": "dated municipal project context; exact public viewing point unresolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that water is managed infrastructure, not scenery alone",
+      "visitorUse": "research layer; no access recommendation",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-canal-edge",
+      "name": "แนวคลองภาษีเจริญ",
+      "candidateClass": "public_water_edge",
+      "basket": "city_relation",
+      "sourceIds": [
+        "wat-src-bma-study"
+      ],
+      "coordinates": {
+        "lat": 13.71891,
+        "lon": 100.46761,
+        "source": "study waterway context and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the temple in relation to movement and water",
+      "visitorUse": "edge observation; route surface and safety require field verification",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "wat-cand-mrta-arrival",
+      "name": "สถานีบางไผ่ BL33",
+      "candidateClass": "transport_arrival_lead",
+      "basket": "arrival_return",
+      "sourceIds": [
+        "wat-src-mrta"
+      ],
+      "coordinates": {
+        "lat": 13.72416,
+        "lon": 100.46491,
+        "source": "MRTA station page and exact station map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "arrival decision with an explicit unresolved last mile",
+      "visitorUse": "controlled spillover arrival lead only; service and walking route require live check",
+      "risks": [],
+      "spilloverAllowed": true
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6/candidate-ledger.json"
+  }
+}

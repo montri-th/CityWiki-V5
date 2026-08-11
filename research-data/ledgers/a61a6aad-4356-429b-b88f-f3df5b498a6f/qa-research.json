@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a61a6aad-4356-429b-b88f-f3df5b498a6f",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass_with_documented_gap",
+      "evidence": "li-v1.1:a61a6aad-4356-429b-b88f-f3df5b498a6f; topology passed; output type preserves unresolved semantic issue"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "16 strict relational attempts, 20 result records and 8/8 linked source rows; counts recomputed from resultRecords"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok and YouTube have explicit result-level outcomes; geometry-ring OSM records remain rejected discovery leads."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "8 reopened canonical source rows; snippets excluded"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "5 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass_with_documented_downgrade",
+      "evidence": "6 candidates across 5 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "0 selected; 0 invalid boundary relations"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "5 atomic publishable claims; all supports exist and projection pointers will be resolved by the projection builder"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "not_applicable",
+      "evidence": "0 evidence-bound spines"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "not_applicable",
+      "evidence": "0 trials; 0 claim-linked small true things across 0 classes"
+    },
+    {
+      "checkId": "saturation",
+      "status": "pass",
+      "evidence": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved."
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no image is displayed without complete rights, location, crop and privacy review."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "No personal contacts, no private-home route, no long quotation, no UGC-based broad lived-pattern claim."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "publicGate fail; projection must remain not_active, noindex and publicationAuthorized false."
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 16,
+    "executedQueryAttempts": 16,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 5,
+    "candidates": 6,
+    "retainedSupportedCandidates": 6,
+    "baskets": 5,
+    "claims": 5,
+    "publishableClaims": 5,
+    "atomicClaimMappingRate": 1,
+    "storySpineCount": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "entity_resolution_pack",
+  "destinationReadinessAfterSignoff": "not_destination_ready_until_named_gap_is_resolved",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "entity_resolution_pack",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex"
+  },
+  "failedGateCodes": [
+    "ENTITY_QUALIFIER_UNRESOLVED",
+    "PUBLIC_DESTINATION_STORY_WITHHELD",
+    "APPOINTMENT_DESTINATION_REQUIRED",
+    "HUMAN_SIGNOFFS_MISSING"
+  ],
+  "reviewNotes": [
+    "Publish only the resolution pack.",
+    "Do not instruct a reader to visit the complex without a named unit.",
+    "Do not turn an internal shorthand into a public place fact.",
+    "Keep both official address variants with their owning units.",
+    "No geometry-derived semantic claim."
+  ],
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 16,
+    "attemptedCount": 16,
+    "openedAttemptCount": 9,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 20,
+    "openedResultRecordCount": 20,
+    "linkedSourceCount": 8,
+    "sourceLedgerCount": 8,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 6,
+    "linkedClaimCount": 5,
+    "countReconciliationPassed": true
+  },
+  "saturationClaimed": false
+}

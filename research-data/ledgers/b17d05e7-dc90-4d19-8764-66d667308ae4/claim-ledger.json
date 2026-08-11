@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+  "claims": [
+    {
+      "claimId": "kta-claim-terminal-identity",
+      "atomicClaim": "การรถไฟฯ ใช้ชื่อสถานีกลางกรุงเทพอภิวัฒน์สำหรับศูนย์รวมรถไฟทางไกลและรถไฟชานเมืองที่ผู้โดยสารต้องแยกจากสถานีหัวลำโพง",
+      "publicWording": "การรถไฟฯ ใช้ชื่อสถานีกลางกรุงเทพอภิวัฒน์สำหรับศูนย์รวมรถไฟทางไกลและรถไฟชานเมืองที่ผู้โดยสารต้องแยกจากสถานีหัวลำโพง",
+      "claimType": "stable_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kta-src-srt-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official FAQ: station identity and service distinction"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "terminal",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "identity and service distinction, not every train movement",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-ticket-board",
+      "atomicClaim": "การรถไฟฯ แนะนำให้ดูจอแสดงผล ฟังประกาศจากเจ้าหน้าที่ และตรวจป้ายทิศทางกับหมายเลขตู้ก่อนขึ้นรถ จึงไม่ควรจำหมายเลขชานชาลาจากบทความ",
+      "publicWording": "การรถไฟฯ แนะนำให้ดูจอแสดงผล ฟังประกาศจากเจ้าหน้าที่ และตรวจป้ายทิศทางกับหมายเลขตู้ก่อนขึ้นรถ จึงไม่ควรจำหมายเลขชานชาลาจากบทความ",
+      "claimType": "current_planning_instruction",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kta-src-srt-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 114–116: display, staff call, directional signs and car number"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "terminal_departure_process",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "current official guidance reopened 2026-08-09; same-day display and staff direction govern",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-mrt-separate",
+      "atomicClaim": "MRT บางซื่อใช้รหัส BL11 และเป็นอีกระบบหนึ่งจากรถไฟทางไกลกับรถไฟสายสีแดง แม้จะเชื่อมกันในกลุ่มสถานีเดียวกัน",
+      "publicWording": "MRT บางซื่อใช้รหัส BL11 และเป็นอีกระบบหนึ่งจากรถไฟทางไกลกับรถไฟสายสีแดง แม้จะเชื่อมกันในกลุ่มสถานีเดียวกัน",
+      "claimType": "stable_transport_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kta-src-mrta-blue",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Blue Line station network"
+        },
+        {
+          "sourceId": "kta-src-bem-bl11",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "operator station page BL11"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "station_interface",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "separate system identity; no universal transfer-time claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-red-line-branches",
+      "atomicClaim": "ผู้ให้บริการสายสีแดงแสดงกรุงเทพอภิวัฒน์เป็นจุดตั้งต้นตัดสินใจระหว่างแนวรังสิตกับแนวตลิ่งชัน",
+      "publicWording": "ผู้ให้บริการสายสีแดงแสดงกรุงเทพอภิวัฒน์เป็นจุดตั้งต้นตัดสินใจระหว่างแนวรังสิตกับแนวตลิ่งชัน",
+      "claimType": "current_route_identity",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kta-src-srtet-current",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "current operator route presentation"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "red_line_network",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "branch orientation; exact train and platform require live check",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/body/supportedModules/story/chapters/0/body",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-multilevel",
+      "atomicClaim": "ข้อมูลผู้ให้บริการอธิบายสถานีเป็นอาคารหลายระดับ การนัดพบจึงควรระบุทั้งระบบ ชั้น และจุดสังเกต ไม่ใช่บอกเพียงว่า “เจอที่สถานี”",
+      "publicWording": "ข้อมูลผู้ให้บริการอธิบายสถานีเป็นอาคารหลายระดับ การนัดพบจึงควรระบุทั้งระบบ ชั้น และจุดสังเกต ไม่ใช่บอกเพียงว่า “เจอที่สถานี”",
+      "claimType": "structural_planning",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kta-src-srtet-station",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station structure and entrances"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "terminal_structure",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "structural orientation; not current gate assignment",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-bem-exits",
+      "atomicClaim": "หน้า BEM ของ BL11 ระบุชื่อทางออกและจุดลิฟต์ แต่ควรตรวจสถานะอุปกรณ์ในวันเดินทางหากต้องพึ่งการเข้าถึงแบบไร้ขั้น",
+      "publicWording": "หน้า BEM ของ BL11 ระบุชื่อทางออกและจุดลิฟต์ แต่ควรตรวจสถานะอุปกรณ์ในวันเดินทางหากต้องพึ่งการเข้าถึงแบบไร้ขั้น",
+      "claimType": "current_access_facility",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kta-src-bem-bl11",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "operator-listed exits and lift locations"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "mrt_bang_sue",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "operator-stated facilities; no availability guarantee",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1",
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-bus-endpoint",
+      "atomicClaim": "ประกาศราชกิจจานุเบกษาปี 2568 มีเส้นทางรถโดยสารที่ใช้สถานีกลางกรุงเทพอภิวัฒน์เป็นชื่อปลายทาง แต่เอกสารนั้นไม่ใช่ตารางเดินรถสด",
+      "publicWording": "ประกาศราชกิจจานุเบกษาปี 2568 มีเส้นทางรถโดยสารที่ใช้สถานีกลางกรุงเทพอภิวัฒน์เป็นชื่อปลายทาง แต่เอกสารนั้นไม่ใช่ตารางเดินรถสด",
+      "claimType": "dated_transport_context",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kta-src-gazette-bus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "route descriptions naming terminal endpoint"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "regulated_route_descriptions",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "endpoint naming only; no live route/frequency claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kta-claim-current-staff-layer",
+      "atomicClaim": "ข่าวผู้ให้บริการปี 2569 แสดงว่าการพัฒนางานบริการและการประสานพนักงานยังเป็นงานต่อเนื่อง ไม่ใช่สิ่งที่อาคารขนาดใหญ่แก้ได้เอง",
+      "publicWording": "ข่าวผู้ให้บริการปี 2569 แสดงว่าการพัฒนางานบริการและการประสานพนักงานยังเป็นงานต่อเนื่อง ไม่ใช่สิ่งที่อาคารขนาดใหญ่แก้ได้เอง",
+      "claimType": "dated_organisation_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kta-src-srtet-townhall",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2026 town hall service-development context"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator_organisation",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "dated corporate activity; do not infer passenger satisfaction",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/body/supportedModules/story/chapters/2/body",
+        "/evidence/claimSourceMap/7/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

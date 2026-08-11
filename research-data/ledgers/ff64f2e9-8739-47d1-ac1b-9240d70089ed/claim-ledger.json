@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "ff64f2e9-8739-47d1-ac1b-9240d70089ed",
+  "claims": [
+    {
+      "claimId": "smp-claim-district-plan",
+      "atomicClaim": "แผนสำนักงานเขตสัมพันธวงศ์ปี 2569 เอ่ยชื่อสำเพ็ง สะพานหัน และหัวเม็ดร่วมกันในระบบการค้า พร้อมหมวดผ้า แก้ว เครื่องประดับ ของขวัญ และวัสดุหลายชนิด; นี่เป็นภาพระดับแผนเขต ไม่ใช่รายชื่อร้านที่เปิดวันนี้",
+      "publicWording": "แผนสำนักงานเขตสัมพันธวงศ์ปี 2569 เอ่ยชื่อสำเพ็ง สะพานหัน และหัวเม็ดร่วมกันในระบบการค้า พร้อมหมวดผ้า แก้ว เครื่องประดับ ของขวัญ และวัสดุหลายชนิด; นี่เป็นภาพระดับแผนเขต ไม่ใช่รายชื่อร้านที่เปิดวันนี้",
+      "claimType": "district_trade_system",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "smp-src-district-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF lines 74–86"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "district trade-area system",
+      "freshnessStatus": "dated_plan",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no current shop/stock/hours",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "smp-claim-trade-mix",
+      "atomicClaim": "แผนเดียวกันระบุเครื่องหนัง กระเป๋า และรองเท้าตามแนวถนนวานิช 1 และอธิบายส่วนผสมค้าปลีก–ค้าส่ง; หมวดที่บันทึกไว้ไม่ใช่คำรับรองราคา สต็อก หรือรูปแบบการขายของทุกร้าน",
+      "publicWording": "แผนเดียวกันระบุเครื่องหนัง กระเป๋า และรองเท้าตามแนวถนนวานิช 1 และอธิบายส่วนผสมค้าปลีก–ค้าส่ง; หมวดที่บันทึกไว้ไม่ได้บอกราคา สต็อก หรือรูปแบบการขายของทุกร้าน",
+      "claimType": "documented_trade_categories",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "smp-src-district-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF lines 74–86 and 137–139"
+        },
+        {
+          "sourceId": "smp-src-wongnai-guide",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "legacy material-category discovery"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "district plan and older editorial category layer",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no inventory or price promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "smp-claim-station-cap",
+      "atomicClaim": "หน้าผู้เดินรถยืนยันสถานีวัดมังกรและทางออกของสถานี แต่ไม่ได้ยืนยันทางเดินจากทางออกถึงช่องตลาด ทางข้าม ทางลาด ห้องน้ำ หรือทางกลับ จึงยังไม่ควรสร้างเส้นทาง",
+      "publicWording": "หน้าผู้เดินรถระบุสถานีวัดมังกรและทางออกของสถานี แต่ไม่ได้ระบุทางเดินจากทางออกถึงช่องตลาด ทางข้าม ทางลาด ห้องน้ำ หรือทางกลับ จึงยังไม่ควรสร้างเส้นทาง",
+      "claimType": "station_without_last_mile",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "smp-src-bem-watmangkon",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station and exits"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station exit only",
+      "freshnessStatus": "current_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no last-mile route or duration",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "smp-claim-current-need",
+      "atomicClaim": "คำถามผู้ใช้ปี 2569 เรื่องพวงมาลัยพลาสติกมีหนึ่งคำตอบแนะนำสำเพ็ง; สัญญาณนี้ช่วยให้เห็นภาษาความต้องการแบบเฉพาะ แต่ไม่ยืนยันว่ามีสินค้า ร้านใดขาย หรือราคาเท่าไร",
+      "publicWording": "คำถามผู้ใช้ปี 2569 เรื่องพวงมาลัยพลาสติกมีหนึ่งคำตอบแนะนำสำเพ็ง; สัญญาณนี้ช่วยให้เห็นภาษาความต้องการแบบเฉพาะ แต่ไม่ได้บอกว่ามีสินค้า ร้านใดขาย หรือราคาเท่าไร",
+      "claimType": "narrow_current_ugc_signal",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "smp-src-reddit-need",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "specific question and single recommendation"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one user question and reply",
+      "freshnessStatus": "current_ugc",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no stock, seller or price claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "smp-claim-crowd-perception",
+      "atomicClaim": "ผู้รีวิวหนึ่งคนในเดือนพฤษภาคม 2568 บรรยายทางสำเพ็งว่าแคบและบางช่วงแน่น ขณะที่บล็อกเดือนเมษายน 2569 ยืนยันเพียงว่าผู้เขียนเดินทางมา; ทั้งสองเป็นประสบการณ์มีเจ้าของและวันที่ ไม่ใช่สภาพของทุกวัน",
+      "publicWording": "ผู้รีวิวหนึ่งคนในเดือนพฤษภาคม 2568 บรรยายทางสำเพ็งว่าแคบและบางช่วงแน่น ขณะที่บล็อกเดือนเมษายน 2569 ระบุเพียงว่าผู้เขียนเดินทางมา; ทั้งสองเป็นประสบการณ์มีเจ้าของและวันที่ ไม่ใช่สภาพของทุกวัน",
+      "claimType": "attributed_current_perceptions",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "smp-src-tripadvisor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "May 2025 review"
+        },
+        {
+          "sourceId": "smp-src-blog-2026",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "April 2026 visit signal"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two dated first-person accounts",
+      "freshnessStatus": "dated_current_signals",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no universal crowd or hours claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "smp-claim-synthesis",
+      "atomicClaim": "สำเพ็งจึงเหมาะกับคนที่มีคำถามเรื่องวัสดุหรือของหนึ่งอย่างและพร้อมให้ทางคนทำงาน มากกว่าคนที่ต้องการตลาดเงียบ ทางไร้ขั้น เวลาเปิดเดียว หรือวงเดินถ่ายภาพที่รับรองแล้ว; เรื่องนี้ยังไม่กำหนดทางหรือระยะเวลา",
+      "publicWording": "สำเพ็งจึงเหมาะกับคนที่มีคำถามเรื่องวัสดุหรือของหนึ่งอย่างและพร้อมให้ทางคนทำงาน มากกว่าคนที่ต้องการตลาดเงียบ ทางไร้ขั้น เวลาเปิดเดียว หรือวงเดินถ่ายภาพที่รู้ว่าใช้ได้; เรื่องนี้ยังไม่กำหนดทางหรือระยะเวลา",
+      "claimType": "reader_fit_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "smp-src-district-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "trade areas and categories"
+        },
+        {
+          "sourceId": "smp-src-bem-watmangkon",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station cap"
+        },
+        {
+          "sourceId": "smp-src-reddit-need",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "specific purchase need"
+        },
+        {
+          "sourceId": "smp-src-tripadvisor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated aisle perception"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "focused reader decision",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no route or duration",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

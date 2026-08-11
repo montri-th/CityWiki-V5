@@ -1,0 +1,451 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+  "candidates": [
+    {
+      "candidateId": "tha-cand-pier",
+      "name": "ท่าเรือท่าดินแดง",
+      "candidateClass": "river_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "tha-src-marine-pier",
+        "tha-src-mapcarta-pier"
+      ],
+      "coordinates": {
+        "lat": 13.73689,
+        "lon": 100.50384,
+        "source": "official pier record plus place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "begin with the relationship across the river without promising a live ferry",
+      "visitorUse": "orientation and same-day service check",
+      "risks": [
+        "ferry service and step-free continuity unverified"
+      ]
+    },
+    {
+      "candidateId": "tha-cand-market-gate",
+      "name": "ปากตลาดท่าดินแดง",
+      "candidateClass": "working_market_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "tha-src-wongnai-market",
+        "tha-src-mapcarta-market"
+      ],
+      "coordinates": {
+        "lat": 13.73386,
+        "lon": 100.50237,
+        "source": "market place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 352.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "shift from transport edge to everyday provisioning",
+      "visitorUse": "observe without blocking trade",
+      "risks": [
+        "vendor hours and aisle conditions vary"
+      ]
+    },
+    {
+      "candidateId": "tha-cand-market-lane",
+      "name": "แนวตลาดด้านถนนท่าดินแดง",
+      "candidateClass": "market_walk",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "tha-src-wongnai-market",
+        "tha-src-tsri-route"
+      ],
+      "coordinates": {
+        "lat": 13.73365,
+        "lon": 100.5028,
+        "source": "market point and research-route context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 364.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read fresh and prepared food as ordinary use, not a best-of list",
+      "visitorUse": "short slow market segment",
+      "risks": [
+        "not field-audited"
+      ]
+    },
+    {
+      "candidateId": "tha-cand-bokkia",
+      "name": "บกเกี้ยท่าดินแดง",
+      "candidateClass": "live_check_food_anchor",
+      "basket": "small_true_thing",
+      "sourceIds": [
+        "tha-src-wongnai-bokkia",
+        "tha-src-tsri-route"
+      ],
+      "coordinates": {
+        "lat": 13.73355,
+        "lon": 100.50262,
+        "source": "venue identity near market, place-point precision only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 379.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "a named sweet as a question to verify rather than a guaranteed stop",
+      "visitorUse": "optional purchase after same-day check",
+      "risks": [
+        "opening and stock volatile"
+      ]
+    },
+    {
+      "candidateId": "tha-cand-wat",
+      "name": "วัดทองนพคุณ",
+      "candidateClass": "working_place_of_worship",
+      "basket": "belief_and_learning",
+      "sourceIds": [
+        "tha-src-onab-temple",
+        "tha-src-mapcarta-wat",
+        "tha-src-khlongsan-community"
+      ],
+      "coordinates": {
+        "lat": 13.7324,
+        "lon": 100.50797,
+        "source": "official identity plus place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 101.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end with a living institution rather than a decorative monument",
+      "visitorUse": "exterior/orientation; worship has priority",
+      "risks": [
+        "interior access and museum status unverified"
+      ]
+    },
+    {
+      "candidateId": "tha-cand-road-axis",
+      "name": "แกนถนนท่าดินแดง",
+      "candidateClass": "street_axis",
+      "basket": "spatial_relationship",
+      "sourceIds": [
+        "tha-src-marine-pier",
+        "tha-src-tsri-route"
+      ],
+      "coordinates": {
+        "lat": 13.7351,
+        "lon": 100.5032,
+        "source": "official road-end relation and route-study context",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 199.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect pier and market as one ordinary corridor",
+      "visitorUse": "wayfinding cue",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-community-name",
+      "name": "ชุมชนเจ้าประชาท่าดินแดง",
+      "candidateClass": "named_community_context",
+      "basket": "community_agency",
+      "sourceIds": [
+        "tha-src-khlongsan-community"
+      ],
+      "coordinates": {
+        "lat": 13.7346,
+        "lon": 100.505,
+        "source": "district community naming record; approximate context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 203.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "remind the reader that named communities are not attractions",
+      "visitorUse": "context only; no residential route",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-soi14",
+      "name": "ชุมชนซอยท่าดินแดง 14–16",
+      "candidateClass": "named_community_context",
+      "basket": "community_agency",
+      "sourceIds": [
+        "tha-src-khlongsan-community"
+      ],
+      "coordinates": {
+        "lat": 13.7318,
+        "lon": 100.5055,
+        "source": "district community naming record; approximate context point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 195.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show multiple local names without flattening them",
+      "visitorUse": "context only; no residential route",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-pier-bridge",
+      "name": "สะพานปรับระดับของท่าเทียบ",
+      "candidateClass": "infrastructure_detail",
+      "basket": "small_true_thing",
+      "sourceIds": [
+        "tha-src-marine-pier"
+      ],
+      "coordinates": {
+        "lat": 13.73684,
+        "lon": 100.5039,
+        "source": "official pier structure record",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 2.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "specific object connecting water level and access",
+      "visitorUse": "notice from public approach; condition must be rechecked",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-museum-question",
+      "name": "อาคารพิพิธภัณฑ์ของวัดที่กล่าวถึงในข่าวปี 2567",
+      "candidateClass": "verification_question",
+      "basket": "learning",
+      "sourceIds": [
+        "tha-src-onab-temple"
+      ],
+      "coordinates": {
+        "lat": 13.73245,
+        "lon": 100.5079,
+        "source": "temple point; building identity not parcel-resolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 109.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the difference between a fund mention and an open museum visible",
+      "visitorUse": "do not enter or promise access",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-research-loop",
+      "name": "วงเรียนรู้ในรายงานปี 2562",
+      "candidateClass": "dated_route_concept",
+      "basket": "route_history",
+      "sourceIds": [
+        "tha-src-tsri-route"
+      ],
+      "coordinates": {
+        "lat": 13.7333,
+        "lon": 100.5062,
+        "source": "study route interpreted only within current reference boundary",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 276.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test what survives from an older broad route",
+      "visitorUse": "editorial comparison, not a published route",
+      "risks": []
+    },
+    {
+      "candidateId": "tha-cand-river-edge",
+      "name": "ขอบแม่น้ำใกล้ท่า",
+      "candidateClass": "public_edge",
+      "basket": "river_relationship",
+      "sourceIds": [
+        "tha-src-marine-pier"
+      ],
+      "coordinates": {
+        "lat": 13.7365,
+        "lon": 100.5042,
+        "source": "official pier geography",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:e8e26c3f-03ff-451a-a987-64d3752ff9a0",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 28.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold the cross-river relation without making water a scenic cliché",
+      "visitorUse": "short orientation stop",
+      "risks": [
+        "edge condition not field-checked"
+      ]
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "ordinary_work",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "food_and_economy",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "small_true_thing",
+      "candidateCount": 2,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "belief_and_learning",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "spatial_relationship",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "community_agency",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "learning",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "route_history",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "river_relationship",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}
