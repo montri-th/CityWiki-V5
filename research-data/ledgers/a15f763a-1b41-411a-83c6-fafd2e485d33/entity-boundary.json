@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a15f763a-1b41-411a-83c6-fafd2e485d33",
+  "locale": {
+    "rank": 52,
+    "slug": "lat-mayom",
+    "preferredNameTh": "ลัดมะยม",
+    "preferredNameEn": "Lat Mayom"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ลัดมะยม",
+    "preferredNameEn": "Lat Mayom",
+    "aliases": [
+      "ลัดมะยม",
+      "คลองลัดมะยม",
+      "ตลาดน้ำคลองลัดมะยม",
+      "Lat Mayom",
+      "Khlong Lat Mayom"
+    ],
+    "semanticFeature": "unresolved name shared by a canal, community, floating market and wider Bang Ramat reference",
+    "sameNameConfusions": [
+      "Khlong Lat Mayom, Khlong Lat Mayom community and Khlong Lat Mayom Floating Market are related but distinct.",
+      "Tourism usage cannot silently make the market the whole target.",
+      "A community profile does not create a legal boundary or current consensus."
+    ],
+    "status": "entity_resolution_required_multiple_non_equivalent_public_grains",
+    "evidenceSourceIds": [
+      "lat-src-dit",
+      "lat-src-bma-monitor",
+      "lat-src-tat",
+      "lat-src-sac",
+      "lat-src-nrct",
+      "lat-src-wongnai"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:a15f763a-1b41-411a-83c6-fafd2e485d33",
+    "geometryPath": "../../boundaries/a15f763a-1b41-411a-83c6-fafd2e485d33.geojson",
+    "geometrySha256": "595534652312475cf85b06a7869c39642d1f1f473f22cfec3faa75135c840654",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.405885,
+      13.754297,
+      100.445862,
+      13.783033
+    ],
+    "bboxWSEN": [
+      100.405885,
+      13.754297,
+      100.445862,
+      13.783033
+    ],
+    "centroid": {
+      "lon": 100.425575,
+      "lat": 13.767756,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference shape may intersect several named grains but cannot choose the market, canal, community or a combined public identity."
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "05a6ee3f-b59d-41f4-865f-261122e86a2d",
+  "candidates": [
+    {
+      "candidateId": "silom-cand-chongnonsi",
+      "name": "BTS ช่องนนทรี",
+      "candidateClass": "transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "silom-src-bts-route",
+        "silom-src-mapcarta-chongnonsi"
+      ],
+      "coordinates": {
+        "lat": 13.7238,
+        "lon": 100.52933,
+        "source": "operator route map plus place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 157.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start with the elevated transit edge rather than the wider Sala Daeng stereotype",
+      "visitorUse": "arrival and return anchor",
+      "risks": [
+        "end-to-end step-free route unverified"
+      ]
+    },
+    {
+      "candidateId": "silom-cand-lalaisap",
+      "name": "ซอยละลายทรัพย์",
+      "candidateClass": "working_lunch_market",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "silom-src-bma-lalaisap",
+        "silom-src-tat-lalaisap",
+        "silom-src-mapcarta-lalaisap"
+      ],
+      "coordinates": {
+        "lat": 13.72599,
+        "lon": 100.52968,
+        "source": "official identity plus place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 25.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the dated office-lunch relationship without promising current hours",
+      "visitorUse": "midday live-check and short market segment",
+      "risks": [
+        "current market day and aisle conditions unverified"
+      ]
+    },
+    {
+      "candidateId": "silom-cand-soi20",
+      "name": "ตลาดเช้าสีลมซอย 20",
+      "candidateClass": "morning_market_signal",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "silom-src-wongnai-soi20"
+      ],
+      "coordinates": {
+        "lat": 13.72434,
+        "lon": 100.52266,
+        "source": "exact venue identity, UGC-derived place-point approximation inside the corridor",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 137.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "introduce one attributed morning-use signal as a question, not a fact about every day",
+      "visitorUse": "optional early stop after current check",
+      "risks": [
+        "single UGC account; current hours unverified"
+      ]
+    },
+    {
+      "candidateId": "silom-cand-temple",
+      "name": "วัดพระศรีมหาอุมาเทวี",
+      "candidateClass": "working_place_of_worship",
+      "basket": "living_belief",
+      "sourceIds": [
+        "silom-src-bma-temple"
+      ],
+      "coordinates": {
+        "lat": 13.72425,
+        "lon": 100.522917,
+        "source": "district address and exact-place coordinate cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 150.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold belief as living practice rather than an architectural photo stop",
+      "visitorUse": "exterior/orientation; worship has priority",
+      "risks": [
+        "current access and festival controls unverified"
+      ]
+    },
+    {
+      "candidateId": "silom-cand-neilson",
+      "name": "หอสมุดเนียลสัน เฮส์",
+      "candidateClass": "public_learning_institution",
+      "basket": "pause_and_learning",
+      "sourceIds": [
+        "silom-src-neilson-contact",
+        "silom-src-neilson-about"
+      ],
+      "coordinates": {
+        "lat": 13.72702,
+        "lon": 100.52186,
+        "source": "owner address and place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 161.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "give the route a deliberate reading pause and long institutional time",
+      "visitorUse": "owner-hours live check; possible end point",
+      "risks": [
+        "event closure and step-free route unverified"
+      ]
+    },
+    {
+      "candidateId": "silom-cand-pan-road",
+      "name": "หัวถนนปั้น",
+      "candidateClass": "street_junction",
+      "basket": "spatial_relationship",
+      "sourceIds": [
+        "silom-src-bma-temple"
+      ],
+      "coordinates": {
+        "lat": 13.7243,
+        "lon": 100.5227,
+        "source": "district page locates temple at Pan Road head",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 142.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "link temple, market and street naming",
+      "visitorUse": "orientation cue",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-silom5-entry",
+      "name": "ปากสีลมซอย 5",
+      "candidateClass": "market_entry",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "silom-src-bma-lalaisap",
+        "silom-src-tat-lalaisap"
+      ],
+      "coordinates": {
+        "lat": 13.72498,
+        "lon": 100.52954,
+        "source": "official alias and map relationship",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 68.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test whether the dated lunch-market pattern is present",
+      "visitorUse": "observe before entering",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-library-garden",
+      "name": "ขอบสวนหอสมุด",
+      "candidateClass": "institutional_edge",
+      "basket": "pause_and_learning",
+      "sourceIds": [
+        "silom-src-neilson-contact"
+      ],
+      "coordinates": {
+        "lat": 13.72693,
+        "lon": 100.52192,
+        "source": "owner address, place-point precision",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 151.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate a public institution from venue-hire imagery",
+      "visitorUse": "pause only if public access is open",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-surawong-link",
+      "name": "แนวเชื่อมถนนสุรวงศ์",
+      "candidateClass": "street_link",
+      "basket": "route_transition",
+      "sourceIds": [
+        "silom-src-neilson-contact"
+      ],
+      "coordinates": {
+        "lat": 13.72725,
+        "lon": 100.5224,
+        "source": "owner access description",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 181.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect library to Silom without claiming a step-free path",
+      "visitorUse": "wayfinding question",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-mrt-context",
+      "name": "MRT สีลม",
+      "candidateClass": "outer_arrival_context",
+      "basket": "arrival",
+      "sourceIds": [
+        "silom-src-bem-silom"
+      ],
+      "coordinates": {
+        "lat": 13.72865,
+        "lon": 100.5299,
+        "source": "operator station context clipped to reference-edge orientation, not station parcel",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 2.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "record a wider arrival alternative without selecting the outside station",
+      "visitorUse": "context only; station itself is outside route",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-temple-festival-question",
+      "name": "เทศกาลนวราตรีในหน้าสำนักงานเขต",
+      "candidateClass": "dated_event_context",
+      "basket": "time_and_belief",
+      "sourceIds": [
+        "silom-src-bma-temple"
+      ],
+      "coordinates": {
+        "lat": 13.7242,
+        "lon": 100.52295,
+        "source": "temple point; festival is a dated contextual theme",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 156.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep festival day distinct from ordinary worship day",
+      "visitorUse": "seasonal research question",
+      "risks": []
+    },
+    {
+      "candidateId": "silom-cand-limited-parking",
+      "name": "ข้อจำกัดที่จอดรถของหอสมุด",
+      "candidateClass": "planning_friction",
+      "basket": "friction",
+      "sourceIds": [
+        "silom-src-neilson-contact"
+      ],
+      "coordinates": {
+        "lat": 13.72706,
+        "lon": 100.5218,
+        "source": "owner-stated visitor information",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 165.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make transit choice part of the story without promising ease",
+      "visitorUse": "planning cue",
+      "risks": []
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 2,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "ordinary_work",
+      "candidateCount": 2,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "food_and_economy",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "living_belief",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "pause_and_learning",
+      "candidateCount": 2,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "spatial_relationship",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "route_transition",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "time_and_belief",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "friction",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

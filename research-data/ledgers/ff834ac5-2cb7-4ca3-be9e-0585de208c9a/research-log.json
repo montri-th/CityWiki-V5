@@ -1,0 +1,2502 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 43,
+    "attemptedCount": 43,
+    "openedAttemptCount": 13,
+    "zeroResultAttemptCount": 25,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 25,
+    "openedResultRecordCount": 25,
+    "linkedSourceCount": 10,
+    "sourceLedgerCount": 10,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 9,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bon-marche-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"บอง มาร์เช่ Bon Marché\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bon-marche-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://bonmarche.co.th/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-01",
+              "resultUrl": "https://bonmarche.co.th/",
+              "finalUrl": "https://bonmarche.co.th/",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-home",
+              "candidateIds": [
+                "bon-marche-primitive-03",
+                "bon-marche-primitive-05",
+                "bon-marche-primitive-10",
+                "bon-marche-primitive-11"
+              ],
+              "claimIds": [
+                "bmc-claim-directory",
+                "bmc-claim-service"
+              ],
+              "createdCandidateIds": [
+                "bon-marche-primitive-03",
+                "bon-marche-primitive-05",
+                "bon-marche-primitive-10",
+                "bon-marche-primitive-11"
+              ],
+              "createdClaimIds": [
+                "bmc-claim-directory",
+                "bmc-claim-service"
+              ],
+              "title": "Bon Marché Market Park",
+              "publisher": "Bon Marché Market Park",
+              "evidenceLocator": "homepage and searchable directory reopened 2026-08-10; tenant cards display per-listing state",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 4 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://bonmarche.co.th/about/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-02",
+              "resultUrl": "https://bonmarche.co.th/about/",
+              "finalUrl": "https://bonmarche.co.th/about/",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-about",
+              "candidateIds": [
+                "bon-marche-primitive-01",
+                "bon-marche-primitive-02",
+                "bon-marche-primitive-08",
+                "bon-marche-primitive-09",
+                "bon-marche-primitive-12"
+              ],
+              "claimIds": [
+                "bmc-claim-origin"
+              ],
+              "createdCandidateIds": [
+                "bon-marche-primitive-01",
+                "bon-marche-primitive-02",
+                "bon-marche-primitive-08",
+                "bon-marche-primitive-09",
+                "bon-marche-primitive-12"
+              ],
+              "createdClaimIds": [
+                "bmc-claim-origin"
+              ],
+              "title": "เกี่ยวกับ Bon Marché Market Park",
+              "publisher": "Bon Marché Market Park",
+              "evidenceLocator": "about page describes post-1997-crisis origin, construction in 1998 and first operation on 1 July 1999",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://bonmarche.co.th/contact/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-03",
+              "resultUrl": "https://bonmarche.co.th/contact/",
+              "finalUrl": "https://bonmarche.co.th/contact/",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-contact",
+              "candidateIds": [
+                "bon-marche-primitive-04"
+              ],
+              "claimIds": [
+                "bmc-claim-hours",
+                "bmc-claim-gap"
+              ],
+              "createdCandidateIds": [
+                "bon-marche-primitive-04"
+              ],
+              "createdClaimIds": [
+                "bmc-claim-hours",
+                "bmc-claim-gap"
+              ],
+              "title": "ติดต่อเรา Bon Marché Market Park",
+              "publisher": "Bon Marché Market Park",
+              "evidenceLocator": "page lists Monday–Sunday 05:00–22:00 and 105/1 Thetsaban Songkhro Road, Lat Yao, Chatuchak",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://bonmarche.co.th/news/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-04",
+              "resultUrl": "https://bonmarche.co.th/news/",
+              "finalUrl": "https://bonmarche.co.th/news/",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-news",
+              "candidateIds": [],
+              "claimIds": [
+                "bmc-claim-news"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "bmc-claim-news"
+              ],
+              "title": "ข่าวสาร Bon Marché Market Park",
+              "publisher": "Bon Marché Market Park",
+              "evidenceLocator": "news index contains mixed-age announcements including stale transport and COVID-era items",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "news",
+          "query": "https://www.ryt9.com/s/prg/634865",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-05",
+              "resultUrl": "https://www.ryt9.com/s/prg/634865",
+              "finalUrl": "https://www.ryt9.com/s/prg/634865",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-ryt9",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "บอง มาร์เช่ ครบรอบ 10 ปี",
+              "publisher": "RYT9 / press-release origin",
+              "evidenceLocator": "2009 release repeats the operator origin story and dated configuration claims",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page as confirmatory support; it created no new ledger object or claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://plan.prd.go.th/th/file/get/file/20260427b7f33726edc6f38f70d1b5c1d73573ac113307.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-08",
+              "resultUrl": "https://plan.prd.go.th/th/file/get/file/20260427b7f33726edc6f38f70d1b5c1d73573ac113307.pdf",
+              "finalUrl": "https://plan.prd.go.th/th/file/get/file/20260427b7f33726edc6f38f70d1b5c1d73573ac113307.pdf",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-prd-event",
+              "candidateIds": [],
+              "claimIds": [
+                "bmc-claim-event"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "bmc-claim-event"
+              ],
+              "title": "Social Listening 25 มีนาคม 2569",
+              "publisher": "กองยุทธศาสตร์และแผนงาน กรมประชาสัมพันธ์",
+              "evidenceLocator": "page names Bon Marché Market Park as venue for an event on 26–29 March 2026",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 0 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/market/page/sub/13894/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C-%E0%B9%91",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-09",
+              "resultUrl": "https://webportal.bangkok.go.th/market/page/sub/13894/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C-%E0%B9%91",
+              "finalUrl": "https://webportal.bangkok.go.th/market/page/sub/13894/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%A8%E0%B8%99%E0%B9%8C-%E0%B9%91",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-prachaniwet",
+              "candidateIds": [
+                "bon-marche-primitive-07"
+              ],
+              "claimIds": [
+                "bmc-claim-neighbour-market"
+              ],
+              "createdCandidateIds": [
+                "bon-marche-primitive-07"
+              ],
+              "createdClaimIds": [
+                "bmc-claim-neighbour-market"
+              ],
+              "title": "ตลาดประชานิเวศน์ ๑",
+              "publisher": "สำนักงานตลาดกรุงเทพมหานคร",
+              "evidenceLocator": "the Market Office lists Prachaniwet 1 as a separately named market under its care",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "official_web",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/328/purches%2068/22%20%E0%B8%81%E0%B8%A2%2068/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%20%E0%B8%9B%E0%B8%8A%E0%B8%99.pdf",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-10",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/328/purches%2068/22%20%E0%B8%81%E0%B8%A2%2068/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%20%E0%B8%9B%E0%B8%8A%E0%B8%99.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/328/purches%2068/22%20%E0%B8%81%E0%B8%A2%2068/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%20%E0%B8%9B%E0%B8%8A%E0%B8%99.pdf",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-prachaniwet-procurement",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "ประกาศให้สิทธิเอกชนพัฒนาพื้นที่จอดรถยนต์ ตลาดประชานิเวศน์ ๑ (ครั้งที่ ๒)",
+              "publisher": "สำนักงานตลาดกรุงเทพมหานคร",
+              "evidenceLocator": "notice concerns parking areas and internal road within Prachaniwet 1 Market, totalling about 5,800 square metres",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page as confirmatory support; it created no new ledger object or claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"บอง มาร์เช่ Bon Marché\" exact public entity",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บอง มาร์เช่ Bon Marché\"",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-27",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" official social recent reusable photo",
+          "channel": "official_social",
+          "platform": "Facebook/Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-30",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Bon Marché Facebook official 2569",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-gate-result-30-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.facebook.com/bonmarche.marketpark/?locale=th_TH",
+              "finalUrl": "https://www.facebook.com/bonmarche.marketpark/?locale=th_TH",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Exact post governance, date and stable content could not be validated through the dynamic surface.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No event, tenant or hour claim created.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bon-marche-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" long-form local editorial history",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" local webboard resident worker account",
+          "channel": "community_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Thai National Library archive",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Internet Archive historic page",
+          "channel": "community_web",
+          "platform": "Internet Archive",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bon-marche-source-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "review_platform",
+          "query": "https://www.tripadvisor.com/Attraction_Review-g293916-d3350693-Reviews-Bon_Marche_Market_Park-Bangkok.html",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-06",
+              "resultUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d3350693-Reviews-Bon_Marche_Market_Park-Bangkok.html",
+              "finalUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d3350693-Reviews-Bon_Marche_Market_Park-Bangkok.html",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-tripadvisor",
+              "candidateIds": [
+                "bon-marche-primitive-06"
+              ],
+              "claimIds": [
+                "bmc-claim-review"
+              ],
+              "createdCandidateIds": [
+                "bon-marche-primitive-06"
+              ],
+              "createdClaimIds": [
+                "bmc-claim-review"
+              ],
+              "title": "Bon Marche Market Park — May 2026 review",
+              "publisher": "Tripadvisor contributor",
+              "evidenceLocator": "review written 24 May 2026 describes one solo visit, food/retail mix and shaded sitting; platform hours differ from operator page",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-source-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "review_platform",
+          "query": "https://www.wongnai.com/reviews/9886a24df70044bfa1ceec68b9dc8f3d",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-source-result-07",
+              "resultUrl": "https://www.wongnai.com/reviews/9886a24df70044bfa1ceec68b9dc8f3d",
+              "finalUrl": "https://www.wongnai.com/reviews/9886a24df70044bfa1ceec68b9dc8f3d",
+              "disposition": "selected_source",
+              "sourceId": "bmc-src-wongnai",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "รีวิว Bon Marché Market Park",
+              "publisher": "Wongnai contributor",
+              "evidenceLocator": "2024 review mentions weekend activity and parking from one visit",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page as confirmatory support; it created no new ledger object or claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Google Street View latest",
+          "channel": "map_platform",
+          "platform": "Google Street View",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Apple Maps exact place",
+          "channel": "map_platform",
+          "platform": "Apple Maps",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Tripadvisor",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review result was retained for quality, hours, access or shared place character.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" TikTok recent",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated video suitable for a factual claim was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" YouTube recent",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" current entrance crossing toilet seating return",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" current opening access official",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-28",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" commercial neighbourhood guide",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-31",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "Bon Marché Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-gate-result-31-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.instagram.com/bonmarchemarket/",
+              "finalUrl": "https://www.instagram.com/bonmarchemarket/",
+              "disposition": "rejected_rights_or_privacy",
+              "rejectionReason": "No stable post with exact claim scope and reusable rights was retained.",
+              "receiptOrigin": "live_direct_open"
+            }
+          ],
+          "outcome": "No factual or media claim created.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-32",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:guide.michelin.com Bon Marché Bangkok",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result supported complex identity, current operation or comparative quality.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-33",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "OpenStreetMap Overpass geometry-ring POI discovery for บองมาร์เช่ / Bon Marche; exact MultiPolygon containment, holes/components and 300m near-edge spillover; locale-index SHA-256 7b9878e0fd42a19665afc005a66f8fb68899141a7bae8f1659be992dbf467474",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap via Overpass API",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bon-marche-geometry-poi-result-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/196824069",
+              "finalUrl": "https://www.openstreetmap.org/way/196824069",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "Bonmarche Market",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/196824069; representative coordinate 13.838469,100.5507652; relation inside_polygon; nearest edge 50.8 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/196824069",
+              "keywordSeeds": [
+                "Bonmarche Market",
+                "market_or_retail",
+                "marketplace"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 50.8,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-02",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/196079265",
+              "finalUrl": "https://www.openstreetmap.org/way/196079265",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "PLAZA2/3 Bonmarche",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/196079265; representative coordinate 13.8382129,100.5510351; relation inside_polygon; nearest edge 28.4 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/196079265",
+              "keywordSeeds": [
+                "PLAZA2/3 Bonmarche",
+                "market_or_retail",
+                "convenience"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 28.4,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-03",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1421091040",
+              "finalUrl": "https://www.openstreetmap.org/way/1421091040",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "โรงเรียนมัธยมประชานิเวศน์",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/1421091040; representative coordinate 13.8419072,100.5476615; relation inside_polygon; nearest edge 14.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/1421091040",
+              "keywordSeeds": [
+                "โรงเรียนมัธยมประชานิเวศน์",
+                "Mathayom Prachaniwet school",
+                "institution",
+                "school"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 14.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-04",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/2099152267",
+              "finalUrl": "https://www.openstreetmap.org/node/2099152267",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "abcdschool",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/2099152267; representative coordinate 13.8383508,100.5511156; relation inside_polygon; nearest edge 45.1 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:node/2099152267",
+              "keywordSeeds": [
+                "abcdschool",
+                "institution",
+                "school"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 45.1,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-05",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/2099152266",
+              "finalUrl": "https://www.openstreetmap.org/node/2099152266",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "kid fun",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/2099152266; representative coordinate 13.838373,100.5510337; relation inside_polygon; nearest edge 45.8 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:node/2099152266",
+              "keywordSeeds": [
+                "kid fun",
+                "institution",
+                "school"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 45.8,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-06",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/231663783",
+              "finalUrl": "https://www.openstreetmap.org/way/231663783",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "วัดเสมียนนารี",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/231663783; representative coordinate 13.840053,100.5556913; relation outside_near_edge; nearest edge 63.8 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/231663783",
+              "keywordSeeds": [
+                "วัดเสมียนนารี",
+                "Wat Samian Nari",
+                "10900",
+                "institution",
+                "place_of_worship",
+                "buddhist",
+                "thai_mahanikaya"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 63.8,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-07",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/relation/21173148",
+              "finalUrl": "https://www.openstreetmap.org/relation/21173148",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "คลองบางเขน",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:relation/21173148; representative coordinate 13.8375444,100.5463424; relation outside_near_edge; nearest edge 92 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:relation/21173148",
+              "keywordSeeds": [
+                "คลองบางเขน",
+                "Khlong Bang Khen",
+                "Bang Khen Canal",
+                "waterway",
+                "canal"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 92,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-08",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/12860912593",
+              "finalUrl": "https://www.openstreetmap.org/node/12860912593",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "7-Eleven",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/12860912593; representative coordinate 13.8400082,100.5462317; relation inside_polygon; nearest edge 181.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:node/12860912593",
+              "keywordSeeds": [
+                "7-Eleven",
+                "market_or_retail",
+                "convenience"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 181.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-09",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/1801775559",
+              "finalUrl": "https://www.openstreetmap.org/node/1801775559",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ตลาดประชานิเวศน์ 1",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:node/1801775559; representative coordinate 13.84055,100.5450615; relation inside_polygon; nearest edge 169.5 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:node/1801775559",
+              "keywordSeeds": [
+                "ตลาดประชานิเวศน์ 1",
+                "Pracha Niwet 1 Market",
+                "market_or_retail",
+                "marketplace"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 169.5,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "osm_node_coordinate",
+                "wholeFeatureContainmentEstablished": true
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-10",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/196080599",
+              "finalUrl": "https://www.openstreetmap.org/way/196080599",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ตลาดสด (O)",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/196080599; representative coordinate 13.8392701,100.551137; relation inside_polygon; nearest edge 145.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/196080599",
+              "keywordSeeds": [
+                "ตลาดสด (O)",
+                "market_or_retail",
+                "marketplace"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 145.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-11",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/200954977",
+              "finalUrl": "https://www.openstreetmap.org/way/200954977",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ร้านขายขนมนำเข้าจากประเทศต่างๆในเอเชีย",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/200954977; representative coordinate 13.8393922,100.5510236; relation inside_polygon; nearest edge 156.9 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/200954977",
+              "keywordSeeds": [
+                "ร้านขายขนมนำเข้าจากประเทศต่างๆในเอเชีย",
+                "market_or_retail",
+                "supermarket"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 156.9,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-12",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/200954980",
+              "finalUrl": "https://www.openstreetmap.org/way/200954980",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ร้านขายชานม",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/200954980; representative coordinate 13.8393968,100.5511044; relation inside_polygon; nearest edge 159 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/200954980",
+              "keywordSeeds": [
+                "ร้านขายชานม",
+                "market_or_retail",
+                "marketplace"
+              ],
+              "spatial": {
+                "containmentRelation": "inside_polygon",
+                "componentIndex": 0,
+                "ringIndex": 0,
+                "nearestEdge": {
+                  "distanceMetres": 159,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            },
+            {
+              "resultId": "bon-marche-geometry-poi-result-13",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/168882333",
+              "finalUrl": "https://www.openstreetmap.org/way/168882333",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "OpenStreetMap presence, tags and representative-point relation are discovery-only and cannot establish entity identity, current operation, access, route, safety, hours, community consensus or a public CityWiki claim.",
+              "title": "ซอยเทศบาลนิมิตเหนือ 4",
+              "publisher": "OpenStreetMap contributors",
+              "evidenceLocator": "osm:way/168882333; representative coordinate 13.8419248,100.5492333; relation outside_near_edge; nearest edge 8 m; full row in working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+              "discoveryCandidateId": "osm:way/168882333",
+              "keywordSeeds": [
+                "ซอยเทศบาลนิมิตเหนือ 4",
+                "Soi Thetsaban Nimit Nuea 4",
+                "road_or_path",
+                "residential"
+              ],
+              "spatial": {
+                "containmentRelation": "outside_near_edge",
+                "componentIndex": null,
+                "ringIndex": null,
+                "nearestEdge": {
+                  "distanceMetres": 8,
+                  "componentIndex": 0,
+                  "ringIndex": 0,
+                  "ringRole": "outer"
+                },
+                "relationAppliesTo": "overpass_computed_feature_centre",
+                "wholeFeatureContainmentEstablished": false
+              },
+              "discoveryStatus": "discovery_only_not_claim_evidence",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10"
+            }
+          ],
+          "outcome": "Geometry-ring POI discovery opened 13 exact OSM element records after bbox enumeration and exact representative-point MultiPolygon classification. Names, operators, addresses and categories were retained only as follow-up keyword seeds; zero source, claim, public anchor, route, hour or access fact was promoted. Full locale index: working/citywiki-bangkok-top100-research-rebuild-r1-2026-08-09/discovery/geometry-ring-poi-osm-v1/locales/ff834ac5-2cb7-4ca3-be9e-0585de208c9a.json",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 13,
+          "openedCount": 13,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 13,
+              "openedCount": 13,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bon-marche-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บอง มาร์เช่ Bon Marché\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bon-marche-gate-29",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:openverse.org \"Bon Marché\" Bangkok exact reusable photo",
+          "channel": "media_repository",
+          "platform": "Openverse",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "The exact-name repository search returned no result; no file, rights, coordinate or story-fit claim was created.",
+          "localeId": "ff834ac5-2cb7-4ca3-be9e-0585de208c9a",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 43,
+    "executedQueryAttempts": 43,
+    "broadCandidateAttempts": 43,
+    "openedCanonicalSources": 10,
+    "independentOriginGroups": 7,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 9,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit instruction",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "current whole-complex and tenant-hour scope",
+      "current distinction and entry between Bon Marché and Prachaniwet 1 Market",
+      "current public transit and last-mile crossing",
+      "step-free path service pickup toilets and seating",
+      "plural trader and customer perspectives with consent",
+      "media current exact-coordinate rights privacy and worker-respecting fit review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_source_limited_draft",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

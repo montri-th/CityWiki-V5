@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b216747d-9d0c-4e7d-a30f-bcfcaa3b4663",
+  "claims": [
+    {
+      "claimId": "wat-claim-exits",
+      "atomicClaim": "ข้อมูลสถานีแยกทางออกวัดมังกรเป็นสามทิศ: ทางออก 1 ไปถนนเจริญกรุง ทางออก 2 ไปวัดกันมาตุยาราม และทางออก 3 ไปวัดมังกรกมลาวาส รายชื่อนี้ไม่ได้บอกทางเดินต่อเนื่องหรือความหนาแน่น",
+      "publicWording": "ข้อมูลสถานีแยกทางออกวัดมังกรเป็นสามทิศ: ทางออก 1 ไปถนนเจริญกรุง ทางออก 2 ไปวัดกันมาตุยาราม และทางออก 3 ไปวัดมังกรกมลาวาส รายชื่อนี้ไม่ได้บอกทางเดินต่อเนื่องหรือความหนาแน่น",
+      "claimType": "station_exit_orientation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "wat-src-bem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL29 exit rows"
+        },
+        {
+          "sourceId": "wat-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "exits 1–3"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "BL29_station_exits",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "exit orientation only",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-temple-identity",
+      "atomicClaim": "Thailand Tourism Directory ระบุว่าวัดมังกรกมลาวาสสังกัดคณะสงฆ์จีนนิกายในประเทศไทย แต่เวลาเปิด พิธี และมารยาทถ่ายภาพต้องตรวจจากวัดในวันที่ไป",
+      "publicWording": "Thailand Tourism Directory ระบุว่าวัดมังกรกมลาวาสสังกัดคณะสงฆ์จีนนิกายในประเทศไทย แต่เวลาเปิด พิธี และมารยาทถ่ายภาพต้องตรวจจากวัดในวันที่ไป",
+      "claimType": "temple_institution_identity",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wat-src-tourism",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institution identity"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_temple",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity only; current worship protocol unknown",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-ritual-goods",
+      "atomicClaim": "บทความ ศมส. วันที่ 31 มีนาคม 2565 เล่าชุมชนเจริญไชยผ่านงานเครื่องกระดาษและของไหว้เจ้า และเล่าว่ากลุ่มอนุรักษ์ใช้บ้านเก่าเล่าเรื่องเป็นพื้นที่ทำกิจกรรมฟื้นฟูวัฒนธรรม งานช่างฝีมือ และประเพณี เนื้อหาตามวันนี้ไม่ได้บอกว่าร้านหรือพื้นที่กิจกรรมเปิดอยู่ในปัจจุบัน",
+      "publicWording": "บทความ ศมส. วันที่ 31 มีนาคม 2565 เล่าชุมชนเจริญไชยผ่านงานเครื่องกระดาษและของไหว้เจ้า และเล่าว่ากลุ่มอนุรักษ์ใช้บ้านเก่าเล่าเรื่องเป็นพื้นที่ทำกิจกรรมฟื้นฟูวัฒนธรรม งานช่างฝีมือ และประเพณี เนื้อหาตามวันนี้ไม่ได้บอกว่าร้านหรือพื้นที่กิจกรรมเปิดอยู่ในปัจจุบัน",
+      "claimType": "dated_sac_craft_article",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "wat-src-sac",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "31 March 2022 article, section 8 on Charoen Chai"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "specific_charoen_chai_article_section",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated attributed craft and conservation-activity context; no current voice or access",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-performance",
+      "atomicClaim": "กรุงเทพมหานครเปิดพื้นที่หน้าสถานีวัดมังกรให้จองช่วงแสดงดนตรีตามเงื่อนไขของแพลตฟอร์ม พื้นที่จึงมีระบบจัดการ แต่การจองไม่ได้แปลว่าจะมีการแสดงเมื่อผู้อ่านไปถึง",
+      "publicWording": "กรุงเทพมหานครเปิดพื้นที่หน้าสถานีวัดมังกรให้จองช่วงแสดงดนตรีตามเงื่อนไขของแพลตฟอร์ม พื้นที่จึงมีระบบจัดการ แต่การจองไม่ได้แปลว่าจะมีการแสดงเมื่อผู้อ่านไปถึง",
+      "claimType": "managed_public_space",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "wat-src-publicspace",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "space identity, booking interface and conditions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_frontage_booking_space",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "governance and bookability only; no performance promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-event",
+      "atomicClaim": "ข่าวกรมประชาสัมพันธ์เดือนมกราคม 2568 ให้บริบทงานตรุษจีนและพิธีตามวันที่ จึงห้ามนำภาพงานเทศกาลไปแทนสภาพวันธรรมดา",
+      "publicWording": "ข่าวกรมประชาสัมพันธ์เดือนมกราคม 2568 ให้บริบทงานตรุษจีนและพิธีตามวันที่ จึงห้ามนำภาพงานเทศกาลไปแทนสภาพวันธรรมดา",
+      "claimType": "dated_festival_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "wat-src-prd",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "January 2025 event details"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_event",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "event context only",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-crowd",
+      "atomicClaim": "รีวิวและวิดีโอตามวันที่มีทั้งช่วงคนหนาแน่นและวันธรรมดาที่เงียบกว่า ประสบการณ์ตามวันเหล่านี้ไม่ได้บอกว่าวัดมังกรแน่นหรือเงียบเสมอ",
+      "publicWording": "รีวิวและวิดีโอตามวันที่มีทั้งช่วงคนหนาแน่นและวันธรรมดาที่เงียบกว่า ประสบการณ์ตามวันเหล่านี้ไม่ได้บอกว่าวัดมังกรแน่นหรือเงียบเสมอ",
+      "claimType": "dated_crowd_counter_signals",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "wat-src-tripadvisor",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "mixed dated reviews"
+        },
+        {
+          "sourceId": "wat-src-wongnai",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "one dated review"
+        },
+        {
+          "sourceId": "wat-src-youtube",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "January 2025 visual"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "dated_individual_experiences",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "counter-signal only; no universal/current crowd claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "wat-claim-synthesis",
+      "atomicClaim": "วัดมังกรอยู่ตรงรอยต่อของสถานี สถานที่สักการะ งานเครื่องประกอบพิธี และพื้นที่แสดงที่มีผู้ดูแล โดยแต่ละส่วนมีจังหวะและสิทธิ์ต่างกัน ไม่ใช่เส้นกินเที่ยวเดียว",
+      "publicWording": "วัดมังกรอยู่ตรงรอยต่อของสถานี สถานที่สักการะ งานเครื่องประกอบพิธี และพื้นที่แสดงที่มีผู้ดูแล โดยแต่ละส่วนมีจังหวะและสิทธิ์ต่างกัน ไม่ใช่เส้นกินเที่ยวเดียว",
+      "claimType": "institution_work_arrival_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "wat-src-bem",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "station identity"
+        },
+        {
+          "sourceId": "wat-src-tourism",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "temple identity"
+        },
+        {
+          "sourceId": "wat-src-sac",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "ritual-goods work"
+        },
+        {
+          "sourceId": "wat-src-publicspace",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "managed frontage"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "cross_source_institutional_seam",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "story synthesis; no itinerary",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/6/detail",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

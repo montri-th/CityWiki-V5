@@ -1,0 +1,292 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+  "claims": [
+    {
+      "claimId": "bkp-claim-reuse",
+      "atomicClaim": "ธนาคารแห่งประเทศไทยเล่าว่าโรงพิมพ์ธนบัตรเดิมกลายเป็นที่ตั้งของพิพิธภัณฑ์ ห้องสมุด หอจดหมายเหตุ และพื้นที่เรียนรู้",
+      "publicWording": "ธนาคารแห่งประเทศไทยเล่าว่าโรงพิมพ์ธนบัตรเดิมกลายเป็นที่ตั้งของพิพิธภัณฑ์ ห้องสมุด หอจดหมายเหตุ และพื้นที่เรียนรู้",
+      "claimType": "owner_building_reuse",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-museum",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner museum page on the adapted former banknote-printing building and its public functions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "bot_learning_center",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "owner-stated building reuse and named functions",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-separate",
+      "atomicClaim": "ความใกล้ทางกายภาพไม่ทำให้เงื่อนไขการเข้าเป็นชุดเดียวกัน",
+      "publicWording": "ความใกล้ทางกายภาพไม่ทำให้เงื่อนไขการเข้าเป็นชุดเดียวกัน",
+      "claimType": "access_zone_separation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-service",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner service page distinguishes museum services from separately governed palace conditions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "centre_vs_palace_access",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "separate owner-governed access zones",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-reopen",
+      "atomicClaim": "ข่าวผู้ดูแลวันที่ 4 กรกฎาคม 2569 ระบุว่าการนำชมวังบางขุนพรหมกลับมาในเดือนกรกฎาคม 2569 แต่ต้องตรวจรอบและลงทะเบียนใหม่ทุกครั้ง",
+      "publicWording": "ข่าวผู้ดูแลวันที่ 4 กรกฎาคม 2569 ระบุว่าการนำชมวังบางขุนพรหมกลับมาในเดือนกรกฎาคม 2569 แต่ต้องตรวจรอบและลงทะเบียนใหม่ทุกครั้ง",
+      "claimType": "dated_reopening",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-news",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "4 July 2026 reopening entry"
+        },
+        {
+          "sourceId": "bkp-src-reservation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "live reservation form"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_palace_guided_visits",
+      "freshnessStatus": "live_check_required",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "dated reopening plus live reservation requirement; no slot guarantee",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "bkp-claim-conflict",
+      "atomicClaim": "หน้าบริการยังมีข้อความเก่าว่าระงับเข้าชมเพื่อปรับปรุง ขณะที่ข่าวเดือนกรกฎาคม 2569 และแบบลงทะเบียนชี้ว่ากลับมาเปิดนำชมแล้ว; ฉบับนี้จึงยึดข่าวมีวันที่และยังเตือนให้ตรวจสด",
+      "publicWording": "หน้าบริการยังมีข้อความเก่าว่าระงับเข้าชมเพื่อปรับปรุง ขณะที่ข่าวเดือนกรกฎาคม 2569 และแบบลงทะเบียนชี้ว่ากลับมาเปิดนำชมแล้ว; ฉบับนี้จึงยึดข่าวมีวันที่และยังเตือนให้ตรวจสด",
+      "claimType": "currentness_conflict_resolution",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-service",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "stale suspension note"
+        },
+        {
+          "sourceId": "bkp-src-botlc-news",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "4 July 2026 dated reopening"
+        },
+        {
+          "sourceId": "bkp-src-reservation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "active form"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "palace_visit_status",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "dated resolution; future status remains volatile",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "bkp-claim-form",
+      "atomicClaim": "การมีแบบลงทะเบียนออนไลน์แปลว่ามีช่องทางขอรอบ ไม่ได้แปลว่าวันที่ต้องการยังมีที่ และไม่ควรกรอกหรือเก็บข้อมูลบุคคลแทนผู้อ่าน",
+      "publicWording": "การมีแบบลงทะเบียนออนไลน์แปลว่ามีช่องทางขอรอบ ไม่ได้แปลว่าวันที่ต้องการยังมีที่ และไม่ควรกรอกหรือเก็บข้อมูลบุคคลแทนผู้อ่าน",
+      "claimType": "reservation_privacy_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-reservation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "form fields and privacy-sensitive inputs"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "reservation_interface",
+      "freshnessStatus": "live_check_required",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "form presence and privacy handling only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "bkp-claim-accessibility",
+      "atomicClaim": "หน้าบริการแยกสิ่งช่วยการเข้าถึงของพิพิธภัณฑ์ออกจากวัง ซึ่งระบุว่าไม่มีลิฟต์และไม่มีบริการรถเข็น",
+      "publicWording": "หน้าบริการแยกสิ่งช่วยการเข้าถึงของพิพิธภัณฑ์ออกจากวัง ซึ่งระบุว่าไม่มีลิฟต์และไม่มีบริการรถเข็น",
+      "claimType": "facility_specific_accessibility",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-service",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "museum supports and palace no-lift/no-wheelchair fields"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "facility_by_facility",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-stated facility differences; live check required",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-2018",
+      "atomicClaim": "หน้าพิพิธภัณฑ์ระบุว่านิทรรศการย้ายเข้าอาคารโรงพิมพ์ธนบัตรเดิมที่ปรับใช้ใหม่ใน พ.ศ. 2561",
+      "publicWording": "หน้าพิพิธภัณฑ์ระบุว่านิทรรศการย้ายเข้าอาคารโรงพิมพ์ธนบัตรเดิมที่ปรับใช้ใหม่ใน พ.ศ. 2561",
+      "claimType": "dated_museum_reuse",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkp-src-botlc-museum",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2018 move and converted building"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "bot_museum_move",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-stated 2018 move/reuse",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-vault",
+      "atomicClaim": "คำบรรยายภาพ Knowledge Vault วันที่ 21 ธันวาคม 2567 ระบุว่าห้องนิรภัยเดิมใช้เก็บวารสาร แต่ภาพไม่บอกเงื่อนไขการเข้าในปัจจุบัน",
+      "publicWording": "คำบรรยายภาพ Knowledge Vault วันที่ 21 ธันวาคม 2567 ระบุว่าห้องนิรภัยเดิมใช้เก็บวารสาร แต่ภาพไม่บอกเงื่อนไขการเข้าในปัจจุบัน",
+      "claimType": "media_small_true_thing",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkp-src-commons-vault",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "creator, licence, date, point and description"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2024_photo_and_creator_description",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "media rights and attributed reuse description; no access promise",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-edge",
+      "atomicClaim": "ศูนย์การเรียนรู้กับวังอยู่เลยขอบด้านเหนือของพื้นที่ที่แสดงในหน้านี้",
+      "publicWording": "ศูนย์การเรียนรู้กับวังอยู่เลยขอบด้านเหนือของพื้นที่ที่แสดงในหน้านี้",
+      "claimType": "edge_access_restraint",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "bkp-src-bma-inventory",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Bangkok museum-inventory point for the Learning Center used in the containment check"
+        },
+        {
+          "sourceId": "bkp-src-wd-palace",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "palace reference point used in the containment check"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "institution_edge_relationship",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "point/official-arrival synthesis; no legal extent or shortcut",
+      "jsonPointers": [
+        "/body/supportedModules/scopeNote",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "bkp-claim-ugc",
+      "atomicClaim": "คำถามใน Reddit สะท้อนว่าคนยังสับสนเรื่องการเปิดวัง แต่สถานะปัจจุบันต้องให้ข่าวและระบบของผู้ดูแลเป็นผู้ตัดสิน",
+      "publicWording": "คำถามใน Reddit สะท้อนว่าคนยังสับสนเรื่องการเปิดวัง แต่สถานะปัจจุบันต้องให้ข่าวและระบบของผู้ดูแลเป็นผู้ตัดสิน",
+      "claimType": "attributed_ugc_counter_signal",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkp-src-reddit",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "visitor question"
+        },
+        {
+          "sourceId": "bkp-src-botlc-news",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated reopening"
+        },
+        {
+          "sourceId": "bkp-src-reservation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "active form"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "one_public_question_vs_operator_status",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "UGC confusion signal only; operator controls status",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    }
+  ]
+}

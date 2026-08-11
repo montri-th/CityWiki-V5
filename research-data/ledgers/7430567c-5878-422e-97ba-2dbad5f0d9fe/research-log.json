@@ -1,0 +1,1184 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 21,
+    "attemptedCount": 20,
+    "openedAttemptCount": 14,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 1,
+    "resultRecordCount": 14,
+    "openedResultRecordCount": 14,
+    "linkedSourceCount": 12,
+    "sourceLedgerCount": 12,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 7,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "7430567c-5878-422e-97ba-2dbad5f0d9fe-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sri-iam-r1-01",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://ebm.co.th/th/parkandride/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-ebm-park; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://ebm.co.th/th/parkandride/",
+              "finalUrl": "https://ebm.co.th/th/parkandride/",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-ebm-park",
+              "candidateIds": [
+                "sri-cand-2",
+                "sri-cand-3"
+              ],
+              "claimIds": [
+                "sri-claim-parkride",
+                "sri-claim-synthesis"
+              ],
+              "title": "อาคารจอดแล้วจรศรีเอี่ยม",
+              "publisher": "บริษัท อีสเทิร์น บางกอกโมโนเรล จำกัด",
+              "evidenceLocator": "Si Iam YL17 section: seven storeys, approximately 2,828 spaces, facilities and level-3 station link",
+              "independenceGroup": "ebm_yellow_line_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-02",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.ebm.co.th/th/system-structuer/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-ebm-system; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.ebm.co.th/th/system-structuer/",
+              "finalUrl": "https://www.ebm.co.th/th/system-structuer/",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-ebm-system",
+              "candidateIds": [
+                "sri-cand-4"
+              ],
+              "claimIds": [
+                "sri-claim-depot"
+              ],
+              "title": "โครงสร้างระบบรถไฟฟ้าสายสีเหลือง",
+              "publisher": "บริษัท อีสเทิร์น บางกอกโมโนเรล จำกัด",
+              "evidenceLocator": "depot description near Srinagarindra/Bang Na-Trat, park-and-ride and Si Iam station",
+              "independenceGroup": "ebm_yellow_line_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-03",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.ebm.co.th/th/traintime-frequency/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-ebm-time; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.ebm.co.th/th/traintime-frequency/",
+              "finalUrl": "https://www.ebm.co.th/th/traintime-frequency/",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-ebm-time",
+              "candidateIds": [
+                "sri-cand-5"
+              ],
+              "claimIds": [
+                "sri-claim-transit-cap"
+              ],
+              "title": "เวลาและความถี่รถไฟฟ้าสายสีเหลือง",
+              "publisher": "บริษัท อีสเทิร์น บางกอกโมโนเรล จำกัด",
+              "evidenceLocator": "train time/frequency interface",
+              "independenceGroup": "ebm_yellow_line_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-04",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.mrta.co.th/th/the-yellow-line",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-mrta; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/the-yellow-line",
+              "finalUrl": "https://www.mrta.co.th/th/the-yellow-line",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-mrta",
+              "candidateIds": [
+                "sri-cand-1"
+              ],
+              "claimIds": [
+                "sri-claim-transit-cap"
+              ],
+              "title": "โครงการรถไฟฟ้าสายสีเหลือง",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "Yellow Line overview and station context",
+              "independenceGroup": "mrta_yellow_line_authority",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-05",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.mrta.co.th/th/news-release/19756",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-mrta-maintenance; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/news-release/19756",
+              "finalUrl": "https://www.mrta.co.th/th/news-release/19756",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-mrta-maintenance",
+              "candidateIds": [
+                "sri-cand-6"
+              ],
+              "claimIds": [],
+              "title": "กลับมาให้บริการตามปกติหลังเหตุซ่อมบำรุงปี 2567",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "2024 return-to-normal notice",
+              "independenceGroup": "mrta_yellow_line_authority",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-06",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%A1%20%E0%B8%A3%E0%B8%A7%E0%B8%A1%20%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0%20%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%2015%20%E0%B8%95.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-bma-flood; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%A1%20%E0%B8%A3%E0%B8%A7%E0%B8%A1%20%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0%20%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%2015%20%E0%B8%95.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/133/%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%97%E0%B9%88%E0%B8%A7%E0%B8%A1%20%E0%B8%A3%E0%B8%A7%E0%B8%A1%20%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0%20%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%2015%20%E0%B8%95.pdf",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-bma-flood",
+              "candidateIds": [
+                "sri-cand-8"
+              ],
+              "claimIds": [
+                "sri-claim-flood-cap"
+              ],
+              "title": "บัญชีจุดเสี่ยงน้ำท่วมและมาตรการ",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "Srinagarindra in front of Wat Sri Iam entry",
+              "independenceGroup": "bma_flood_mitigation",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-07",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.central.co.th/th/store/central-bangna",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-central; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.central.co.th/th/store/central-bangna",
+              "finalUrl": "https://www.central.co.th/th/store/central-bangna",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-central",
+              "candidateIds": [
+                "sri-cand-9"
+              ],
+              "claimIds": [
+                "sri-claim-central",
+                "sri-claim-synthesis"
+              ],
+              "title": "Central Bangna store page",
+              "publisher": "Central",
+              "evidenceLocator": "canonical store page",
+              "independenceGroup": "central_store_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-08",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.facebook.com/CentralBangnaFanpage/posts/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%A5-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%A7%E0%B8%81/1052321987009966/",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-facebook-shuttle; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.facebook.com/CentralBangnaFanpage/posts/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%A5-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%A7%E0%B8%81/1052321987009966/",
+              "finalUrl": "https://www.facebook.com/CentralBangnaFanpage/posts/%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%A5-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%A7%E0%B8%81/1052321987009966/",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-facebook-shuttle",
+              "candidateIds": [
+                "sri-cand-10"
+              ],
+              "claimIds": [
+                "sri-claim-central",
+                "sri-claim-synthesis"
+              ],
+              "title": "Central Bangna public-transport update",
+              "publisher": "Central Bangna Facebook page",
+              "evidenceLocator": "20 June post; year/current operation unresolved; comments ask whether service remains current",
+              "independenceGroup": "central_bangna_social",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r1-08-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-09",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The Central Bangna post is retained only as an unresolved dated shuttle lead with currentness counter-signals.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r1-10",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"วัดศรีเอี่ยม Bang Na District\" Bangkok web portal",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Source-quality failure preserved as a rejected result; it contributes no source or claim.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "7430567c-5878-422e-97ba-2dbad5f0d9fe-receipt-08-01",
+              "resultUrl": "https://webportal.bangkok.go.th/bangna/page/sub/2002/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1",
+              "finalUrl": "https://webportal.bangkok.go.th/bangna/page/sub/2002/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "The page contains placeholder Lorem Ipsum text and is unusable for factual claims.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "sri-iam-r2-01",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/69/NewFolder/6.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%28%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B9%87%E0%B8%94%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2%20%E0%B8%84%E0%B8%A5.pdf",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-bma-canal; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/69/NewFolder/6.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%28%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B9%87%E0%B8%94%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2%20%E0%B8%84%E0%B8%A5.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/69/NewFolder/6.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%28%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B9%87%E0%B8%94%20%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B2%20%E0%B8%84%E0%B8%A5.pdf",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-bma-canal",
+              "candidateIds": [
+                "sri-cand-7"
+              ],
+              "claimIds": [
+                "sri-claim-temple-name",
+                "sri-claim-synthesis"
+              ],
+              "title": "รายงานการศึกษาคลองฝั่งตะวันออก 2569",
+              "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+              "evidenceLocator": "pages mentioning Wat Sri Iam and older Wat Sri Iam Watthanaram name",
+              "independenceGroup": "bma_city_planning_study",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sri-iam-r3-01",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.wongnai.com/restaurants/435215hE-%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%95%E0%B8%B8%E0%B9%8B%E0%B8%99-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-wongnai; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/restaurants/435215hE-%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%95%E0%B8%B8%E0%B9%8B%E0%B8%99-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1",
+              "finalUrl": "https://www.wongnai.com/restaurants/435215hE-%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%95%E0%B8%B8%E0%B9%8B%E0%B8%99-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A1",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-wongnai",
+              "candidateIds": [
+                "sri-cand-11"
+              ],
+              "claimIds": [],
+              "title": "เนื้อตุ๋นวัดศรีเอี่ยม",
+              "publisher": "Wongnai",
+              "evidenceLocator": "canonical place page",
+              "independenceGroup": "wongnai_named_restaurant",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-02",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://www.youtube.com/watch?v=QadH-MJ7YZI",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened sri-src-youtube-park; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.youtube.com/watch?v=QadH-MJ7YZI",
+              "finalUrl": "https://www.youtube.com/watch?v=QadH-MJ7YZI",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-youtube-park",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Si Iam park-and-ride walkthrough",
+              "publisher": "YouTube creator page",
+              "evidenceLocator": "walkthrough video page",
+              "independenceGroup": "youtube_si_iam_parkride",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-03",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable exact result URL was retained; no review, hour, route or coordinate claim is reconstructed.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-04",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "One named food place page is retained for discovery only; current operation, ownership and coordinates require direct verification.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-05",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-06",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-07",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r3-08",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"ศรีเอี่ยม Si Iam\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The park-and-ride walkthrough is dated visual context only; depot content does not create a public anchor.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sri-iam-r4_5-01",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "https://commons.wikimedia.org/wiki/File%3AMRT_Si_Iam_Station.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sri-src-commons-file; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Si_Iam_Station.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Si_Iam_Station.jpg",
+              "disposition": "selected_source",
+              "sourceId": "sri-src-commons-file",
+              "candidateIds": [
+                "sri-cand-12"
+              ],
+              "claimIds": [],
+              "title": "MRT Si Iam Station.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Magnamonkun; 3 June 2023; 4032×3024; CC BY-SA 4.0",
+              "independenceGroup": "wikimedia_commons_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sri-iam-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sri-iam-r4_5-02",
+          "localeId": "7430567c-5878-422e-97ba-2dbad5f0d9fe",
+          "query": "\"MRT Si Iam Station image\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact file inspected; media gap retained.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "7430567c-5878-422e-97ba-2dbad5f0d9fe-receipt-09-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Si_Iam_Station.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Si_Iam_Station.jpg",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact rights metadata is known, but direct original, camera location, privacy and story fit remain incomplete.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 21,
+    "executedQueryAttempts": 20,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 21,
+    "openedCanonicalSources": 12,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no visit CTA",
+      "no shuttle promise",
+      "no continuous walking claim",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "exact station exits/lifts and current train conditions",
+      "road crossings and continuous clear path",
+      "dated shuttle operator confirmation",
+      "temple threshold, hours and ceremony",
+      "rain/flood contingency, shade, seating and toilets",
+      "safe return for each purpose",
+      "exact media direct original and location"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "20 strict relational receipt rows and 14 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

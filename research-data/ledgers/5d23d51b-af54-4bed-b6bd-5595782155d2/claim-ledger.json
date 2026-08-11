@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "5d23d51b-af54-4bed-b6bd-5595782155d2",
+  "claims": [
+    {
+      "claimId": "ue-claim-road",
+      "atomicClaim": "สำนักงานเขตทวีวัฒนาอธิบายถนนอุทยาน หรือชื่อที่คนคุ้นว่าอักษะ เป็นถนนทั้งเส้นเชื่อมพุทธมณฑลสาย 3 กับสาย 4 ชื่อและปลายถนนนี้ไม่ได้แบ่งหน่วยชื่ออุทยาน-ตะวันออก",
+      "publicWording": "สำนักงานเขตทวีวัฒนาอธิบายถนนอุทยาน หรือชื่อที่คนคุ้นว่าอักษะ เป็นถนนทั้งเส้นเชื่อมพุทธมณฑลสาย 3 กับสาย 4 ชื่อและปลายถนนนี้ไม่ได้แบ่งหน่วยชื่ออุทยาน-ตะวันออก",
+      "claimType": "official_whole_road_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ue-src-bma-road",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road name, alias and endpoints"
+        }
+      ],
+      "geographicGrain": "whole road",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "road identity, aliases and endpoints only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "ue-claim-maintenance",
+      "atomicClaim": "ประกาศปี 2566 ใช้ชื่อถนนอุทยานกับงานดูแลต้นไม้ และระบุสำนักงานเขตที่ซอยอุทยาน 5 งานบำรุงรักษานี้ไม่ได้บอกว่าการหยุด เดิน หรือข้ามถนนทำได้ตลอดแนว",
+      "publicWording": "ประกาศปี 2566 ใช้ชื่อถนนอุทยานกับงานดูแลต้นไม้ และระบุสำนักงานเขตที่ซอยอุทยาน 5 งานบำรุงรักษานี้ไม่ได้บอกว่าการหยุด เดิน หรือข้ามถนนทำได้ตลอดแนว",
+      "claimType": "dated_maintenance_scope",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ue-src-bma-maintenance",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "procurement title and agency address"
+        }
+      ],
+      "geographicGrain": "road maintenance and one office address",
+      "freshnessStatus": "dated_historical",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "maintenance title/address only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "ue-claim-landscape",
+      "atomicClaim": "บทความของจุฬาฯ เล่าโครงการปรับภูมิทัศน์ถนนอุทยานจากสาย 4 ถึงสาย 3 เป็นเรื่องของถนนทั้งเส้นและงานออกแบบในเวลาหนึ่ง ไม่ใช่รายงานสภาพพื้น จุดข้าม หรือร่มเงาของวันนี้",
+      "publicWording": "บทความของจุฬาฯ เล่าโครงการปรับภูมิทัศน์ถนนอุทยานจากสาย 4 ถึงสาย 3 เป็นเรื่องของถนนทั้งเส้นและงานออกแบบในเวลาหนึ่ง ไม่ใช่รายงานสภาพพื้น จุดข้าม หรือร่มเงาของวันนี้",
+      "claimType": "historical_landscape_project",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ue-src-chula",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project scope from Sai 4 to Sai 3"
+        }
+      ],
+      "geographicGrain": "whole-road design project",
+      "freshnessStatus": "dated_historical",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project scope only; no current conditions",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "ue-claim-policy",
+      "atomicClaim": "โครงการของกรุงเทพมหานครที่แยกถนนอุทยานตัดพุทธมณฑลสาย 3 ระบุงานหนึ่งจุดที่ปลายถนนด้านสาย 3 แต่ชื่อโครงการไม่ได้ประกาศว่าพื้นที่ครึ่งนั้นมีชื่อทางการว่า “ตะวันออก”",
+      "publicWording": "โครงการของกรุงเทพมหานครที่แยกถนนอุทยานตัดพุทธมณฑลสาย 3 ระบุงานหนึ่งจุดที่ปลายถนนด้านสาย 3 แต่ชื่อโครงการไม่ได้ประกาศว่าพื้นที่ครึ่งนั้นมีชื่อทางการว่า “ตะวันออก”",
+      "claimType": "dated_project_point",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ue-src-policy",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project name and junction"
+        }
+      ],
+      "geographicGrain": "one junction project",
+      "freshnessStatus": "dated_historical",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project point only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "ue-claim-unresolved",
+      "atomicClaim": "“อุทยาน-ตะวันออก” อาจหมายถึงปลายสาย 3 ด้านหนึ่งของถนน หรือส่วนที่เจ้าของชื่อแบ่งไว้เอง แต่แหล่งทางการที่พบยังใช้กรอบถนนทั้งเส้น สำหรับจุดนัดจึงควรระบุสาย 3 หรือสาย 4 ซอย ฝั่งถนน และปลายทางเต็ม",
+      "publicWording": "“อุทยาน-ตะวันออก” อาจหมายถึงปลายสาย 3 ด้านหนึ่งของถนน หรือส่วนที่เจ้าของชื่อแบ่งไว้เอง แต่แหล่งทางการที่พบยังใช้กรอบถนนทั้งเส้น สำหรับจุดนัดจึงควรระบุสาย 3 หรือสาย 4 ซอย ฝั่งถนน และปลายทางเต็ม",
+      "claimType": "bounded_directional_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ue-src-bma-road",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "whole-road frame"
+        },
+        {
+          "sourceId": "ue-src-bma-maintenance",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road and soi usage"
+        },
+        {
+          "sourceId": "ue-src-policy",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Sai 3 junction point"
+        }
+      ],
+      "geographicGrain": "cross-source road/end-point ambiguity",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "possible meanings and safe address guidance; no boundary",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    }
+  ]
+}

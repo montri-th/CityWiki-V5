@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+  "locale": {
+    "rank": 34,
+    "slug": "rama-3-east",
+    "preferredNameTh": "พระราม 3-ตะวันออก",
+    "preferredNameEn": "Rama 3-East"
+  },
+  "entityResolution": {
+    "preferredNameTh": "พระราม 3-ตะวันออก",
+    "preferredNameEn": "Rama 3-East",
+    "aliases": [
+      "พระราม 3-ตะวันออก",
+      "Rama 3-East",
+      "Rama III East"
+    ],
+    "semanticFeature": "unresolved directional product label over multiple footpath and BRT records at different grains",
+    "sameNameConfusions": [
+      "Rama 3 road, project scopes and BRT station names are not one entity called Rama 3-East.",
+      "A reported KPI does not establish a continuous accessible path.",
+      "Network maps do not establish a last mile or return."
+    ],
+    "status": "field_verification_required_product_grain_thresholds_and_return",
+    "evidenceSourceIds": [
+      "r3e-src-footpath-4136",
+      "r3e-src-yannawa-sidewalk",
+      "r3e-src-bma-brt-plan",
+      "r3e-src-bts-route"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:9d8062bb-f8a9-431d-8b97-06f855e178cf",
+    "geometryPath": "../../boundaries/9d8062bb-f8a9-431d-8b97-06f855e178cf.geojson",
+    "geometrySha256": "ed4d36c187a57225536c7211e1ea7cbdf1d0f2503f8ec6365152d1a55b01590e",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.538944,
+      13.670443,
+      100.554747,
+      13.713145
+    ],
+    "bboxWSEN": [
+      100.538944,
+      13.670443,
+      100.554747,
+      13.713145
+    ],
+    "centroid": {
+      "lon": 100.546496,
+      "lat": 13.689717,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference geometry guides search and containment only; it does not make the directional label official.",
+    "No point is a candidate or anchor until label grain and end-to-end use are checked."
+  ]
+}

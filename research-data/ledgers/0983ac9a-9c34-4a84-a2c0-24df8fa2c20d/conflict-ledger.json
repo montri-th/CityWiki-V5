@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "0983ac9a-9c34-4a84-a2c0-24df8fa2c20d",
+  "conflicts": [
+    {
+      "conflictId": "bsn-conflict-grains",
+      "topic": "dated election-page headings versus historical, station, market and canal uses",
+      "positions": [
+        {
+          "sourceIds": [
+            "bsn-src-admin"
+          ],
+          "statement": "The 2026 Bang Sue election page groups polling-place entries under the exact headings Bang Sue and Wong Sawang."
+        },
+        {
+          "sourceIds": [
+            "bsn-src-history"
+          ],
+          "statement": "Bang Son appears as a historical tambon name."
+        },
+        {
+          "sourceIds": [
+            "bsn-src-pp15",
+            "bsn-src-rw02",
+            "bsn-src-market",
+            "bsn-src-canal"
+          ],
+          "statement": "Opened public sources use Bang Son for station nodes, a trading point and watercourse work."
+        }
+      ],
+      "resolution": "Keep the dated election-page headings and the other name grains separate; require the full target name and infer no permanent boundary or route.",
+      "status": "open_entity"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "86bbb764-f003-421a-8038-318c626f8da9",
+  "locale": {
+    "rank": 78,
+    "slug": "bang-chak-north",
+    "preferredNameTh": "บางจาก-เหนือ",
+    "preferredNameEn": "Bang Chak-North"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางจาก-เหนือ",
+    "preferredNameEn": "Bang Chak-North",
+    "aliases": [
+      "บางจาก-เหนือ",
+      "BTS บางจาก",
+      "สุขุมวิท 95",
+      "สุขุมวิท 93",
+      "Bang Chak North",
+      "Bang Chak E10"
+    ],
+    "semanticFeature": "CityWiki northern reference segment around BTS Bang Chak E10, Sukhumvit 95 street-trade change, Bang Chak Square, and designated replacement-market directions within the supplied polygon",
+    "sameNameConfusions": [
+      "“เหนือ” is a CityWiki segment label, not an official khwaeng subdivision.",
+      "Bang Chak may refer to the khwaeng, station, district brand, road-side market, or energy company; this page is about the supplied place segment."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "bcn-src-bma-vendors",
+      "bcn-src-bma-station",
+      "bcn-src-wikidata-station"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+    "geometryPath": "../../boundaries/86bbb764-f003-421a-8038-318c626f8da9.geojson",
+    "geometrySha256": "6fcf65ed44b8855801556ce29cc2eafdd74070bc297e28e739c492de7ffe10d6",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.591512,
+      13.690819,
+      100.611286,
+      13.706489
+    ],
+    "bboxWSEN": [
+      100.591512,
+      13.690819,
+      100.611286,
+      13.706489
+    ],
+    "centroid": {
+      "lon": 100.602132,
+      "lat": 13.698482,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The segment is not an official subdivision of Bang Chak.",
+    "Replacement markets may sit at or beyond the segment and require exact containment.",
+    "Corporate uses of the Bang Chak name are out of scope."
+  ]
+}

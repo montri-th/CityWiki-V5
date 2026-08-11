@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+  "claims": [
+    {
+      "claimId": "sum-claim-hospital",
+      "atomicClaim": "เว็บไซต์ทางการของโรงพยาบาลกลางยืนยันตัวตนสถาบันและบริการผู้ป่วยของโรงพยาบาล; เรื่องสวนมะลิจึงต้องวางงานรักษาและผู้ใช้บริการไว้ก่อนสายตาของผู้มาเยือน",
+      "publicWording": "เว็บไซต์ทางการของโรงพยาบาลกลางระบุตัวตนสถาบันและบริการผู้ป่วยของโรงพยาบาล; เรื่องสวนมะลิจึงต้องวางงานรักษาและผู้ใช้บริการไว้ก่อนสายตาของผู้มาเยือน",
+      "claimType": "care_institution_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sum-src-klang-hospital",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "institutional home"
+        },
+        {
+          "sourceId": "sum-src-klang-ipd",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "inpatient service page"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Klang Hospital institution",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "care context only; no tourism access",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sum-claim-parking-study",
+      "atomicClaim": "วันที่ 6 กุมภาพันธ์ 2569 กรุงเทพมหานครลงพื้นที่สำรวจอาคารจอดรถสวนมะลิ ขณะที่การหารือของสภากรุงเทพมหานครวันที่ 7 มกราคมยังบอกว่าประเด็นลงทุนต้องศึกษา; หลักฐานสองชิ้นนี้จึงไม่ใช่คำรับรองว่าจอดรถได้วันนี้",
+      "publicWording": "วันที่ 6 กุมภาพันธ์ 2569 กรุงเทพมหานครลงพื้นที่สำรวจอาคารจอดรถสวนมะลิ ขณะที่การหารือของสภากรุงเทพมหานครวันที่ 7 มกราคมยังบอกว่าประเด็นลงทุนต้องศึกษา; เอกสารสองชิ้นนี้จึงไม่ได้หมายความว่าจอดรถได้วันนี้",
+      "claimType": "dated_parking_policy_status",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sum-src-cpud-parking",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated survey and preparation"
+        },
+        {
+          "sourceId": "sum-src-bmc-parking",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "investment questions require study"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "named BMA parking asset",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "planning/change status; no operating promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sum-claim-motorcycle-inventory",
+      "atomicClaim": "บัญชีทางการปี 2568 มีชื่อวินที่ซอยสวนมะลิ 1 หลังวัดดิสาและข้างโรงพยาบาลกลาง แต่บัญชีนี้ไม่บอกว่ามีรถ ค่าโดยสาร หรือทางขึ้นลงที่ใช้ได้ในเวลาที่ผู้อ่านไป",
+      "publicWording": "บัญชีทางการปี 2568 มีชื่อวินที่ซอยสวนมะลิ 1 หลังวัดดิสาและข้างโรงพยาบาลกลาง แต่บัญชีนี้ไม่บอกว่ามีรถ ค่าโดยสาร หรือทางขึ้นลงที่ใช้ได้ในเวลาที่ผู้อ่านไป",
+      "claimType": "dated_mobility_inventory",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sum-src-motorcycle-inventory",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "two named inventory rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "two official stand records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "inventory only; no current service",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sum-claim-worship-context",
+      "atomicClaim": "ทำเนียบสำนักงานเขตมีชื่อวัดเทพศิรินทราวาสและวัดดิสานุการามอยู่ในบริบทพื้นที่ แต่การอยู่ในทำเนียบไม่ยืนยันเวลาเข้าหรือสิทธิ์ถ่ายภาพพิธี",
+      "publicWording": "ทำเนียบสำนักงานเขตมีชื่อวัดเทพศิรินทราวาสและวัดดิสานุการามอยู่ในบริบทพื้นที่ แต่การอยู่ในทำเนียบไม่ได้บอกเวลาเข้าหรือสิทธิ์ถ่ายภาพพิธี",
+      "claimType": "religious_entity_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sum-src-religious-directory",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named directory rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "district religious-place directory",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "entity context; no access implication",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sum-claim-bowl",
+      "atomicClaim": "บทความ Wongnai วันที่ 12 เมษายน 2564 เล่ารายละเอียดไฟถ่าน กระทะ และร้านขนาดเล็กของคั่วไก่สวนมะลิ; รายละเอียดนี้ใช้เล่าร่องรอยวิธีทำได้ แต่ไม่ยืนยันคิว เวลาเปิด หรือคุณภาพวันนี้",
+      "publicWording": "บทความ Wongnai วันที่ 12 เมษายน 2564 เล่ารายละเอียดไฟถ่าน กระทะ และร้านขนาดเล็กของคั่วไก่สวนมะลิ; รายละเอียดนี้ใช้เล่าร่องรอยวิธีทำได้ แต่ไม่ได้บอกคิว เวลาเปิด หรือคุณภาพวันนี้",
+      "claimType": "dated_food_method_detail",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sum-src-wongnai-editorial",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "charcoal, wok and shop-detail sections"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one dated editorial account",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "method/story detail only; current operation withheld",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sum-claim-synthesis",
+      "atomicClaim": "หลักฐานที่เปิดตรวจแล้วทำให้สวนมะลิเป็นเรื่องของหนึ่งชามในพื้นที่บริการเมือง—มีโรงพยาบาล ศาสนสถาน การเดินทางระยะสั้น และทรัพย์สินจอดรถที่ยังอยู่ในกระบวนการตัดสินใจ—ไม่ใช่วงกินเที่ยวพร้อมใช้",
+      "publicWording": "สวนมะลิจึงเล่าได้ผ่านหนึ่งชามในพื้นที่บริการเมือง—มีโรงพยาบาล ศาสนสถาน การเดินทางระยะสั้น และทรัพย์สินจอดรถที่ยังอยู่ในกระบวนการตัดสินใจ—ไม่ใช่วงกินเที่ยวพร้อมใช้",
+      "claimType": "evidence_bound_story_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sum-src-klang-hospital",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "institution identity"
+        },
+        {
+          "sourceId": "sum-src-religious-directory",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "religious directory"
+        },
+        {
+          "sourceId": "sum-src-motorcycle-inventory",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "dated stands"
+        },
+        {
+          "sourceId": "sum-src-cpud-parking",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "parking survey"
+        },
+        {
+          "sourceId": "sum-src-wongnai-editorial",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "dated food detail"
+        }
+      ],
+      "independenceCount": 5,
+      "geographicGrain": "focused service-district story frame",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "editorial synthesis; no route or whole-area rhythm",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

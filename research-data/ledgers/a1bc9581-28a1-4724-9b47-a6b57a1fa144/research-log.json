@@ -1,0 +1,1628 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 26,
+    "attemptedCount": 26,
+    "openedAttemptCount": 19,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 30,
+    "openedResultRecordCount": 30,
+    "linkedSourceCount": 18,
+    "sourceLedgerCount": 18,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 14,
+    "linkedClaimCount": 16,
+    "countReconciliationPassed": true
+  },
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sao-chingcha-r1-01",
+          "roundId": "R1",
+          "query": "https://www.finearts.go.th/museumstorage/view/50546-%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.finearts.go.th/museumstorage/view/50546-%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3",
+              "finalUrl": "https://www.finearts.go.th/museumstorage/view/50546-%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-fad-swing",
+              "candidateIds": [
+                "sao-cand-giant-swing"
+              ],
+              "claimIds": [
+                "sao-claim-swing-heritage",
+                "sao-claim-swing-restoration",
+                "sao-claim-route-not-listicle"
+              ],
+              "title": "เสาชิงช้ากรุงเทพมหานคร",
+              "publisher": "กรมศิลปากร",
+              "evidenceLocator": "เนื้อหาหลักหัวข้อประวัติ วัตถุประสงค์ของพิธี และการเปลี่ยนเสาไม้",
+              "independenceGroup": "fine_arts_department",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-fad-swing; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-02",
+          "roundId": "R1",
+          "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=30&lang=en",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=30&lang=en",
+              "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=30&lang=en",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-bem-sam-yot",
+              "candidateIds": [
+                "sao-cand-sam-yot"
+              ],
+              "claimIds": [
+                "sao-claim-exit3",
+                "sao-claim-accessible-exit",
+                "sao-claim-ugc-exit-conflict",
+                "sao-claim-market-friction"
+              ],
+              "title": "Sam Yot station information",
+              "publisher": "Bangkok Expressway and Metro (BEM)",
+              "evidenceLocator": "station exits and facilities: Exit 3 names Wat Suthat and Sao Chingcha; Exit 2 has elevator/ramp",
+              "independenceGroup": "bem_operator",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-bem-sam-yot; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-03",
+          "roundId": "R1",
+          "query": "https://learning.bangkok.go.th/trok-mhor-learning-district/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://learning.bangkok.go.th/trok-mhor-learning-district/",
+              "finalUrl": "https://learning.bangkok.go.th/trok-mhor-learning-district/",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-bma-learning",
+              "candidateIds": [
+                "sao-cand-wat-suthat",
+                "sao-cand-trok-mor",
+                "sao-cand-phraeng-nara",
+                "sao-cand-phraeng-sapphasat",
+                "sao-cand-k-panich",
+                "sao-cand-krua-apsorn",
+                "sao-cand-thipsamai",
+                "sao-cand-jay-fai",
+                "sao-cand-gingerbread"
+              ],
+              "claimIds": [
+                "sao-claim-trok-mor-morning",
+                "sao-claim-three-phraeng",
+                "sao-claim-wat-suthat-anchor",
+                "sao-claim-route-not-listicle"
+              ],
+              "title": "อิ่มท้อง อิ่มบุญ อิ่มเอมงานศิลป์ ที่ตรอกหม้อ-สามแพร่ง",
+              "publisher": "Bangkok Learning City",
+              "evidenceLocator": "dated page 11 Mar 2026; sections for Trok Mor morning market, three Phraeng and named food/craft stops",
+              "independenceGroup": "bma_learning_city",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-bma-learning; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 9,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 9,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-04",
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/cpud/page/sub/18974/0/0/info/369986/%E0%B8%AA%E0%B8%A7%E0%B8%9E-%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/0/0/info/369986/%E0%B8%AA%E0%B8%A7%E0%B8%9E-%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2",
+              "finalUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/0/0/info/369986/%E0%B8%AA%E0%B8%A7%E0%B8%9E-%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%80%E0%B8%AA%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%8A%E0%B9%89%E0%B8%B2",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-bma-repair-2023",
+              "candidateIds": [],
+              "claimIds": [
+                "sao-claim-swing-restoration"
+              ],
+              "title": "สวพ. เข้าสำรวจเสาชิงช้า",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "news item dated 10 Oct 2023 describing inspection for repair planning",
+              "independenceGroup": "bma_city_planning",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-04-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-bma-repair-2023; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-05",
+          "roundId": "R1",
+          "query": "https://openpolicy.bangkok.go.th/policy/126",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://openpolicy.bangkok.go.th/policy/126",
+              "finalUrl": "https://openpolicy.bangkok.go.th/policy/126",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-bma-city-museum-policy",
+              "candidateIds": [
+                "sao-cand-lan-khon-mueang"
+              ],
+              "claimIds": [
+                "sao-claim-city-museum-not-open"
+              ],
+              "title": "เปลี่ยนศาลาว่าการกรุงเทพฯ เสาชิงช้า เป็นพิพิธภัณฑ์เมืองกรุงเทพฯ",
+              "publisher": "Bangkok Open Policy",
+              "evidenceLocator": "policy page and implementation status for the historic City Hall proposal",
+              "independenceGroup": "bma_open_policy",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-05-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-bma-city-museum-policy; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-06",
+          "roundId": "R1",
+          "query": "https://webportal.bangkok.go.th/culture/page/main/1804/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/16/info/415614/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/culture/page/main/1804/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/16/info/415614/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/culture/page/main/1804/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/16/info/415614/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99_Bangkok-PORTAL.pdf",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-bma-history-room-2024",
+              "candidateIds": [],
+              "claimIds": [
+                "sao-claim-city-museum-not-open"
+              ],
+              "title": "ประชุมจัดทำเนื้อหาห้องประวัติศาสตร์เสาชิงช้า",
+              "publisher": "สำนักวัฒนธรรม กีฬา และการท่องเที่ยว กรุงเทพมหานคร",
+              "evidenceLocator": "news item dated 9 Jul 2024 on content committee work",
+              "independenceGroup": "bma_culture",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-06-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-bma-history-room-2024; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r1-07",
+          "roundId": "R1",
+          "query": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+              "finalUrl": "https://www.tourismthailand.org/Articles/spiritural-places-to-visit-for-blessing-in-2025",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-tat-wat-suthat",
+              "candidateIds": [
+                "sao-cand-wat-suthat",
+                "sao-cand-devasathan"
+              ],
+              "claimIds": [
+                "sao-claim-wat-suthat-anchor"
+              ],
+              "title": "Spiritual places to visit for blessing in 2025",
+              "publisher": "Tourism Authority of Thailand",
+              "evidenceLocator": "Wat Suthat section and nearby Hindu worship section",
+              "independenceGroup": "tat_editorial",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r1-07-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-tat-wat-suthat; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language local, academic and community evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "sao-chingcha-r2-01",
+          "roundId": "R2",
+          "query": "https://so02.tci-thaijo.org/index.php/Jadc/article/view/275247",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so02.tci-thaijo.org/index.php/Jadc/article/view/275247",
+              "finalUrl": "https://so02.tci-thaijo.org/index.php/Jadc/article/view/275247",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-academic-shade-2025",
+              "candidateIds": [
+                "sao-cand-phraeng-phuthon"
+              ],
+              "claimIds": [
+                "sao-claim-shade-pattern",
+                "sao-claim-route-not-listicle"
+              ],
+              "title": "การศึกษารูปแบบพื้นที่ร่มเงาที่ส่งผลต่อการใช้งานพื้นที่สาธารณะชุมชนแพร่งภูธร",
+              "publisher": "Journal of Architectural/Planning research via ThaiJO",
+              "evidenceLocator": "method and findings observing 08:00, 12:00 and 17:00 use patterns",
+              "independenceGroup": "thai_academic_shade_study",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-01-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-academic-shade-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-02",
+          "roundId": "R2",
+          "query": "https://digital.car.chula.ac.th/chulaetd/13566/",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://digital.car.chula.ac.th/chulaetd/13566/",
+              "finalUrl": "https://digital.car.chula.ac.th/chulaetd/13566/",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-chula-thesis-sam-phraeng",
+              "candidateIds": [
+                "sao-cand-phraeng-phuthon"
+              ],
+              "claimIds": [
+                "sao-claim-community-not-tourism-only"
+              ],
+              "title": "การอนุรักษ์ชุมชนสามแพร่ง",
+              "publisher": "Chulalongkorn University Digital Collections",
+              "evidenceLocator": "abstract and repository record",
+              "independenceGroup": "chula_thesis_sam_phraeng",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-02-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-chula-thesis-sam-phraeng; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-03",
+          "roundId": "R2",
+          "query": "https://wikicommunity.sac.or.th/community/2704",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/2704",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/2704",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-sac-sam-phraeng",
+              "candidateIds": [
+                "sao-cand-phraeng-phuthon",
+                "sao-cand-phraeng-nara",
+                "sao-cand-phraeng-sapphasat"
+              ],
+              "claimIds": [
+                "sao-claim-three-phraeng",
+                "sao-claim-built-form",
+                "sao-claim-route-not-listicle"
+              ],
+              "title": "ชุมชนสามแพร่ง",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "community history and built-form description",
+              "independenceGroup": "sac_wikicommunity_sam_phraeng",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-03-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-sac-sam-phraeng; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-04",
+          "roundId": "R2",
+          "query": "https://wikicommunity.sac.or.th/community/2682",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/2682",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/2682",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-sac-trok-mor",
+              "candidateIds": [
+                "sao-cand-trok-mor"
+              ],
+              "claimIds": [
+                "sao-claim-trok-coordinate"
+              ],
+              "title": "ชุมชนวัดราชบพิธ–ตรอกหม้อ",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "community profile and coordinate 13.749595653470504, 100.49926917976127",
+              "independenceGroup": "sac_wikicommunity_trok_mor",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-04-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-sac-trok-mor; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-05",
+          "roundId": "R2",
+          "query": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/187383/152933",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/187383/152933",
+              "finalUrl": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/187383/152933",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-sarasatr-2019",
+              "candidateIds": [],
+              "claimIds": [
+                "sao-claim-community-not-tourism-only"
+              ],
+              "title": "แนวทางการปรับปรุงที่อยู่อาศัยสำหรับผู้สูงอายุในชุมชนแพร่งภูธร",
+              "publisher": "Sarasatr / Chulalongkorn University",
+              "evidenceLocator": "PDF sections describing conserved buildings, households and named multi-generation food activity",
+              "independenceGroup": "sarasatr_elder_housing_study",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-05-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-sarasatr-2019; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-06",
+          "roundId": "R2",
+          "query": "https://lek-prapai.org/home/view.php?id=181",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://lek-prapai.org/home/view.php?id=181",
+              "finalUrl": "https://lek-prapai.org/home/view.php?id=181",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-lek-prapai-2011",
+              "candidateIds": [],
+              "claimIds": [
+                "sao-claim-community-not-tourism-only"
+              ],
+              "title": "สามแพร่ง: ย่านเก่าที่ไม่ควรถูกอ่านเพียงเป็นแหล่งท่องเที่ยว",
+              "publisher": "มูลนิธิเล็ก-ประไพ วิริยะพันธุ์",
+              "evidenceLocator": "article argument on community boundaries and tourism framing",
+              "independenceGroup": "lek_prapai_foundation",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-06-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-lek-prapai-2011; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r2-07",
+          "roundId": "R2",
+          "query": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/k-panich",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/k-panich",
+              "finalUrl": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/k-panich",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-michelin-k-panich",
+              "candidateIds": [
+                "sao-cand-k-panich"
+              ],
+              "claimIds": [
+                "sao-claim-k-panich-listing"
+              ],
+              "title": "K. Panich – Bangkok",
+              "publisher": "MICHELIN Guide",
+              "evidenceLocator": "listing address 431–433 Tanao Road, opening-hours block and cash-only label",
+              "independenceGroup": "michelin_guide_listing",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r2-07-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-michelin-k-panich; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph across maps, reviews and route sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sao-chingcha-r3-01",
+          "roundId": "R3",
+          "query": "https://www.wongnai.com/reviews/4952700edf57487d8547b30a2ad58b1a",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/reviews/4952700edf57487d8547b30a2ad58b1a",
+              "finalUrl": "https://www.wongnai.com/reviews/4952700edf57487d8547b30a2ad58b1a",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-wongnai-trok-mor-2025",
+              "candidateIds": [
+                "sao-cand-trok-mor"
+              ],
+              "claimIds": [
+                "sao-claim-trok-mor-morning",
+                "sao-claim-market-friction"
+              ],
+              "title": "รีวิวตลาดตรอกหม้อ",
+              "publisher": "Wongnai",
+              "evidenceLocator": "review dated 19 Apr 2025 and surrounding review entries",
+              "independenceGroup": "wongnai_individual_review_trok_mor",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r3-01-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-wongnai-trok-mor-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-02",
+          "roundId": "R3",
+          "query": "https://www.lemon8-app.com/%40tualekpaplearn/7576306442719658517?region=th",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.lemon8-app.com/%40tualekpaplearn/7576306442719658517?region=th",
+              "finalUrl": "https://www.lemon8-app.com/%40tualekpaplearn/7576306442719658517?region=th",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-lemon8-trok-mor-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "sao-claim-ugc-exit-conflict"
+              ],
+              "title": "เดินตลาดตรอกหม้อจาก MRT สามยอด",
+              "publisher": "Lemon8 public user post",
+              "evidenceLocator": "public post edited 24 Nov 2025 recommending Exit 2",
+              "independenceGroup": "lemon8_individual_trok_mor",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r3-02-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-lemon8-trok-mor-2025; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-03",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-04",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-05",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-06",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-07",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-08",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-09",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า Sao Chingcha\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r3-10",
+          "roundId": "R3",
+          "query": "\"เสาชิงช้า exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/relation/2380281",
+              "finalUrl": "https://www.openstreetmap.org/relation/2380281",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ศาลาว่าการกรุงเทพมหานคร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/way/1505611621",
+              "finalUrl": "https://www.openstreetmap.org/way/1505611621",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนวัดมหรรณพาราม (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/way/1453904443",
+              "finalUrl": "https://www.openstreetmap.org/way/1453904443",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "เสาชิงช้าโอสถ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/way/1453915278",
+              "finalUrl": "https://www.openstreetmap.org/way/1453915278",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สมบูรณ์โอสถ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/way/1454086711",
+              "finalUrl": "https://www.openstreetmap.org/way/1454086711",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "เคียงโอสถ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/way/1455539676",
+              "finalUrl": "https://www.openstreetmap.org/way/1455539676",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ธรรมนิมิตประสิทธิคุณ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/way/1456678129",
+              "finalUrl": "https://www.openstreetmap.org/way/1456678129",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "มูลนิธิพระพิฆเนศ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/way/1505009334",
+              "finalUrl": "https://www.openstreetmap.org/way/1505009334",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ตะนาวเภสัช (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/1506651309",
+              "finalUrl": "https://www.openstreetmap.org/way/1506651309",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ร้านเภสัช (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1524326329",
+              "finalUrl": "https://www.openstreetmap.org/way/1524326329",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลินิกผิวหนังเสาชิงช้า (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/way/1524454514",
+              "finalUrl": "https://www.openstreetmap.org/way/1524454514",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ฟ.ฟันสะอาด (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/way/1537378113",
+              "finalUrl": "https://www.openstreetmap.org/way/1537378113",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "เด็นทัลปาร์ค (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test charm atoms and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "sao-chingcha-r4_5-01",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Giant_Swing,_Bangkok.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Giant_Swing,_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Giant_Swing,_Bangkok.jpg",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-commons-giant-swing",
+              "candidateIds": [
+                "sao-cand-giant-swing"
+              ],
+              "claimIds": [],
+              "title": "File:Giant Swing, Bangkok.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and Licensing sections; own work by Preecha.MJ, CC BY-SA 4.0",
+              "independenceGroup": "commons_preecha_mj",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r4_5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-commons-giant-swing; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "sao-chingcha-r4_5-02",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Sao_Ching_Cha_(The_Giant_Swing).jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Sao_Ching_Cha_(The_Giant_Swing).jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Sao_Ching_Cha_(The_Giant_Swing).jpg",
+              "disposition": "selected_source",
+              "sourceId": "sao-src-commons-swing-2015",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Sao Ching Cha (The Giant Swing).jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and Licensing sections; Woonzen5558, CC BY-SA 4.0",
+              "independenceGroup": "commons_woonzen5558",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "sao-chingcha-r4_5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened sao-src-commons-swing-2015; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "retained current and dated official sources within authority scope"
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_unavailable",
+      "note": "direct post verification unavailable; no factual claims retained"
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "used for access and venue/market operations"
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "study findings kept at published grain and sample"
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened",
+      "note": "operations capped; owner sources preferred"
+    },
+    {
+      "channel": "news",
+      "status": "attempted_where_relevant",
+      "note": "dated events attributed and never treated as permanent pattern"
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_unavailable",
+      "note": "canonical Google Maps pages/short links could not be reliably opened; no map-platform claim retained"
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_opened",
+      "note": "UGC retained only as recent friction, fit or counter-signal"
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "institutional community records preferred over anonymous claims"
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "never used as sole high-risk proof"
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_unavailable",
+      "note": "video pages were not opened canonically; discovery only"
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "rights checked independently on file pages"
+    },
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "seeded searches and coordinates; no public citation or causal claim"
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 26,
+    "executedQueryAttempts": 26,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 18,
+    "independentOriginGroups": 18,
+    "broadCandidateAttempts": 26,
+    "rawSearchResultObservations": 30,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 8,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 14,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "zero published route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "geometry POIs retained as discovery-only search leads"
+    ],
+    "unresolvedGaps": [
+      "independent exact reader review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "continue_or_hold_at_current_evidence_cap",
+    "reason": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved.",
+    "r5Triggered": false,
+    "r5Reason": "Strict result-level receipts are complete for retained sources, but unresolved owner and field questions prohibit a saturation claim."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "citywiki-team-research-recovery-notes-v1",
+  "generatedAt": "2026-08-11",
+  "provenance": {
+    "schemaVersion": "citywiki-team-research-export-provenance-v1",
+    "sourceRepositoryCommit": "8592b887e9d24c9ce8329b3d0556ed24d9dbab54",
+    "historicalSnapshot": {
+      "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+      "snapshotObservedAt": "2026-08-10",
+      "classification": "historical_pre_promotion_internal_research_snapshot",
+      "localeCount": 100,
+      "jsonFileCount": 930,
+      "originalResearchTreeBytes": 14226077,
+      "originalChecksumManifestAggregateSha256": "23ea62b66f1119cc3ce7ac10f922864f25fd76d436211b40fd60211288ab686b"
+    },
+    "shareSafeDerivative": {
+      "redactionCount": 3,
+      "redactionRule": "Remove a discovery-only business phone and email embedded in one imported OSM description while retaining candidate identity, address context, disposition, and geometry.",
+      "redactedPointers": [
+        "ledgers/f7a3d414-68df-4183-9f1a-cadbc938136b/research-log.json#/rounds/3/attempts/0/resultRecords/0/keywordSeeds/8",
+        "ledgers/f7a3d414-68df-4183-9f1a-cadbc938136b/geometry-poi-discovery-receipt.json#/queryTokens/17",
+        "ledgers/f7a3d414-68df-4183-9f1a-cadbc938136b/geometry-poi-discovery-receipt.json#/features/1/keywordSeeds/8"
+      ]
+    },
+    "currentSelectionAuthority": {
+      "releaseId": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
+      "manifestPath": "public/data/release-manifest.json",
+      "localeCount": 100
+    }
+  },
+  "completeness": {
+    "historicalLedgerSnapshot": "100 locales / 930 JSON files preserved from an internal deterministic review snapshot, with three public contact-string occurrences redacted",
+    "currentReleaseSelection": "100 locales reconstructed exactly from committed public JSON",
+    "currentFullWorkingLedger": "not regenerated",
+    "currentSpecCoverage": "84/100 import-safe locale specs"
+  },
+  "limitations": [
+    "The historical ledger snapshot predates some final source, editorial, and media remediations; it is evidence history, not current publication authority.",
+    "Current selected evidence and current heroes come only from the current public release.",
+    "Some search platforms returned aggregate counts without durable result URLs; the export preserves those aggregate observations and does not invent URLs.",
+    "Top-level builders and transformer-only cohorts depend on ignored working inputs, pilot caches, geometry discovery, or prior ledgers and cannot be regenerated exactly from a clean clone.",
+    "Relative working/... provenance pointers from the historical ledgers are preserved, but they may not resolve in a clean clone and are not current authority.",
+    "A selected_source research disposition means retained evidence, not selected public imagery."
+  ]
+}

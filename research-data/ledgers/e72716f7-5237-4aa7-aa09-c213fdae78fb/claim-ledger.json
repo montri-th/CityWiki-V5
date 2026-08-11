@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e72716f7-5237-4aa7-aa09-c213fdae78fb",
+  "claims": [
+    {
+      "claimId": "klong-claim-official-canal",
+      "atomicClaim": "บัญชีคลองของสำนักงานเขตบางกอกน้อยบันทึกคลองชื่อ “คลองขนมจีน” ไว้ในพื้นที่เขตบางกอกน้อย ข้อมูลนี้ระบุชื่อคลองในบัญชีเท่านั้น จึงยังแยกไม่ได้ว่าหน้านี้ควรหมายถึงตัวคลอง ชุมชนปากคลอง หรือพื้นที่กว้างกว่า",
+      "publicWording": "บัญชีคลองของสำนักงานเขตบางกอกน้อยบันทึกคลองชื่อ “คลองขนมจีน” ไว้ในพื้นที่เขตบางกอกน้อย ข้อมูลนี้ระบุชื่อคลองในบัญชีเท่านั้น จึงยังแยกไม่ได้ว่าหน้านี้ควรหมายถึงตัวคลอง ชุมชนปากคลอง หรือพื้นที่กว้างกว่า",
+      "claimType": "official_entity_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "klong-src-bangkoknoi-list",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district canal inventory row"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_canal_in_bangkok_noi",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "canal identity only; not a visitor district or legal boundary",
+      "jsonPointers": [
+        "/body/publicSeed/whyResolutionMattersTh/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "klong-claim-endpoints",
+      "atomicClaim": "เอกสารงบประมาณกรุงเทพมหานครอธิบายโครงการขุดลอกคลองขนมจีนจากแม่น้ำเจ้าพระยาถึงคลองบางกอกน้อย แต่เป็นขอบเขตงานตามปีงบประมาณ ไม่ใช่รายงานสภาพปัจจุบัน",
+      "publicWording": "เอกสารงบประมาณกรุงเทพมหานครอธิบายโครงการขุดลอกคลองขนมจีนจากแม่น้ำเจ้าพระยาถึงคลองบางกอกน้อย แต่เป็นขอบเขตงานตามปีงบประมาณ ไม่ใช่รายงานสภาพปัจจุบัน",
+      "claimType": "dated_project_scope",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "klong-src-bma-budget",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project endpoints and year"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_municipal_project_reach",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "endpoints and dated project scope only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "klong-claim-water-gate",
+      "atomicClaim": "แผนงานสำนักการระบายน้ำบันทึกประตูระบายน้ำคลองขนมจีนบริเวณคลองบางกอกน้อย พร้อมวันที่เริ่มใช้งานในอดีต",
+      "publicWording": "แผนงานสำนักการระบายน้ำบันทึกประตูระบายน้ำคลองขนมจีนบริเวณคลองบางกอกน้อย พร้อมวันที่เริ่มใช้งานในอดีต",
+      "claimType": "drainage_asset_record",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "klong-src-dds-gate",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF page 109 asset row"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_drainage_asset",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "asset identity and dated service record; no present condition",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "klong-claim-historic-network",
+      "atomicClaim": "งานศึกษาชุมชนวัดดุสิดารามจัดคลองขนมจีนไว้ในเครือข่ายคลองเล็กที่สัมพันธ์กับภูมิทัศน์สวนเดิมของพื้นที่",
+      "publicWording": "งานศึกษาชุมชนวัดดุสิดารามจัดคลองขนมจีนไว้ในเครือข่ายคลองเล็กที่สัมพันธ์กับภูมิทัศน์สวนเดิมของพื้นที่",
+      "claimType": "academic_historic_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "klong-src-veridian",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "PDF pages 3–4 canal network discussion"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "historic_wat_dusidaram_landscape",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "historical landscape interpretation, not current morphology",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "klong-claim-same-name",
+      "atomicClaim": "คลองขนมจีนที่อำเภอเสนา จังหวัดพระนครศรีอยุธยาเป็นทางน้ำคนละแห่งกับคลองในบางกอกน้อย",
+      "publicWording": "คลองขนมจีนที่อำเภอเสนา จังหวัดพระนครศรีอยุธยาเป็นทางน้ำคนละแห่งกับคลองในบางกอกน้อย",
+      "claimType": "entity_disambiguation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "klong-src-prd-ayutthaya",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Sena district geography"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "cross_province_same_name_resolution",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "disambiguation only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

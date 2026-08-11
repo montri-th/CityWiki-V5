@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+  "conflicts": [
+    {
+      "conflictId": "lad-conflict-entity",
+      "topic": "multiple address records versus destination page",
+      "positions": [
+        {
+          "sourceIds": [
+            "lad-src-election",
+            "lad-src-motorbike",
+            "lad-src-pumps",
+            "lad-src-school"
+          ],
+          "statement": "official and owner records use Lat Phrao 48 across multiple branches, services and institution addresses"
+        },
+        {
+          "sourceIds": [
+            "lad-src-wongnai",
+            "lad-src-eia"
+          ],
+          "statement": "platform/property records attach the name to individual addresses"
+        }
+      ],
+      "resolution": "Keep as entity-resolution work; do not synthesize a single visitor destination or connected route without owner semantics and field evidence.",
+      "status": "unresolved_requires_product_definition"
+    },
+    {
+      "conflictId": "lad-conflict-current-route",
+      "topic": "named points versus current route usability",
+      "positions": [
+        {
+          "sourceIds": [
+            "lad-src-news"
+          ],
+          "statement": "one 2024 incident temporarily named an alternate branch during a disruption"
+        },
+        {
+          "sourceIds": [
+            "lad-src-pumps"
+          ],
+          "statement": "drainage infrastructure exists at one branch"
+        },
+        {
+          "sourceIds": [
+            "lad-src-school"
+          ],
+          "statement": "one institution publishes two addresses"
+        }
+      ],
+      "resolution": "Named points and addresses do not prove how the roads connect or whether any route is currently usable; connectivity, safety and flood conditions require live field checks.",
+      "status": "resolved_by_access_cap"
+    },
+    {
+      "conflictId": "lad-conflict-business-current",
+      "topic": "platform listing versus current business reality",
+      "positions": [
+        {
+          "sourceIds": [
+            "lad-src-wongnai"
+          ],
+          "statement": "one 2021 review and volatile listing fields"
+        }
+      ],
+      "resolution": "Use only for branch-address discovery, never as a current recommendation.",
+      "status": "resolved_by_omission"
+    }
+  ]
+}

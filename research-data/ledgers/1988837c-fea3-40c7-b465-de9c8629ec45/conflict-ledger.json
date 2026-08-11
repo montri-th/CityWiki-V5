@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "1988837c-fea3-40c7-b465-de9c8629ec45",
+  "conflicts": [
+    {
+      "conflictId": "pps-conflict-south",
+      "topic": "station side versus administrative and commercial grains",
+      "positions": [
+        {
+          "sourceIds": [
+            "pps-src-bts"
+          ],
+          "statement": "The operator confirms Phrom Phong E5 as a station identity only."
+        },
+        {
+          "sourceIds": [
+            "pps-src-bma-admin"
+          ],
+          "statement": "The district page provides khwaeng and district boundaries without a Phrom Phong-South unit."
+        },
+        {
+          "sourceIds": [
+            "pps-src-propertyscout",
+            "pps-src-wongnai"
+          ],
+          "statement": "Commercial pages use broader Phrom Phong catchments of unresolved extent."
+        }
+      ],
+      "resolution": "Unresolved; require label provenance, local naming validation and exact station/soi/admin grain before public use.",
+      "status": "open"
+    },
+    {
+      "conflictId": "pps-conflict-sidewalk",
+      "topic": "localized UGC about walking conditions",
+      "positions": [
+        {
+          "sourceIds": [
+            "pps-src-reddit-sois"
+          ],
+          "statement": "Recent comments differ across Soi 24 and Soi 26."
+        },
+        {
+          "sourceIds": [
+            "pps-src-reddit-posts"
+          ],
+          "statement": "Another discussion raises mobility impacts but lacks exact current points."
+        }
+      ],
+      "resolution": "Treat as field-verification prompts only; publish no whole-area walkability or accessibility claim.",
+      "status": "open"
+    }
+  ]
+}

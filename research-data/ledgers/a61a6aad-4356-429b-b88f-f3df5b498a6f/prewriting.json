@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "citywiki-prewriting-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a61a6aad-4356-429b-b88f-f3df5b498a6f",
+  "generationMode": "evidence_bound_resolution_prewrite_no_route",
+  "placeTruth": {
+    "oneSentence": "หลักฐานยืนยันกลุ่มอาคารศาลาว่าการ 2 แต่ยังไม่ยืนยันว่า BMA 2 หมายถึงหน่วยใดสำหรับผู้อ่าน",
+    "strongestDetail": "หน่วยงานทางการในกลุ่มอาคารเดียวกันใช้เลขที่ 111 และ 189",
+    "counterTruth": "ชื่อที่ดูเฉพาะเจาะจงอาจยังพาไปผิดอาคารหรือผิดทางเข้า",
+    "localAgency": "ผู้มาติดต่อควรได้รับชื่อหน่วยงาน อาคาร และจุดรับเรื่องจากเจ้าของนัดหมาย"
+  },
+  "readerContract": {
+    "primaryAudience": "ผู้มาติดต่อราชการที่มีคำว่า BMA 2 อยู่ในนัดหมาย",
+    "secondaryAudience": "บรรณาธิการหรือเจ้าของผลิตภัณฑ์ที่ต้องยืนยันความหมายของชื่อ",
+    "decisionPromise": "บอกว่าหลักฐานยืนยันอะไรและข้อมูลใดต้องขอก่อนเดินทาง",
+    "misfit": "ยังไม่ใช่หน้าสถานที่หรือเส้นทางเยี่ยมชม"
+  },
+  "routeSpine": {
+    "thesis": "ไม่มีเส้นทางจนกว่าจะยืนยันหน่วยงาน อาคาร ทางเข้า และวัตถุประสงค์",
+    "selectedCandidateIds": [],
+    "arrivalLogic": "not_published_until_current_thresholds_are_checked",
+    "returnLogic": "not_published_until_end_to_end_return_is_checked",
+    "mainFriction": "current entrances, crossings, surfaces, equipment and return are not evidenced end to end",
+    "routeWithheld": true
+  },
+  "smallTrueThings": [],
+  "nonTransferableSentences": [
+    "เลขที่ 111 และ 189 เตือนว่าคำว่า BMA 2 ยังไม่ใช่คำสั่งนำทาง",
+    "การประชุมที่ศาลาว่าการ 2 ยืนยันการใช้อาคาร ไม่ได้เปิดทางเข้าสำหรับทุกคน",
+    "ภาพอาคารไม่สามารถบอกว่าคุณต้องติดต่อประตูไหน"
+  ],
+  "storySpines": [],
+  "hookTrials": [],
+  "experienceInventory": [
+    {
+      "candidateId": "bma2-cand-complex",
+      "name": "ศาลาว่าการกรุงเทพมหานคร 2",
+      "basket": "identity",
+      "visitorUse": "do not use without appointment building/unit",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-yota-contact",
+        "bma2-src-thaigov-2026",
+        "bma2-src-apple-map"
+      ]
+    },
+    {
+      "candidateId": "bma2-cand-yota-111",
+      "name": "สำนักการโยธา — เลขที่ 111",
+      "basket": "address_variant",
+      "visitorUse": "verify office and entrance before travel",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-yota-contact"
+      ]
+    },
+    {
+      "candidateId": "bma2-cand-health-189",
+      "name": "กองทุนหลักประกันสุขภาพ — เลขที่ 189",
+      "basket": "address_variant",
+      "visitorUse": "verify appointment destination before travel",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-health-contact"
+      ]
+    },
+    {
+      "candidateId": "bma2-cand-council",
+      "name": "สถานที่ประชุมสภากรุงเทพมหานคร",
+      "basket": "current_use",
+      "visitorUse": "no visitor-access inference",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-thaigov-2026",
+        "bma2-src-standard-2025"
+      ]
+    },
+    {
+      "candidateId": "bma2-cand-mit-maitri3",
+      "name": "บริบทถนนมิตรไมตรี 3",
+      "basket": "access_context",
+      "visitorUse": "do not infer current road state",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-monitor"
+      ]
+    },
+    {
+      "candidateId": "bma2-cand-building-photo",
+      "name": "อาคารศาลาว่าการกรุงเทพมหานคร 2 ในภาพ Commons",
+      "basket": "media",
+      "visitorUse": "does not identify appointment entrance",
+      "boundaryRelation": "inside_core",
+      "sourceIds": [
+        "bma2-src-commons"
+      ]
+    }
+  ],
+  "draftGate": {
+    "status": "pass",
+    "reason": "Research is complete enough to publish only the documented resolution/field pack, not a destination story.",
+    "publicDraftAuthorized": false,
+    "requiredDraftMode": "entity_resolution_pack",
+    "unresolvedBeforePublication": [
+      "product-owner definition of BMA 2",
+      "named unit/building/entrance for the reader task",
+      "appointment-specific access rules",
+      "four human signoffs",
+      "independent exact reader review"
+    ]
+  }
+}

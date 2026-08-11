@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+  "conflicts": [
+    {
+      "conflictId": "wat-conflict-current-status",
+      "topic": "undated/current wording on an old temple history page",
+      "positions": [
+        {
+          "sourceIds": [
+            "wat-src-history"
+          ],
+          "statement": "the history page uses present-tense details within a 2008 frame"
+        },
+        {
+          "sourceIds": [
+            "wat-src-school-home"
+          ],
+          "statement": "the school website has current institutional activity"
+        }
+      ],
+      "resolution": "Use the temple page for identity/history with a 2008 cap; use the current school site only for the school’s active role.",
+      "status": "resolved_by_source_and_date_grain"
+    },
+    {
+      "conflictId": "wat-conflict-last-mile",
+      "topic": "nearby station versus direct route",
+      "positions": [
+        {
+          "sourceIds": [
+            "wat-src-mrta"
+          ],
+          "statement": "operator lists Bang Phai station and four exits but no direct Wat Paknam exit"
+        }
+      ],
+      "resolution": "Keep station as an arrival lead only and require live/field last-mile verification.",
+      "status": "resolved_by_access_cap"
+    },
+    {
+      "conflictId": "wat-conflict-crowd",
+      "topic": "single recent parking/crowd experience versus general conditions",
+      "positions": [
+        {
+          "sourceIds": [
+            "wat-src-wongnai"
+          ],
+          "statement": "one 2025 reviewer reports parking and crowd friction"
+        }
+      ],
+      "resolution": "Attribute it as one counter-signal and do not generalise crowd levels or duration.",
+      "status": "resolved_by_attribution"
+    }
+  ]
+}

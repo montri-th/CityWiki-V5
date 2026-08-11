@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "ff64f2e9-8739-47d1-ac1b-9240d70089ed",
+  "conflicts": [
+    {
+      "conflictId": "smp-conflict-hours-route",
+      "topic": "fresh blog assertions versus authoritative current operation",
+      "positions": [
+        {
+          "sourceIds": [
+            "smp-src-blog-2026"
+          ],
+          "statement": "One April 2026 blog gives hours and a route."
+        },
+        {
+          "sourceIds": [
+            "smp-src-bem-watmangkon",
+            "smp-src-district-plan"
+          ],
+          "statement": "Authority sources establish station exits and trade areas but not the claimed hours or last mile."
+        }
+      ],
+      "resolution": "Retain the visit as a currentness signal and omit hours and route.",
+      "status": "resolved_by_omission"
+    },
+    {
+      "conflictId": "smp-conflict-media",
+      "topic": "prior dense streetscape versus selected purposeful-material story",
+      "positions": [
+        {
+          "sourceIds": [
+            "smp-src-commons-prior"
+          ],
+          "statement": "The 2007 image is inside but contains many recognisable people and is stale."
+        }
+      ],
+      "resolution": "Withhold the image; do not preserve hero count at the expense of privacy, currentness or story fit.",
+      "status": "resolved_by_withholding"
+    }
+  ]
+}

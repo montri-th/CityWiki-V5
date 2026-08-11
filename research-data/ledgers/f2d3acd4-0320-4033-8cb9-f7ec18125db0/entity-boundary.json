@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+  "locale": {
+    "rank": 36,
+    "slug": "ratchada-east",
+    "preferredNameTh": "รัชดา-ตะวันออก",
+    "preferredNameEn": "Ratchada-East"
+  },
+  "entityResolution": {
+    "preferredNameTh": "รัชดา-ตะวันออก",
+    "preferredNameEn": "Ratchada-East",
+    "aliases": [
+      "รัชดา-ตะวันออก",
+      "รัชดาฝั่งตะวันออก",
+      "Ratchada-East",
+      "Ratchada East"
+    ],
+    "semanticFeature": "unresolved directional label crossing several named road, station and district contexts",
+    "sameNameConfusions": [
+      "Ratchadaphisek road is not one neighbourhood.",
+      "Huai Khwang, Sutthisan, Cultural Centre and Rama 9 are separate station contexts.",
+      "An east side in informal directions does not establish a public entity."
+    ],
+    "status": "field_and_entity_verification_required",
+    "evidenceSourceIds": [
+      "rce-src-dindaeng-roads",
+      "rce-src-huaikhwang-info",
+      "rce-src-mrta-stations",
+      "rce-src-bem-huai-khwang",
+      "rce-src-dindaeng-plan"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+    "geometryPath": "../../boundaries/f2d3acd4-0320-4033-8cb9-f7ec18125db0.geojson",
+    "geometrySha256": "cf9c51e114393026e0f41df270ae6ad07d181b1b99dfac3fb72456fe5d55eb7d",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.564901,
+      13.754419,
+      100.57959,
+      13.80177
+    ],
+    "bboxWSEN": [
+      100.564901,
+      13.754419,
+      100.57959,
+      13.80177
+    ],
+    "centroid": {
+      "lon": 100.574339,
+      "lat": 13.776232,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "A long reference shape cannot prove a homogeneous experience or select a station."
+  ]
+}

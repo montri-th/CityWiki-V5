@@ -1,0 +1,670 @@
+{
+  "locale": {
+    "localeId": "37f960ba-c331-43c9-b1c6-0a83e71de852",
+    "rank": 57,
+    "slug": "sam-ray",
+    "name": {
+      "th": "สำเหร่",
+      "en": "Sam Ray"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "sam-cand-market-front",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-market-front)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "coordinates": {
+        "lat": 13.707342,
+        "lon": 100.494243,
+        "source": "2023 municipal report names both sides of Samre Market; coordinate is only a polygon-contained research point, not an official entrance or frontage geometry",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 226.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "surface and stall layout not field-checked",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-taksin19-mouth",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-taksin19-mouth)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-school",
+        "sam-src-wongnai-yong"
+      ],
+      "coordinates": {
+        "lat": 13.710093,
+        "lon": 100.494243,
+        "source": "address relationship plus polygon-contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 66.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "traffic and crossing pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-school-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-school-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-school"
+      ],
+      "coordinates": {
+        "lat": 13.712845,
+        "lon": 100.491129,
+        "source": "official school directory plus approximate contained public-edge point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 212.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "exact public viewing point and safeguarding review pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-community-name-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-community-name-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-bma-communities"
+      ],
+      "coordinates": {
+        "lat": 13.712845,
+        "lon": 100.484899,
+        "source": "district list plus research-only orientation point, not a home, entrance, or boundary",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 47.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "no exact public threshold is verified; do not enter residential lanes",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-road-crossing",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-road-crossing)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "coordinates": {
+        "lat": 13.70459,
+        "lon": 100.491129,
+        "source": "contained planning point near the named market area; the 2023 article does not establish a crossing",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 153.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "crossing safety unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-hospital-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-hospital-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-mapcarta-hospital"
+      ],
+      "coordinates": {
+        "lat": 13.710093,
+        "lon": 100.481785,
+        "source": "mapped facility vicinity and contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 49.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "services and entrance not verified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-food-livecheck",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-food-livecheck)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-wongnai-yong"
+      ],
+      "coordinates": {
+        "lat": 13.710093,
+        "lon": 100.491129,
+        "source": "named venue context plus contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 255.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "hours and exact storefront pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-market-counter",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-market-counter)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "coordinates": {
+        "lat": 13.70459,
+        "lon": 100.488014,
+        "source": "2023 named-market plan-status account plus contained research point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 120.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not public route until checked",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-community-exit",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-community-exit)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-bma-communities"
+      ],
+      "coordinates": {
+        "lat": 13.715597,
+        "lon": 100.488014,
+        "source": "contained reference point, not a community entrance",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 227.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "exact continuity pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-market-sidewalk-check",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-market-sidewalk-check)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "coordinates": {
+        "lat": 13.7064,
+        "lon": 100.4931,
+        "source": "2023 article supplies only the named Samre Market area; the point is a contained research seed",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 183,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "current surface, width, and obstruction pattern unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-school-return-check",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-school-return-check)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-school"
+      ],
+      "coordinates": {
+        "lat": 13.7112,
+        "lon": 100.4934,
+        "source": "school-address relationship plus contained research point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 79.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "continuity and school-time conditions unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-post-office-transfer-check",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (sam-cand-post-office-transfer-check)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "sam-src-thailandpost-stations"
+      ],
+      "coordinates": {
+        "lat": 13.7168,
+        "lon": 100.4922,
+        "source": "operator-published station-exit pairing plus contained research point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 90.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "crossing, continuity, and step-free access unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "sam-cand-market-front",
+      "name": "พื้นที่ตลาดสำเหร่ทั้งสองฝั่งสำหรับตรวจภาคสนาม",
+      "candidateClass": "named_market_reference",
+      "basket": "place_identity",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "lat": 13.707342,
+      "lon": 100.494243,
+      "coordinateSource": "2023 municipal report names both sides of Samre Market; coordinate is only a polygon-contained research point, not an official entrance or frontage geometry",
+      "selected": false,
+      "storyUse": "separate the dated named market area from any current-condition inference",
+      "visitorUse": "research reference only until exact public edges are field-checked",
+      "risks": [
+        "exact extent, entrances, surface, construction, and current market activity unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-taksin19-mouth",
+      "name": "ปากซอยตากสิน 19",
+      "candidateClass": "street_threshold",
+      "basket": "arrival",
+      "sourceIds": [
+        "sam-src-school",
+        "sam-src-wongnai-yong"
+      ],
+      "lat": 13.710093,
+      "lon": 100.494243,
+      "coordinateSource": "address relationship plus polygon-contained reference point",
+      "selected": false,
+      "storyUse": "move from market frontage into a mixed everyday street",
+      "visitorUse": "orientation without entering private thresholds",
+      "risks": [
+        "traffic and crossing pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-school-edge",
+      "name": "ขอบสาธารณะใกล้โรงเรียนฤดีศึกษา",
+      "candidateClass": "school_edge",
+      "basket": "education",
+      "sourceIds": [
+        "sam-src-school"
+      ],
+      "lat": 13.712845,
+      "lon": 100.491129,
+      "coordinateSource": "official school directory plus approximate contained public-edge point",
+      "selected": false,
+      "storyUse": "notice a school-day rhythm without making children scenery",
+      "visitorUse": "exterior only",
+      "risks": [
+        "exact public viewing point and safeguarding review pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-community-name-edge",
+      "name": "แนวชื่อชุมชนหลังไปรษณีย์สำเหร่",
+      "candidateClass": "community_name_edge",
+      "basket": "community",
+      "sourceIds": [
+        "sam-src-bma-communities"
+      ],
+      "lat": 13.712845,
+      "lon": 100.484899,
+      "coordinateSource": "district list plus research-only orientation point, not a home, entrance, or boundary",
+      "selected": false,
+      "storyUse": "separate the community name from the wider place without routing to it",
+      "visitorUse": "research only; do not route",
+      "risks": [
+        "no exact public threshold is verified; do not enter residential lanes"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-road-crossing",
+      "name": "จุดข้ามถนนตากสินสำหรับตรวจภาคสนาม",
+      "candidateClass": "crossing_check",
+      "basket": "friction",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "lat": 13.70459,
+      "lon": 100.491129,
+      "coordinateSource": "contained planning point near the named market area; the 2023 article does not establish a crossing",
+      "selected": false,
+      "storyUse": "test rather than promise crossing ease",
+      "visitorUse": "route fallback",
+      "risks": [
+        "crossing location and safety unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-hospital-edge",
+      "name": "ขอบสาธารณะใกล้โรงพยาบาลสมิติเวช ธนบุรี",
+      "candidateClass": "service_edge",
+      "basket": "care",
+      "sourceIds": [
+        "sam-src-mapcarta-hospital"
+      ],
+      "lat": 13.710093,
+      "lon": 100.481785,
+      "coordinateSource": "mapped facility vicinity and contained point",
+      "selected": false,
+      "storyUse": "recognize care infrastructure without implying visitor use",
+      "visitorUse": "orientation only",
+      "risks": [
+        "services and entrance not verified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-food-livecheck",
+      "name": "จุดอาหารสำเหร่สำหรับตรวจสด",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "sam-src-wongnai-yong"
+      ],
+      "lat": 13.710093,
+      "lon": 100.491129,
+      "coordinateSource": "named venue context plus contained reference point",
+      "selected": false,
+      "storyUse": "optional purchase after live check",
+      "visitorUse": "skip without losing the story",
+      "risks": [
+        "hours and exact storefront pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-market-counter",
+      "name": "จุดตรวจสถานะพื้นที่ตลาดอีกช่วงเวลา",
+      "candidateClass": "counter_signal",
+      "basket": "time",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "lat": 13.70459,
+      "lon": 100.488014,
+      "coordinateSource": "2023 named-market plan-status account plus contained research point",
+      "selected": false,
+      "storyUse": "compare the dated plan-status record with present conditions without assuming continuity",
+      "visitorUse": "research-only second daypart",
+      "risks": [
+        "exact extent and present status unverified; not a public route"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-community-exit",
+      "name": "ทางออกสาธารณะจากแนวชุมชน",
+      "candidateClass": "exit_check",
+      "basket": "return",
+      "sourceIds": [
+        "sam-src-bma-communities"
+      ],
+      "lat": 13.715597,
+      "lon": 100.488014,
+      "coordinateSource": "contained reference point, not a community entrance",
+      "selected": false,
+      "storyUse": "keep the route on public streets",
+      "visitorUse": "return planning",
+      "risks": [
+        "exact continuity pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-market-sidewalk-check",
+      "name": "ช่วงพื้นที่สาธารณะใกล้ตลาดสำหรับตรวจภาคสนาม",
+      "candidateClass": "surface_check",
+      "basket": "access",
+      "sourceIds": [
+        "sam-src-citylaw"
+      ],
+      "lat": 13.7064,
+      "lon": 100.4931,
+      "coordinateSource": "2023 article supplies only the named Samre Market area; the point is a contained research seed",
+      "selected": false,
+      "storyUse": "locate and test any current public edge without inferring it from the dated article",
+      "visitorUse": "field check only",
+      "risks": [
+        "exact public edge, surface, width, and obstruction pattern unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-school-return-check",
+      "name": "แนวกลับบนถนนสาธารณะจากซอย 19",
+      "candidateClass": "return_check",
+      "basket": "return",
+      "sourceIds": [
+        "sam-src-school"
+      ],
+      "lat": 13.7112,
+      "lon": 100.4934,
+      "coordinateSource": "school-address relationship plus contained research point",
+      "selected": false,
+      "storyUse": "test a public-street return without using the school as a destination",
+      "visitorUse": "field check only",
+      "risks": [
+        "continuity and school-time conditions unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-post-office-transfer-check",
+      "name": "จุดตรวจทางต่อจากสถานีไปไปรษณีย์สำเหร่",
+      "candidateClass": "operator_connection_check",
+      "basket": "arrival",
+      "sourceIds": [
+        "sam-src-thailandpost-stations"
+      ],
+      "lat": 13.7168,
+      "lon": 100.4922,
+      "coordinateSource": "operator-published station-exit pairing plus contained research point",
+      "selected": false,
+      "storyUse": "verify the onward connection without promising it",
+      "visitorUse": "field check only",
+      "risks": [
+        "crossing, continuity, and step-free access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/37f960ba-c331-43c9-b1c6-0a83e71de852/candidate-ledger.json"
+  }
+}

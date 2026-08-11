@@ -1,0 +1,1167 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 22,
+    "attemptedCount": 22,
+    "openedAttemptCount": 13,
+    "zeroResultAttemptCount": 7,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 13,
+    "openedResultRecordCount": 13,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 0,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "9d8062bb-f8a9-431d-8b97-06f855e178cf-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "rama-3-east-r1-01",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4136&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-footpath-4136; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4136&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4136&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-footpath-4136",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-footpath-kpi",
+                "r3e-claim-synthesis"
+              ],
+              "title": "โครงการซ่อมแซมทางเท้าถนนพระรามที่ 3",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 4136 and its project-defined Rama III footpath scope",
+              "independenceGroup": "bma_policy_tracking_4136",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-02",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4155&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-footpath-4155; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4155&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=4155&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-footpath-4155",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-footpath-kpi"
+              ],
+              "title": "โครงการปรับปรุงทางเท้าถนนพระรามที่ 3",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project ID 4155 and its separately defined scope",
+              "independenceGroup": "bma_policy_tracking_4155",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-03",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=13007&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-yannawa-sidewalk; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=13007&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=13007&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-yannawa-sidewalk",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-yannawa-project",
+                "r3e-claim-synthesis"
+              ],
+              "title": "โครงการพัฒนาทางเท้าเขตยานนาวา",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "2024–2025 rows name Rama III from Wat Chong Lom to Naradhiwas and Yan Nawa Road from Sathu Pradit to Rama III; tracker reports 100-percent KPI",
+              "independenceGroup": "bma_yannawa_tracking_13007",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-04",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://pr-bangkok.com/?p=508890",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-bma-brt-plan; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://pr-bangkok.com/?p=508890",
+              "finalUrl": "https://pr-bangkok.com/?p=508890",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-bma-brt-plan",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-brt-plan",
+                "r3e-claim-synthesis"
+              ],
+              "title": "แผนปรับปรุง BRT และรายชื่อสถานี",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "plan names B7 Rama 3, B8 Wat Dan and B9 Wat Pariwat",
+              "independenceGroup": "bma_pr_brt_plan",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-05",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://egp2.bangkok.go.th/api/file/2643153d-016a-46c8-a9d8-23c0af954875/pB0_1739522943735.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-bma-procurement; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://egp2.bangkok.go.th/api/file/2643153d-016a-46c8-a9d8-23c0af954875/pB0_1739522943735.pdf",
+              "finalUrl": "https://egp2.bangkok.go.th/api/file/2643153d-016a-46c8-a9d8-23c0af954875/pB0_1739522943735.pdf",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-bma-procurement",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-brt-plan"
+              ],
+              "title": "เอกสารจัดซื้อจัดจ้างงานระบบ BRT",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "procurement-defined BRT equipment/work package",
+              "independenceGroup": "bma_eprocurement_brt",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-06",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://www.bts.co.th/eng/brt/routemap.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-bts-route; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/eng/brt/routemap.html",
+              "finalUrl": "https://www.bts.co.th/eng/brt/routemap.html",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-bts-route",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-timetable-stale",
+                "r3e-claim-synthesis"
+              ],
+              "title": "BRT Route Map",
+              "publisher": "Bangkok Mass Transit System",
+              "evidenceLocator": "BRT route-map page",
+              "independenceGroup": "bts_brt_operator_route",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-07",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://www.bts.co.th/eng/brt/timetable-brt.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-bts-timetable; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/eng/brt/timetable-brt.html",
+              "finalUrl": "https://www.bts.co.th/eng/brt/timetable-brt.html",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-bts-timetable",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-timetable-stale"
+              ],
+              "title": "BRT Timetable",
+              "publisher": "Bangkok Mass Transit System",
+              "evidenceLocator": "page states effective 1 November 2021",
+              "independenceGroup": "bts_brt_operator_timetable",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-08",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened r3e-src-bts-network; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+              "finalUrl": "https://www.bts.co.th/btsroutes/btsroutes.pdf",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-bts-network",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "BTS and BRT Network Map",
+              "publisher": "Bangkok Mass Transit System",
+              "evidenceLocator": "network relationship diagram",
+              "independenceGroup": "bts_brt_operator_network_pdf",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-08-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-09",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "https://webportal.bangkok.go.th/yannawa/index?cover=1",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened r3e-src-yannawa-portal; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/yannawa/index?cover=1",
+              "finalUrl": "https://webportal.bangkok.go.th/yannawa/index?cover=1",
+              "disposition": "selected_source",
+              "sourceId": "r3e-src-yannawa-portal",
+              "candidateIds": [],
+              "claimIds": [
+                "r3e-claim-district-sidewalk",
+                "r3e-claim-synthesis"
+              ],
+              "title": "สำนักงานเขตยานนาวา",
+              "publisher": "สำนักงานเขตยานนาวา",
+              "evidenceLocator": "district home and current notices",
+              "independenceGroup": "yannawa_district_portal",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "rama-3-east-r1-09-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-10",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-11",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก exact authority name\" official exact-name search",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No authority page defined the exact directional label or its grain.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-12",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"Rama 3 East exact English name\" official exact-name search",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No authoritative exact-English-name result defined the entity.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-13",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"Rama III project 61658\" BMA project system",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact unreadable result rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9d8062bb-f8a9-431d-8b97-06f855e178cf-receipt-11-01",
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=61658&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=61658&r=site%2Fprojectview",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact project page was unreadable; no scope or status was reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-14",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"Rama III council discussion\" Bangkok Metropolitan Council",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No council claim promoted.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9d8062bb-f8a9-431d-8b97-06f855e178cf-receipt-12-01",
+              "resultUrl": "https://bmc.go.th/",
+              "finalUrl": "https://bmc.go.th/",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "No exact readable result-level council record was retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r1-15",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"Rama III enforcement\" Yan Nawa District",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Only the current district portal identity is retained.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9d8062bb-f8a9-431d-8b97-06f855e178cf-receipt-13-01",
+              "resultUrl": "https://webportal.bangkok.go.th/yannawa",
+              "finalUrl": "https://webportal.bangkok.go.th/yannawa",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "A separate enforcement result could not be isolated; no fact was reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "rama-3-east-r2-01",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก named-place record\" institutional and community archives",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact named-place record defined the directional label or a locally accepted meaning; broader Rama III records were not substituted.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "rama-3-east-r3-01",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact-label search did not resolve a governed entity, safe threshold or continuous route.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r3-02",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact-label search did not produce an entity suitable for a factual page.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r3-03",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r3-04",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r3-05",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "rama-3-east-r3-06",
+          "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+          "query": "\"พระราม 3-ตะวันออก Rama 3-East\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact dated video observation was retained.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "9d8062bb-f8a9-431d-8b97-06f855e178cf-receipt-07-01",
+              "resultUrl": "https://www.youtube.com/results?search_query=%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1+3+%E0%B8%95%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%81",
+              "finalUrl": "https://www.youtube.com/results?search_query=%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1+3+%E0%B8%95%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%81",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "No exact playable dated observation was retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 22,
+    "executedQueryAttempts": 22,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 22,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 0,
+    "candidateBaskets": 0,
+    "storySpineCount": 0,
+    "selectedStorySpines": 0,
+    "rejectedStorySpines": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero candidates",
+      "zero selected anchors",
+      "zero route",
+      "zero duration",
+      "zero visit CTA",
+      "zero hero",
+      "no current timetable promise"
+    ],
+    "unresolvedGaps": [
+      "directional label provenance and grain",
+      "usable boarding and alighting thresholds",
+      "continuous crossings, curb ramps and surfaces",
+      "shade, seating and toilets",
+      "current time and last return",
+      "no-car exit",
+      "mobility-constrained review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_downgrade",
+    "reason": "22 strict relational receipt rows and 13 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+  "claims": [
+    {
+      "claimId": "byk-claim-bem-name",
+      "atomicClaim": "BEM ใช้ชื่อสถานีว่า “บางยี่ขัน / Bang Yi Khan” สำหรับ BL05 และไม่ใช้คำว่า “เหนือ” ในชื่อสถานี",
+      "publicWording": "BEM ใช้ชื่อสถานีว่า “บางยี่ขัน / Bang Yi Khan” สำหรับ BL05 และไม่ใช้คำว่า “เหนือ” ในชื่อสถานี",
+      "claimType": "operator_entity_name",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "byk-src-bem",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL05 station name"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_entity",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station name only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "byk-claim-mrta-name",
+      "atomicClaim": "บัญชีสถานีของ รฟม. ใช้ชื่อ “บางยี่ขัน (BL05)” และไม่ได้ใช้ชื่อ “บางยี่ขัน-เหนือ”",
+      "publicWording": "บัญชีสถานีของ รฟม. ใช้ชื่อ “บางยี่ขัน (BL05)” และไม่ได้ใช้ชื่อ “บางยี่ขัน-เหนือ”",
+      "claimType": "authority_station_name",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "byk-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL05 station row"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "authority_station_inventory",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station name only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "byk-claim-khwaeng",
+      "atomicClaim": "แผนที่ผังเมืองของกรุงเทพมหานครใช้ชื่อ “แขวงบางยี่ขัน” แต่ไม่แสดงหน่วยทางการชื่อ “บางยี่ขัน-เหนือ”",
+      "publicWording": "แผนที่ผังเมืองของกรุงเทพมหานครใช้ชื่อ “แขวงบางยี่ขัน” แต่ไม่แสดงหน่วยทางการชื่อ “บางยี่ขัน-เหนือ”",
+      "claimType": "official_administrative_name_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "byk-src-bma-map",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "map title and khwaeng label"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "official_khwaeng_map",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "official khwaeng name; no universal absence claim",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "byk-claim-community",
+      "atomicClaim": "ระเบียนของ ศมส. ใช้ชื่อ “ชุมชนบางยี่ขัน” ที่ขอบเขตของระเบียนเอง และมีข้อมูลบางส่วนไม่สมบูรณ์ จึงไม่สามารถเติมความหมายคำว่า “เหนือ” ให้ชุดนี้ได้",
+      "publicWording": "ระเบียนของ ศมส. ใช้ชื่อ “ชุมชนบางยี่ขัน” ที่ขอบเขตของระเบียนเอง และมีข้อมูลบางส่วนไม่สมบูรณ์ จึงไม่สามารถเติมความหมายคำว่า “เหนือ” ให้ชุดนี้ได้",
+      "claimType": "community_record_scope",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "byk-src-sac-bang",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "name and incomplete record sections"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "sac_record_defined_community",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed record only; North unresolved",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "byk-claim-specific-communities",
+      "atomicClaim": "บ้านปูนและชุมชนวัดดาวดึงษารามปรากฏเป็นชุมชนที่มีชื่อเฉพาะในระเบียนคนละหน้า จึงห้ามใช้ชื่อใดชื่อหนึ่งแทนพื้นที่ “บางยี่ขัน-เหนือ” ทั้งหมด",
+      "publicWording": "บ้านปูนและชุมชนวัดดาวดึงษารามปรากฏเป็นชุมชนที่มีชื่อเฉพาะในระเบียนคนละหน้า จึงห้ามใช้ชื่อใดชื่อหนึ่งแทนพื้นที่ “บางยี่ขัน-เหนือ” ทั้งหมด",
+      "claimType": "specific_community_non_equivalence",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "byk-src-sac-banpun",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community identity"
+        },
+        {
+          "sourceId": "byk-src-sac-watdao",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community identity"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two_specific_community_records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "named communities are not a whole-area substitute",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "byk-claim-unresolved",
+      "atomicClaim": "หน้า BEM, รฟม. และผังเมืองกรุงเทพฯ ใช้ชื่อ “บางยี่ขัน” ส่วนระเบียนชุมชนใช้ชื่อชุมชนเฉพาะ ยังไม่พบที่มาของคำว่า “เหนือ” หรือข้อมูลว่าชื่อนี้เป็นชื่อทางการหรือชื่อที่คนในพื้นที่ใช้ร่วมกัน",
+      "publicWording": "หน้า BEM, รฟม. และผังเมืองกรุงเทพฯ ใช้ชื่อ “บางยี่ขัน” ส่วนระเบียนชุมชนใช้ชื่อชุมชนเฉพาะ ยังไม่พบที่มาของคำว่า “เหนือ” หรือข้อมูลว่าชื่อนี้เป็นชื่อทางการหรือชื่อที่คนในพื้นที่ใช้ร่วมกัน",
+      "claimType": "bounded_research_set_finding",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "byk-src-bem",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "BL05 name"
+        },
+        {
+          "sourceId": "byk-src-mrta",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "BL05 row"
+        },
+        {
+          "sourceId": "byk-src-bma-map",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "khwaeng label"
+        },
+        {
+          "sourceId": "byk-src-sac-bang",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "community name"
+        },
+        {
+          "sourceId": "byk-src-sac-banpun",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "specific community name"
+        },
+        {
+          "sourceId": "byk-src-sac-watdao",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "specific community name"
+        }
+      ],
+      "independenceCount": 6,
+      "geographicGrain": "opened_source_set_only",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "absence within opened set; not universal proof",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+  "claims": [
+    {
+      "claimId": "gp-claim-identity",
+      "atomicClaim": "พระบรมมหาราชวังไม่ใช่รายการอาคารให้เก็บครบ แต่เป็นพระราชฐาน พื้นที่ราชพิธี และเขตศาสนาที่ผู้เยี่ยมชมต้องอ่านหน้าที่ก่อนอ่านลวดลาย",
+      "publicWording": "พระบรมมหาราชวังไม่ใช่รายการอาคารให้เก็บครบ แต่เป็นพระราชฐาน พื้นที่ราชพิธี และเขตศาสนาที่ผู้เยี่ยมชมต้องอ่านหน้าที่ก่อนอ่านลวดลาย",
+      "claimType": "operator_complex_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "gp-src-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official history and complex function"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "grand_palace_complex",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator history/identity; no access to every building",
+      "jsonPointers": [
+        "/body/supportedModules/identity/truthStatement",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-gate",
+      "atomicClaim": "ทางเข้าที่เว็บไซต์ทางการระบุจึงควรเป็นจุดตั้งต้น",
+      "publicWording": "ทางเข้าที่เว็บไซต์ทางการระบุจึงควรเป็นจุดตั้งต้น",
+      "claimType": "official_gate_with_live_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "gp-src-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "gate change from 10 January 2024"
+        },
+        {
+          "sourceId": "gp-src-tourist-police",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated gate and screening notice"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "visitor_entry_gate",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "official gate under current notices; live security directions control",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-time-conflict",
+      "atomicClaim": "หน้าเดียวกันอาจมีทั้งเวลารับผู้เข้าชม เวลาขายบัตร และเวลาปิด",
+      "publicWording": "หน้าเดียวกันอาจมีทั้งเวลารับผู้เข้าชม เวลาขายบัตร และเวลาปิด",
+      "claimType": "official_time_field_conflict",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "gp-src-faq",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "body, footer and ticket-sale time fields on the same official FAQ"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "visitor_time_fields",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "preserve separate official fields and conflict; no last-entry promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-ticket",
+      "atomicClaim": "หน้าบัตรทางการระบุราคา 500 บาทสำหรับผู้เยี่ยมชมต่างชาติ แต่สิ่งที่รวมในบัตรอาจมีเวลาและเงื่อนไขต่างจากพระบรมมหาราชวัง จึงต้องอ่านแยกรายการ",
+      "publicWording": "หน้าบัตรทางการระบุราคา 500 บาทสำหรับผู้เยี่ยมชมต่างชาติ แต่สิ่งที่รวมในบัตรอาจมีเวลาและเงื่อนไขต่างจากพระบรมมหาราชวัง จึงต้องอ่านแยกรายการ",
+      "claimType": "official_ticket_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "gp-src-ticket",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "foreign visitor price and inclusions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "official_ticket_product",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "price/inclusions on opened page; separate operating fields",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "gp-claim-2026-notice",
+      "atomicClaim": "ป้ายและเจ้าหน้าที่ในวันจริงเป็นผู้บอกว่าเส้นใดใช้ได้",
+      "publicWording": "ป้ายและเจ้าหน้าที่ในวันจริงเป็นผู้บอกว่าเส้นใดใช้ได้",
+      "claimType": "dated_authority_notice",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "gp-src-tourist-police",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "19 February 2026 notice summary"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "dated_general_visit_notice",
+      "freshnessStatus": "dated_current_context",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated notice only; later official notice can supersede",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-purposes",
+      "atomicClaim": "การชมทั่วไปและบริบทพิธีใช้กติกาไม่เหมือนกัน",
+      "publicWording": "การชมทั่วไปและบริบทพิธีใช้กติกาไม่เหมือนกัน",
+      "claimType": "visitor_purpose_separation",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "gp-src-tourist-police",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated notice separates general sightseeing and mourning or ceremonial visit conditions"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "purpose_specific_access",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "separate authority-stated purposes and rules",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-temporary",
+      "atomicClaim": "ประกาศวันที่ 1 พฤษภาคม 2569 เปลี่ยนการเข้าถึงเฉพาะ 2–5 พฤษภาคม แสดงว่าพระราชพิธีทำให้แผนเปลี่ยนได้ แต่ไม่ควรนำกติกาชั่วคราวนั้นมาใช้กับวันอื่น",
+      "publicWording": "ประกาศวันที่ 1 พฤษภาคม 2569 เปลี่ยนการเข้าถึงเฉพาะ 2–5 พฤษภาคม แสดงว่าพระราชพิธีทำให้แผนเปลี่ยนได้ แต่ไม่ควรนำกติกาชั่วคราวนั้นมาใช้กับวันอื่น",
+      "claimType": "dated_temporary_access",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "gp-src-prd-temp",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2–5 May 2026 temporary changes"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_temporary_access_period",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "expired dated example only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "gp-claim-scam",
+      "atomicClaim": "หากมีคนชวนเปลี่ยนทางหรือบอกว่าสถานที่ปิด ให้กลับไปเช็กช่องทางทางการและถามเจ้าหน้าที่",
+      "publicWording": "หากมีคนชวนเปลี่ยนทางหรือบอกว่าสถานที่ปิด ให้กลับไปเช็กช่องทางทางการและถามเจ้าหน้าที่",
+      "claimType": "attributed_scam_counter_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "gp-src-reddit-scam",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "3 August 2026 first-person account"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_visitor_anecdote",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed preparedness signal only",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-heat",
+      "atomicClaim": "รีวิวหนึ่งในเดือนกุมภาพันธ์ 2569 รายงานความร้อน คนหนาแน่น และคิวมาก จึงใช้เป็น counter-signal ให้เตรียมน้ำ เวลาเผื่อ และทางออก ไม่ใช่คำทำนายว่าทุกวันจะแน่นเท่ากัน",
+      "publicWording": "รีวิวหนึ่งในเดือนกุมภาพันธ์ 2569 รายงานความร้อน คนหนาแน่น และคิวมาก จึงใช้เป็น counter-signal ให้เตรียมน้ำ เวลาเผื่อ และทางออก ไม่ใช่คำทำนายว่าทุกวันจะแน่นเท่ากัน",
+      "claimType": "attributed_heat_crowd_counter_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "gp-src-tripadvisor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "one February 2026 review"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_visitor_experience",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "attributed anecdote only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "gp-claim-media",
+      "atomicClaim": "ภาพถ่ายปี 2556 ช่วยตั้งคำถามแต่ไม่บอกสภาพวันนี้",
+      "publicWording": "ภาพถ่ายปี 2556 ช่วยตั้งคำถามแต่ไม่บอกสภาพวันนี้",
+      "claimType": "media_rights_and_location_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "gp-src-commons-generic",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "exact file page, creator, licence, original, date and coordinates"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2012_photo",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "media rights/exact subject; no route geometry",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "gp-claim-one-question",
+      "atomicClaim": "พระที่นั่งจักรีมหาปราสาทสื่อหน้าที่ผ่านรูปทรงอย่างไร",
+      "publicWording": "พระที่นั่งจักรีมหาปราสาทสื่อหน้าที่ผ่านรูปทรงอย่างไร",
+      "claimType": "coordinate_to_editorial_cap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "gp-src-commons-generic",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated exact image and depicted Chakri Maha Prasat"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "three_named_complex_points",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "point selection only; no access or completionist route",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2",
+        "/evidence/claimSourceMap/7/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+  "locale": {
+    "rank": 31,
+    "slug": "sang-hee",
+    "preferredNameTh": "ซังฮี้",
+    "preferredNameEn": "Sang Hee"
+  },
+  "entityResolution": {
+    "preferredNameTh": "ซังฮี้",
+    "preferredNameEn": "Sang Hee",
+    "aliases": [
+      "ซังฮี้",
+      "Sang Hee",
+      "Krung Thon Bridge",
+      "สะพานกรุงธน"
+    ],
+    "semanticFeature": "river-threshold story connecting the operator pier name to Krung Thon Bridge while withholding the boarding and return banks",
+    "sameNameConfusions": [
+      "Sang Hee appears as part of the operator pier name at Krung Thon Bridge.",
+      "A bridge subject is not proof of a pier entrance or pedestrian bridge route.",
+      "North- and south-side records have different dates and purposes."
+    ],
+    "status": "resolved_named_bridge_pier_relationship_banks_unresolved",
+    "evidenceSourceIds": [
+      "sgh-src-operator-directory",
+      "sgh-src-operator-schedule",
+      "sgh-src-otp-reopen"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+    "geometryPath": "../../boundaries/bbe945f8-ca7f-4841-be46-a05dc04a9fc5.geojson",
+    "geometrySha256": "468abc0ad56c333ce96f515de2dcfdee7518afa44fdeae2fd7d93c750b4f4831",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.501995,
+      13.773927,
+      100.512482,
+      13.782104
+    ],
+    "bboxWSEN": [
+      100.501995,
+      13.773927,
+      100.512482,
+      13.782104
+    ],
+    "centroid": {
+      "lon": 100.506443,
+      "lat": 13.777991,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Named-bridge relation supports the story frame, but the exact camera position and usable pier thresholds remain separate questions."
+  ]
+}

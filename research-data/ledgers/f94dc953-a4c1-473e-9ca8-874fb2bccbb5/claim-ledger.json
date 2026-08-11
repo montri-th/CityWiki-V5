@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+  "claims": [
+    {
+      "claimId": "south-claim-unresolved",
+      "atomicClaim": "แหล่งสาธารณะและสถาบันที่เปิดได้ระบุวัดดาวดึงษาราม ชุมชนวัดดาวดึงษาราม และบางยี่ขันในขอบเขตกว้างกว่า แต่ไม่มีแหล่งใดนิยาม “บางยี่ขัน-ใต้” เป็นหน่วยทางการหรือจุดหมายเดียวกัน",
+      "publicWording": "แหล่งสาธารณะและสถาบันที่เปิดได้ระบุวัดดาวดึงษาราม ชุมชนวัดดาวดึงษาราม และบางยี่ขันในขอบเขตกว้างกว่า แต่ไม่มีแหล่งใดนิยาม “บางยี่ขัน-ใต้” เป็นหน่วยทางการหรือจุดหมายเดียวกัน",
+      "claimType": "entity_resolution_gap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "south-src-sac-watdao",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community name/scope"
+        },
+        {
+          "sourceId": "south-src-sac-bangyikhan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "wider place name"
+        },
+        {
+          "sourceId": "south-src-bma",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated official community name"
+        },
+        {
+          "sourceId": "south-src-dra",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "temple identity"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "cross_source_naming_scope",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "research conclusion about opened sources; not proof that no local usage exists",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "south-claim-watdao-address",
+      "atomicClaim": "เว็บไซต์สำนักเรียนวัดดาวดึงษารามระบุที่อยู่วัดในแขวงบางยี่ขัน เขตบางพลัด และแยกเนื้อหาเรื่องวัด สำนักเรียน โบราณสถาน และจิตรกรรมออกจากกัน",
+      "publicWording": "เว็บไซต์สำนักเรียนวัดดาวดึงษารามระบุที่อยู่วัดในแขวงบางยี่ขัน เขตบางพลัด และแยกเนื้อหาเรื่องวัด สำนักเรียน โบราณสถาน และจิตรกรรมออกจากกัน",
+      "claimType": "institutional_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "south-src-watdao",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "navigation and footer address"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "temple_and_school_institution",
+      "freshnessStatus": "dated_site_content",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "institutional identity/content scope; no opening promise",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "south-claim-community-records",
+      "atomicClaim": "ศมส. และกรุงเทพมหานครมีระเบียนชุมชนวัดดาวดึงษาราม แต่ระเบียนกรุงเทพมหานครที่เปิดได้มีกรอบข้อมูลล่าสุด พ.ศ. 2561",
+      "publicWording": "ศมส. และกรุงเทพมหานครมีระเบียนชุมชนวัดดาวดึงษาราม แต่ระเบียนกรุงเทพมหานครที่เปิดได้มีกรอบข้อมูลล่าสุด พ.ศ. 2561",
+      "claimType": "dated_community_record",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "south-src-sac-watdao",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community record"
+        },
+        {
+          "sourceId": "south-src-bma",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2018 record fields"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "documented_wat_daowadueng_community",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated record existence, not current legal extent",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "south-claim-temple",
+      "atomicClaim": "กรมการศาสนาระบุวัดดาวดึงษารามเป็นสถาบันศาสนา แต่ระเบียนนั้นไม่ได้กำหนดพื้นที่ “ใต้” รอบวัด",
+      "publicWording": "กรมการศาสนาระบุวัดดาวดึงษารามเป็นสถาบันศาสนา แต่ระเบียนนั้นไม่ได้กำหนดพื้นที่ “ใต้” รอบวัด",
+      "claimType": "institution_identity_scope_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "south-src-dra",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "temple record"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "temple_institution",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "temple identity only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "south-claim-event",
+      "atomicClaim": "โครงการ Hidden Temple ของ CEA เป็นกิจกรรมตามวันที่ในเดือนธันวาคม พ.ศ. 2565 และใช้บริบทบางยี่ขันกว้างกว่าชื่อที่กำลังตรวจ",
+      "publicWording": "โครงการ Hidden Temple ของ CEA เป็นกิจกรรมตามวันที่ในเดือนธันวาคม พ.ศ. 2565 และใช้บริบทบางยี่ขันกว้างกว่าชื่อที่กำลังตรวจ",
+      "claimType": "dated_event_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "south-src-cea",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "programme date and geography"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2022_event_route",
+      "freshnessStatus": "expired_event",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated event only; not current or exact-cell definition",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "south-claim-news",
+      "atomicClaim": "ข่าว Thai PBS พ.ศ. 2560 กล่าวถึงเหตุการณ์หนึ่งที่วัดดาวดึงษารามในปีนั้น และไม่ได้บอกสภาพปัจจุบันของวัดหรือพื้นที่รอบข้าง",
+      "publicWording": "ข่าว Thai PBS พ.ศ. 2560 กล่าวถึงเหตุการณ์หนึ่งที่วัดดาวดึงษารามในปีนั้น และไม่ได้บอกสภาพปัจจุบันของวัดหรือพื้นที่รอบข้าง",
+      "claimType": "dated_news_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "south-src-thaipbs",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2017 report"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_temple_event",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated event identity only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

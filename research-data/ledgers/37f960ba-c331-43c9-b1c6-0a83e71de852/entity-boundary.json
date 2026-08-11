@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "37f960ba-c331-43c9-b1c6-0a83e71de852",
+  "locale": {
+    "rank": 57,
+    "slug": "sam-ray",
+    "preferredNameTh": "สำเหร่",
+    "preferredNameEn": "Sam Ray"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สำเหร่",
+    "preferredNameEn": "Sam Ray",
+    "aliases": [
+      "สำเหร่",
+      "แขวงสำเหร่",
+      "ตลาดสำเหร่",
+      "Samre",
+      "Sam Ray"
+    ],
+    "semanticFeature": "CityWiki reference segment around the Samre Market frontage, Taksin Road and Soi 19, with separately named community and post-office references",
+    "sameNameConfusions": [
+      "สำเหร่ is an official khwaeng name, while market, community, post-office, and wider everyday uses of the same word do not share one boundary.",
+      "The CityWiki polygon covers a research segment and must not be presented as the full legal khwaeng."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "sam-src-bma-khwaeng",
+      "sam-src-bma-communities",
+      "sam-src-citylaw",
+      "sam-src-thailandpost-stations"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:37f960ba-c331-43c9-b1c6-0a83e71de852",
+    "geometryPath": "../../boundaries/37f960ba-c331-43c9-b1c6-0a83e71de852.geojson",
+    "geometrySha256": "a99aa76aa64662366a6168e838c996fe608f11d8b797ad7d758b05569cdddb17",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.47867,
+      13.701838,
+      100.497358,
+      13.718349
+    ],
+    "bboxWSEN": [
+      100.47867,
+      13.701838,
+      100.497358,
+      13.718349
+    ],
+    "centroid": {
+      "lon": 100.488487,
+      "lat": 13.710762,
+      "inside": false
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference polygon is not the legal boundary of แขวงสำเหร่.",
+    "Market, post-office, community, and administrative uses of the name are not interchangeable.",
+    "Reference-coordinate hypotheses require named-threshold verification before they can count as supported candidates."
+  ]
+}

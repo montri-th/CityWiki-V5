@@ -1,0 +1,672 @@
+{
+  "locale": {
+    "localeId": "74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+    "rank": 67,
+    "slug": "charoen-nakorn",
+    "name": {
+      "th": "เจริญนคร",
+      "en": "Charoen Nakorn"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "cnk-cand-g1-approach",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-g1-approach)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bts-gold",
+        "cnk-src-thanakom-gold"
+      ],
+      "coordinates": {
+        "lat": 13.7198,
+        "lon": 100.506,
+        "source": "operator corridor plus contained reference point; exact entrance pending",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 102,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "exact entrance and step-free route pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-senafest",
+      "name": "Sena Fest",
+      "candidateClass": "public_meeting_anchor",
+      "basket": "orientation",
+      "sourceIds": [
+        "cnk-src-senafest"
+      ],
+      "coordinates": {
+        "lat": 13.71917,
+        "lon": 100.5075,
+        "source": "owner location plus place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 135.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "tenant operations and access pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-soi17-19",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-soi17-19)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-wongnai-fivebai"
+      ],
+      "coordinates": {
+        "lat": 13.718701,
+        "lon": 100.502038,
+        "source": "single dated review names the 17/19 area; coordinate is a research vicinity only, not a storefront",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 253.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "owner, storefront, entrance, and current operation unresolved",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-soi48",
+      "name": "ปากซอยเจริญนคร 48",
+      "candidateClass": "civic_soi_edge",
+      "basket": "civic_work",
+      "sourceIds": [
+        "cnk-src-bma-soi48",
+        "cnk-src-bma-moto"
+      ],
+      "coordinates": {
+        "lat": 13.713939,
+        "lon": 100.505037,
+        "source": "official works/stand relationship plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 240.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "current works and stand pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-wat-suttharam-edge",
+      "name": "ขอบสาธารณะวัดสุทธาราม",
+      "candidateClass": "worship_edge",
+      "basket": "worship",
+      "sourceIds": [
+        "cnk-src-mapcarta-wat"
+      ],
+      "coordinates": {
+        "lat": 13.71257,
+        "lon": 100.4938,
+        "source": "mapped temple point near polygon edge",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 38.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "worship access and boundary edge pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-road-mid",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-road-mid)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bts-gold"
+      ],
+      "coordinates": {
+        "lat": 13.71632,
+        "lon": 100.505037,
+        "source": "contained reference point on corridor",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 417.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "surface and crossing pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-soi17",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-soi17)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-wongnai-fivebai"
+      ],
+      "coordinates": {
+        "lat": 13.718701,
+        "lon": 100.502038,
+        "source": "dated UGC relationship plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 253.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "owner confirmation pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-moto48",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-moto48)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "coordinates": {
+        "lat": 13.713939,
+        "lon": 100.502038,
+        "source": "dated registry plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 467.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "availability/fare unknown",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-moto60",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-moto60)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "coordinates": {
+        "lat": 13.709176,
+        "lon": 100.499039,
+        "source": "dated registry plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 182.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "may sit outside public loop",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-rail-counter",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-rail-counter)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bts-gold"
+      ],
+      "coordinates": {
+        "lat": 13.718701,
+        "lon": 100.508036,
+        "source": "contained corridor point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 172.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "disruption/access unknown",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-community-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-community-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-thaipbs"
+      ],
+      "coordinates": {
+        "lat": 13.711557,
+        "lon": 100.499039,
+        "source": "broad editorial context plus contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 412.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "local review pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "cnk-cand-south-return",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (cnk-cand-south-return)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "coordinates": {
+        "lat": 13.709176,
+        "lon": 100.502038,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 35.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not field-timed",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "cnk-cand-g1-approach",
+      "name": "แนวเข้าสถานีกรุงธนบุรี G1",
+      "candidateClass": "rail_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "cnk-src-bts-gold",
+        "cnk-src-thanakom-gold"
+      ],
+      "lat": 13.7198,
+      "lon": 100.506,
+      "coordinateSource": "operator corridor plus contained reference point; exact entrance pending",
+      "selected": false,
+      "storyUse": "begin where rail meets the road segment",
+      "visitorUse": "live service and exit check",
+      "risks": [
+        "exact entrance and step-free route pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-senafest",
+      "name": "Sena Fest",
+      "candidateClass": "public_meeting_anchor",
+      "basket": "orientation",
+      "sourceIds": [
+        "cnk-src-senafest"
+      ],
+      "lat": 13.71917,
+      "lon": 100.5075,
+      "coordinateSource": "owner location plus place-point cross-check",
+      "selected": false,
+      "storyUse": "shift from arrival to everyday road orientation",
+      "visitorUse": "meeting and rest option after live check",
+      "risks": [
+        "tenant operations and access pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-soi17-19",
+      "name": "พื้นที่เจริญนคร 17/19 ที่รีวิวกล่าวถึง",
+      "candidateClass": "unresolved_merchant_signal",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "cnk-src-wongnai-fivebai"
+      ],
+      "lat": 13.718701,
+      "lon": 100.502038,
+      "coordinateSource": "single dated review names the 17/19 area; coordinate is a research vicinity only, not a storefront",
+      "selected": false,
+      "storyUse": "verify the reported relocation without turning it into a route stop",
+      "visitorUse": "research only; do not route",
+      "risks": [
+        "owner, storefront, entrance, and current operation unresolved"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-soi48",
+      "name": "ปากซอยเจริญนคร 48",
+      "candidateClass": "civic_soi_edge",
+      "basket": "civic_work",
+      "sourceIds": [
+        "cnk-src-bma-soi48",
+        "cnk-src-bma-moto"
+      ],
+      "lat": 13.713939,
+      "lon": 100.505037,
+      "coordinateSource": "official works/stand relationship plus contained point",
+      "selected": false,
+      "storyUse": "show a numbered soi as civic and last-mile infrastructure",
+      "visitorUse": "public edge only",
+      "risks": [
+        "current works and stand pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-wat-suttharam-edge",
+      "name": "ขอบสาธารณะวัดสุทธาราม",
+      "candidateClass": "worship_edge",
+      "basket": "worship",
+      "sourceIds": [
+        "cnk-src-mapcarta-wat"
+      ],
+      "lat": 13.71257,
+      "lon": 100.4938,
+      "coordinateSource": "mapped temple point near polygon edge",
+      "selected": false,
+      "storyUse": "end at an institutional edge rather than a private lane",
+      "visitorUse": "exterior only",
+      "risks": [
+        "worship access and boundary edge pending"
+      ],
+      "spilloverAllowed": true,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-road-mid",
+      "name": "แนวถนนเจริญนครช่วงกลาง segment",
+      "candidateClass": "road_segment",
+      "basket": "mobility",
+      "sourceIds": [
+        "cnk-src-bts-gold"
+      ],
+      "lat": 13.71632,
+      "lon": 100.505037,
+      "coordinateSource": "contained reference point on corridor",
+      "selected": false,
+      "storyUse": "test sidewalk continuity",
+      "visitorUse": "field check",
+      "risks": [
+        "surface and crossing pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-soi17",
+      "name": "แนวเจริญนคร 17/19",
+      "candidateClass": "merchant_signal",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "cnk-src-wongnai-fivebai"
+      ],
+      "lat": 13.718701,
+      "lon": 100.502038,
+      "coordinateSource": "dated UGC relationship plus contained point",
+      "selected": false,
+      "storyUse": "verify relocation without promising it",
+      "visitorUse": "research-only live check",
+      "risks": [
+        "owner confirmation pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-moto48",
+      "name": "แนวตรวจรายการจุดรอรถจักรยานยนต์ “เจริญนคร 48” ตามบัญชีปี 2567",
+      "candidateClass": "last_mile_check",
+      "basket": "return",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "lat": 13.713939,
+      "lon": 100.502038,
+      "coordinateSource": "dated registry plus contained point",
+      "selected": false,
+      "storyUse": "test return options",
+      "visitorUse": "same-day check",
+      "risks": [
+        "availability/fare unknown"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-moto60",
+      "name": "แนวตรวจรายการจุดรอรถจักรยานยนต์ “เจริญนคร 60” ตามบัญชีปี 2567",
+      "candidateClass": "last_mile_check",
+      "basket": "return",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "lat": 13.709176,
+      "lon": 100.499039,
+      "coordinateSource": "dated registry plus contained point",
+      "selected": false,
+      "storyUse": "counter-check a second last-mile point",
+      "visitorUse": "research only",
+      "risks": [
+        "may sit outside public loop"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-rail-counter",
+      "name": "จุดตรวจบริการสายสีทอง",
+      "candidateClass": "operator_live_check",
+      "basket": "time",
+      "sourceIds": [
+        "cnk-src-bts-gold"
+      ],
+      "lat": 13.718701,
+      "lon": 100.508036,
+      "coordinateSource": "contained corridor point",
+      "selected": false,
+      "storyUse": "separate opening history from today",
+      "visitorUse": "live check",
+      "risks": [
+        "disruption/access unknown"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-community-edge",
+      "name": "ขอบสาธารณะก่อนแนวชุมชน",
+      "candidateClass": "community_threshold",
+      "basket": "community",
+      "sourceIds": [
+        "cnk-src-thaipbs"
+      ],
+      "lat": 13.711557,
+      "lon": 100.499039,
+      "coordinateSource": "broad editorial context plus contained reference point",
+      "selected": false,
+      "storyUse": "keep change context from becoming residential tourism",
+      "visitorUse": "turnaround cue",
+      "risks": [
+        "local review pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "cnk-cand-south-return",
+      "name": "จุดกลับช่วงใต้ของ segment",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "cnk-src-bma-moto"
+      ],
+      "lat": 13.709176,
+      "lon": 100.502038,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "preserve an exit without extending the story",
+      "visitorUse": "return",
+      "risks": [
+        "not field-timed"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/74c1b8a4-c80b-426e-b868-02e646dcbbd9/candidate-ledger.json"
+  }
+}

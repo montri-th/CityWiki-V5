@@ -1,0 +1,462 @@
+{
+  "locale": {
+    "localeId": "9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+    "rank": 92,
+    "slug": "ladprao-48",
+    "name": {
+      "th": "ลาดพร้าว 48",
+      "en": "Ladprao 48"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "lad-cand-main-spine",
+      "name": "แนวซอยลาดพร้าว 48",
+      "candidateClass": "unresolved_name_spine",
+      "basket": "network",
+      "sourceIds": [
+        "lad-src-election",
+        "lad-src-motorbike",
+        "lad-src-pumps",
+        "lad-src-school",
+        "lad-src-eia"
+      ],
+      "coordinates": {
+        "lat": 13.79791,
+        "lon": 100.58121,
+        "source": "supplied polygon-guided research point; not a verified road centreline",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity-resolution hypothesis from multiple named-address records",
+      "visitorUse": "no route recommendation before field survey",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 164,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-pibul",
+      "name": "แนวพิบูลอุปถัมภ์",
+      "candidateClass": "owner_address_connection",
+      "basket": "network",
+      "sourceIds": [
+        "lad-src-school"
+      ],
+      "coordinates": {
+        "lat": 13.79576,
+        "lon": 100.58631,
+        "source": "school-owner address and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show two owner-listed address systems for one institution",
+      "visitorUse": "research relationship only; no route claim",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 228.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-school",
+      "name": "โรงเรียนอนุบาลสามภาษาบ้านต้นไม้",
+      "candidateClass": "active_school",
+      "basket": "ordinary_institution",
+      "sourceIds": [
+        "lad-src-school",
+        "lad-src-election"
+      ],
+      "coordinates": {
+        "lat": 13.792298,
+        "lon": 100.583961,
+        "source": "owner address and exact coordinate from institutional directory cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove ordinary institutional use",
+      "visitorUse": "not a visitor stop; child privacy and school access have priority",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 231.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-motorbike",
+      "name": "จุดรถจักรยานยนต์ซอยสิทธิชน",
+      "candidateClass": "dated_service_point",
+      "basket": "mobility",
+      "sourceIds": [
+        "lad-src-motorbike"
+      ],
+      "coordinates": {
+        "lat": 13.79818,
+        "lon": 100.58361,
+        "source": "official waiting-point name and map lead; exact curb needs field confirmation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mobility research lead",
+      "visitorUse": "do not promise current service, fare or hours",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 318.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-pump",
+      "name": "จุดระบบสูบน้ำแยก 22",
+      "candidateClass": "infrastructure_point",
+      "basket": "drainage",
+      "sourceIds": [
+        "lad-src-pumps"
+      ],
+      "coordinates": {
+        "lat": 13.80231,
+        "lon": 100.58564,
+        "source": "live system name and map lead; exact asset geometry needs field/agency confirmation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "infrastructure research lead",
+      "visitorUse": "not a destination or safety promise",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 63,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-eia",
+      "name": "โครงการ Groove Scape 48 แยก 8-1",
+      "candidateClass": "single_property_record",
+      "basket": "built_form",
+      "sourceIds": [
+        "lad-src-eia"
+      ],
+      "coordinates": {
+        "lat": 13.79877,
+        "lon": 100.58492,
+        "source": "official EIA address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "demonstrate single-project grain",
+      "visitorUse": "not a visitor stop or public-access claim",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 433.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-branch7",
+      "name": "กิจการตัวอย่างที่ใช้ชื่อแยก 7",
+      "candidateClass": "stale_platform_listing",
+      "basket": "business_discovery",
+      "sourceIds": [
+        "lad-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.79361,
+        "lon": 100.58487,
+        "source": "platform address and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "discovery_only",
+      "publishable": false,
+      "storyUse": "address-naming evidence only",
+      "visitorUse": "not usable as a current food recommendation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 56.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "lad-cand-branch16",
+      "name": "แยก 16 ในข่าวเหตุการณ์ พ.ศ. 2567",
+      "candidateClass": "expired_incident_layer",
+      "basket": "temporary_time",
+      "sourceIds": [
+        "lad-src-news"
+      ],
+      "coordinates": {
+        "lat": 13.80094,
+        "lon": 100.58672,
+        "source": "dated news place description and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show network alternatives under one past disruption",
+      "visitorUse": "historical event only; not current danger or detour",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:9a33a462-7ec6-427a-b5b4-ffc7517112b8",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 220.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "lad-cand-main-spine",
+      "name": "แนวซอยลาดพร้าว 48",
+      "candidateClass": "unresolved_name_spine",
+      "basket": "network",
+      "sourceIds": [
+        "lad-src-election",
+        "lad-src-motorbike",
+        "lad-src-pumps",
+        "lad-src-school",
+        "lad-src-eia"
+      ],
+      "coordinates": {
+        "lat": 13.79791,
+        "lon": 100.58121,
+        "source": "supplied polygon-guided research point; not a verified road centreline",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity-resolution hypothesis from multiple named-address records",
+      "visitorUse": "no route recommendation before field survey",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-pibul",
+      "name": "แนวพิบูลอุปถัมภ์",
+      "candidateClass": "owner_address_connection",
+      "basket": "network",
+      "sourceIds": [
+        "lad-src-school"
+      ],
+      "coordinates": {
+        "lat": 13.79576,
+        "lon": 100.58631,
+        "source": "school-owner address and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show two owner-listed address systems for one institution",
+      "visitorUse": "research relationship only; no route claim",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-school",
+      "name": "โรงเรียนอนุบาลสามภาษาบ้านต้นไม้",
+      "candidateClass": "active_school",
+      "basket": "ordinary_institution",
+      "sourceIds": [
+        "lad-src-school",
+        "lad-src-election"
+      ],
+      "coordinates": {
+        "lat": 13.792298,
+        "lon": 100.583961,
+        "source": "owner address and exact coordinate from institutional directory cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove ordinary institutional use",
+      "visitorUse": "not a visitor stop; child privacy and school access have priority",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-motorbike",
+      "name": "จุดรถจักรยานยนต์ซอยสิทธิชน",
+      "candidateClass": "dated_service_point",
+      "basket": "mobility",
+      "sourceIds": [
+        "lad-src-motorbike"
+      ],
+      "coordinates": {
+        "lat": 13.79818,
+        "lon": 100.58361,
+        "source": "official waiting-point name and map lead; exact curb needs field confirmation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mobility research lead",
+      "visitorUse": "do not promise current service, fare or hours",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-pump",
+      "name": "จุดระบบสูบน้ำแยก 22",
+      "candidateClass": "infrastructure_point",
+      "basket": "drainage",
+      "sourceIds": [
+        "lad-src-pumps"
+      ],
+      "coordinates": {
+        "lat": 13.80231,
+        "lon": 100.58564,
+        "source": "live system name and map lead; exact asset geometry needs field/agency confirmation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "infrastructure research lead",
+      "visitorUse": "not a destination or safety promise",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-eia",
+      "name": "โครงการ Groove Scape 48 แยก 8-1",
+      "candidateClass": "single_property_record",
+      "basket": "built_form",
+      "sourceIds": [
+        "lad-src-eia"
+      ],
+      "coordinates": {
+        "lat": 13.79877,
+        "lon": 100.58492,
+        "source": "official EIA address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "demonstrate single-project grain",
+      "visitorUse": "not a visitor stop or public-access claim",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-branch7",
+      "name": "กิจการตัวอย่างที่ใช้ชื่อแยก 7",
+      "candidateClass": "stale_platform_listing",
+      "basket": "business_discovery",
+      "sourceIds": [
+        "lad-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.79361,
+        "lon": 100.58487,
+        "source": "platform address and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "discovery_only",
+      "publishable": false,
+      "storyUse": "address-naming evidence only",
+      "visitorUse": "not usable as a current food recommendation",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "lad-cand-branch16",
+      "name": "แยก 16 ในข่าวเหตุการณ์ พ.ศ. 2567",
+      "candidateClass": "expired_incident_layer",
+      "basket": "temporary_time",
+      "sourceIds": [
+        "lad-src-news"
+      ],
+      "coordinates": {
+        "lat": 13.80094,
+        "lon": 100.58672,
+        "source": "dated news place description and map lead",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show network alternatives under one past disruption",
+      "visitorUse": "historical event only; not current danger or detour",
+      "risks": [],
+      "spilloverAllowed": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/9a33a462-7ec6-427a-b5b4-ffc7517112b8/candidate-ledger.json"
+  }
+}

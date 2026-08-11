@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+  "locale": {
+    "rank": 55,
+    "slug": "krung-thep-aphiwat-central-terminal",
+    "preferredNameTh": "สถานีกลางกรุงเทพอภิวัฒน์",
+    "preferredNameEn": "Krung Thep Aphiwat Central Terminal"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สถานีกลางกรุงเทพอภิวัฒน์",
+    "preferredNameEn": "Krung Thep Aphiwat Central Terminal",
+    "aliases": [
+      "สถานีกลางกรุงเทพอภิวัฒน์",
+      "กรุงเทพอภิวัฒน์",
+      "สถานีกลางบางซื่อ",
+      "Bang Sue Grand Station",
+      "Krung Thep Aphiwat Central Terminal"
+    ],
+    "semanticFeature": "the intercity and suburban rail terminal plus its immediate Red Line and MRT transfer interfaces inside the supplied reference boundary",
+    "sameNameConfusions": [
+      "MRT Bang Sue (BL11), the Red Line station, Bang Sue Junction and the intercity terminal are connected but operationally distinct.",
+      "The former name Bang Sue Grand Station remains common in older sources and map labels."
+    ],
+    "status": "resolved_transport_complex_with_operational_layers",
+    "evidenceSourceIds": [
+      "kta-src-srt-faq",
+      "kta-src-srtet-current",
+      "kta-src-mrta-blue",
+      "kta-src-bem-bl11"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:b17d05e7-dc90-4d19-8764-66d667308ae4",
+    "geometryPath": "../../boundaries/b17d05e7-dc90-4d19-8764-66d667308ae4.geojson",
+    "geometrySha256": "9f5f4970f4668ea9162a664011f36500727ca4dd55b8a4f0471069f847fa32d2",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.537399,
+      13.797388,
+      100.558372,
+      13.825122
+    ],
+    "bboxWSEN": [
+      100.537399,
+      13.797388,
+      100.558372,
+      13.825122
+    ],
+    "centroid": {
+      "lon": 100.547147,
+      "lat": 13.809735,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Reference polygon groups connected transport interfaces but does not make them one operator or one fare system.",
+    "Bang Sue Junction and former station names create same-name confusion.",
+    "No continuous step-free transfer route has been verified."
+  ]
+}

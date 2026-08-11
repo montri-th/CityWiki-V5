@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+  "conflicts": [
+    {
+      "conflictId": "gp-conflict-time-fields",
+      "topic": "visitor hours, ticket-sales cut-off and site closure",
+      "positions": [
+        {
+          "sourceIds": [
+            "gp-src-faq",
+            "gp-src-practical"
+          ],
+          "statement": "Official body/footer/ticket fields include 08:30–15:30, 08:30–16:30 and ticket sales until 15:30."
+        },
+        {
+          "sourceIds": [
+            "gp-src-tourist-police"
+          ],
+          "statement": "Dated 19 February 2026 notice summary states general visiting 08:30–15:30 under its context."
+        }
+      ],
+      "resolution": "Keep fields and source dates separate, withhold last-entry promise and require current official check.",
+      "status": "open_live_recheck_required"
+    },
+    {
+      "conflictId": "gp-conflict-visitor-purpose",
+      "topic": "normal admission versus mourning/ceremonial access",
+      "positions": [
+        {
+          "sourceIds": [
+            "gp-src-tourist-police",
+            "gp-src-prd-reopen"
+          ],
+          "statement": "Authorities specify separate purpose, time and dress regimes."
+        }
+      ],
+      "resolution": "Never merge the regimes; keep each statement adjacent to its purpose/date.",
+      "status": "resolved_by_purpose_and_date"
+    },
+    {
+      "conflictId": "gp-conflict-crowd",
+      "topic": "subjective heat/crowd experience versus universal condition",
+      "positions": [
+        {
+          "sourceIds": [
+            "gp-src-tripadvisor"
+          ],
+          "statement": "One February 2026 visitor reports heat, heavy crowds and queues."
+        },
+        {
+          "sourceIds": [
+            "gp-src-reddit-positive",
+            "gp-src-reddit-compare"
+          ],
+          "statement": "Other individual opinions differ on value and alternatives."
+        }
+      ],
+      "resolution": "Use only as attributed preparedness/trade-off signals; make no universal crowd or value claim.",
+      "status": "resolved_by_attribution"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "573e5a01-6b63-4ef5-970d-2b52964764d4",
+  "candidates": [
+    {
+      "candidateId": "kao-cand-former-zoo",
+      "name": "พื้นที่สวนสัตว์ดุสิตเดิม",
+      "candidateClass": "unresolved_current_site",
+      "basket": "entity_core",
+      "sourceIds": [
+        "kao-src-zpo-history",
+        "kao-src-commons-category"
+      ],
+      "coordinates": {
+        "lat": 13.77183,
+        "lon": 100.51671,
+        "source": "historic category coordinate and reference-polygon cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "historic core whose current identity/access is unresolved",
+      "visitorUse": "no visit recommendation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 283,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-khao-din-wana",
+      "name": "เขาดินวนาในประวัติของผู้ดำเนินการสวนสัตว์",
+      "candidateClass": "historic_semantic_layer",
+      "basket": "history",
+      "sourceIds": [
+        "kao-src-zpo-history"
+      ],
+      "coordinates": {
+        "lat": 13.77155,
+        "lon": 100.5161,
+        "source": "owner history and polygon-guided point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate the 1895 garden origin from the later zoo institution",
+      "visitorUse": "historical context only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 339.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-closure-layer",
+      "name": "ชั้นเวลาการปิดสวนสัตว์เดิม",
+      "candidateClass": "dated_closure_layer",
+      "basket": "closure",
+      "sourceIds": [
+        "kao-src-commons-category"
+      ],
+      "coordinates": {
+        "lat": 13.77183,
+        "lon": 100.51671,
+        "source": "former-zoo category point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prevent present-tense visitor claims",
+      "visitorUse": "no visit recommendation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 283,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-current-landuse",
+      "name": "สถานะการใช้พื้นที่ปัจจุบันที่ต้องยืนยัน",
+      "candidateClass": "authority_resolution_task",
+      "basket": "current_land_use",
+      "sourceIds": [
+        "kao-src-googlemaps",
+        "kao-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.77145,
+        "lon": 100.5171,
+        "source": "former-site search cluster; authority source missing",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "conflict_signal",
+      "publishable": false,
+      "storyUse": "gap, not a fact",
+      "visitorUse": "do not route",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 303.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-public-access",
+      "name": "สถานะการเข้าถึงสาธารณะที่ต้องยืนยัน",
+      "candidateClass": "authority_resolution_task",
+      "basket": "access",
+      "sourceIds": [
+        "kao-src-googlemaps",
+        "kao-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.77092,
+        "lon": 100.51655,
+        "source": "former-site search cluster; entrance status unresolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "conflict_signal",
+      "publishable": false,
+      "storyUse": "gap, not a fact",
+      "visitorUse": "do not route",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 381.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-stale-listing",
+      "name": "รายการ Wongnai ที่แสดงสถานะขัดกับปีรีวิว",
+      "candidateClass": "stale_platform_signal",
+      "basket": "conflict",
+      "sourceIds": [
+        "kao-src-wongnai",
+        "kao-src-commons-category"
+      ],
+      "coordinates": {
+        "lat": 13.77183,
+        "lon": 100.51671,
+        "source": "same former-site listing point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "conflict_signal",
+      "publishable": false,
+      "storyUse": "demonstrate why platform banners cannot govern opening state",
+      "visitorUse": "never use as current status",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 283,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-historic-media",
+      "name": "ภาพสวนสัตว์ดุสิตปี 2007",
+      "candidateClass": "historic_media",
+      "basket": "media",
+      "sourceIds": [
+        "kao-src-commons-file"
+      ],
+      "coordinates": {
+        "lat": 13.77183,
+        "lon": 100.51671,
+        "source": "file/category place match",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "historic depiction only",
+      "visitorUse": "not a current access cue",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 283,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "kao-cand-khlong6",
+      "name": "โครงการสวนสัตว์ใหม่คลอง 6 ปทุมธานี",
+      "candidateClass": "outside_same_story_entity",
+      "basket": "same_name_resolution",
+      "sourceIds": [
+        "kao-src-prd-newzoo-2024",
+        "kao-src-prd-progress-2025"
+      ],
+      "coordinates": {
+        "lat": 14.045,
+        "lon": 100.758,
+        "source": "official project geography; deliberately outside Bangkok boundary",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "contrast in text only, never a Bangkok route anchor",
+      "visitorUse": "separate project; no opening promise",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:573e5a01-6b63-4ef5-970d-2b52964764d4",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 39470.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "entity_core",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "history",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "closure",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "current_land_use",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "access",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "conflict",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "media",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "same_name_resolution",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

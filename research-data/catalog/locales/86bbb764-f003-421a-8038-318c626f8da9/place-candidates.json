@@ -1,0 +1,674 @@
+{
+  "locale": {
+    "localeId": "86bbb764-f003-421a-8038-318c626f8da9",
+    "rank": 78,
+    "slug": "bang-chak-north",
+    "name": {
+      "th": "บางจาก-เหนือ",
+      "en": "Bang Chak-North"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "bcn-cand-station",
+      "name": "BTS บางจาก E10",
+      "candidateClass": "rail_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "bcn-src-bma-station",
+        "bcn-src-wikidata-station"
+      ],
+      "coordinates": {
+        "lat": 13.69676,
+        "lon": 100.60556,
+        "source": "official station-area activity plus Wikidata point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 400.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "exit and step-free continuity pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-square",
+      "name": "Bang Chak Square",
+      "candidateClass": "market_orientation",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "bcn-src-mapcarta-square"
+      ],
+      "coordinates": {
+        "lat": 13.6968,
+        "lon": 100.60557,
+        "source": "mapped place point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 404,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "current tenants/hours pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-suk95-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-suk95-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "coordinates": {
+        "lat": 13.698654,
+        "lon": 100.60799,
+        "source": "official event geography plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 179.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "current layout and personal outcomes unknown",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-greener-shop",
+      "name": "ร้านโครงการ Greener Bangkok ที่สุขุมวิท 95",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "bcn-src-greener-shop"
+      ],
+      "coordinates": {
+        "lat": 13.698,
+        "lon": 100.6066,
+        "source": "official address relationship plus contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 342.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "exact storefront/hours pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-replacement-direction",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-replacement-direction)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "coordinates": {
+        "lat": 13.703877,
+        "lon": 100.604695,
+        "source": "official list names a market, but this coordinate is only a research direction and not an entrance",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 218,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "exact market point, entrance, operation, and vendor presence unverified",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-station-under",
+      "name": "พื้นที่สาธารณะใต้สถานี",
+      "candidateClass": "public_realm_check",
+      "basket": "civic_work",
+      "sourceIds": [
+        "bcn-src-bma-station"
+      ],
+      "coordinates": {
+        "lat": 13.696043,
+        "lon": 100.604695,
+        "source": "dated activity plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 359.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "present condition unknown",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-suk95-turn",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-suk95-turn)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "coordinates": {
+        "lat": 13.701266,
+        "lon": 100.60799,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 55.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "field verification pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-suk93-question",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-suk93-question)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-bma-vendors",
+        "bcn-src-onab-temple"
+      ],
+      "coordinates": {
+        "lat": 13.703877,
+        "lon": 100.601399,
+        "source": "official named-road relationship plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 71,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "exact market/temple containment pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-temple-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-temple-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-onab-temple"
+      ],
+      "coordinates": {
+        "lat": 13.705,
+        "lon": 100.607,
+        "source": "official address plus approximate point near reference edge",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 40.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "may be spillover; exact entrance pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-merchant-ugc",
+      "name": "จุดร้านสุขุมวิท 95/1 สำหรับตรวจสด",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "bcn-src-wongnai-merchant"
+      ],
+      "coordinates": {
+        "lat": 13.696043,
+        "lon": 100.60799,
+        "source": "named venue relationship plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 231.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "owner confirmation pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-west-return",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-west-return)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-wikidata-station"
+      ],
+      "coordinates": {
+        "lat": 13.696043,
+        "lon": 100.598103,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 212.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "crossing pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "bcn-cand-vendor-counter",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (bcn-cand-vendor-counter)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "bcn-src-bma-vendors",
+        "bcn-src-youtube-e10"
+      ],
+      "coordinates": {
+        "lat": 13.701266,
+        "lon": 100.604695,
+        "source": "dated official action plus discovery-only countercheck point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:86bbb764-f003-421a-8038-318c626f8da9",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 370.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "dignity review required",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "bcn-cand-station",
+      "name": "BTS บางจาก E10",
+      "candidateClass": "rail_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "bcn-src-bma-station",
+        "bcn-src-wikidata-station"
+      ],
+      "lat": 13.69676,
+      "lon": 100.60556,
+      "coordinateSource": "official station-area activity plus Wikidata point",
+      "selected": false,
+      "storyUse": "begin with station-mouth public-space work",
+      "visitorUse": "live service/exit check",
+      "risks": [
+        "exit and step-free continuity pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-square",
+      "name": "Bang Chak Square",
+      "candidateClass": "market_orientation",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "bcn-src-mapcarta-square"
+      ],
+      "lat": 13.6968,
+      "lon": 100.60557,
+      "coordinateSource": "mapped place point",
+      "selected": false,
+      "storyUse": "compare concentrated retail with former pavement trade without claiming equivalence",
+      "visitorUse": "orientation only",
+      "risks": [
+        "current tenants/hours pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-suk95-edge",
+      "name": "แนวสุขุมวิท 95",
+      "candidateClass": "street_trade_edge",
+      "basket": "trade_change",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "lat": 13.698654,
+      "lon": 100.60799,
+      "coordinateSource": "official event geography plus contained point",
+      "selected": false,
+      "storyUse": "place the dated removal action on a public-street edge",
+      "visitorUse": "observe present use without searching for individuals",
+      "risks": [
+        "current layout and personal outcomes unknown"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-greener-shop",
+      "name": "ร้านโครงการ Greener Bangkok ที่สุขุมวิท 95",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "bcn-src-greener-shop"
+      ],
+      "lat": 13.698,
+      "lon": 100.6066,
+      "coordinateSource": "official address relationship plus contained reference point",
+      "selected": false,
+      "storyUse": "offer one purchase that is not a ranking",
+      "visitorUse": "live-check and buy respectfully",
+      "risks": [
+        "exact storefront/hours pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-replacement-direction",
+      "name": "ทิศตรวจ “ตลาดสุขุมวิท 93 ซอยสุขุมวิท 93 (พึ่งมี 17)”",
+      "candidateClass": "replacement_market_check",
+      "basket": "return",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "lat": 13.703877,
+      "lon": 100.604695,
+      "coordinateSource": "official list names a market, but this coordinate is only a research direction and not an entrance",
+      "selected": false,
+      "storyUse": "separate the designated option from actual livelihood outcomes without routing to it",
+      "visitorUse": "research only; do not route",
+      "risks": [
+        "exact market point, entrance, operation, and vendor presence unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-station-under",
+      "name": "พื้นที่สาธารณะใต้สถานี",
+      "candidateClass": "public_realm_check",
+      "basket": "civic_work",
+      "sourceIds": [
+        "bcn-src-bma-station"
+      ],
+      "lat": 13.696043,
+      "lon": 100.604695,
+      "coordinateSource": "dated activity plus contained point",
+      "selected": false,
+      "storyUse": "check current clear width",
+      "visitorUse": "field check",
+      "risks": [
+        "present condition unknown"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-suk95-turn",
+      "name": "จุดกลับในสุขุมวิท 95",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "bcn-src-bma-vendors"
+      ],
+      "lat": 13.701266,
+      "lon": 100.60799,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "avoid pushing into residential lanes",
+      "visitorUse": "return cue",
+      "risks": [
+        "field verification pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-suk93-question",
+      "name": "แนวสุขุมวิท 93 สำหรับตรวจตลาดทดแทน",
+      "candidateClass": "replacement_market_check",
+      "basket": "trade_change",
+      "sourceIds": [
+        "bcn-src-bma-vendors",
+        "bcn-src-onab-temple"
+      ],
+      "lat": 13.703877,
+      "lon": 100.601399,
+      "coordinateSource": "official named-road relationship plus contained point",
+      "selected": false,
+      "storyUse": "test designated-market wording",
+      "visitorUse": "research only",
+      "risks": [
+        "exact market/temple containment pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-temple-edge",
+      "name": "ขอบวัดราษฎร์ศรัทธาธรรม",
+      "candidateClass": "worship_edge",
+      "basket": "worship",
+      "sourceIds": [
+        "bcn-src-onab-temple"
+      ],
+      "lat": 13.705,
+      "lon": 100.607,
+      "coordinateSource": "official address plus approximate point near reference edge",
+      "selected": false,
+      "storyUse": "institutional counter-check",
+      "visitorUse": "not public until contained/access verified",
+      "risks": [
+        "may be spillover; exact entrance pending"
+      ],
+      "spilloverAllowed": true,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-merchant-ugc",
+      "name": "จุดร้านสุขุมวิท 95/1 สำหรับตรวจสด",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "bcn-src-wongnai-merchant"
+      ],
+      "lat": 13.696043,
+      "lon": 100.60799,
+      "coordinateSource": "named venue relationship plus contained point",
+      "selected": false,
+      "storyUse": "test current merchant activity without ranking",
+      "visitorUse": "optional",
+      "risks": [
+        "owner confirmation pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-west-return",
+      "name": "ทางกลับฝั่งตะวันตกของ segment",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "bcn-src-wikidata-station"
+      ],
+      "lat": 13.696043,
+      "lon": 100.598103,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "preserve station return",
+      "visitorUse": "return",
+      "risks": [
+        "crossing pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "bcn-cand-vendor-counter",
+      "name": "จุดตรวจ trade pattern อีกช่วงเวลา",
+      "candidateClass": "counter_signal",
+      "basket": "time",
+      "sourceIds": [
+        "bcn-src-bma-vendors",
+        "bcn-src-youtube-e10"
+      ],
+      "lat": 13.701266,
+      "lon": 100.604695,
+      "coordinateSource": "dated official action plus discovery-only countercheck point",
+      "selected": false,
+      "storyUse": "research present use without identifying displaced vendors",
+      "visitorUse": "research only",
+      "risks": [
+        "dignity review required"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/86bbb764-f003-421a-8038-318c626f8da9/candidate-ledger.json"
+  }
+}

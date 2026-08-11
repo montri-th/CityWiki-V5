@@ -1,0 +1,656 @@
+{
+  "locale": {
+    "localeId": "d4b7a040-2175-4948-85ee-7a312e4c43c4",
+    "rank": 29,
+    "slug": "satu-pradit",
+    "name": {
+      "th": "สาธุประดิษฐ์",
+      "en": "Sathu Pradit"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "satu-cand-north-road",
+      "name": "ขอบถนนช่วงซอย 12–รัชดาภิเษก",
+      "candidateClass": "project_field_question",
+      "basket": "access",
+      "sourceIds": [
+        "satu-src-maintenance",
+        "satu-src-sidewalk"
+      ],
+      "coordinates": {
+        "lat": 13.7011665,
+        "lon": 100.5305384,
+        "source": "named BMA project segment plus OSM road point cross-check fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 7.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "controlled-spillover research context only",
+      "visitorUse": "not in the public route",
+      "risks": [
+        "point is 7.7 m outside the reference area; surfaces and crossings unverified"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-market",
+      "name": "ขอบตลาดรุ่งเจริญ สาธุประดิษฐ์ 33",
+      "candidateClass": "working_market_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "satu-src-market-news",
+        "satu-src-thaipr",
+        "satu-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.697,
+        "lon": 100.532,
+        "source": "named address context and corridor-relative approximate place point pending field confirmation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 116.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "market evidence retained for future fieldwork only",
+      "visitorUse": "not mapped until exact public threshold is verified",
+      "risks": [
+        "approximate coordinate; current entrance, vendors and hours unverified"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-market-cart-question",
+      "name": "แนวหน้าตลาดจากรีวิวรายคน",
+      "candidateClass": "ugc_field_question",
+      "basket": "food_signal",
+      "sourceIds": [
+        "satu-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.69682,
+        "lon": 100.53185,
+        "source": "approximate frontage question only, not a vendor pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 119.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ask whether the evening cart pattern persists without seeking a person",
+      "visitorUse": "do not publish as a restaurant pin",
+      "risks": [
+        "unnamed vendor, uncertain location and current status"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-mid-road",
+      "name": "ช่วงถนนสาธุประดิษฐ์กลางแนว",
+      "candidateClass": "corridor_scale_marker",
+      "basket": "corridor",
+      "sourceIds": [
+        "satu-src-sidewalk"
+      ],
+      "coordinates": {
+        "lat": 13.6892434,
+        "lon": 100.5337741,
+        "source": "BMA segment context plus OSM road point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 828.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show why the corridor should not be forced into one continuous walk",
+      "visitorUse": "transit link only until field audit",
+      "risks": []
+    },
+    {
+      "candidateId": "satu-cand-brt",
+      "name": "สถานี BRT วัดดอกไม้",
+      "candidateClass": "public_transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "satu-src-bma-brt-2026",
+        "satu-src-brt",
+        "satu-src-brt-booklet"
+      ],
+      "coordinates": {
+        "lat": 13.6823887,
+        "lon": 100.5253772,
+        "source": "operator station-name documents plus OSM stop point cross-check fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 0.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start southern micro-loop after same-day service check",
+      "visitorUse": "arrive and plan return before walking",
+      "risks": [
+        "system operated as of 2026-07-21; exact timetable, fare, station access and same-day disruptions require live check"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-learning",
+      "name": "ศูนย์นันทนาการวัดดอกไม้",
+      "candidateClass": "working_learning_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "satu-src-learning"
+      ],
+      "coordinates": {
+        "lat": 13.683793,
+        "lon": 100.5263109,
+        "source": "BMA Learning City official Google Maps link resolved 2026-08-10 to exact place point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 186.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "treat recreation and learning as scheduled civic use",
+      "visitorUse": "enter only when operator confirms activity and access",
+      "risks": [
+        "opening, course rounds, capacity and exact accessible entrance require live check"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-wat",
+      "name": "ขอบวัดดอกไม้",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "satu-src-wikidata-wat",
+        "satu-src-learning"
+      ],
+      "coordinates": {
+        "lat": 13.6824766,
+        "lon": 100.5265372,
+        "source": "Wikidata/GNS coordinate plus BMA same-name institution address cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 85,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end southern micro-loop at a worship-first threshold",
+      "visitorUse": "exterior-first and ceremony-aware",
+      "risks": [
+        "public threshold, ceremonies, photography and current access require institution confirmation"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-canal",
+      "name": "ลานอเนกประสงค์ในร่ม ศูนย์นันทนาการวัดดอกไม้",
+      "candidateClass": "canal_relationship",
+      "basket": "ordinary_learning",
+      "sourceIds": [
+        "satu-src-learning"
+      ],
+      "coordinates": {
+        "lat": 13.683793,
+        "lon": 100.5263109,
+        "source": "same verified BMA institution place point; the source names the indoor hall but does not provide a room-level coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 186.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make the owner-listed indoor hall the small ordinary object that carries the civic-life story",
+      "visitorUse": "notice only if the centre is open and staff permit; otherwise retain it as an owner-listed detail",
+      "risks": [
+        "room-level position, opening, programme, capacity and accessible entrance require owner confirmation"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-south-road",
+      "name": "ช่วงสาธุประดิษฐ์ใกล้พระรามที่ 3",
+      "candidateClass": "project_segment_edge",
+      "basket": "access",
+      "sourceIds": [
+        "satu-src-sidewalk"
+      ],
+      "coordinates": {
+        "lat": 13.6789,
+        "lon": 100.5301,
+        "source": "BMA named segment plus road point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 65.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "bound the southern micro-loop to the official Rama III project segment",
+      "visitorUse": "turn back before an untested crossing or discontinuity",
+      "risks": [
+        "road point is not an accessibility claim; crossing and surface require observation"
+      ]
+    },
+    {
+      "candidateId": "satu-cand-soi12",
+      "name": "ปากซอยสาธุประดิษฐ์ 12",
+      "candidateClass": "project_segment_edge",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "satu-src-maintenance"
+      ],
+      "coordinates": {
+        "lat": 13.7041,
+        "lon": 100.52945,
+        "source": "BMA named segment endpoint and OSM road point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "define project scope without claiming completion",
+      "visitorUse": "field-check only",
+      "risks": []
+    },
+    {
+      "candidateId": "satu-cand-former-museum-context",
+      "name": "บริบทพิพิธภัณฑ์ท้องถิ่นที่ปิดแล้ว",
+      "candidateClass": "closed_archive_context",
+      "basket": "memory",
+      "sourceIds": [
+        "satu-src-sac-museum"
+      ],
+      "coordinates": {
+        "lat": 13.6898,
+        "lon": 100.5342,
+        "source": "corridor context point only; not former-museum location",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 819.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the archive as a question, never a destination pin",
+      "visitorUse": "no visit",
+      "risks": []
+    },
+    {
+      "candidateId": "satu-cand-corporate-edge",
+      "name": "ขอบสถาบันธุรกิจใกล้วัดดอกไม้",
+      "candidateClass": "working_corporate_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "satu-src-icc"
+      ],
+      "coordinates": {
+        "lat": 13.6819,
+        "lon": 100.5274,
+        "source": "corporate report relation and boundary-relative point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:d4b7a040-2175-4948-85ee-7a312e4c43c4",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 94.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that worship and work share a cluster without entering a workplace",
+      "visitorUse": "no visitor stop",
+      "risks": [
+        "private working premises"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "satu-cand-north-road",
+      "name": "ขอบถนนช่วงซอย 12–รัชดาภิเษก",
+      "candidateClass": "project_field_question",
+      "basket": "access",
+      "sourceIds": [
+        "satu-src-maintenance",
+        "satu-src-sidewalk"
+      ],
+      "lat": 13.7011665,
+      "lon": 100.5305384,
+      "coordinateSource": "named BMA project segment plus OSM road point cross-check fetched 2026-08-09",
+      "selected": false,
+      "storyUse": "controlled-spillover research context only",
+      "visitorUse": "not in the public route",
+      "risks": [
+        "point is 7.7 m outside the reference area; surfaces and crossings unverified"
+      ],
+      "spilloverAllowed": true,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-market",
+      "name": "ขอบตลาดรุ่งเจริญ สาธุประดิษฐ์ 33",
+      "candidateClass": "working_market_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "satu-src-market-news",
+        "satu-src-thaipr",
+        "satu-src-wongnai"
+      ],
+      "lat": 13.697,
+      "lon": 100.532,
+      "coordinateSource": "named address context and corridor-relative approximate place point pending field confirmation",
+      "selected": false,
+      "storyUse": "market evidence retained for future fieldwork only",
+      "visitorUse": "not mapped until exact public threshold is verified",
+      "risks": [
+        "approximate coordinate; current entrance, vendors and hours unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-market-cart-question",
+      "name": "แนวหน้าตลาดจากรีวิวรายคน",
+      "candidateClass": "ugc_field_question",
+      "basket": "food_signal",
+      "sourceIds": [
+        "satu-src-wongnai"
+      ],
+      "lat": 13.69682,
+      "lon": 100.53185,
+      "coordinateSource": "approximate frontage question only, not a vendor pin",
+      "selected": false,
+      "storyUse": "ask whether the evening cart pattern persists without seeking a person",
+      "visitorUse": "do not publish as a restaurant pin",
+      "risks": [
+        "unnamed vendor, uncertain location and current status"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-mid-road",
+      "name": "ช่วงถนนสาธุประดิษฐ์กลางแนว",
+      "candidateClass": "corridor_scale_marker",
+      "basket": "corridor",
+      "sourceIds": [
+        "satu-src-sidewalk"
+      ],
+      "lat": 13.6892434,
+      "lon": 100.5337741,
+      "coordinateSource": "BMA segment context plus OSM road point",
+      "selected": false,
+      "storyUse": "show why the corridor should not be forced into one continuous walk",
+      "visitorUse": "transit link only until field audit",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-brt",
+      "name": "สถานี BRT วัดดอกไม้",
+      "candidateClass": "public_transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "satu-src-bma-brt-2026",
+        "satu-src-brt",
+        "satu-src-brt-booklet"
+      ],
+      "lat": 13.6823887,
+      "lon": 100.5253772,
+      "coordinateSource": "operator station-name documents plus OSM stop point cross-check fetched 2026-08-09",
+      "selected": true,
+      "storyUse": "start southern micro-loop after same-day service check",
+      "visitorUse": "arrive and plan return before walking",
+      "risks": [
+        "system operated as of 2026-07-21; exact timetable, fare, station access and same-day disruptions require live check"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-learning",
+      "name": "ศูนย์นันทนาการวัดดอกไม้",
+      "candidateClass": "working_learning_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "satu-src-learning"
+      ],
+      "lat": 13.683793,
+      "lon": 100.5263109,
+      "coordinateSource": "BMA Learning City official Google Maps link resolved 2026-08-10 to exact place point",
+      "selected": true,
+      "storyUse": "treat recreation and learning as scheduled civic use",
+      "visitorUse": "enter only when operator confirms activity and access",
+      "risks": [
+        "opening, course rounds, capacity and exact accessible entrance require live check"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-wat",
+      "name": "ขอบวัดดอกไม้",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "satu-src-wikidata-wat",
+        "satu-src-learning"
+      ],
+      "lat": 13.6824766,
+      "lon": 100.5265372,
+      "coordinateSource": "Wikidata/GNS coordinate plus BMA same-name institution address cross-check",
+      "selected": true,
+      "storyUse": "end southern micro-loop at a worship-first threshold",
+      "visitorUse": "exterior-first and ceremony-aware",
+      "risks": [
+        "public threshold, ceremonies, photography and current access require institution confirmation"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-canal",
+      "name": "ลานอเนกประสงค์ในร่ม ศูนย์นันทนาการวัดดอกไม้",
+      "candidateClass": "canal_relationship",
+      "basket": "ordinary_learning",
+      "sourceIds": [
+        "satu-src-learning"
+      ],
+      "lat": 13.683793,
+      "lon": 100.5263109,
+      "coordinateSource": "same verified BMA institution place point; the source names the indoor hall but does not provide a room-level coordinate",
+      "selected": true,
+      "storyUse": "make the owner-listed indoor hall the small ordinary object that carries the civic-life story",
+      "visitorUse": "notice only if the centre is open and staff permit; otherwise retain it as an owner-listed detail",
+      "risks": [
+        "room-level position, opening, programme, capacity and accessible entrance require owner confirmation"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-south-road",
+      "name": "ช่วงสาธุประดิษฐ์ใกล้พระรามที่ 3",
+      "candidateClass": "project_segment_edge",
+      "basket": "access",
+      "sourceIds": [
+        "satu-src-sidewalk"
+      ],
+      "lat": 13.6789,
+      "lon": 100.5301,
+      "coordinateSource": "BMA named segment plus road point cross-check",
+      "selected": true,
+      "storyUse": "bound the southern micro-loop to the official Rama III project segment",
+      "visitorUse": "turn back before an untested crossing or discontinuity",
+      "risks": [
+        "road point is not an accessibility claim; crossing and surface require observation"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-soi12",
+      "name": "ปากซอยสาธุประดิษฐ์ 12",
+      "candidateClass": "project_segment_edge",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "satu-src-maintenance"
+      ],
+      "lat": 13.7041,
+      "lon": 100.52945,
+      "coordinateSource": "BMA named segment endpoint and OSM road point",
+      "selected": false,
+      "storyUse": "define project scope without claiming completion",
+      "visitorUse": "field-check only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-former-museum-context",
+      "name": "บริบทพิพิธภัณฑ์ท้องถิ่นที่ปิดแล้ว",
+      "candidateClass": "closed_archive_context",
+      "basket": "memory",
+      "sourceIds": [
+        "satu-src-sac-museum"
+      ],
+      "lat": 13.6898,
+      "lon": 100.5342,
+      "coordinateSource": "corridor context point only; not former-museum location",
+      "selected": false,
+      "storyUse": "keep the archive as a question, never a destination pin",
+      "visitorUse": "no visit",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "satu-cand-corporate-edge",
+      "name": "ขอบสถาบันธุรกิจใกล้วัดดอกไม้",
+      "candidateClass": "working_corporate_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "satu-src-icc"
+      ],
+      "lat": 13.6819,
+      "lon": 100.5274,
+      "coordinateSource": "corporate report relation and boundary-relative point",
+      "selected": false,
+      "storyUse": "show that worship and work share a cluster without entering a workplace",
+      "visitorUse": "no visitor stop",
+      "risks": [
+        "private working premises"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/d4b7a040-2175-4948-85ee-7a312e4c43c4/candidate-ledger.json"
+  }
+}

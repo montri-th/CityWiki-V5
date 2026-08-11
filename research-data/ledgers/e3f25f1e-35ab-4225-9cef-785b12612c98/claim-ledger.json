@@ -1,0 +1,563 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+  "claims": [
+    {
+      "claimId": "kts.claim.halt_identity_sequence",
+      "atomicClaim": "ตารางการรถไฟฯ ฉบับปี 2565 วางที่หยุดรถคลองต้นไทรไว้ระหว่างจอมทองกับวุฒากาศบนสายวงเวียนใหญ่–มหาชัย; ใช้ลำดับนี้แยกตัวสถานีได้ แต่ไม่ใช้แทนเวลาเดินรถวันนี้",
+      "publicWording": "ตารางการรถไฟฯ ฉบับปี 2565 วางที่หยุดรถคลองต้นไทรไว้ระหว่างจอมทองกับวุฒากาศบนสายวงเวียนใหญ่–มหาชัย; ใช้ลำดับนี้แยกตัวสถานีได้ แต่ไม่ใช้แทนเวลาเดินรถวันนี้",
+      "claimType": "rail_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.srt_legacy_2022",
+          "role": "direct",
+          "directness": "official_station_order",
+          "locator": "lines 67–87"
+        },
+        {
+          "sourceId": "kts.src.srt_outbound_2026",
+          "role": "corroborating",
+          "directness": "current_dynamic_shell_only",
+          "locator": "line 10 says Update: 2026"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "SRT_line_station_order",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "stable identity/order only; no current times or frequency",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.live_matrix_shell",
+      "atomicClaim": "หน้าตารางของการรถไฟฯ ใช้ตารางแบบโหลดข้อมูลและระบุ Update: 2026; เวลาและขบวนที่จอดคลองต้นไทรจึงควรดูจากหน้าผู้ให้บริการอีกครั้งในวันเดินทาง",
+      "publicWording": "หน้าตารางของการรถไฟฯ ใช้ตารางแบบโหลดข้อมูลและระบุ Update: 2026; เวลาและขบวนที่จอดคลองต้นไทรจึงควรดูจากหน้าผู้ให้บริการอีกครั้งในวันเดินทาง",
+      "claimType": "operational_uncertainty",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kts.src.srt_outbound_2026",
+          "role": "direct",
+          "directness": "fresh_page_shell",
+          "locator": "lines 0–20"
+        },
+        {
+          "sourceId": "kts.src.srt_inbound_2026",
+          "role": "direct",
+          "directness": "fresh_page_shell",
+          "locator": "lines 0–20"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator_timetable_interface",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "uncertainty/live-check instruction only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.cached_sparse_pattern",
+      "atomicClaim": "The pilot cache showed only three displayed Khlong Ton Sai stopping times in each direction.",
+      "publicWording": "Omitted pending a live operator matrix capture.",
+      "claimType": "volatile_schedule",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kts.src.srt_outbound_2026",
+          "role": "context_only",
+          "directness": "pilot_cache_not_fresh_row_proof",
+          "locator": "fresh shell did not expose rows"
+        },
+        {
+          "sourceId": "kts.src.srt_inbound_2026",
+          "role": "context_only",
+          "directness": "pilot_cache_not_fresh_row_proof",
+          "locator": "fresh shell did not expose rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "halt_schedule",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "cached_dynamic_content_not_revalidated",
+      "claimCap": "field/publication-day verification only",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.ticketing_note",
+      "atomicClaim": "The pilot cache captured an SRT note that tickets at halts are bought aboard.",
+      "publicWording": "Omitted until the note is visible on a fresh operator capture or confirmed at the halt.",
+      "claimType": "operational_detail",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kts.src.srt_outbound_2026",
+          "role": "context_only",
+          "directness": "pilot_cache_not_fresh_visible_text",
+          "locator": "fresh shell did not expose note body"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "SRT_halt_ticketing",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "cached_dynamic_content_not_revalidated",
+      "claimCap": "field verify",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.bts_separate_labels",
+      "atomicClaim": "แผนที่ BTS แสดงสถานีวุฒากาศ S11 และ Wutthakat Train Stop แยกกัน; การอยู่บนแผนที่เดียวกันไม่ได้บอกว่าทางต่อระหว่างสองระบบเดินง่ายหรือไร้ขั้น",
+      "publicWording": "แผนที่ BTS แสดงสถานีวุฒากาศ S11 และ Wutthakat Train Stop แยกกัน; การอยู่บนแผนที่เดียวกันไม่ได้บอกว่าทางต่อระหว่างสองระบบเดินง่ายหรือไร้ขั้น",
+      "claimType": "spatial_orientation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.bts_map",
+          "role": "direct",
+          "directness": "operator_map_labels",
+          "locator": "one-page route map"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "transport_network",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "network context; no walking-route inference",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.bts_lift",
+      "atomicClaim": "คำแนะนำของ BTS สำหรับสถานีวุฒากาศให้ผู้ใช้ลิฟต์กดปุ่มลูกศรเพื่อติดต่อเจ้าหน้าที่; ขั้นตอนนี้จบที่ภายในสถานี ส่วนทางต่อไปยังที่หยุดรถคลองต้นไทรยังต้องดูสภาพจริง",
+      "publicWording": "คำแนะนำของ BTS สำหรับสถานีวุฒากาศให้ผู้ใช้ลิฟต์กดปุ่มลูกศรเพื่อติดต่อเจ้าหน้าที่; ขั้นตอนนี้จบที่ภายในสถานี ส่วนทางต่อไปยังที่หยุดรถคลองต้นไทรยังต้องดูสภาพจริง",
+      "claimType": "accessibility_procedure",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kts.src.bts_lift",
+          "role": "direct",
+          "directness": "operator_guidance",
+          "locator": "opened lines 26–33"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BTS_Wutthakat",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "procedure only; not an accessibility rating",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.corridor_study",
+      "atomicClaim": "งานศึกษาปี 2566 อ่านแนวรถไฟวงเวียนใหญ่–มหาชัยร่วมกับคลอง พื้นที่ว่าง และทางจักรยานในระดับทางเดินรถทั้งแนว; ขนาดการศึกษานี้ช่วยตั้งคำถาม แต่ไม่บอกสภาพทางในวงอ้างอิงวันนี้",
+      "publicWording": "งานศึกษาปี 2566 อ่านแนวรถไฟวงเวียนใหญ่–มหาชัยร่วมกับคลอง พื้นที่ว่าง และทางจักรยานในระดับทางเดินรถทั้งแนว; ขนาดการศึกษานี้ช่วยตั้งคำถาม แต่ไม่บอกสภาพทางในวงอ้างอิงวันนี้",
+      "claimType": "academic_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.ajnu_corridor",
+          "role": "direct",
+          "directness": "article_scope_and_findings",
+          "locator": "article metadata/abstract opened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "500m_rail_corridor_study",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "corridor context only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.wat_ratcha_khlong",
+      "atomicClaim": "Fine Arts describes Wat Ratcha Orasaram in relation to Khlong Dan and Khlong Bang Wa.",
+      "publicWording": "In the controlled spillover west of the cell, Fine Arts connects Wat Ratcha Orasaram to Khlong Dan and Khlong Bang Wa.",
+      "claimType": "heritage_spatial_relation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.finearts_ratcha",
+          "role": "direct",
+          "directness": "official_site_history",
+          "locator": "Fine Arts page reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "temple_and_named_waterways",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "historical/site relation; no current access",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.medicinal_inscriptions",
+      "atomicClaim": "Fine Arts identifies medicinal-recipe inscriptions at Wat Ratcha Orasaram.",
+      "publicWording": "One unusually specific heritage detail is a Fine Arts record of medicinal-recipe inscriptions at Wat Ratcha Orasaram.",
+      "claimType": "heritage_detail",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.finearts_inscriptions",
+          "role": "direct",
+          "directness": "official_record",
+          "locator": "Fine Arts information record reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "specific_temple_inscription_corpus",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "heritage identification only; no medical or display-access claim",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.wat_sai_waterway",
+      "atomicClaim": "Fine Arts 3D Heritage identifies Wat Sai and records Khlong Dan water-route context.",
+      "publicWording": "Fine Arts records a Khlong Dan water-route context for Wat Sai; containment and access remain field questions.",
+      "claimType": "heritage_spatial_relation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.finearts_wat_sai",
+          "role": "direct",
+          "directness": "official_3d_heritage_record",
+          "locator": "page reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Wat_Sai_entity_and_waterway_context",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "context only; no contained route",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.health29_history",
+      "atomicClaim": "BMA records Health Center 29 as opening as a suksala in 1949, being renamed in 1960, and operating in a rebuilt six-storey building since 2003.",
+      "publicWording": "BMA’s own history traces Health Center 29 from a 1949 suksala to its current-building era beginning in 2003.",
+      "claimType": "ordinary_institution_history",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.health29_history",
+          "role": "direct",
+          "directness": "official_history",
+          "locator": "opened lines 197–207"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "health_center_entity",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "institutional history; no current clinic/hours claim",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.health_outreach",
+      "atomicClaim": "Health Center 29 describes school health checks, home visits, vaccination, food sanitation and mosquito survey work with district partners.",
+      "publicWording": "The wider service network includes school and environmental-health work; this does not mean every activity happens inside the cell.",
+      "claimType": "ordinary_service_system",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.health29_school",
+          "role": "direct",
+          "directness": "official_service_description",
+          "locator": "opened lines 195–214"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "health_center_service_network",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "service scope only; no prevalence/coverage inference",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.community_inventory",
+      "atomicClaim": "BMA lists 11 communities in Bang Kho, including Rim Khlong Bang Kho, Wutthakat 46 and Wat Nang Nong.",
+      "publicWording": "BMA’s Bang Kho list names organized communities, but that list does not define the CityWiki cell.",
+      "claimType": "administrative_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.bma_community_list",
+          "role": "direct",
+          "directness": "official_inventory",
+          "locator": "community list reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Bang_Kho_khwaeng",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "name/context only; no boundary or persona inference",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.canal_project",
+      "atomicClaim": "A BMA 2026 monitor row described dredging Khlong Bang Kho from Khlong Bang Sakae to Khlong Dan and showed an 80% snapshot with last activity 17 Apr 2026.",
+      "publicWording": "A dated BMA project snapshot shows municipal work on Khlong Bang Kho; current progress must be rechecked.",
+      "claimType": "dated_infrastructure_project",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kts.src.bma_canal_dredging",
+          "role": "direct",
+          "directness": "official_project_row",
+          "locator": "project monitor reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_canal_segment",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "dated project snapshot only",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.youth_story",
+      "atomicClaim": "กิจกรรม กทม. วันที่ 21 มิถุนายน 2568 ให้เยาวชนจากโรงเรียนและชุมชนเรียนรู้การเล่าเส้นทางคลองผ่านวัด ชุมชน และร้านค้า; นี่เป็นกิจกรรมหนึ่งครั้งที่เห็นบทบาทของคนท้องถิ่น ไม่ใช่บุคลิกถาวรของพื้นที่",
+      "publicWording": "กิจกรรม กทม. วันที่ 21 มิถุนายน 2568 ให้เยาวชนจากโรงเรียนและชุมชนเรียนรู้การเล่าเส้นทางคลองผ่านวัด ชุมชน และร้านค้า; นี่เป็นกิจกรรมหนึ่งครั้งที่เห็นบทบาทของคนท้องถิ่น ไม่ใช่บุคลิกถาวรของพื้นที่",
+      "claimType": "dated_local_agency",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.bma_youth_story",
+          "role": "direct",
+          "directness": "official_activity_record",
+          "locator": "project page reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_program_and_route",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "one dated programme only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/6/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.tourism_boundary_caution",
+      "atomicClaim": "รายงานศึกษาการท่องเที่ยวของ กทม. ระบุเองว่าแนวย่านท่องเที่ยวกำหนดได้ไม่แม่นยำ; หน้านี้จึงแยกวงอ้างอิงออกจากเขตท่องเที่ยว เขตปกครอง และความรู้สึกร่วมของชุมชน",
+      "publicWording": "รายงานศึกษาการท่องเที่ยวของ กทม. ระบุเองว่าแนวย่านท่องเที่ยวกำหนดได้ไม่แม่นยำ; หน้านี้จึงแยกวงอ้างอิงออกจากเขตท่องเที่ยว เขตปกครอง และความรู้สึกร่วมของชุมชน",
+      "claimType": "boundary_caution",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.bma_tourism_study",
+          "role": "direct",
+          "directness": "official_study_limitation",
+          "locator": "PDF reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BMA_tourism_study_area",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "methodological caution only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/7/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.rail_walkway_conflict",
+      "atomicClaim": "Two 2025 news pages report one SRT-origin statement that asphalt work on the railside segment between Wutthakat and Khlong Ton Sai was unauthorized and potentially dangerous.",
+      "publicWording": "Do not use the railside asphalt as a CityWiki walking route until SRT status and field conditions are confirmed.",
+      "claimType": "route_safety_conflict",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "kts.src.dailynews_rail_walkway_2025",
+          "role": "direct",
+          "directness": "dated_report_of_SRT_statement",
+          "locator": "lines 347–354"
+        },
+        {
+          "sourceId": "kts.src.mgr_rail_walkway_2025",
+          "role": "corroborating",
+          "directness": "same_origin_report",
+          "locator": "canonical article reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "railside_segment_km4_17_to_5_1",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "field task and route prohibition only",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.same_name_resolution",
+      "atomicClaim": "ชื่อ “คลองต้นไทรใต้” ในหน้านี้หมายถึงวงอ้างอิงฝั่งบางค้อ–วุฒากาศ ไม่ใช่แขวงคลองต้นไทร เขตคลองสาน ซึ่งเป็นอีกพื้นที่หนึ่งฝั่งแม่น้ำเจ้าพระยา",
+      "publicWording": "ชื่อ “คลองต้นไทรใต้” ในหน้านี้หมายถึงวงอ้างอิงฝั่งบางค้อ–วุฒากาศ ไม่ใช่แขวงคลองต้นไทร เขตคลองสาน ซึ่งเป็นอีกพื้นที่หนึ่งฝั่งแม่น้ำเจ้าพระยา",
+      "claimType": "entity_resolution",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.khlongsan_admin",
+          "role": "direct",
+          "directness": "official_admin_geography",
+          "locator": "official Khlong San page reopened 2026-08-09"
+        },
+        {
+          "sourceId": "kts.src.sac_khlongsan",
+          "role": "corroborating",
+          "directness": "institutional_same_name_profile",
+          "locator": "SAC page reopened 2026-08-09"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "official_khwaeng_vs_product_cell",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported",
+      "claimCap": "negative resolution only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "kts.claim.halt_coordinate_containment",
+      "atomicClaim": "The Wikidata coordinate seed for Khlong Ton Sai halt computes 114 m inside the READY Locale Insight MultiPolygon.",
+      "publicWording": "Internal/field pack: the halt point seed falls inside the product polygon; SRT still controls station identity and operations.",
+      "claimType": "computed_containment",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kts.src.wikidata_halt",
+          "role": "direct",
+          "directness": "coordinate_seed",
+          "locator": "coordinate statement on item"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "point_in_product_polygon",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "secondary_coordinate_plus_internal_computation",
+      "claimCap": "field-pack anchor selection; human geography signoff required",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.wat_ratcha_spillover",
+      "atomicClaim": "The Commons camera point for Wat Ratcha Orasaram computes about 61 m outside the west edge of the product polygon.",
+      "publicWording": "Wat Ratcha Orasaram is treated as a controlled spillover, not as a contained locale venue.",
+      "claimType": "computed_containment",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "kts.src.commons_wat_ratcha",
+          "role": "direct",
+          "directness": "camera_coordinate",
+          "locator": "Commons file page camera location"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "point_to_product_polygon",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "media_coordinate_plus_internal_computation",
+      "claimCap": "field-pack spillover; no route recommendation",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "kts.claim.wutthakat_outside",
+      "atomicClaim": "The Wutthakat railway-halt coordinate seed computes roughly 521 m outside the product polygon to the north.",
+      "publicWording": "Wutthakat is gateway context, not a contained locale anchor.",
+      "claimType": "computed_containment",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "kts.src.wikidata_wutthakat_halt",
+          "role": "direct",
+          "directness": "coordinate_seed",
+          "locator": "coordinate statement"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "point_to_product_polygon",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "secondary_coordinate_plus_internal_computation",
+      "claimCap": "boundary caution only",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    }
+  ]
+}

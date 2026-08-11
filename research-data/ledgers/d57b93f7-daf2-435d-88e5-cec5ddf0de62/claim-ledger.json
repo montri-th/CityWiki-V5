@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d57b93f7-daf2-435d-88e5-cec5ddf0de62",
+  "claims": [
+    {
+      "claimId": "tal-claim-multiple-grains",
+      "atomicClaim": "ตลาดพลู สถานีรถไฟ สถานี BTS จุดโครงการทางเท้า และแนวโครงการขนส่งเป็นคนละประเภทของสถานที่ จึงยังรวมเป็นพื้นที่สาธารณะชื่อ “ตลาดพลู-ใต้” เดียวไม่ได้",
+      "publicWording": "ตลาดพลู สถานีรถไฟ สถานี BTS จุดโครงการทางเท้า และแนวขนส่งเป็นคนละประเภทของสถานที่ จึงยังรวมเป็นพื้นที่สาธารณะชื่อ “ตลาดพลู-ใต้” เดียวไม่ได้",
+      "claimType": "entity_grain_conflict",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tal-src-tat-jp",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "distinct market/SRT/BTS thresholds"
+        },
+        {
+          "sourceId": "tal-src-bma-sidewalk",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project-point grain"
+        },
+        {
+          "sourceId": "tal-src-gov-redline",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "corridor grain"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "documents the mismatch; does not define a boundary",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tal-claim-sidewalk-project",
+      "atomicClaim": "กรุงเทพมหานครมีระเบียนโครงการทางเท้าใต้สะพานข้ามคลองบางกอกใหญ่ที่ใส่วงเล็บว่า “ตลาดพลู” แต่โครงการหนึ่งจุดไม่ยืนยันสภาพทางเดินทั้งหมดหรือความหมายของคำว่า “ใต้”",
+      "publicWording": "โครงการทางเท้าใต้สะพานข้ามคลองบางกอกใหญ่ที่ใช้ชื่อตลาดพลูครอบคลุมเพียงจุดเดียว จึงไม่ได้บอกสภาพทางเดินทั้งหมดหรือตำแหน่งของคำว่า “ใต้”",
+      "claimType": "dated_project_scope",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tal-src-bma-sidewalk",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project title and status history"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one pavement project",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated point intervention only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tal-claim-corridor-change",
+      "atomicClaim": "คำแถลงรัฐบาลวันที่ 9 กรกฎาคม 2569 กล่าวถึงแนวเวียนใหญ่–ตลาดพลู–จอมทองและการลดผลกระทบต่อชุมชนหลายประเภท จึงเป็นสัญญาณการเปลี่ยนแปลงระดับแนวทาง ไม่ใช่หลักฐานว่างานเกิดตรงทุกจุดแล้ว",
+      "publicWording": "คำแถลงรัฐบาลวันที่ 9 กรกฎาคม 2569 กล่าวถึงแนวเวียนใหญ่–ตลาดพลู–จอมทองและการลดผลกระทบต่อชุมชน แต่ไม่ได้หมายความว่างานกำลังเกิดทุกจุดในวันนี้",
+      "claimType": "dated_corridor_change",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tal-src-gov-redline",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated corridor and mitigation statement"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "transport corridor",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated policy signal; no point-level current condition",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tal-claim-station-cap",
+      "atomicClaim": "หน้าผู้ให้บริการยืนยันชื่อสถานีตลาดพลูบนสายสีลมได้ แต่ชื่อสถานีไม่บอกว่าพื้นที่ด้านใต้เริ่มตรงไหนหรือเดินต่อและกลับอย่างไร",
+      "publicWording": "สถานีตลาดพลูอยู่บนสายสีลม แต่ชื่อสถานีไม่ได้กำหนดว่าพื้นที่ด้านใต้เริ่มที่ใด และยังไม่มีคำแนะนำทางไปกลับ",
+      "claimType": "station_identity_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tal-src-bts-history",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station identity"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station/network",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "identity only; no last mile",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tal-claim-programme-cap",
+      "atomicClaim": "กิจกรรมกรุงเทพมหานครในปี 2569 ใช้ชื่อย่านตลาดพลูในงานส่งเสริมผู้ประกอบการตามวันที่บันทึก แต่ไม่ทำให้กิจกรรมเป็นของถาวรหรือกำหนดขอบเขตใต้",
+      "publicWording": "กิจกรรมส่งเสริมผู้ประกอบการของกรุงเทพมหานครในปี 2569 ใช้ชื่อตลาดพลูในวงกว้างและมีวันจัดชัดเจน จึงไม่ใช่กิจกรรมถาวรหรือคำนิยามของฝั่งใต้",
+      "claimType": "dated_programme_activity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tal-src-bma-economic",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated 2026 activity rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "programme-defined wider area",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated programme only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tal-claim-synthesis",
+      "atomicClaim": "ตราบใดที่คำว่า “ใต้” ยังไม่มีจุดอ้างอิงที่คนใช้พื้นที่เข้าใจตรงกัน และยังไม่มีทางไปกลับที่ตรวจครบ อย่าใช้ชื่อ “ตลาดพลู-ใต้” เป็นจุดหมายหรือเส้นทาง",
+      "publicWording": "ตราบใดที่คำว่า “ใต้” ยังไม่มีจุดอ้างอิงที่คนใช้พื้นที่เข้าใจตรงกัน และยังไม่มีทางไปกลับที่ตรวจครบ อย่าใช้ชื่อนี้เป็นจุดหมายหรือเส้นทาง",
+      "claimType": "field_verification_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "tal-src-bma-sidewalk",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "point project"
+        },
+        {
+          "sourceId": "tal-src-gov-redline",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "corridor change"
+        },
+        {
+          "sourceId": "tal-src-bts-history",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "station-only cap"
+        },
+        {
+          "sourceId": "tal-src-tat-jp",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "multiple thresholds"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification agenda only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

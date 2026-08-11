@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass",
+      "evidence": "li-v1.1:a1bc9581-28a1-4724-9b47-a6b57a1fa144; topology passed; selected anchors contained or controlled spillover"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "26 strict relational attempts, 30 result records and 18/18 linked source rows"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok and YouTube have explicit result-level outcomes; geometry-ring OSM records remain rejected discovery leads."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "18 opened canonical source rows"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "18 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass",
+      "evidence": "14 candidates across 8 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "0 selected route anchors; routes are intentionally withheld"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "16 atomic claims with explicit support and pointer targets"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "pass",
+      "evidence": "5 evidence-bound spines scored; 1 selected; 1 rejected as primary"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "pass",
+      "evidence": "14 trials; 6 supported; 6 classes"
+    },
+    {
+      "checkId": "saturation",
+      "status": "pass",
+      "evidence": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved."
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no image is displayed without location, rights, privacy and story-fit review."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "no PII, no long quotes, UGC claim caps applied, work/worship/student contexts protected"
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "research approval does not authorize publication; any projection remains not_active, noindex and publicationAuthorized false"
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 26,
+    "executedQueryAttempts": 26,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 18,
+    "independentOriginGroups": 18,
+    "candidates": 14,
+    "retainedSupportedCandidates": 12,
+    "baskets": 8,
+    "claims": 16,
+    "publishableClaims": 12,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 14,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "source_limited_planning_draft",
+  "destinationReadinessAfterSignoff": "not_route_ready_until_field_and_live_checks",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "source_limited_planning_draft",
+    "bodyKind": "source_limited_planning_draft",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex",
+    "note": "Source-limited reader copy is not a route, duration or publication approval."
+  },
+  "failedGateCodes": [
+    "PUBLIC_PROJECTION_NOT_PROMOTED",
+    "HUMAN_SIGNOFFS_MISSING",
+    "LIVE_OPERATIONAL_RECHECK_PENDING",
+    "FIELD_ACCESSIBILITY_CHECK_PENDING",
+    "FINAL_MEDIA_SELECTION_PENDING"
+  ],
+  "reviewNotes": [
+    "Research gate pass authorizes evidence-bound drafting, not publication.",
+    "All Locale Insight and CityMETER generated intelligence remains contextual; no generated persona/daypart/causal claim was promoted.",
+    "UGC is limited to dated and sampled friction or fit signals.",
+    "Route, duration, CTA and media remain withheld.",
+    "Public activation remains false/noindex until cohort QA and required human approvals."
+  ],
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 26,
+    "attemptedCount": 26,
+    "openedAttemptCount": 19,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 30,
+    "openedResultRecordCount": 30,
+    "linkedSourceCount": 18,
+    "sourceLedgerCount": 18,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 14,
+    "linkedClaimCount": 16,
+    "countReconciliationPassed": true
+  },
+  "saturationClaimed": false
+}

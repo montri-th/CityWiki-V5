@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 11,
+    "attemptedCount": 11,
+    "openedAttemptCount": 9,
+    "zeroResultAttemptCount": 2,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 9,
+    "openedResultRecordCount": 9,
+    "linkedSourceCount": 7,
+    "sourceLedgerCount": 7,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 6,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-01",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "CityMETER structured locale_id f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Read structured identity and contextual signals only to seed questions; no generated persona, rhythm or causal story was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-02",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "reference boundary polygon f94dc953-a4c1-473e-9ca8-874fb2bccbb5 containment",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Loaded the exact versioned MultiPolygon for evidence search and point checks only; it was not treated as an administrative, cadastral, legal or community-consensus boundary.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-03",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" exact entity official",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "No official or institutional source defined the exact south-qualified label; adjacent documented entities were retained without substitution.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-04",
+      "roundId": "R0",
+      "channel": "community_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" aliases same-name ambiguity",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Preserved the unresolved product qualifier instead of substituting a broader public place.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-05",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" official current page",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened a canonical authority page and capped retained statements to its publisher, geography and date.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-06",
+      "roundId": "R1",
+      "channel": "operator_or_owner",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" owner operator access",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Opened the closest owner/operator record, but it did not close the exact entity gap.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-07",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" official operational update 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained only explicitly dated operating or institutional signals.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-08",
+      "roundId": "R1",
+      "channel": "official_social",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" official Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 4,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Located a named official presence; login-wall and snippet text were not promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-09",
+      "roundId": "R1",
+      "channel": "news",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" latest news 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened dated reporting to test present-tense claims; retained facts remain explicitly date-bounded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-10",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" วิจัย วิทยานิพนธ์",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional or peer-reviewed record and retained findings only at the study grain.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-11",
+      "roundId": "R2",
+      "channel": "community_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" ชุมชน ประวัติ ความหมาย",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional community or cultural record; history remains attributed and scoped.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-12",
+      "roundId": "R2",
+      "channel": "reputable_editorial",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" practical guide route",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Broader guides did not resolve the named cell; no itinerary was created.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-13",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" local agency ordinary use",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Retained only source-bounded ordinary use and converted missing knowledge into verification tasks.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-14",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Google Maps",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 6,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Used exact-place search for discovery and coordinate cross-check only; reviews, hours and access were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-15",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Wongnai",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No exact result; honest no-result recorded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-16",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Michelin Guide",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No exact destination result; honest no-result recorded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-17",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named lead; social content was not sole support for history, safety, access or hours.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-18",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Instagram",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named visual lead; no post text was promoted without canonical access.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-19",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" TikTok",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video lead; no high-risk fact was retained.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-20",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" YouTube",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 7,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video result; used only as discovery or a dated counter-signal.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-21",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Apple Maps place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Map result was used only to challenge coordinates and naming; no volatile field was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-22",
+      "roundId": "R3",
+      "channel": "media_repository",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" Wikimedia Commons exact place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Media search did not resolve the product meaning or field gap.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-23",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" access walking barrier elderly",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No end-to-end access evidence; route remained withheld.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-24",
+      "roundId": "R4",
+      "channel": "community_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" local economy ordinary work",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Recorded source-bounded activity only, not a visitor-economy narrative.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-25",
+      "roundId": "R4",
+      "channel": "operator_or_owner",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" return route last mile operator",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No safe visitor route could be resolved; route remained withheld.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-26",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" dignity consent respect",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Retained consent and field questions only; no inferred behaviour was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-27",
+      "roundId": "R4.5",
+      "channel": "reputable_editorial",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" exact local object sign detail",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No publishable charm atom survived the unresolved gate.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-28",
+      "roundId": "R4.5",
+      "channel": "media_repository",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" image rights location privacy crop",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No image was used to create false destination readiness.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-29",
+      "roundId": "R6",
+      "channel": "news",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" current contradiction counter-signal",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Counter-signals confirmed the downgrade instead of licensing a destination page.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-30",
+      "roundId": "R6",
+      "channel": "operator_or_owner",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" exact anchor owner page final gap",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No authority source closed the named gap; no anchor was selected.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-31",
+      "roundId": "R6",
+      "channel": "official_web",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" exact boundary-qualified result final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Final targeted search did not resolve the field or entity gate; downgrade saturation documented.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-legacy-32",
+      "roundId": "R6",
+      "channel": "public_social_ugc",
+      "query": "\"บางยี่ขัน-ใต้ Bang Yi Kan-South\" exact social corroboration final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No additional canonically opened fact; snippets and login walls were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-south-r1-01",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://dp.bangkok.go.th/monitor/frontend/web/index.php?COMM_ID=2573&r=tbcommunitymain%2Fview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-bma; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://dp.bangkok.go.th/monitor/frontend/web/index.php?COMM_ID=2573&r=tbcommunitymain%2Fview",
+              "finalUrl": "https://dp.bangkok.go.th/monitor/frontend/web/index.php?COMM_ID=2573&r=tbcommunitymain%2Fview",
+              "disposition": "selected_source",
+              "sourceId": "south-src-bma",
+              "candidateIds": [
+                "south-cand-community"
+              ],
+              "claimIds": [
+                "south-claim-unresolved",
+                "south-claim-community-records"
+              ],
+              "title": "ข้อมูลชุมชนวัดดาวดึงษาราม",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "community name and record fields; latest record displayed for 2018",
+              "independenceGroup": "bangkok_metropolitan_community_monitor",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r1-02",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://katin.dra.go.th/uploads/tmp/redactor/2887c02241-wad-dawdungsaram.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-dra; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://katin.dra.go.th/uploads/tmp/redactor/2887c02241-wad-dawdungsaram.pdf",
+              "finalUrl": "https://katin.dra.go.th/uploads/tmp/redactor/2887c02241-wad-dawdungsaram.pdf",
+              "disposition": "selected_source",
+              "sourceId": "south-src-dra",
+              "candidateIds": [
+                "south-cand-watdao"
+              ],
+              "claimIds": [
+                "south-claim-unresolved",
+                "south-claim-temple"
+              ],
+              "title": "วัดดาวดึงษาราม",
+              "publisher": "กรมการศาสนา",
+              "evidenceLocator": "temple identity, classification and institutional historical fields",
+              "independenceGroup": "department_of_religious_affairs_temple_record",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r1-03",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://www.watdao.com/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-watdao; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.watdao.com/",
+              "finalUrl": "https://www.watdao.com/",
+              "disposition": "selected_source",
+              "sourceId": "south-src-watdao",
+              "candidateIds": [
+                "south-cand-watdao",
+                "south-cand-school",
+                "south-cand-paintings"
+              ],
+              "claimIds": [
+                "south-claim-watdao-address"
+              ],
+              "title": "สำนักเรียนวัดดาวดึงษาราม",
+              "publisher": "สำนักเรียนวัดดาวดึงษาราม",
+              "evidenceLocator": "site navigation covers temple history, historic structures, paintings and school; footer gives Bang Yi Khan, Bang Phlat address",
+              "independenceGroup": "wat_daowadueng_school_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r1-04",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://www.thaipbs.or.th/news/content/263609",
+          "channel": "news",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-thaipbs; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaipbs.or.th/news/content/263609",
+              "finalUrl": "https://www.thaipbs.or.th/news/content/263609",
+              "disposition": "selected_source",
+              "sourceId": "south-src-thaipbs",
+              "candidateIds": [],
+              "claimIds": [
+                "south-claim-news"
+              ],
+              "title": "ตรวจสอบบัญชีวัดดาวดึงษาราม",
+              "publisher": "Thai PBS",
+              "evidenceLocator": "2017 report names Wat Daowaduengsaram in a specific accountability event",
+              "independenceGroup": "thai_pbs_news_2017_watdao",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r1-05",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "\"วัดดาวดึงษาราม\" Facebook Instagram official",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable official social page added evidence beyond the retained temple and institutional sources; snippets were excluded.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-south-r2-01",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://wikicommunity.sac.or.th/community/127",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-sac-watdao; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/127",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/127",
+              "disposition": "selected_source",
+              "sourceId": "south-src-sac-watdao",
+              "candidateIds": [
+                "south-cand-community"
+              ],
+              "claimIds": [
+                "south-claim-unresolved",
+                "south-claim-community-records"
+              ],
+              "title": "ชุมชนวัดดาวดึงษาราม",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "community identity, coordinates, history and named temple relationship",
+              "independenceGroup": "sac_wat_daowadueng_community",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r2-02",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://wikicommunity.sac.or.th/community/2677",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-sac-bangyikhan; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/2677",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/2677",
+              "disposition": "selected_source",
+              "sourceId": "south-src-sac-bangyikhan",
+              "candidateIds": [
+                "south-cand-wider-name"
+              ],
+              "claimIds": [
+                "south-claim-unresolved"
+              ],
+              "title": "บางยี่ขัน",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "preferred name and wider community/context sections",
+              "independenceGroup": "sac_bang_yi_khan_record",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r2-03",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "https://www.cea.or.th/th/single-project/Unfolding-Bangkok-Hidden-Temple",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row south-src-cea; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.cea.or.th/th/single-project/Unfolding-Bangkok-Hidden-Temple",
+              "finalUrl": "https://www.cea.or.th/th/single-project/Unfolding-Bangkok-Hidden-Temple",
+              "disposition": "selected_source",
+              "sourceId": "south-src-cea",
+              "candidateIds": [
+                "south-cand-hidden-temple"
+              ],
+              "claimIds": [
+                "south-claim-event"
+              ],
+              "title": "Unfolding Bangkok: Hidden Temple",
+              "publisher": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์ (องค์การมหาชน)",
+              "evidenceLocator": "December 2022 event framing includes the wider Bang Yi Khan/temple context",
+              "independenceGroup": "creative_economy_agency_event_2022",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "bang-yi-kan-south-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-south-r3-01",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "\"บางยี่ขัน-ใต้\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The fresh exact south-qualified search returned no canonical map entity; the product suffix remains unresolved.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r3-02",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "\"บางยี่ขัน\" Wongnai Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The review-platform result was opened and rejected because a broad dining region cannot supply the missing South qualifier.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-fresh-search-01",
+              "resultUrl": "https://www.wongnai.com/restaurants?regions=128&rerank=true",
+              "finalUrl": "https://www.wongnai.com/restaurants?regions=128&rerank=true",
+              "disposition": "rejected_wrong_geographic_grain",
+              "rejectionReason": "The broad Bang Yi Khan regional restaurant page spans many merchants and does not define a south-qualified public entity or safe route.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-south-r3-03",
+          "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+          "query": "\"บางยี่ขัน\" TikTok YouTube 2026",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "A named-place video was opened but rejected as a substitute for the unresolved south-qualified entity.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5-fresh-search-01",
+              "resultUrl": "https://www.youtube.com/watch?v=F45QoS1DacY",
+              "finalUrl": "https://www.youtube.com/watch?v=F45QoS1DacY",
+              "disposition": "rejected_wrong_geographic_grain",
+              "rejectionReason": "The video concerns Wat Daowaduengsaram history, not a public definition of the Bang Yi Kan-South product segment or a current route.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 11,
+    "executedQueryAttempts": 11,
+    "legacyAttemptRowsExcluded": 32,
+    "broadCandidateAttempts": 11,
+    "openedCanonicalSources": 7,
+    "independentOriginGroups": 7,
+    "retainedSupportedCandidates": 6,
+    "candidateBaskets": 6,
+    "storySpineCount": 0,
+    "selectedStorySpines": 0,
+    "rejectedStorySpines": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no destination story",
+      "no visitor route",
+      "no current opening claim",
+      "no public hero"
+    ],
+    "unresolvedGaps": [
+      "authoritative meaning of the south qualifier",
+      "relationship among temple, school, recorded community and wider Bang Yi Khan",
+      "current public entrances and permitted access",
+      "community/owner review of the preferred name"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_downgrade",
+    "reason": "11 strict relational receipt rows and 9 result records were verified; 32 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

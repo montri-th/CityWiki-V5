@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 17,
+    "attemptedCount": 17,
+    "openedAttemptCount": 10,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 21,
+    "openedResultRecordCount": 21,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 8,
+    "countReconciliationPassed": true
+  },
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "b17d05e7-dc90-4d19-8764-66d667308ae4-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-01",
+          "roundId": "R1",
+          "query": "https://www.railway.co.th/ContactUs/Blog_detail?value1=0049613716F4864B9ED01F76DB70384102000000E4A07B3C218B1D82A5874F6F1A6889E62F996BD7E494102A0095F2B00AC7AC3E&value2=0049613716F4864B9ED01F76DB703841020000006932E3AE5E84FA4CD8429727F93B5CFF648C097CF3B435DDA9980B5F5D20400F",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.railway.co.th/ContactUs/Blog_detail?value1=0049613716F4864B9ED01F76DB70384102000000E4A07B3C218B1D82A5874F6F1A6889E62F996BD7E494102A0095F2B00AC7AC3E&value2=0049613716F4864B9ED01F76DB703841020000006932E3AE5E84FA4CD8429727F93B5CFF648C097CF3B435DDA9980B5F5D20400F",
+              "finalUrl": "https://www.railway.co.th/ContactUs/Blog_detail?value1=0049613716F4864B9ED01F76DB70384102000000E4A07B3C218B1D82A5874F6F1A6889E62F996BD7E494102A0095F2B00AC7AC3E&value2=0049613716F4864B9ED01F76DB703841020000006932E3AE5E84FA4CD8429727F93B5CFF648C097CF3B435DDA9980B5F5D20400F",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-srt-faq",
+              "candidateIds": [
+                "kta-cand-terminal-core",
+                "kta-cand-ticket-board",
+                "kta-cand-area-d",
+                "kta-cand-bang-sue-junction",
+                "kta-cand-hua-lamphong",
+                "kta-cand-staff-help"
+              ],
+              "claimIds": [
+                "kta-claim-terminal-identity",
+                "kta-claim-ticket-board"
+              ],
+              "title": "คำถามที่ถามบ่อย — สถานีกลางกรุงเทพอภิวัฒน์",
+              "publisher": "การรถไฟแห่งประเทศไทย",
+              "evidenceLocator": "updated 1 Jan 2025; lines 107-127 and 202-222 name the current terminal, date-scope 52 long-distance trains, gates 4/5/13, waiting zones, staff call 20 minutes before departure, four queues, 3-minute access cut-off, platform-sign checking, and the distinct remaining Hua Lamphong service role",
+              "independenceGroup": "srt_terminal_operator",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-srt-faq; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 6,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 6,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-02",
+          "roundId": "R1",
+          "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+              "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-mrta-blue",
+              "candidateIds": [
+                "kta-cand-mrt-bl11"
+              ],
+              "claimIds": [
+                "kta-claim-mrt-separate"
+              ],
+              "title": "รถไฟฟ้าสายสีน้ำเงิน — MRTA",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "lines 314-322 identify MRT Bang Sue as BL11 at/near the Bang Sue rail complex and describe exits toward Thoet Damri/Bang Sue Junction; this proves a separate Blue Line station entity",
+              "independenceGroup": "mrta_blue_line_authority",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-mrta-blue; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-03",
+          "roundId": "R1",
+          "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=11",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=11",
+              "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=11",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-bem-bl11",
+              "candidateIds": [
+                "kta-cand-mrt-bl11",
+                "kta-cand-return-decision",
+                "kta-cand-mrt-lift"
+              ],
+              "claimIds": [
+                "kta-claim-mrt-separate",
+                "kta-claim-bem-exits"
+              ],
+              "title": "บางซื่อ (BL11) — BEM station page",
+              "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+              "evidenceLocator": "lines 169-235 distinguish BL11 and label exits 2 and 3 for the rail station and old Bang Sue Grand Station name; lists bus/SRT links, lifts at exits 1 and 3, escalators at all exits, and a ramp at exit 1. Page still uses the old terminal label, so it is identity/access evidence—not proof of current official naming or current hours.",
+              "independenceGroup": "bem_mrt_operator",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-bem-bl11; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-04",
+          "roundId": "R1",
+          "query": "https://www.srtet.co.th/th/station-information?id=1",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.srtet.co.th/th/station-information?id=1",
+              "finalUrl": "https://www.srtet.co.th/th/station-information?id=1",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-srtet-station",
+              "candidateIds": [
+                "kta-cand-terminal-core",
+                "kta-cand-red-line",
+                "kta-cand-meeting-point"
+              ],
+              "claimIds": [
+                "kta-claim-multilevel"
+              ],
+              "title": "สถานี กรุงเทพอภิวัฒน์ — SRTET station information",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "updated 27 Sep 2022; lines 55-110 describe east/west entrances, the west-side relation to Bang Sue Junction and MRT Bang Sue, ticket hall 2 connection, parking/basement, ground waiting/ticket/commercial hall, long-distance platforms on floor 2, Red Line platforms on floor 3, lifts and escalators. Structural, not live operational, evidence.",
+              "independenceGroup": "srtet_red_line_operator",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-04-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-srtet-station; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-05",
+          "roundId": "R1",
+          "query": "https://www.srtet.co.th/th",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.srtet.co.th/th",
+              "finalUrl": "https://www.srtet.co.th/th",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-srtet-current",
+              "candidateIds": [
+                "kta-cand-red-line",
+                "kta-cand-return-decision"
+              ],
+              "claimIds": [
+                "kta-claim-red-line-branches"
+              ],
+              "title": "รถไฟฟ้าสายสีแดง — current operator route page",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "current page observed 2026; route-map section names Krung Thep Aphiwat as the Red Line hub and shows branches toward Rangsit and Taling Chan plus Blue Line/long-distance/bus/parking connections. Timetable rows were deliberately excluded from publishable claims.",
+              "independenceGroup": "srtet_current_service",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-05-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-srtet-current; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-06",
+          "roundId": "R1",
+          "query": "https://www.srtet.co.th/th/news/detail/3984",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.srtet.co.th/th/news/detail/3984",
+              "finalUrl": "https://www.srtet.co.th/th/news/detail/3984",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-srtet-townhall",
+              "candidateIds": [
+                "kta-cand-staff-help"
+              ],
+              "claimIds": [
+                "kta-claim-current-staff-layer"
+              ],
+              "title": "Town Hall สร้างความสัมพันธ์ ประจำปีงบประมาณ 2569",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "dated 9 Jun 2026; lines 41-48 state SRTET operates Red Line services from Krung Thep Aphiwat to Rangsit and Taling Chan and frames employee work as the service-delivery layer",
+              "independenceGroup": "srtet_corporate_news_2026",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-06-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-srtet-townhall; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r1-07",
+          "roundId": "R1",
+          "query": "https://ratchakitcha.soc.go.th/documents/76388.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://ratchakitcha.soc.go.th/documents/76388.pdf",
+              "finalUrl": "https://ratchakitcha.soc.go.th/documents/76388.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-gazette-bus",
+              "candidateIds": [
+                "kta-cand-bus-interface"
+              ],
+              "claimIds": [
+                "kta-claim-bus-endpoint"
+              ],
+              "title": "ประกาศเส้นทางรถโดยสารประจำทาง พ.ศ. 2568",
+              "publisher": "ราชกิจจานุเบกษา",
+              "evidenceLocator": "Royal Gazette document published 30 Sep 2025 names Krung Thep Aphiwat as an endpoint in official bus-route descriptions. It supports access topology, not frequency, stops or present service state.",
+              "independenceGroup": "royal_gazette_bus_notice",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r1-07-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-gazette-bus; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r4_5-01",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File%3A202402_Area_D_of_the_Krung_Thep_Aphiwat_Station_Concourse_Level.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3A202402_Area_D_of_the_Krung_Thep_Aphiwat_Station_Concourse_Level.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3A202402_Area_D_of_the_Krung_Thep_Aphiwat_Station_Concourse_Level.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-commons-concourse",
+              "candidateIds": [
+                "kta-cand-area-d"
+              ],
+              "claimIds": [],
+              "title": "File:202402 Area D of the Krung Thep Aphiwat Station Concourse Level.jpg — Wikimedia Commons",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "exact Commons file page records original 5560×4170 JPEG, creator MNXANL, and CC BY-SA 4.0; page opened 2026-08-08. Direct upload URL is derived from the canonical MediaWiki filename hash and kept with the asset row.",
+              "independenceGroup": "wikimedia_commons_kta_media",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r4_5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-commons-concourse; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r4_5-02",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File%3A202402_Entrance_to_MRT_Bang_Sue_Station_at_Krung_Thep_Aphiwat_Central_Station.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3A202402_Entrance_to_MRT_Bang_Sue_Station_at_Krung_Thep_Aphiwat_Central_Station.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3A202402_Entrance_to_MRT_Bang_Sue_Station_at_Krung_Thep_Aphiwat_Central_Station.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kta-src-commons-mrt",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:202402 Entrance to MRT Bang Sue Station at Krung Thep Aphiwat Central Station.jpg — Wikimedia Commons",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "exact Commons file page records original 5712×4284 JPEG, creator MNXANL, and CC BY-SA 4.0; page opened 2026-08-08. Direct upload URL is derived from the canonical MediaWiki filename hash and kept with the asset row.",
+              "independenceGroup": "wikimedia_commons_kta_media",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "krung-thep-aphiwat-central-terminal-r4_5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kta-src-commons-mrt; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-01",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-02",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-03",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-04",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-05",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-06",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-07",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ Krung Thep Aphiwat Central Terminal\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "krung-thep-aphiwat-central-terminal-r3-08",
+          "roundId": "R3",
+          "query": "\"สถานีกลางกรุงเทพอภิวัฒน์ exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/node/8986366369",
+              "finalUrl": "https://www.openstreetmap.org/node/8986366369",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "กรุงเทพอภิวัฒน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/relation/13058391",
+              "finalUrl": "https://www.openstreetmap.org/relation/13058391",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สถานีกลางกรุงเทพอภิวัฒน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/relation/19754570",
+              "finalUrl": "https://www.openstreetmap.org/relation/19754570",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ป้ายรถประจำทางสถานีกลางกรุงเทพอภิวัฒน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/way/121239918",
+              "finalUrl": "https://www.openstreetmap.org/way/121239918",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "เจเจมอลล์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/node/9733196775",
+              "finalUrl": "https://www.openstreetmap.org/node/9733196775",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ด้านหน้าสถานีกลางกรุงเทพอภิวัฒน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/node/9733196776",
+              "finalUrl": "https://www.openstreetmap.org/node/9733196776",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ด้านหลังสถานีกลางกรุงเทพอภิวัฒน์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/node/12803915082",
+              "finalUrl": "https://www.openstreetmap.org/node/12803915082",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "บางซื่อ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/node/280240589",
+              "finalUrl": "https://www.openstreetmap.org/node/280240589",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "กำแพงเพชร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/1194828862",
+              "finalUrl": "https://www.openstreetmap.org/way/1194828862",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "กลุ่มปฏิบัติการเดินรถที่ 1 เขตการเดินรถที่ 8 (อู่กำแพงเพชร) (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/37911198",
+              "finalUrl": "https://www.openstreetmap.org/way/37911198",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ตลาดนัดจตุจักร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/way/1133349126",
+              "finalUrl": "https://www.openstreetmap.org/way/1133349126",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b17d05e7-dc90-4d19-8764-66d667308ae4-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/way/1133351246",
+              "finalUrl": "https://www.openstreetmap.org/way/1133351246",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "รถไฟฟ้าชานเมืองสายสีแดงอ่อน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "localeId": "b17d05e7-dc90-4d19-8764-66d667308ae4",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinates; no generated persona, rhythm or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within their authority scope."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall or snippet text was not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for venue, access and transport claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for discovery or low-risk context; stronger sources govern material claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated events and counter-signals remain explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were used for discovery/coordinate cross-check only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no result was treated as evidence."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred over anonymous generalization."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok mentions never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file pages checked separately for rights, location, dimensions, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 17,
+    "executedQueryAttempts": 17,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 17,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 8,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 11,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 4,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "No fixed platform, gate, walking-time or transfer-time promise.",
+      "No seamless or end-to-end step-free claim.",
+      "No bus frequency or current stop claim from a regulatory route notice.",
+      "No crowd-pattern persona.",
+      "No public media before people-crop and context review.",
+      "zero route anchors",
+      "zero published route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "geometry POIs retained as discovery-only search leads"
+    ],
+    "unresolvedGaps": [
+      "same-day departure and gate check",
+      "end-to-end accessibility field/live audit",
+      "current surface-transport stop and frequency check",
+      "four human signoffs",
+      "final media crop/privacy review",
+      "independent exact reader review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "continue_or_hold_at_current_evidence_cap",
+    "reason": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved.",
+    "r5Triggered": false,
+    "r5Reason": "Strict result-level receipts are complete for retained sources, but unresolved owner and field questions prohibit a saturation claim."
+  }
+}

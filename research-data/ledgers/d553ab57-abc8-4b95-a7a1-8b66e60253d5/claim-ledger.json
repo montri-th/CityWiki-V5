@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+  "claims": [
+    {
+      "claimId": "ktm-claim-lease",
+      "atomicClaim": "คำแถลงรัฐบาล 3 กรกฎาคม 2569 ระบุว่าบริษัท ตลาดคลองเตย (2551) จำกัดเช่าประมาณ 10.18 ไร่ถึง 28 ตุลาคม 2571; การต่อสัญญายังพิจารณาอยู่ จึงสรุปอนาคตตลาดไม่ได้",
+      "publicWording": "คำแถลงรัฐบาล 3 กรกฎาคม 2569 ระบุว่าบริษัท ตลาดคลองเตย (2551) จำกัดเช่าประมาณ 10.18 ไร่ถึง 28 ตุลาคม 2571; การต่อสัญญายังพิจารณาอยู่ จึงสรุปอนาคตตลาดไม่ได้",
+      "claimType": "dated_lease_policy",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ktm-src-gov-lease",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "operator, area, end date and consideration"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named lease area",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated attributed policy status; no future outcome",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ktm-claim-waste-work",
+      "atomicClaim": "พนักงานเก็บขนมูลฝอยเขตคลองเตยให้สัมภาษณ์ว่าขยะตลาดมักเป็นเศษผักผลไม้ และขยะอาหารส่วนหนึ่งไปทำปุ๋ย; เป็นเสียงคนทำงานตามวัน ไม่ใช่ใบรับรองสุขาภิบาลทั้งตลาด",
+      "publicWording": "พนักงานเก็บขนมูลฝอยเขตคลองเตยให้สัมภาษณ์ว่าขยะตลาดมักเป็นเศษผักผลไม้ และขยะอาหารส่วนหนึ่งไปทำปุ๋ย; เป็นเสียงคนทำงานตามวัน ไม่ใช่ใบประเมินสุขาภิบาลทั้งตลาด",
+      "claimType": "attributed_waste_work",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ktm-src-waste-worker",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "attributed worker account"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "worker-described market waste stream",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "one attributed account; no whole-market cleanliness claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ktm-claim-sidewalk-change",
+      "atomicClaim": "วันที่ 17–18 มีนาคม 2568 มีรายงานย้ายผู้ค้า 35 ราย แผนระบายน้ำ 120 วัน และบันทึกเขตว่าทำความสะอาดหลังรื้อแผง; นี่คือการเปลี่ยนแปลงตามวัน ไม่ยืนยันว่าทางเท้าโล่งหรือเสร็จแล้ววันนี้",
+      "publicWording": "วันที่ 17–18 มีนาคม 2568 มีรายงานย้ายผู้ค้า 35 ราย แผนระบายน้ำ 120 วัน และบันทึกเขตว่าทำความสะอาดหลังรื้อแผง; นี่คือการเปลี่ยนแปลงตามวัน ไม่ได้บอกว่าทางเท้าโล่งหรือเสร็จแล้ววันนี้",
+      "claimType": "dated_frontage_change",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ktm-src-standard-sidewalk",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "reported action and plan"
+        },
+        {
+          "sourceId": "ktm-src-district-cleanup",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district action title"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "market frontage at stated dates",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated change record; no current completion",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ktm-claim-ugc-work",
+      "atomicClaim": "โพสต์ Reddit ปี 2569 หนึ่งโพสต์เล่าตลาดผ่านการซื้อวัตถุดิบและฤดูกาล ส่วนโพสต์ Lemon8 ปี 2568 หนึ่งโพสต์กล่าวถึงรถเข็นกับทางทำงานแคบ; ใช้เป็นมุมมองรายบุคคล ไม่ใช่จังหวะสากลหรือคำอนุญาตถ่ายภาพ",
+      "publicWording": "โพสต์ Reddit ปี 2569 หนึ่งโพสต์เล่าตลาดผ่านการซื้อวัตถุดิบและฤดูกาล ส่วนโพสต์ Lemon8 ปี 2568 หนึ่งโพสต์กล่าวถึงรถเข็นกับทางทำงานแคบ; ใช้เป็นมุมมองรายบุคคล ไม่ใช่จังหวะสากลหรือคำอนุญาตถ่ายภาพ",
+      "claimType": "fresh_ugc_counter_signals",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ktm-src-reddit-ingredients",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "one first-person account"
+        },
+        {
+          "sourceId": "ktm-src-lemon8-work",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "one first-person account"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two dated individual accounts",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "individual perspectives only; no universal conditions",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ktm-claim-catalog-conflict",
+      "atomicClaim": "ระเบียนกรมการค้าภายในที่ระบุ 24 ชั่วโมงกลับแสดงขนาดเป็นศูนย์และมีช่องวันที่จัดตั้งหรือส่งเสริมปี 2567 จึงเป็นข้อมูลขัดกันที่ใช้ยืนยันเวลาเปิดไม่ได้",
+      "publicWording": "ระเบียนกรมการค้าภายในที่ระบุ 24 ชั่วโมงกลับแสดงขนาดเป็นศูนย์และมีช่องวันที่จัดตั้งหรือส่งเสริมปี 2567 จึงเป็นข้อมูลขัดกันที่ใช้ระบุเวลาเปิดไม่ได้",
+      "claimType": "catalog_internal_conflict",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ktm-src-dit-catalog",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "conflicting catalog fields"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one official catalog entry",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "counter-signal only; hours withheld",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ktm-claim-synthesis",
+      "atomicClaim": "หลักฐานที่เปิดตรวจทำให้ตลาดคลองเตยเป็นระบบงานของสัญญา วัตถุดิบ ของเหลือ รถเข็น และทางเท้าที่เปลี่ยนได้ ก่อนจะเป็นภาพสำหรับผู้มาเยือน; ยังไม่มีเส้นทาง เวลาเปิด หรือการเข้าถึงต่อเนื่องที่รับรองได้",
+      "publicWording": "ตลาดคลองเตยจึงอ่านได้เป็นระบบงานของสัญญา วัตถุดิบ ของเหลือ รถเข็น และทางเท้าที่เปลี่ยนได้ ก่อนจะเป็นภาพสำหรับผู้มาเยือน; ยังไม่มีเส้นทาง เวลาเปิด หรือการเข้าถึงต่อเนื่องที่บอกได้",
+      "claimType": "evidence_bound_working_market_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ktm-src-gov-lease",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "lease context"
+        },
+        {
+          "sourceId": "ktm-src-waste-worker",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "waste work"
+        },
+        {
+          "sourceId": "ktm-src-standard-sidewalk",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "frontage change"
+        },
+        {
+          "sourceId": "ktm-src-reddit-ingredients",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "one ingredient reading"
+        },
+        {
+          "sourceId": "ktm-src-bem",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "station-only cap"
+        }
+      ],
+      "independenceCount": 5,
+      "geographicGrain": "focused working-market story frame",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "editorial synthesis; no route, hours or universal condition",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

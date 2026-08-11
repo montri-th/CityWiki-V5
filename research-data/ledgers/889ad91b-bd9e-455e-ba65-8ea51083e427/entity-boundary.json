@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+  "locale": {
+    "rank": 16,
+    "slug": "suan-chatuchak",
+    "preferredNameTh": "สวนจตุจักร",
+    "preferredNameEn": "Suan Chatuchak"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สวนจตุจักร",
+    "preferredNameEn": "Suan Chatuchak",
+    "aliases": [
+      "Chatuchak Park",
+      "สวนจตุจักร"
+    ],
+    "semanticFeature": "Chatuchak Park as a distinct municipal public park centred on ordinary repeat use, literary planting and shared-space rules",
+    "sameNameConfusions": [
+      "Chatuchak Park is not Chatuchak Market.",
+      "Chatuchak Park is distinct from Queen Sirikit Park and Wachirabenchathat Park.",
+      "A park clock tower result must not be substituted with the market clock tower."
+    ],
+    "status": "resolved_exact_park_with_adjacent_park_and_media_confusion_caps",
+    "evidenceSourceIds": [
+      "ctk-src-greener",
+      "ctk-src-bma-park",
+      "ctk-src-wd-park"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+    "geometryPath": "../../boundaries/889ad91b-bd9e-455e-ba65-8ea51083e427.geojson",
+    "geometrySha256": "fc075ffc871595badebb923510a711fe3be9d7e44196a2c274fbd9c4f59b37f7",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.548366,
+      13.799984,
+      100.559194,
+      13.817559
+    ],
+    "bboxWSEN": [
+      100.548366,
+      13.799984,
+      100.559194,
+      13.817559
+    ],
+    "centroid": {
+      "lon": 100.553659,
+      "lat": 13.809854,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The versioned reference geometry contains the park story and exact points but has no administrative, legal, cadastral or consensus meaning.",
+    "Adjacent parks and the market are excluded even when search results or photos conflate them."
+  ]
+}

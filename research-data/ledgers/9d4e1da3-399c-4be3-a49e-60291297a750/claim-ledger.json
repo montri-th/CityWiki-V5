@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9d4e1da3-399c-4be3-a49e-60291297a750",
+  "claims": [
+    {
+      "claimId": "btt-claim-enforcement",
+      "atomicClaim": "สำนักงานเขตปทุมวันเคยสั่งให้ร้านอยู่ในแนวอาคาร ไม่กีดขวางการเดิน และจัดการรถจักรยานยนต์ สิ่งของบนทางเท้า รวมถึงน้ำเสีย คำสั่งตามวันนั้นไม่ได้บอกว่าทุกช่วงถนนโล่งวันนี้",
+      "publicWording": "สำนักงานเขตปทุมวันเคยสั่งให้ร้านอยู่ในแนวอาคาร ไม่กีดขวางการเดิน และจัดการรถจักรยานยนต์ สิ่งของบนทางเท้า รวมถึงน้ำเสีย คำสั่งตามวันนั้นไม่ได้บอกว่าทุกช่วงถนนโล่งวันนี้",
+      "claimType": "dated_pedestrian_environmental_management",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "btt-src-bma-footpath",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "enforcement instructions"
+        },
+        {
+          "sourceId": "btt-src-bma-reorder",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "15 March 2025 milestone"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_road_enforcement",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated management only; no present block condition",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-branding",
+      "atomicClaim": "จุฬาฯ ระบุว่าเมื่อ 9 กรกฎาคม 2568 ทีมจุฬาฯ และ PMCU ทำงานกับพันธมิตรธุรกิจอาหารและผู้เช่าเรื่อง place branding นี่เป็นมุมของเจ้าของโครงการและผู้ร่วมกิจกรรม ไม่ได้บอกว่าผลประโยชน์กระจายเท่ากัน",
+      "publicWording": "จุฬาฯ ระบุว่าเมื่อ 9 กรกฎาคม 2568 ทีมจุฬาฯ และ PMCU ทำงานกับพันธมิตรธุรกิจอาหารและผู้เช่าเรื่อง place branding นี่เป็นมุมของเจ้าของโครงการและผู้ร่วมกิจกรรม ไม่ได้บอกว่าผลประโยชน์กระจายเท่ากัน",
+      "claimType": "dated_owner_programme",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-chula-brand",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "9 July 2025 workshop"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "owner_programme_participants",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated owner narrative with distribution caveat",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-operators",
+      "atomicClaim": "บันทึกการประชุมของกระทรวงพาณิชย์เดือนสิงหาคม 2568 ระบุข้อกังวลของผู้ประกอบการเรื่องกำลังซื้อและต้นทุน ตัวเลขในหน้าเป็นข้อมูลที่ผู้เข้าร่วมรายงาน ไม่ใช่ยอดคนเดินที่หน่วยงานอิสระสำรวจ",
+      "publicWording": "บันทึกการประชุมของกระทรวงพาณิชย์เดือนสิงหาคม 2568 ระบุข้อกังวลของผู้ประกอบการเรื่องกำลังซื้อและต้นทุน ตัวเลขในหน้าเป็นข้อมูลที่ผู้เข้าร่วมรายงาน ไม่ใช่ยอดคนเดินที่หน่วยงานอิสระสำรวจ",
+      "claimType": "attributed_operator_pressure",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-moc",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "August 2025 meeting and participant-reported figures"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "meeting_participant_accounts",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed concerns only; figures not audited",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-turnover",
+      "atomicClaim": "Thai PBS รายงานในปี 2568 ถึงการหมุนเวียนและการปิดร้าน พร้อมความเห็นที่ต่างกันต่อรูปแบบการบริหารพื้นที่; รายงานนี้เป็นภาพตามช่วงเวลา ไม่ใช่ทะเบียนร้านที่เปิดอยู่วันนี้",
+      "publicWording": "Thai PBS รายงานในปี 2568 ถึงการหมุนเวียนและการปิดร้าน พร้อมความเห็นที่ต่างกันต่อรูปแบบการบริหารพื้นที่; รายงานนี้เป็นภาพตามช่วงเวลา ไม่ใช่ทะเบียนร้านที่เปิดอยู่วันนี้",
+      "claimType": "dated_business_turnover",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-thaipbs-turnover",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2025 turnover and differing views"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "reported_businesses_and_stakeholders",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated reporting; no present census",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-rent",
+      "atomicClaim": "บทสัมภาษณ์ของ Thairath Money เก็บเสียงเรื่องค่าเช่าและแรงกดดันของผู้เช่าบางราย จึงควรอ่านเป็นประสบการณ์ที่มีชื่อและวันที่ ไม่ใช่สภาพของผู้ประกอบการทุกคน",
+      "publicWording": "บทสัมภาษณ์ของ Thairath Money เก็บเสียงเรื่องค่าเช่าและแรงกดดันของผู้เช่าบางราย จึงควรอ่านเป็นประสบการณ์ที่มีชื่อและวันที่ ไม่ใช่สภาพของผู้ประกอบการทุกคน",
+      "claimType": "attributed_tenant_pressure",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-thairath",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named interview passages"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_interviewees",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed accounts only",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-food-signals",
+      "atomicClaim": "Michelin และ Wongnai แสดงให้เห็นว่าบรรทัดทองมักถูกเล่าผ่านอาหารและรายชื่อร้าน แต่ไม่ได้บอกเวลาเปิด คุณภาพปัจจุบัน ทางเดิน หรือว่าผู้อ่านควรตามเก็บทุกร้าน",
+      "publicWording": "Michelin และ Wongnai แสดงให้เห็นว่าบรรทัดทองมักถูกเล่าผ่านอาหารและรายชื่อร้าน แต่ไม่ได้บอกเวลาเปิด คุณภาพปัจจุบัน ทางเดิน หรือว่าผู้อ่านควรตามเก็บทุกร้าน",
+      "claimType": "editorial_discovery_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-michelin",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "editorial selection"
+        },
+        {
+          "sourceId": "btt-src-wongnai-list",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "2025 list entries"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "editorial_and_platform_selection",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "discovery only; no current recommendation",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "btt-claim-synthesis",
+      "atomicClaim": "เมื่ออ่านมุมของเขต เจ้าของพื้นที่ ผู้ประกอบการ และสำนักข่าวร่วมกัน ความคึกคักของบรรทัดทองก็มาพร้อมงานจัดทางเท้า ต้นทุนธุรกิจ และความเห็นที่ไม่เป็นเสียงเดียว",
+      "publicWording": "เมื่ออ่านมุมของเขต เจ้าของพื้นที่ ผู้ประกอบการ และสำนักข่าวร่วมกัน ความคึกคักของบรรทัดทองก็มาพร้อมงานจัดทางเท้า ต้นทุนธุรกิจ และความเห็นที่ไม่เป็นเสียงเดียว",
+      "claimType": "multi_voice_story_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "btt-src-bma-footpath",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "management work"
+        },
+        {
+          "sourceId": "btt-src-chula-brand",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "owner programme"
+        },
+        {
+          "sourceId": "btt-src-moc",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "operator concerns"
+        },
+        {
+          "sourceId": "btt-src-thaipbs-turnover",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "differing views"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "cross_source_named_stakeholder_frame",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "evidence synthesis; no causal or universal claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/noticingDraft/6/detail",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

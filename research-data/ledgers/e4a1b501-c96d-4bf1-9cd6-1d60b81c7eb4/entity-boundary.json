@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e4a1b501-c96d-4bf1-9cd6-1d60b81c7eb4",
+  "locale": {
+    "rank": 50,
+    "slug": "rang-nam",
+    "preferredNameTh": "รางน้ำ",
+    "preferredNameEn": "Rang Nam"
+  },
+  "entityResolution": {
+    "preferredNameTh": "รางน้ำ",
+    "preferredNameEn": "Rang Nam",
+    "aliases": [
+      "รางน้ำ",
+      "ถนนรางน้ำ",
+      "Rang Nam",
+      "Rangnam Road"
+    ],
+    "semanticFeature": "street-and-neighbourhood frame around Rang Nam Road and Santiphap Park, with an everyday-passage story and a dated event-planning tension",
+    "sameNameConfusions": [
+      "Rang Nam Road is not identical to Victory Monument or the wider Ratchathewi district.",
+      "A temporary food event does not define daily operation.",
+      "Santiphap Park and its gates do not make a verified BTS route."
+    ],
+    "status": "resolved_named_road_and_park_relationship_current_operators_and_end_to_end_access_unverified",
+    "evidenceSourceIds": [
+      "rgn-src-greener",
+      "rgn-src-publicspace",
+      "rgn-src-event-prep"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:e4a1b501-c96d-4bf1-9cd6-1d60b81c7eb4",
+    "geometryPath": "../../boundaries/e4a1b501-c96d-4bf1-9cd6-1d60b81c7eb4.geojson",
+    "geometrySha256": "7307c752437722a4bd0eebde08dfbd80ceb00c40a63e30a551ef659d15d7c54a",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.533805,
+      13.755836,
+      100.542481,
+      13.765911
+    ],
+    "bboxWSEN": [
+      100.533805,
+      13.755836,
+      100.542481,
+      13.765911
+    ],
+    "centroid": {
+      "lon": 100.538311,
+      "lat": 13.760536,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Road, park, station and district evidence operate at different spatial grains; every future anchor needs a verified point and explicit in-frame or spillover treatment."
+  ]
+}

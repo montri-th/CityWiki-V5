@@ -1,0 +1,644 @@
+{
+  "locale": {
+    "localeId": "78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+    "rank": 44,
+    "slug": "hua-ta-ke-market",
+    "name": {
+      "th": "ตลาดหัวตะเข้",
+      "en": "Hua Ta Ke Market"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "hua-cand-bridgehead",
+      "name": "หัวสะพานตลาดหัวตะเข้",
+      "candidateClass": "arrival_threshold",
+      "basket": "arrival",
+      "sourceIds": [
+        "hua-src-bma-bridge",
+        "hua-src-mapcarta-market"
+      ],
+      "coordinates": {
+        "lat": 13.72382,
+        "lon": 100.78772,
+        "source": "municipal repair location and market point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 10.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start with repair and threshold rather than a postcard reveal",
+      "visitorUse": "orientation and surface check",
+      "risks": [
+        "present condition not field-audited"
+      ]
+    },
+    {
+      "candidateId": "hua-cand-wood-walk",
+      "name": "แนวเรือนไม้และทางเดินริมคลอง",
+      "candidateClass": "wooden_market_fabric",
+      "basket": "spatial_fabric",
+      "sourceIds": [
+        "hua-src-learning-city",
+        "hua-src-sac-community",
+        "hua-src-bma-market-study"
+      ],
+      "coordinates": {
+        "lat": 13.72368,
+        "lon": 100.78836,
+        "source": "institutional community and market-study geography, place-point precision",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 25.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read adaptation in the building edge",
+      "visitorUse": "slow walk; respect private thresholds",
+      "risks": [
+        "narrowness, load and step-free continuity unverified"
+      ]
+    },
+    {
+      "candidateId": "hua-cand-baan-sam-khru",
+      "name": "บ้านสามครู",
+      "candidateClass": "community_learning_anchor",
+      "basket": "learning",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "coordinates": {
+        "lat": 13.72354,
+        "lon": 100.78872,
+        "source": "named in municipal report; approximate place point within old-market corridor",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 40.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "introduce community-led learning without assuming drop-in access",
+      "visitorUse": "exterior/name recognition; live-check before entry",
+      "risks": [
+        "may be private or appointment-based"
+      ]
+    },
+    {
+      "candidateId": "hua-cand-aframe",
+      "name": "A-Frame Artist Residence",
+      "candidateClass": "adaptive_reuse_art_space",
+      "basket": "art_and_craft",
+      "sourceIds": [
+        "hua-src-learning-city",
+        "hua-src-bangkokbiz-aframe",
+        "hua-src-bma-annual"
+      ],
+      "coordinates": {
+        "lat": 13.72348,
+        "lon": 100.78918,
+        "source": "named sources and place-point cross-check within market corridor",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 46.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make reused factory parts the material hinge of the story",
+      "visitorUse": "optional entry only after current owner check",
+      "risks": [
+        "current opening and event access unverified"
+      ]
+    },
+    {
+      "candidateId": "hua-cand-canal-edge",
+      "name": "ขอบคลองประเวศบุรีรมย์",
+      "candidateClass": "working_canal_edge",
+      "basket": "water_relationship",
+      "sourceIds": [
+        "hua-src-bma-bridge",
+        "hua-src-bma-market-study",
+        "hua-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.72346,
+        "lon": 100.78795,
+        "source": "official canal/bridge geography",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 50.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "connect the market fabric to water without claiming a measured daily rhythm",
+      "visitorUse": "pause where it does not block residents or work",
+      "risks": [
+        "edge safety and private thresholds unverified"
+      ]
+    },
+    {
+      "candidateId": "hua-cand-shrine",
+      "name": "ศาลเจ้าในบันทึกชุมชน",
+      "candidateClass": "living_belief_context",
+      "basket": "belief",
+      "sourceIds": [
+        "hua-src-sac-community"
+      ],
+      "coordinates": {
+        "lat": 13.7236,
+        "lon": 100.7881,
+        "source": "institutional profile; exact building not parcel-resolved",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 34.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain belief as part of community fabric",
+      "visitorUse": "context only until exact public access is resolved",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-machine-shop",
+      "name": "โรงกลึงที่รายงานกรุงเทพมหานครกล่าวถึง",
+      "candidateClass": "ordinary_work_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "coordinates": {
+        "lat": 13.72335,
+        "lon": 100.7889,
+        "source": "named municipal report; approximate corridor point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 61.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep making and repair visible beside art",
+      "visitorUse": "do not enter a working/private space",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-siyaek-cafe",
+      "name": "คาเฟ่สี่แยกในรายงานกรุงเทพมหานคร",
+      "candidateClass": "named_business_lead",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "coordinates": {
+        "lat": 13.7233,
+        "lon": 100.7885,
+        "source": "named municipal report; approximate corridor point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 67.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test current business without making it required",
+      "visitorUse": "live-check only",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-gowjan",
+      "name": "ขนมสายบัวร้านโกวจันทร์ในรายชื่ออาหาร 100 ปี",
+      "candidateClass": "dated_food_memory",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "hua-src-culture-food"
+      ],
+      "coordinates": {
+        "lat": 13.72357,
+        "lon": 100.78825,
+        "source": "official list; approximate market-corridor point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 37.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "use the item name as a memory question",
+      "visitorUse": "do not promise current availability",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-baimaai",
+      "name": "ขนมใบไม้ร้านพงษ์จิวานิชในรายชื่ออาหาร 100 ปี",
+      "candidateClass": "dated_food_memory",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "hua-src-culture-food"
+      ],
+      "coordinates": {
+        "lat": 13.72352,
+        "lon": 100.78846,
+        "source": "official list; approximate market-corridor point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 43,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep a specific food name without a best-of claim",
+      "visitorUse": "do not promise current availability",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-recycling",
+      "name": "กิจกรรมรีไซเคิลในรายงานกรุงเทพมหานคร",
+      "candidateClass": "community_action",
+      "basket": "community_agency",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "coordinates": {
+        "lat": 13.72322,
+        "lon": 100.788,
+        "source": "dated report; contextual point only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 76.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show maintenance as action rather than atmosphere",
+      "visitorUse": "event/context, not guaranteed activity",
+      "risks": []
+    },
+    {
+      "candidateId": "hua-cand-building-loss-question",
+      "name": "ร่องรอยอาคารที่หายไปหรือเปลี่ยนใช้",
+      "candidateClass": "preservation_question",
+      "basket": "change_and_risk",
+      "sourceIds": [
+        "hua-src-sac-community",
+        "hua-src-bma-conservation"
+      ],
+      "coordinates": {
+        "lat": 13.72325,
+        "lon": 100.7894,
+        "source": "community/conservation context; question point only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:78d0cc92-a03b-471e-8dd8-84039ee31f2a",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 70.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep loss and continuity together",
+      "visitorUse": "notice without entering or diagnosing structures",
+      "risks": []
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "hua-cand-bridgehead",
+      "name": "หัวสะพานตลาดหัวตะเข้",
+      "candidateClass": "arrival_threshold",
+      "basket": "arrival",
+      "sourceIds": [
+        "hua-src-bma-bridge",
+        "hua-src-mapcarta-market"
+      ],
+      "lat": 13.72382,
+      "lon": 100.78772,
+      "coordinateSource": "municipal repair location and market point cross-check",
+      "selected": true,
+      "storyUse": "start with repair and threshold rather than a postcard reveal",
+      "visitorUse": "orientation and surface check",
+      "risks": [
+        "present condition not field-audited"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-wood-walk",
+      "name": "แนวเรือนไม้และทางเดินริมคลอง",
+      "candidateClass": "wooden_market_fabric",
+      "basket": "spatial_fabric",
+      "sourceIds": [
+        "hua-src-learning-city",
+        "hua-src-sac-community",
+        "hua-src-bma-market-study"
+      ],
+      "lat": 13.72368,
+      "lon": 100.78836,
+      "coordinateSource": "institutional community and market-study geography, place-point precision",
+      "selected": true,
+      "storyUse": "read adaptation in the building edge",
+      "visitorUse": "slow walk; respect private thresholds",
+      "risks": [
+        "narrowness, load and step-free continuity unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-baan-sam-khru",
+      "name": "บ้านสามครู",
+      "candidateClass": "community_learning_anchor",
+      "basket": "learning",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "lat": 13.72354,
+      "lon": 100.78872,
+      "coordinateSource": "named in municipal report; approximate place point within old-market corridor",
+      "selected": true,
+      "storyUse": "introduce community-led learning without assuming drop-in access",
+      "visitorUse": "exterior/name recognition; live-check before entry",
+      "risks": [
+        "may be private or appointment-based"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-aframe",
+      "name": "A-Frame Artist Residence",
+      "candidateClass": "adaptive_reuse_art_space",
+      "basket": "art_and_craft",
+      "sourceIds": [
+        "hua-src-learning-city",
+        "hua-src-bangkokbiz-aframe",
+        "hua-src-bma-annual"
+      ],
+      "lat": 13.72348,
+      "lon": 100.78918,
+      "coordinateSource": "named sources and place-point cross-check within market corridor",
+      "selected": true,
+      "storyUse": "make reused factory parts the material hinge of the story",
+      "visitorUse": "optional entry only after current owner check",
+      "risks": [
+        "current opening and event access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-canal-edge",
+      "name": "ขอบคลองประเวศบุรีรมย์",
+      "candidateClass": "working_canal_edge",
+      "basket": "water_relationship",
+      "sourceIds": [
+        "hua-src-bma-bridge",
+        "hua-src-bma-market-study",
+        "hua-src-sac-community"
+      ],
+      "lat": 13.72346,
+      "lon": 100.78795,
+      "coordinateSource": "official canal/bridge geography",
+      "selected": true,
+      "storyUse": "connect the market fabric to water without claiming a measured daily rhythm",
+      "visitorUse": "pause where it does not block residents or work",
+      "risks": [
+        "edge safety and private thresholds unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-shrine",
+      "name": "ศาลเจ้าในบันทึกชุมชน",
+      "candidateClass": "living_belief_context",
+      "basket": "belief",
+      "sourceIds": [
+        "hua-src-sac-community"
+      ],
+      "lat": 13.7236,
+      "lon": 100.7881,
+      "coordinateSource": "institutional profile; exact building not parcel-resolved",
+      "selected": false,
+      "storyUse": "retain belief as part of community fabric",
+      "visitorUse": "context only until exact public access is resolved",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-machine-shop",
+      "name": "โรงกลึงที่รายงานกรุงเทพมหานครกล่าวถึง",
+      "candidateClass": "ordinary_work_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "lat": 13.72335,
+      "lon": 100.7889,
+      "coordinateSource": "named municipal report; approximate corridor point",
+      "selected": false,
+      "storyUse": "keep making and repair visible beside art",
+      "visitorUse": "do not enter a working/private space",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-siyaek-cafe",
+      "name": "คาเฟ่สี่แยกในรายงานกรุงเทพมหานคร",
+      "candidateClass": "named_business_lead",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "lat": 13.7233,
+      "lon": 100.7885,
+      "coordinateSource": "named municipal report; approximate corridor point",
+      "selected": false,
+      "storyUse": "test current business without making it required",
+      "visitorUse": "live-check only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-gowjan",
+      "name": "ขนมสายบัวร้านโกวจันทร์ในรายชื่ออาหาร 100 ปี",
+      "candidateClass": "dated_food_memory",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "hua-src-culture-food"
+      ],
+      "lat": 13.72357,
+      "lon": 100.78825,
+      "coordinateSource": "official list; approximate market-corridor point",
+      "selected": false,
+      "storyUse": "use the item name as a memory question",
+      "visitorUse": "do not promise current availability",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-baimaai",
+      "name": "ขนมใบไม้ร้านพงษ์จิวานิชในรายชื่ออาหาร 100 ปี",
+      "candidateClass": "dated_food_memory",
+      "basket": "food_and_memory",
+      "sourceIds": [
+        "hua-src-culture-food"
+      ],
+      "lat": 13.72352,
+      "lon": 100.78846,
+      "coordinateSource": "official list; approximate market-corridor point",
+      "selected": false,
+      "storyUse": "keep a specific food name without a best-of claim",
+      "visitorUse": "do not promise current availability",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-recycling",
+      "name": "กิจกรรมรีไซเคิลในรายงานกรุงเทพมหานคร",
+      "candidateClass": "community_action",
+      "basket": "community_agency",
+      "sourceIds": [
+        "hua-src-bma-annual"
+      ],
+      "lat": 13.72322,
+      "lon": 100.788,
+      "coordinateSource": "dated report; contextual point only",
+      "selected": false,
+      "storyUse": "show maintenance as action rather than atmosphere",
+      "visitorUse": "event/context, not guaranteed activity",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "hua-cand-building-loss-question",
+      "name": "ร่องรอยอาคารที่หายไปหรือเปลี่ยนใช้",
+      "candidateClass": "preservation_question",
+      "basket": "change_and_risk",
+      "sourceIds": [
+        "hua-src-sac-community",
+        "hua-src-bma-conservation"
+      ],
+      "lat": 13.72325,
+      "lon": 100.7894,
+      "coordinateSource": "community/conservation context; question point only",
+      "selected": false,
+      "storyUse": "keep loss and continuity together",
+      "visitorUse": "notice without entering or diagnosing structures",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/78d0cc92-a03b-471e-8dd8-84039ee31f2a/candidate-ledger.json"
+  }
+}

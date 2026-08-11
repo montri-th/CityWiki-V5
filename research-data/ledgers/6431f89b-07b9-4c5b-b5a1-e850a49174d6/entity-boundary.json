@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "6431f89b-07b9-4c5b-b5a1-e850a49174d6",
+  "locale": {
+    "rank": 99,
+    "slug": "king-rama-ix-golden-jubilee-temple",
+    "preferredNameTh": "วัดพระราม 9 กาญจนาภิเษก",
+    "preferredNameEn": "King Rama IX Golden Jubilee Temple"
+  },
+  "entityResolution": {
+    "preferredNameTh": "วัดพระราม 9 กาญจนาภิเษก",
+    "preferredNameEn": "King Rama IX Golden Jubilee Temple",
+    "aliases": [
+      "วัดพระราม 9",
+      "Wat Praram 9",
+      "วัดพระราม ๙ กาญจนาภิเษก"
+    ],
+    "semanticFeature": "living Buddhist temple documented through stated small-functional design intent and dated municipal activities",
+    "sameNameConfusions": [
+      "The temple and Rama IX Road are distinct entities.",
+      "The reference geometry interior ring is a containment rule, not a sacred, legal or access boundary."
+    ],
+    "status": "resolved_temple_identity_current_access_unverified",
+    "evidenceSourceIds": [
+      "r9-src-rdpb",
+      "r9-src-bma-monitor",
+      "r9-src-district-directory",
+      "r9-src-dasta",
+      "r9-src-thairath-2025"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:6431f89b-07b9-4c5b-b5a1-e850a49174d6",
+    "geometryPath": "../../boundaries/6431f89b-07b9-4c5b-b5a1-e850a49174d6.geojson",
+    "geometrySha256": "52b5e06298ea8fa8f544f53d162e24e6b7d8b61bbc6c66bbf05cebc550e9e2ac",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.580907,
+      13.747892,
+      100.60385,
+      13.763883
+    ],
+    "bboxWSEN": [
+      100.580907,
+      13.747892,
+      100.60385,
+      13.763883
+    ],
+    "centroid": {
+      "lon": 100.591237,
+      "lat": 13.755967,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "promotedPublicBytesCopiedExactly": true,
+    "strictSourceGeometryDeepEqual": true,
+    "shape": {
+      "type": "MultiPolygon",
+      "componentCount": 1,
+      "ringCount": 2,
+      "holeCount": 1,
+      "coordinateCount": 227
+    }
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for search containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus",
+      "temple ownership or sacred-zone boundary"
+    ],
+    "publicationAuthorizedForThisWorkingDraft": false,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "no selected anchors in C16"
+  },
+  "issues": [
+    "Reference geometry does not establish access, route, threshold or collective place identity.",
+    "Geometry has 1 interior ring; all point checks must be ring-aware."
+  ]
+}

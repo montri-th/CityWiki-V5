@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+  "conflicts": [
+    {
+      "conflictId": "chula-conflict-open-campus",
+      "dimension": "meaning of public access",
+      "propositions": [
+        {
+          "sourceIds": [
+            "chula-src-highlight"
+          ],
+          "proposition": "Institutional feature invites the public to visit architecture and museums."
+        },
+        {
+          "sourceIds": [
+            "chula-src-visit-policy"
+          ],
+          "proposition": "Non-Chula visitors may not enter buildings unless specifically permitted."
+        },
+        {
+          "sourceIds": [
+            "chula-src-central-library-faq",
+            "chula-src-med-library-faq"
+          ],
+          "proposition": "Individual libraries apply different external-user rules."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Define campus walking as generally open while treating every building as venue-governed.",
+      "rationale": "the sources address different grains and are compatible once separated",
+      "readerWording": "เดิน campus ได้ แต่ตรวจสิทธิ์เข้าทีละอาคาร",
+      "fieldTask": "recheck selected venue notices within 30 days"
+    },
+    {
+      "conflictId": "chula-conflict-park-present-future",
+      "dimension": "park features",
+      "propositions": [
+        {
+          "sourceIds": [
+            "chula-src-park"
+          ],
+          "proposition": "Current owner page describes the park access/facilities it currently publishes."
+        },
+        {
+          "sourceIds": [
+            "chula-src-park-competition"
+          ],
+          "proposition": "The page dated 23 Jan 2025 presents redesign competition proposals at that date."
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Use only features on the current owner page; omit competition-proposal features unless a current completion source is opened.",
+      "rationale": "the 2025 page proves proposal status at publication, not present completion or non-completion",
+      "readerWording": "ใช้ข้อมูลสวนจากหน้าเจ้าของปัจจุบัน และไม่ใช้ภาพประกวดปี 2025 แทนสภาพวันนี้",
+      "fieldTask": "open a current completion announcement before adding any redesign feature"
+    },
+    {
+      "conflictId": "chula-conflict-park-heat",
+      "dimension": "comfort",
+      "propositions": [
+        {
+          "sourceIds": [
+            "chula-src-park"
+          ],
+          "proposition": "Official page lists daily public access."
+        },
+        {
+          "sourceIds": [
+            "chula-src-wongnai-park"
+          ],
+          "proposition": "One recent midday visit felt very hot."
+        }
+      ],
+      "status": "publish_both_attributed",
+      "resolution": "Keep official access fact and present heat only as a recent conditional signal.",
+      "rationale": "availability and comfort are different dimensions",
+      "readerWording": "เปิดทุกวันตามข้อมูลทางการ แต่ช่วงกลางวันอาจร้อน—เลือกเช้าหรือเย็นจะปลอดภัยกว่าในการวางแผน",
+      "fieldTask": "shade/temperature field check by daypart"
+    }
+  ]
+}

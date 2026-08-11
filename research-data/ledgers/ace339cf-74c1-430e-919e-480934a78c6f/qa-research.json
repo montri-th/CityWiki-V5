@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "ace339cf-74c1-430e-919e-480934a78c6f",
+  "receiptAudit": {
+    "strictResultRecordsRequired": true,
+    "receiptRows": 17,
+    "executedReceiptRows": 17,
+    "totalResultRecords": 23,
+    "openedResultRecords": 23,
+    "openedCanonicalUrls": 20,
+    "sourceLedgerSourceIds": 8,
+    "resultLinkedSourceIds": 8,
+    "everySourceLedgerSourceLinked": true,
+    "perAttemptCountsReconciled": true,
+    "legacyAggregateCountsExcluded": true,
+    "legacyAttemptRowsExcluded": 36,
+    "noSyntheticCounts": true,
+    "contractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "canonicalNormalizerSummary": {
+      "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+      "attemptCount": 17,
+      "attemptedCount": 17,
+      "openedAttemptCount": 12,
+      "zeroResultAttemptCount": 1,
+      "blockedOrFailedAttemptCount": 4,
+      "resultRecordCount": 23,
+      "openedResultRecordCount": 23,
+      "linkedSourceCount": 8,
+      "sourceLedgerCount": 8,
+      "unlinkedSourceIds": [],
+      "linkedCandidateCount": 12,
+      "linkedClaimCount": 8,
+      "countReconciliationPassed": true
+    }
+  },
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass",
+      "evidence": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f; reference meaning and same-name caveats preserved"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "17 contract-shaped receipt rows; 36 generic legacy rows are disclosed and excluded from all adequacy counts"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok and YouTube each have an explicit opened/no-result/block/failure/not-attempted-with-reason record; missing URLs are never reconstructed."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "8 source-ledger sources each link from at least one exact result record; no search snippet supports a public claim"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "6 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass",
+      "evidence": "12 supported candidates across 12 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "5 selected for destination_page; no invalid boundary relation"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "8 public claims with direct canonical support and exact projection text"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "pass",
+      "evidence": "5 competing spines including selected and rejected"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "pass",
+      "evidence": "12 hook trials; 7 claim-linked atoms across 5 classes"
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no media published without the full rights/location/privacy/story-fit chain."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "No private contacts, no private-home route, no unconsented person-as-scenery framing, no long quotation."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "publicGate fail; projection remains not_active, noindex and publicationAuthorized false."
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 17,
+    "executedQueryAttempts": 17,
+    "receiptRows": 17,
+    "excludedLegacyAttemptRows": 36,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 6,
+    "candidates": 12,
+    "retainedSupportedCandidates": 12,
+    "baskets": 12,
+    "claims": 8,
+    "publishableClaims": 8,
+    "atomicClaimMappingRate": 1,
+    "storySpineCount": 5,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 7,
+    "charmClasses": 5,
+    "selectedAnchors": 5,
+    "planningPrimitiveCount": 5,
+    "reusableMediaCandidates": 1
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "destination_page",
+  "destinationReadinessAfterSignoff": "destination_ready_after_signoff_and_live_field_checks",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "source_limited_planning_draft",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex"
+  },
+  "failedGateCodes": [
+    "PUBLIC_PROJECTION_NOT_PROMOTED",
+    "HUMAN_SIGNOFFS_MISSING",
+    "LIVE_FERRY_CHECK_PENDING",
+    "FIELD_ACCESSIBILITY_CHECK_PENDING",
+    "MUSEUM_LIVE_STATUS_PENDING",
+    "WORSHIP_RULES_PENDING",
+    "FINAL_MEDIA_SELECTION_PENDING"
+  ],
+  "reviewNotes": [
+    "Research gate authorizes a source-limited reader draft, not publication.",
+    "Generated contextual intelligence was used only for queries, counter-hypotheses and boundary checks.",
+    "No search snippet, login-wall result or AI summary supports a public claim.",
+    "Volatile operations remain live-check items and physical access remains a field-check item.",
+    "No personal contact, private threshold or unconsented person is exposed."
+  ]
+}

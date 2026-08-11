@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "b93314b0-fd62-42bd-8dd8-7dad5d19ad7e",
+  "claims": [
+    {
+      "claimId": "lk30-claim-flood-date",
+      "atomicClaim": "สำนักการระบายน้ำบันทึกเหตุวันที่ 3 พฤศจิกายน 2568 ที่ “ถนนลาดกระบัง ช่วง ซ.ลาดกระบัง 30/1” เหตุหนึ่งวันไม่บอกว่าน้ำท่วมซ้ำหรือสภาพวันนี้ หากฝนหนักควรเช็กประกาศปัจจุบันก่อนเดินทาง",
+      "publicWording": "สำนักการระบายน้ำบันทึกเหตุวันที่ 3 พฤศจิกายน 2568 ที่ “ถนนลาดกระบัง ช่วง ซ.ลาดกระบัง 30/1” เหตุหนึ่งวันไม่บอกว่าน้ำท่วมซ้ำหรือสภาพวันนี้ หากฝนหนักควรเช็กประกาศปัจจุบันก่อนเดินทาง",
+      "claimType": "dated_incident_segment",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "lk30-src-bma-flood",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated Soi 30/1 row"
+        }
+      ],
+      "geographicGrain": "one dated road segment",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "single incident only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "lk30-claim-parent-soi",
+      "atomicClaim": "Premier Automation ใช้ที่อยู่ “ซอยลาดกระบัง 30” ในแขวงและเขตลาดกระบัง นี่เป็นที่อยู่ของสถานประกอบการหนึ่งแห่ง ไม่ใช่ชื่อชุมชนหรือคำอนุญาตให้เข้า",
+      "publicWording": "Premier Automation ใช้ที่อยู่ “ซอยลาดกระบัง 30” ในแขวงและเขตลาดกระบัง นี่เป็นที่อยู่ของสถานประกอบการหนึ่งแห่ง ไม่ใช่ชื่อชุมชนหรือคำอนุญาตให้เข้า",
+      "claimType": "owner_address_parent_soi",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lk30-src-premier",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner-published address"
+        }
+      ],
+      "geographicGrain": "single company address",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "address wording only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "lk30-claim-branch-305",
+      "atomicClaim": "ToolsOutlet ใช้ที่อยู่ “ซอยลาดกระบัง 30/5” บนถนนลาดกระบัง เครื่องหมาย /5 หมายถึงแขนย่อยที่ต่างจากซอย 30 และข้อมูลติดต่อของพนักงานไม่จำเป็นต่อการหาปลายทาง",
+      "publicWording": "ToolsOutlet ใช้ที่อยู่ “ซอยลาดกระบัง 30/5” บนถนนลาดกระบัง เครื่องหมาย /5 หมายถึงแขนย่อยที่ต่างจากซอย 30 และข้อมูลติดต่อของพนักงานไม่จำเป็นต่อการหาปลายทาง",
+      "claimType": "owner_address_branch_soi",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lk30-src-toolsoutlet",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "location block"
+        }
+      ],
+      "geographicGrain": "single company address at branch 30/5",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "address wording only; omit contacts",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "lk30-claim-branch-301",
+      "atomicClaim": "ที่อยู่ของร้านหนึ่งบน Wongnai ใช้ “ลาดกระบัง ซอย 30/1” จึงควรอ่านเลข /1 เป็นแขนย่อย ไม่ใช้รีวิวหรือสถานะของร้านเดียวตัดสินคุณภาพและจังหวะของทั้งซอย",
+      "publicWording": "ที่อยู่ของร้านหนึ่งบน Wongnai ใช้ “ลาดกระบัง ซอย 30/1” จึงควรอ่านเลข /1 เป็นแขนย่อย ไม่ใช้รีวิวหรือสถานะของร้านเดียวตัดสินคุณภาพและจังหวะของทั้งซอย",
+      "claimType": "volatile_branch_address",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "lk30-src-wongnai",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "listing address"
+        }
+      ],
+      "geographicGrain": "single commercial listing",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "address discovery only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "lk30-claim-samutprakan-collision",
+      "atomicClaim": "Thailand YellowPages ยังแสดง “ซอยลาดกระบัง 30/1” คู่กับราชาเทวะ บางพลี สมุทรปราการ ถ้าที่อยู่มีเพียงเลขซอยเดียวกัน ควรเช็กแขวง เขต และจังหวัดให้ครบก่อนออกเดินทาง",
+      "publicWording": "Thailand YellowPages ยังแสดง “ซอยลาดกระบัง 30/1” คู่กับราชาเทวะ บางพลี สมุทรปราการ ถ้าที่อยู่มีเพียงเลขซอยเดียวกัน ควรเช็กแขวง เขต และจังหวัดให้ครบก่อนออกเดินทาง",
+      "claimType": "cross_jurisdiction_name_collision",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "lk30-src-yellowpages",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "displayed address"
+        }
+      ],
+      "geographicGrain": "directory address in different jurisdiction",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "name-collision warning only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "lk30-claim-unresolved",
+      "atomicClaim": "ซอย 30, 30/1 และ 30/5 เป็นเลขที่อยู่คนละระดับ และชื่อ 30/1 ยังปรากฏในสมุทรปราการด้วย “ลาดกระบัง 30” อย่างเดียวจึงยังไม่พอ—ขอเลขแขน แขวง เขต และจังหวัดเต็มก่อนเดินทาง",
+      "publicWording": "ซอย 30, 30/1 และ 30/5 เป็นเลขที่อยู่คนละระดับ และชื่อ 30/1 ยังปรากฏในสมุทรปราการด้วย “ลาดกระบัง 30” อย่างเดียวจึงยังไม่พอ—ขอเลขแขน แขวง เขต และจังหวัดเต็มก่อนเดินทาง",
+      "claimType": "entity_resolution_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "lk30-src-premier",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "parent Soi 30"
+        },
+        {
+          "sourceId": "lk30-src-toolsoutlet",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "branch 30/5"
+        },
+        {
+          "sourceId": "lk30-src-bma-flood",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "branch 30/1"
+        },
+        {
+          "sourceId": "lk30-src-yellowpages",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "cross-jurisdiction collision"
+        }
+      ],
+      "geographicGrain": "cross-source address synthesis",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution conclusion only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 4
+    }
+  ]
+}

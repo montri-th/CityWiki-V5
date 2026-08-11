@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 15,
+    "attemptedCount": 15,
+    "openedAttemptCount": 14,
+    "zeroResultAttemptCount": 1,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 14,
+    "openedResultRecordCount": 14,
+    "linkedSourceCount": 11,
+    "sourceLedgerCount": 11,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 12,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-01",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "CityMETER structured locale_id d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Read structured identity and contextual signals only to seed questions; no generated persona, rhythm or causal story was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-02",
+      "roundId": "R0",
+      "channel": "citymeter_structured",
+      "query": "reference boundary polygon d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6 containment",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Loaded the exact versioned MultiPolygon for evidence search and point checks only; it was not treated as an administrative, cadastral, legal or community-consensus boundary.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-03",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" exact entity official",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Resolved the Bangkok temple, its monastic school and the canal-side product scope while keeping other same-name temples separate.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-04",
+      "roundId": "R0",
+      "channel": "community_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" aliases same-name ambiguity",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened institutional records and kept their stated naming scope.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-05",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" official current page",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened a canonical authority page and capped retained statements to its publisher, geography and date.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-06",
+      "roundId": "R1",
+      "channel": "operator_or_owner",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" owner operator access",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened owner/operator material; volatile access remains a same-day check.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-07",
+      "roundId": "R1",
+      "channel": "official_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" official operational update 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained only explicitly dated operating or institutional signals.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-08",
+      "roundId": "R1",
+      "channel": "official_social",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" official Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 4,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Located a named official presence; login-wall and snippet text were not promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-09",
+      "roundId": "R1",
+      "channel": "news",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" latest news 2568 2569",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened dated reporting to test present-tense claims; retained facts remain explicitly date-bounded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-10",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" วิจัย วิทยานิพนธ์",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional or peer-reviewed record and retained findings only at the study grain.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-11",
+      "roundId": "R2",
+      "channel": "community_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" ชุมชน ประวัติ ความหมาย",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an institutional community or cultural record; history remains attributed and scoped.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-12",
+      "roundId": "R2",
+      "channel": "reputable_editorial",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" practical guide route",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained named visitor leads only where stronger sources govern plan-changing facts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-13",
+      "roundId": "R2",
+      "channel": "academic_archive",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" local agency ordinary use",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained bounded evidence of work, learning, worship or community agency without turning people into scenery.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-14",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Google Maps",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 6,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Used exact-place search for discovery and coordinate cross-check only; reviews, hours and access were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-15",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Wongnai",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 8,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Opened an exact or nearby page for discovery/counter-signal only; it did not prove current operation.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-16",
+      "roundId": "R3",
+      "channel": "review_platform",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Michelin Guide",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No exact destination result; honest no-result recorded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-17",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Facebook",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named lead; social content was not sole support for history, safety, access or hours.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-18",
+      "roundId": "R3",
+      "channel": "public_social_ugc",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Instagram",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named visual lead; no post text was promoted without canonical access.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-19",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" TikTok",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 5,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video lead; no high-risk fact was retained.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-20",
+      "roundId": "R3",
+      "channel": "video_ugc",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" YouTube",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 7,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Found a named video result; used only as discovery or a dated counter-signal.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-21",
+      "roundId": "R3",
+      "channel": "map_platform",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Apple Maps place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Map result was used only to challenge coordinates and naming; no volatile field was promoted.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-22",
+      "roundId": "R3",
+      "channel": "media_repository",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" Wikimedia Commons exact place",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Opened an exact file page and inspected creator, licence, dimensions, capture date and place fit.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-23",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" access walking barrier elderly",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained bounded friction evidence and named what still needs live or field verification.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-24",
+      "roundId": "R4",
+      "channel": "community_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" local economy ordinary work",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Retained named work, service, worship or learning details without universalising a lived pattern.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-25",
+      "roundId": "R4",
+      "channel": "operator_or_owner",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" return route last mile operator",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Built arrival and return decisions from operator evidence with live-check caveats.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-26",
+      "roundId": "R4",
+      "channel": "academic_archive",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" dignity consent respect",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Placed worship, learning, work or resident constraints beside the scene they change.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-27",
+      "roundId": "R4.5",
+      "channel": "reputable_editorial",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" exact local object sign detail",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Tested small factual details for charm; only source-linked atoms survived.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-28",
+      "roundId": "R4.5",
+      "channel": "media_repository",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" image rights location privacy crop",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 1
+      },
+      "outcomeNote": "Completed rights, location and privacy review; display remains withheld pending final crop and story fit.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-29",
+      "roundId": "R2",
+      "channel": "operator_or_owner",
+      "query": "วัดปากน้ำ สำนักเรียน ใบลาน ห้องสมุดมงคลสิริ ภาวนานุสนธิ",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 4,
+        "openedCount": 2,
+        "newCandidateCount": 4
+      },
+      "outcomeNote": "Opened the school homepage and about page; retained the manuscript, teaching and building atoms within institutional scope.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-30",
+      "roundId": "R6",
+      "channel": "news",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" current contradiction counter-signal",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Counter-signals narrowed wording and kept currentness caveats beside plan-changing details.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-31",
+      "roundId": "R6",
+      "channel": "operator_or_owner",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" exact anchor owner page final gap",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 1,
+        "openedCount": 1,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No new unique anchor after deduplication; operational recheck remains a live task.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-32",
+      "roundId": "R6",
+      "channel": "official_web",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" exact boundary-qualified result final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No further independent high-authority candidate; adequacy thresholds and saturation reached.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    },
+    {
+      "legacyAttemptId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-legacy-33",
+      "roundId": "R6",
+      "channel": "public_social_ugc",
+      "query": "\"วัดปากน้ำ ภาษีเจริญ Wat Paknam\" exact social corroboration final",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "No additional canonically opened fact; snippets and login walls were excluded.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "The original result URLs and per-result dispositions were not preserved; contract v1 forbids reconstructing them."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-01",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://watpaknam.org/history.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-history; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://watpaknam.org/history.html",
+              "finalUrl": "https://watpaknam.org/history.html",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-history",
+              "candidateIds": [
+                "wat-cand-public-entry",
+                "wat-cand-ubosot",
+                "wat-cand-luangpho"
+              ],
+              "claimIds": [
+                "wat-claim-status"
+              ],
+              "title": "ประวัติวัดปากน้ำ ภาษีเจริญ",
+              "publisher": "วัดปากน้ำ ภาษีเจริญ",
+              "evidenceLocator": "history page identifies royal-temple status and Pak Khlong Phasi Charoen address; page text carries a 2008 present-time frame",
+              "independenceGroup": "wat_paknam_owner_history",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-02",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://www.watpaknamedu.com/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-school-home; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.watpaknamedu.com/",
+              "finalUrl": "https://www.watpaknamedu.com/",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-school-home",
+              "candidateIds": [
+                "wat-cand-public-entry",
+                "wat-cand-school-edge"
+              ],
+              "claimIds": [
+                "wat-claim-school-active"
+              ],
+              "title": "สำนักเรียนวัดปากน้ำ ภาษีเจริญ",
+              "publisher": "สำนักเรียนวัดปากน้ำ ภาษีเจริญ",
+              "evidenceLocator": "homepage identity, address and current news sections",
+              "independenceGroup": "wat_paknam_school_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-03",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://www.watpaknamedu.com/about",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-school-about; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.watpaknamedu.com/about",
+              "finalUrl": "https://www.watpaknamedu.com/about",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-school-about",
+              "candidateIds": [
+                "wat-cand-school-edge",
+                "wat-cand-bhavana",
+                "wat-cand-library"
+              ],
+              "claimIds": [
+                "wat-claim-manuscripts",
+                "wat-claim-timeline",
+                "wat-claim-building"
+              ],
+              "title": "เกี่ยวกับสำนักเรียนวัดปากน้ำ",
+              "publisher": "สำนักเรียนวัดปากน้ำ ภาษีเจริญ",
+              "evidenceLocator": "about page paragraphs on palm-leaf manuscripts, 1916/1939/1946/1947 milestones and the 1950–1954 building named โรงเรียนพระปริยัติธรรมภาวนานุสนธิ์",
+              "independenceGroup": "wat_paknam_school_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-04",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 6,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-bma-study; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-bma-study",
+              "candidateIds": [
+                "wat-cand-ubosot",
+                "wat-cand-luangpho",
+                "wat-cand-chedi",
+                "wat-cand-buddha",
+                "wat-cand-confluence",
+                "wat-cand-canal-edge"
+              ],
+              "claimIds": [
+                "wat-claim-ubosot",
+                "wat-claim-canals",
+                "wat-claim-heights"
+              ],
+              "title": "รายงานการศึกษาย่านหรือชุมชนเพื่อการท่องเที่ยว",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "84-page PDF; PDF page 59 names พระอุโบสถ, พระมหาเจดีย์มหารัชมงคล at 80 metres and พระพุทธธรรมกายเทพมงคล at 69 metres; other study sections describe the Khlong Phasi Charoen–Bangkok Yai–Dan context",
+              "independenceGroup": "bangkok_metropolitan_planning_study",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "liveOpenReceipt": {
+                "verifiedAt": "2026-08-10T10:11:14Z",
+                "method": "direct_https_download_and_pdf_open",
+                "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/4.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD.pdf",
+                "httpStatus": 200,
+                "contentType": "application/pdf",
+                "downloadedBytes": 9627068,
+                "pageCount": 84,
+                "locatorVerified": "PDF page 59 names พระอุโบสถ, พระมหาเจดีย์มหารัชมงคล (80 metres) and พระพุทธธรรมกายเทพมงคล (69 metres)."
+              },
+              "resultId": "wat-paknam-phasi-charoen-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 6,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-05",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://monitor.bangkok.go.th/reportsok/plans/tutorial/kpi4.php?item=11000000-7325",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-bma-water; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://monitor.bangkok.go.th/reportsok/plans/tutorial/kpi4.php?item=11000000-7325",
+              "finalUrl": "https://monitor.bangkok.go.th/reportsok/plans/tutorial/kpi4.php?item=11000000-7325",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-bma-water",
+              "candidateIds": [
+                "wat-cand-confluence",
+                "wat-cand-water-control"
+              ],
+              "claimIds": [
+                "wat-claim-water"
+              ],
+              "title": "โครงการพัฒนาพื้นที่บริเวณจุดบรรจบคลองใกล้วัดปากน้ำ",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project description names the canal confluence, canal reach, water-control station and navigation/access constraints",
+              "independenceGroup": "bangkok_metropolitan_water_project",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-06",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://webportal.bangkok.go.th/public/phasicharoen/page/sub/15632/title/87/info/286101",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-bma-event; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/phasicharoen/page/sub/15632/title/87/info/286101",
+              "finalUrl": "https://webportal.bangkok.go.th/public/phasicharoen/page/sub/15632/title/87/info/286101",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-bma-event",
+              "candidateIds": [
+                "wat-cand-chedi",
+                "wat-cand-buddha"
+              ],
+              "claimIds": [
+                "wat-claim-heights"
+              ],
+              "title": "พิธีพุทธาภิเษกพระพุทธธรรมกายเทพมงคลทองคำ",
+              "publisher": "สำนักงานเขตภาษีเจริญ กรุงเทพมหานคร",
+              "evidenceLocator": "activity page dated 17 April 2022 names the Buddha image and Maha Chedi",
+              "independenceGroup": "phasicharoen_district_event_record",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-07",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-mrta; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-mrta",
+              "candidateIds": [
+                "wat-cand-mrta-arrival"
+              ],
+              "claimIds": [
+                "wat-claim-mrta"
+              ],
+              "title": "สถานีบางไผ่ BL33",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "Bang Phai BL33 station page lists four exits and their named nearby institutions",
+              "independenceGroup": "mrta_blue_line_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r1-08",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "\"วัดปากน้ำ ภาษีเจริญ\" Facebook Instagram official",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable official social result added current access evidence; snippets and reposts were excluded.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r2-01",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fjhs-tru.2025.9",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Opened the exact 2025 DOI record and retained only the study existence, case, method and convenience-sample grain; no visitor population claim was made.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fjhs-tru.2025.9",
+              "finalUrl": "https://doi.nrct.go.th/ListDoi/listDetail/10.14456%2Fjhs-tru.2025.9",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-thonburi-2025",
+              "candidateIds": [],
+              "claimIds": [
+                "wat-claim-study-grain"
+              ],
+              "createdCandidateIds": [],
+              "createdClaimIds": [
+                "wat-claim-study-grain"
+              ],
+              "title": "ปัจจัยที่มีอิทธิพลต่อการตัดสินใจท่องเที่ยวเชิงศาสนา กรณีศึกษาวัดปากน้ำ ภาษีเจริญ",
+              "publisher": "วารสารมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยธนบุรี / ระบบ DOI สำนักงานการวิจัยแห่งชาติ",
+              "evidenceLocator": "2025 article record; case-study title, 385-person convenience sample and survey method",
+              "independenceGroup": "thonburi_university_journal_nrct_doi_2025",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wat-paknam-phasi-charoen-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r3-01",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://www.wongnai.com/reviews/3096eb7ed3db43ae892f48af09dc10f2",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-wongnai; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/reviews/3096eb7ed3db43ae892f48af09dc10f2",
+              "finalUrl": "https://www.wongnai.com/reviews/3096eb7ed3db43ae892f48af09dc10f2",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-wongnai",
+              "candidateIds": [],
+              "claimIds": [
+                "wat-claim-ugc"
+              ],
+              "title": "รีวิววัดปากน้ำ ภาษีเจริญ 23 เมษายน 2568",
+              "publisher": "Wongnai",
+              "evidenceLocator": "review dated 23 April 2025 mentions spending 1–2 hours and parking/crowd friction",
+              "independenceGroup": "wongnai_reviewer_wat_paknam_2025",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "wat-paknam-phasi-charoen-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r3-02",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "\"วัดปากน้ำ ภาษีเจริญ\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The exact Google Maps result was opened; identity was already independently resolved and all volatile plan-changing fields were excluded.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-fresh-search-01",
+              "resultUrl": "https://www.google.com/maps/search/%E6%B0%B4%E9%96%80%E5%AF%BA%EF%BC%88Wat%20Paknam%EF%BC%89",
+              "finalUrl": "https://www.google.com/maps/search/%E6%B0%B4%E9%96%80%E5%AF%BA%EF%BC%88Wat%20Paknam%EF%BC%89",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "The exact map entity is useful for discovery, but its hours, ratings and phone-confirmation age are volatile and are not owner/operator evidence.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r3-03",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "\"วัดปากน้ำ ภาษีเจริญ\" Wongnai Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Fresh review search found the retained 2025 counter-signal again; it was deduplicated and not generalized into crowd, parking or hours claims.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-fresh-search-01",
+              "resultUrl": "https://www.wongnai.com/reviews/3096eb7ed3db43ae892f48af09dc10f2",
+              "finalUrl": "https://www.wongnai.com/reviews/3096eb7ed3db43ae892f48af09dc10f2",
+              "disposition": "rejected_duplicate_origin",
+              "rejectionReason": "The exact dated review is already retained as one attributed counter-signal; the fresh search does not create a second independent origin.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r3-04",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "\"วัดปากน้ำ ภาษีเจริญ\" TikTok YouTube 2026",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "A fresh 2026-keyword search surfaced promotional material rather than a reliable official video/currentness source, so it was rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6-fresh-search-01",
+              "resultUrl": "https://www.tripgether.com/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B3/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B9%80%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%8D/",
+              "finalUrl": "https://www.tripgether.com/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B3/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B9%80%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%8D/",
+              "disposition": "rejected_promotional_only",
+              "rejectionReason": "The search returned a promotional/listicle-style page with inconsistent publication freshness; it cannot support current access or the learning-centred story.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r4_5-01",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://commons.wikimedia.org/wiki/File%3AWat_Pak_Nam_Phasi_Charoen_%28I%29.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Recovered and rechecked the exact saved canonical source row wat-src-commons; only its recorded authority, geography and date caps remain usable.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AWat_Pak_Nam_Phasi_Charoen_%28I%29.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AWat_Pak_Nam_Phasi_Charoen_%28I%29.jpg",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-commons",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Wat Pak Nam Phasi Charoen (I).jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "file page: Supanut Arunoprayote, 2 August 2020, own work, CC BY 4.0, 4246×5944, camera 13.729392/100.474156",
+              "independenceGroup": "wikimedia_commons_wat_paknam_media",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wat-paknam-phasi-charoen-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wat-paknam-phasi-charoen-r4_5-02",
+          "localeId": "d9ab50f5-cb58-404f-b1eb-8c3ee81d04f6",
+          "query": "https://commons.wikimedia.org/wiki/File:Wat_Paknam_Bhasicharoen_May_2022.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened the exact prior hero page and original. Rights passed, but the outside camera point and landmark-led story fit failed display selection.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Wat_Paknam_Bhasicharoen_May_2022.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Wat_Paknam_Bhasicharoen_May_2022.jpg",
+              "disposition": "selected_source",
+              "sourceId": "wat-src-commons-prior-2022",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "title": "File:Wat Paknam Bhasicharoen May 2022.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "exact file page and original: Smilingbandit, 21 May 2022, 3994×1736, 13.724563,100.465112",
+              "independenceGroup": "wikimedia_commons_wat_paknam_prior_media",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wat-paknam-phasi-charoen-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 15,
+    "executedQueryAttempts": 15,
+    "legacyAttemptRowsExcluded": 33,
+    "broadCandidateAttempts": 15,
+    "openedCanonicalSources": 11,
+    "independentOriginGroups": 10,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 8,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 8,
+    "charmClasses": 8,
+    "selectedAnchors": 5,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no current hours promise",
+      "no direct-MRT-walk promise",
+      "no classroom/library access promise",
+      "single review remains attributed",
+      "media withheld"
+    ],
+    "unresolvedGaps": [
+      "same-day temple and building access",
+      "last mile from Bang Phai station",
+      "step-free continuity, shade, seating and toilets",
+      "ceremony/class/exam privacy protocol",
+      "current canal-edge safety and surface",
+      "final media crop/privacy/story-fit approval"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "15 strict relational receipt rows and 14 result records were verified; 33 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

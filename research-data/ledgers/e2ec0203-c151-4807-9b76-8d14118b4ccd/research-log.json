@@ -1,0 +1,1189 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 18,
+    "attemptedCount": 18,
+    "openedAttemptCount": 11,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 22,
+    "openedResultRecordCount": 22,
+    "linkedSourceCount": 10,
+    "sourceLedgerCount": 10,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 12,
+    "countReconciliationPassed": true
+  },
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "kadi-chine-r2-01",
+          "roundId": "R2",
+          "query": "https://wikicommunity.sac.or.th/community/229",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/229",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/229",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-sac-community",
+              "candidateIds": [
+                "kadi-cand-community-core",
+                "kadi-cand-santa-cruz",
+                "kadi-cand-kian-an-keng",
+                "kadi-cand-wat-kalayanamit",
+                "kadi-cand-cake"
+              ],
+              "claimIds": [
+                "kadi-claim-faith-constellation",
+                "kadi-claim-name-hypotheses"
+              ],
+              "title": "กุฎีจีน",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "lines 99-135 for name-origin hypotheses, aliases, address and coordinates; lines 222 onward for the wider multi-faith constellation; community data cites a 2017 snapshot",
+              "independenceGroup": "sac_wikicommunity_kudichin",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r2-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-sac-community; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r2-02",
+          "roundId": "R2",
+          "query": "https://digital.car.chula.ac.th/chulaetd/8038/",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://digital.car.chula.ac.th/chulaetd/8038/",
+              "finalUrl": "https://digital.car.chula.ac.th/chulaetd/8038/",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-chula-participation",
+              "candidateIds": [
+                "kadi-cand-community-agency"
+              ],
+              "claimIds": [
+                "kadi-claim-participation"
+              ],
+              "title": "การมีส่วนร่วมของประชาชนในการพัฒนาแหล่งท่องเที่ยวเชิงวัฒนธรรม กรณีศึกษาชุมชนกุฎีจีน",
+              "publisher": "Chulalongkorn University Digital Collections",
+              "evidenceLocator": "lines 75-80 summarize 15 interviews and find that prior projects did not match actual community needs and participation remained largely information/listening",
+              "independenceGroup": "chula_etd_kudichin_participation",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r2-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-chula-participation; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r2-03",
+          "roundId": "R2",
+          "query": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/250833/172138/924223",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/250833/172138/924223",
+              "finalUrl": "https://so05.tci-thaijo.org/index.php/sarasatr/article/download/250833/172138/924223",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-sarasatr-access",
+              "candidateIds": [
+                "kadi-cand-riverwalk",
+                "kadi-cand-lane-friction",
+                "kadi-cand-rest-gap"
+              ],
+              "claimIds": [
+                "kadi-claim-path-friction",
+                "kadi-claim-rest-seating",
+                "kadi-claim-bridge-agency"
+              ],
+              "title": "แนวทางการปรับปรุงสภาพแวดล้อมชุมชนพหุวัฒนธรรมเพื่อผู้สูงอายุ กรณีศึกษาชุมชนย่านกุฎีจีน",
+              "publisher": "Sarasatr Academic Journal",
+              "evidenceLocator": "pages 7-10 lines 228-272 and 307-330 document narrow/rough/obstructed routes, accident risk, missing rest seating and older residents' avoidance of an outsider-used riverfront bridge",
+              "independenceGroup": "sarasatr_kadeejeen_access_study",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r2-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-sarasatr-access; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r2-04",
+          "roundId": "R2",
+          "query": "https://dk.rmutp.ac.th/thesis/detail/75",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://dk.rmutp.ac.th/thesis/detail/75",
+              "finalUrl": "https://dk.rmutp.ac.th/thesis/detail/75",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-rmutp-food-route",
+              "candidateIds": [
+                "kadi-cand-cake"
+              ],
+              "claimIds": [
+                "kadi-claim-food-route-study"
+              ],
+              "title": "การพัฒนาเส้นทางท่องเที่ยวเชิงวัฒนธรรมอาหารชุมชนกุฎีจีน",
+              "publisher": "มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร",
+              "evidenceLocator": "canonical thesis metadata/abstract page reopened 2026-08-09; title, institutional provenance and research purpose inspected",
+              "independenceGroup": "rmutp_kudichin_food_route",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r2-04-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-rmutp-food-route; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r2-05",
+          "roundId": "R2",
+          "query": "https://www.unesco.org/en/articles/harnessing-heritage-wat-prayoon-bangkok-thailand?hub=378",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.unesco.org/en/articles/harnessing-heritage-wat-prayoon-bangkok-thailand?hub=378",
+              "finalUrl": "https://www.unesco.org/en/articles/harnessing-heritage-wat-prayoon-bangkok-thailand?hub=378",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-unesco-wat-prayoon",
+              "candidateIds": [
+                "kadi-cand-wat-prayoon"
+              ],
+              "claimIds": [
+                "kadi-claim-wat-prayoon-award"
+              ],
+              "title": "Harnessing Heritage: Wat Prayoon in Bangkok, Thailand",
+              "publisher": "UNESCO",
+              "evidenceLocator": "lines 379-387 link the temple to sustainable development of the Kadeejeen community and identify the 2013 Award of Excellence",
+              "independenceGroup": "unesco_wat_prayoon",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r2-05-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-unesco-wat-prayoon; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "kadi-chine-r1-01",
+          "roundId": "R1",
+          "query": "https://baankudichinmuseum.com/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://baankudichinmuseum.com/",
+              "finalUrl": "https://baankudichinmuseum.com/",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-museum-owner",
+              "candidateIds": [
+                "kadi-cand-museum"
+              ],
+              "claimIds": [
+                "kadi-claim-museum-house",
+                "kadi-claim-museum-hours"
+              ],
+              "title": "Baan Kudichin Museum — An Ancient Portuguese Area in Bangkok",
+              "publisher": "Baan Kudichin Museum",
+              "evidenceLocator": "lines 21-29 tell the owner-origin story; lines 33-58 give current hours, free admission, address and contacts",
+              "independenceGroup": "baan_kudichin_museum_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-museum-owner; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r1-02",
+          "roundId": "R1",
+          "query": "https://www.tourismthailand.org/Articles/wander-through-kudi-chin-en",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.tourismthailand.org/Articles/wander-through-kudi-chin-en",
+              "finalUrl": "https://www.tourismthailand.org/Articles/wander-through-kudi-chin-en",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-tat-route-2026",
+              "candidateIds": [
+                "kadi-cand-santa-cruz",
+                "kadi-cand-museum",
+                "kadi-cand-kian-an-keng",
+                "kadi-cand-riverwalk",
+                "kadi-cand-ferry-approach"
+              ],
+              "claimIds": [
+                "kadi-claim-tat-arrival"
+              ],
+              "title": "Wander Through Kudi Chin",
+              "publisher": "การท่องเที่ยวแห่งประเทศไทย",
+              "evidenceLocator": "lines 11-37 name the 2026 destination constellation; getting-there section identifies Sanam Chai Exit 5 and cross-river ferry",
+              "independenceGroup": "tourism_authority_thailand_kudichin",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-tat-route-2026; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r1-03",
+          "roundId": "R1",
+          "query": "https://www.finearts.go.th/storage/contents/detail_file/aaP4nIGRcyLcEEVlfIaC5zmIaVtcK01O9wndikJc.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.finearts.go.th/storage/contents/detail_file/aaP4nIGRcyLcEEVlfIaC5zmIaVtcK01O9wndikJc.pdf",
+              "finalUrl": "https://www.finearts.go.th/storage/contents/detail_file/aaP4nIGRcyLcEEVlfIaC5zmIaVtcK01O9wndikJc.pdf",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-fad-wat-kalaya",
+              "candidateIds": [
+                "kadi-cand-wat-kalayanamit"
+              ],
+              "claimIds": [
+                "kadi-claim-wat-kalaya-1825"
+              ],
+              "title": "โบราณสถานวัดกัลยาณมิตรวรมหาวิหาร",
+              "publisher": "กรมศิลปากร",
+              "evidenceLocator": "pages 2-3 lines 105-118 discuss Kudi Chin canal, Chinese settlement and the temple's 1825 foundation",
+              "independenceGroup": "fine_arts_wat_kalayanamit",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-fad-wat-kalaya; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "kadi-chine-r4_5-01",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File%3ASanta_Cruz_Church%2C_Santa_Cruz_Church_or_Kudi_Chin_Temple_2.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ASanta_Cruz_Church%2C_Santa_Cruz_Church_or_Kudi_Chin_Temple_2.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ASanta_Cruz_Church%2C_Santa_Cruz_Church_or_Kudi_Chin_Temple_2.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-commons-santa",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Santa Cruz Church, Santa Cruz Church or Kudi Chin Temple 2.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "lines 108-158: original 4000×6000 JPEG, 6 May 2023, creator Trairong Meemai, CC BY-SA 4.0",
+              "independenceGroup": "wikimedia_commons_kadi_media",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r4_5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-commons-santa; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r4_5-02",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File%3AKudichin_Museum%2C_Bangkok.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKudichin_Museum%2C_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKudichin_Museum%2C_Bangkok.jpg",
+              "disposition": "selected_source",
+              "sourceId": "kadi-src-commons-museum",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "File:Kudichin Museum, Bangkok.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "lines 103-148: original 3072×4096 JPEG, 18 February 2025, creator C411978, CC BY-SA 4.0",
+              "independenceGroup": "wikimedia_commons_kadi_media",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "kadi-chine-r4_5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened kadi-src-commons-museum; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "kadi-chine-r3-01",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-02",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-03",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-04",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-05",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-06",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-07",
+          "roundId": "R3",
+          "query": "\"กะดีจีน Kadi Chine\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "kadi-chine-r3-08",
+          "roundId": "R3",
+          "query": "\"กะดีจีน exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/way/1467232352",
+              "finalUrl": "https://www.openstreetmap.org/way/1467232352",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "พิพิธภัณฑ์บ้านกุฎีจีน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/way/625592889",
+              "finalUrl": "https://www.openstreetmap.org/way/625592889",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองกุฎีจีน (outside_near_edge) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/node/2313566445",
+              "finalUrl": "https://www.openstreetmap.org/node/2313566445",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "กุฎีจีน (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/way/927526485",
+              "finalUrl": "https://www.openstreetmap.org/way/927526485",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ซอยกุฏิจีน 1 (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/way/304092134",
+              "finalUrl": "https://www.openstreetmap.org/way/304092134",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วัดซางตาครู้ส (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/way/342355805",
+              "finalUrl": "https://www.openstreetmap.org/way/342355805",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "วัดกัลยาณมิตรวรมหาวิหาร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/node/12506857265",
+              "finalUrl": "https://www.openstreetmap.org/node/12506857265",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนซางตาครู้สศึกษา (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/way/1351802803",
+              "finalUrl": "https://www.openstreetmap.org/way/1351802803",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนซางตาครู้สคอนแวนท์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/1467760162",
+              "finalUrl": "https://www.openstreetmap.org/way/1467760162",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สำนักเทศกิจ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/625592890",
+              "finalUrl": "https://www.openstreetmap.org/way/625592890",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "คลองวัดประยูร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/way/1351802802",
+              "finalUrl": "https://www.openstreetmap.org/way/1351802802",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนวัดกัลยาณมิตร (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "e2ec0203-c151-4807-9b76-8d14118b4ccd-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/way/1467757640",
+              "finalUrl": "https://www.openstreetmap.org/way/1467757640",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Guanyin Shrine (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinates; no generated persona, rhythm or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within their authority scope."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall or snippet text was not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for venue, access and transport claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for discovery or low-risk context; stronger sources govern material claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated events and counter-signals remain explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were used for discovery/coordinate cross-check only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no result was treated as evidence."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred over anonymous generalization."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok mentions never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file pages checked separately for rights, location, dimensions, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 18,
+    "executedQueryAttempts": 18,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 18,
+    "openedCanonicalSources": 10,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 4,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "No claim of universal interfaith harmony.",
+      "No end-to-end step-free route promise.",
+      "No current bakery count, availability or private-household stop.",
+      "No interior worship access promise.",
+      "No public hero until final crop/privacy/context review.",
+      "zero route anchors",
+      "zero published route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "geometry POIs retained as discovery-only search leads"
+    ],
+    "unresolvedGaps": [
+      "same-day ferry and museum live check",
+      "field audit of surfaces, resting points and turn-back options",
+      "current worship/interior access rules",
+      "four human signoffs",
+      "final media crop/privacy review",
+      "independent exact reader review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "continue_or_hold_at_current_evidence_cap",
+    "reason": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved.",
+    "r5Triggered": false,
+    "r5Reason": "Strict result-level receipts are complete for retained sources, but unresolved owner and field questions prohibit a saturation claim."
+  }
+}

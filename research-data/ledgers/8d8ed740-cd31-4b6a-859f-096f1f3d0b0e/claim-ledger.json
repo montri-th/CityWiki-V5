@@ -1,0 +1,524 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "8d8ed740-cd31-4b6a-859f-096f1f3d0b0e",
+  "claims": [
+    {
+      "claimId": "si-claim-locale-identity",
+      "atomicClaim": "สยามในหน้านี้ไม่ได้หมายถึงห้างเดียว แต่รวมถนนสยามสแควร์ สถานี BTS สยาม BACC และอาคารค้าปลีกกับวัฒนธรรมหลายแห่งที่มีผู้ดูแลคนละราย",
+      "publicWording": "สยามในหน้านี้ไม่ได้หมายถึงห้างเดียว แต่รวมถนนสยามสแควร์ สถานี BTS สยาม BACC และอาคารค้าปลีกกับวัฒนธรรมหลายแห่งที่มีผู้ดูแลคนละราย",
+      "claimType": "entity_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-pmcu-square",
+          "role": "direct",
+          "directness": "owner_defined_core",
+          "locator": "Siam Square page"
+        },
+        {
+          "sourceId": "si-src-bacc-visit",
+          "role": "corroborating",
+          "directness": "official_contained_civic_anchor",
+          "locator": "address/visit page"
+        },
+        {
+          "sourceId": "si-src-bts",
+          "role": "corroborating",
+          "directness": "operator_contained_station",
+          "locator": "Siam rows"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "locale",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "directly_supported_by_distinct_anchors",
+      "claimCap": "No claim that properties share one manager or one program",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-open-air-form",
+      "atomicClaim": "PMCU อธิบายสยามสแควร์เป็นย่านร้านแนวราบแบบเปิดโล่ง จึงควรอ่านหัวใจของพื้นที่ในระดับถนน ไม่ใช่เพียงทางเชื่อมเข้าอาคาร",
+      "publicWording": "PMCU อธิบายสยามสแควร์เป็นย่านร้านแนวราบแบบเปิดโล่ง จึงควรอ่านหัวใจของพื้นที่ในระดับถนน ไม่ใช่เพียงทางเชื่อมเข้าอาคาร",
+      "claimType": "urban_form",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-pmcu-square",
+          "role": "direct",
+          "directness": "owner_current_description",
+          "locator": "Siam Square identity section"
+        },
+        {
+          "sourceId": "si-src-chula-paper",
+          "role": "corroborating",
+          "directness": "scholarly_morphology",
+          "locator": "gridded low-rise form section"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "Siam Square managed core",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported",
+      "claimCap": "Core district form, not every building in wider Siam",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-gridded-low-rise-form",
+      "atomicClaim": "บทความสถาปัตยกรรมของจุฬาลงกรณ์มหาวิทยาลัยอธิบายสยามสแควร์ด้วยผังถนนตารางและอาคารแนวราบที่เคยรวมร้าน สำนักงาน และโรงภาพยนตร์บนที่ดินมหาวิทยาลัยใต้ถนนพระรามที่ 1",
+      "publicWording": "บทความสถาปัตยกรรมของจุฬาลงกรณ์มหาวิทยาลัยอธิบายสยามสแควร์ด้วยผังถนนตารางและอาคารแนวราบที่เคยรวมร้าน สำนักงาน และโรงภาพยนตร์บนที่ดินมหาวิทยาลัยใต้ถนนพระรามที่ 1",
+      "claimType": "urban_morphology",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-chula-paper",
+          "role": "direct",
+          "directness": "scholarly_description",
+          "locator": "urban morphology section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Siam Square form",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "supported_for_form",
+      "claimCap": "No current lot-by-lot land-use inference",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-soi7-schedule",
+      "atomicClaim": "หน้า PMCU ระบุสยามสแควร์ซอย 7 เป็น Walking Street วันศุกร์–อาทิตย์; ตารางนี้บอกวันที่ซอยจัดเป็น Walking Street ส่วนกิจกรรมและผู้แสดงขึ้นกับโปรแกรมของวันนั้น",
+      "publicWording": "หน้า PMCU ระบุสยามสแควร์ซอย 7 เป็น Walking Street วันศุกร์–อาทิตย์; ตารางนี้บอกวันที่ซอยจัดเป็น Walking Street ส่วนกิจกรรมและผู้แสดงขึ้นกับโปรแกรมของวันนั้น",
+      "claimType": "current_street_access",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-pmcu-square",
+          "role": "direct",
+          "directness": "current_owner_schedule",
+          "locator": "Walking Street section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "Soi 7",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_primary_with_recheck",
+      "claimCap": "Pedestrian program only; no event/crowd promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/0/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-bts-current",
+      "atomicClaim": "ข้อมูลของผู้ให้บริการ BTS ณ วันที่ 9 สิงหาคม 2569 ระบุเวลาบริการของระบบ 05:00–01:00 และแยกเวลาเที่ยวสุดท้ายจากสยามตามทิศทาง; เวลาแต่ละทิศจึงไม่ควรถูกรวมเป็นตัวเลขเดียว",
+      "publicWording": "ข้อมูลของผู้ให้บริการ BTS ณ วันที่ 9 สิงหาคม 2569 ระบุเวลาบริการของระบบ 05:00–01:00 และแยกเวลาเที่ยวสุดท้ายจากสยามตามทิศทาง; เวลาแต่ละทิศจึงไม่ควรถูกรวมเป็นตัวเลขเดียว",
+      "claimType": "current_transport",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-bts",
+          "role": "direct",
+          "directness": "current_operator_table",
+          "locator": "service-hours and Siam rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BTS network/Siam station",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_primary_with_recheck",
+      "claimCap": "Do not compress direction-specific last trains into one time",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/3/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-bacc-hours",
+      "atomicClaim": "BACC ระบุเวลาเปิดอังคาร–อาทิตย์ 10:00–20:00 ปิดวันจันทร์ ช่วงปีใหม่ และสงกรานต์ และเข้าชมทั่วไปฟรียกเว้นงานพิเศษ; ประกาศเฉพาะงานอาจต่างออกไป",
+      "publicWording": "BACC ระบุเวลาเปิดอังคาร–อาทิตย์ 10:00–20:00 ปิดวันจันทร์ ช่วงปีใหม่ และสงกรานต์ และเข้าชมทั่วไปฟรียกเว้นงานพิเศษ; ประกาศเฉพาะงานอาจต่างออกไป",
+      "claimType": "current_access",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-bacc-visit",
+          "role": "direct",
+          "directness": "current_official_visit_page",
+          "locator": "opening/admission section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BACC",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_primary_with_recheck",
+      "claimCap": "General admission only; special exhibitions/events may differ",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-bacc-public-art",
+      "atomicClaim": "BACC อธิบายตนเองเป็นพื้นที่ศิลปะและวัฒนธรรมสาธารณะ และเล่าประวัติการผลักดันทางพลเมืองกับโถงกลางไว้ในประวัติสถาบัน; ข้อความนี้ไม่ได้พูดแทนผลของทุกโปรแกรม",
+      "publicWording": "BACC อธิบายตนเองเป็นพื้นที่ศิลปะและวัฒนธรรมสาธารณะ และเล่าประวัติการผลักดันทางพลเมืองกับโถงกลางไว้ในประวัติสถาบัน; ข้อความนี้ไม่ได้พูดแทนผลของทุกโปรแกรม",
+      "claimType": "civic_culture",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-bacc-about",
+          "role": "direct",
+          "directness": "official_mission_and_history",
+          "locator": "mission/civic history sections"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BACC institution",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "institution_attributed",
+      "claimCap": "Institution's mission/history; no claim about every program outcome",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-bacc-accessibility",
+      "atomicClaim": "BACC ระบุรถเข็นให้ยืมเมื่อร้องขอ ห้องน้ำสำหรับรถเข็นทุกชั้น คุณลักษณะของลิฟต์ และลิฟต์จากทางเข้าฝั่ง BTS; รายการระดับอาคารนี้ไม่ครอบคลุมทางต่อเนื่องทั่วสยาม",
+      "publicWording": "BACC ระบุรถเข็นให้ยืมเมื่อร้องขอ ห้องน้ำสำหรับรถเข็นทุกชั้น คุณลักษณะของลิฟต์ และลิฟต์จากทางเข้าฝั่ง BTS; รายการระดับอาคารนี้ไม่ครอบคลุมทางต่อเนื่องทั่วสยาม",
+      "claimType": "building_accessibility",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-bacc-visit",
+          "role": "direct",
+          "directness": "current_official_accessibility_section",
+          "locator": "accessibility section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BACC building",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_primary_building_only",
+      "claimCap": "No locale-wide or continuous BTS-to-street accessibility guarantee",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-bacc-national-stadium-return",
+      "atomicClaim": "BACC ระบุว่าทางเข้าชั้น 3 เชื่อมกับ BTS สนามกีฬาแห่งชาติ; การเชื่อมนี้เป็นข้อมูลของอาคารและสถานี ไม่ได้บอกว่าช่วงถนนจากสยามไร้ขั้นต่อเนื่อง",
+      "publicWording": "BACC ระบุว่าทางเข้าชั้น 3 เชื่อมกับ BTS สนามกีฬาแห่งชาติ; การเชื่อมนี้เป็นข้อมูลของอาคารและสถานี ไม่ได้บอกว่าช่วงถนนจากสยามไร้ขั้นต่อเนื่อง",
+      "claimType": "owner_access_direction",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-bacc-visit",
+          "role": "direct",
+          "directness": "current_official_visit_page",
+          "locator": "getting-here / third-floor BTS connection section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "BACC third-floor entrance to BTS National Stadium",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_primary_with_recheck",
+      "claimCap": "Connection and return option only; no continuous step-free claim from Siam and no guarantee outside current opening conditions",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-lido-reuse",
+      "atomicClaim": "ผู้ดูแล Lido Connect ระบุว่าโรงภาพยนตร์เดิมถูกปรับเป็นพื้นที่สร้างสรรค์และไลฟ์สไตล์ที่รองรับภาพยนตร์กับการแสดงสด; ความสามารถของสถานที่ไม่ใช่ตารางงานเฉพาะวัน",
+      "publicWording": "ผู้ดูแล Lido Connect ระบุว่าโรงภาพยนตร์เดิมถูกปรับเป็นพื้นที่สร้างสรรค์และไลฟ์สไตล์ที่รองรับภาพยนตร์กับการแสดงสด; ความสามารถของสถานที่ไม่ใช่ตารางงานเฉพาะวัน",
+      "claimType": "adaptive_reuse",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "si-src-lido-about",
+          "role": "direct",
+          "directness": "current_owner_description",
+          "locator": "about/hall sections"
+        },
+        {
+          "sourceId": "si-src-pmcu-history",
+          "role": "corroborating",
+          "directness": "landowner_project_timeline",
+          "locator": "Lido-to-Lido Connect timeline"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "Lido Connect site",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "owner_supported",
+      "claimCap": "Space capability only; no event occurrence",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-lido-bts-link",
+      "atomicClaim": "หน้าติดต่อของ Lido Connect แนะนำผู้มาเยือนจาก BTS สยาม ทางออก 2; คำแนะนำนี้บอกทิศทาง ไม่ได้บอกว่าสภาพทางตลอดช่วงไร้ขั้น",
+      "publicWording": "หน้าติดต่อของ Lido Connect แนะนำผู้มาเยือนจาก BTS สยาม ทางออก 2; คำแนะนำนี้บอกทิศทาง ไม่ได้บอกว่าสภาพทางตลอดช่วงไร้ขั้น",
+      "claimType": "owner_access_direction",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "si-src-lido-contact",
+          "role": "direct",
+          "directness": "current_owner_direction",
+          "locator": "location/contact section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station-to-site direction",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "current_owner_direction",
+      "claimCap": "Direction only; no step-free or walk-time claim",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-busking-capability",
+      "atomicClaim": "กทม. ลงรายการจุดแสดงขนาด 2×4 เมตรด้านหน้าสยามพารากอน สำหรับผู้แสดง 1–3 คน มีสองช่วงจองต่อวัน และไม่ให้ใช้ไฟฟ้า; ช่องจองไม่ได้แปลว่าจะมีการแสดงทุกครั้งที่มา",
+      "publicWording": "กทม. ลงรายการจุดแสดงขนาด 2×4 เมตรด้านหน้าสยามพารากอน สำหรับผู้แสดง 1–3 คน มีสองช่วงจองต่อวัน และไม่ให้ใช้ไฟฟ้า; ช่องจองไม่ได้แปลว่าจะมีการแสดงทุกครั้งที่มา",
+      "claimType": "public_space_programming",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "si-src-bma-publicspace",
+          "role": "direct",
+          "directness": "official_booking_space",
+          "locator": "dimensions, capacity, windows and rules"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "bookable_public_space",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "capability_not_occurrence",
+      "claimCap": "No guaranteed performance or crowd",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/1/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-retail-layers",
+      "atomicClaim": "หน้าผู้ดูแลระบุ Siam Center เปิดในปี 1973 และ Siam Discovery ในปี 1997 ก่อนการปรับโฉมภายหลัง; วันที่เหล่านี้ชี้ให้เห็นชั้นพัฒนาค้าปลีกหลายรุ่น ไม่ใช่ประวัติสยามทั้งย่าน",
+      "publicWording": "หน้าผู้ดูแลระบุ Siam Center เปิดในปี 1973 และ Siam Discovery ในปี 1997 ก่อนการปรับโฉมภายหลัง; วันที่เหล่านี้ชี้ให้เห็นชั้นพัฒนาค้าปลีกหลายรุ่น ไม่ใช่ประวัติสยามทั้งย่าน",
+      "claimType": "retail_chronology",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-siam-center",
+          "role": "direct",
+          "directness": "owner_history",
+          "locator": "about section"
+        },
+        {
+          "sourceId": "si-src-siam-discovery",
+          "role": "corroborating",
+          "directness": "separate_property_owner_history",
+          "locator": "about section"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "two_named_buildings",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "owner_attributed",
+      "claimCap": "Supporting chronology only; not a comprehensive district history",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-event-not-normal",
+      "atomicClaim": "ตัวเลขผู้ร่วมงานสยามสแควร์สงกรานต์ 2026 จำนวน 1.53 ล้านคนที่ Nation รายงานเป็นยอดสะสมระหว่าง 10–15 เมษายน ไม่ใช่จำนวนคนหรือบรรยากาศของวันปกติ",
+      "publicWording": "ตัวเลขผู้ร่วมงานสยามสแควร์สงกรานต์ 2026 จำนวน 1.53 ล้านคนที่ Nation รายงานเป็นยอดสะสมระหว่าง 10–15 เมษายน ไม่ใช่จำนวนคนหรือบรรยากาศของวันปกติ",
+      "claimType": "special_event_friction",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "si-src-nation-songkran",
+          "role": "direct",
+          "directness": "dated_news_reporting_official_figure",
+          "locator": "16 April 2026 report"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "six_day_event",
+      "freshnessStatus": "dated_but_usable",
+      "storyEvidenceStatus": "event_only",
+      "claimCap": "Cumulative event figure, never normal crowd benchmark",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/3/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-event-calendar-reject",
+      "atomicClaim": "PMCU's event-space calendar displays repeated placeholder-like entries and is not reliable enough to establish current events",
+      "publicWording": "",
+      "claimType": "data_quality_rejection",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "si-src-pmcu-events",
+          "role": "counterevidence",
+          "directness": "calendar_interface_observation",
+          "locator": "repeated placeholder-like rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "owner_calendar",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "rejected_data_source_for_events",
+      "claimCap": "Internal guardrail only",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "si-claim-origin-year-conflict",
+      "atomicClaim": "PMCU dates Siam Square development to 1964 while the opened Chulalongkorn architecture paper states construction in 1975",
+      "publicWording": "",
+      "claimType": "historical_conflict",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "si-src-pmcu-history",
+          "role": "direct",
+          "directness": "owner_history",
+          "locator": "1964 timeline"
+        },
+        {
+          "sourceId": "si-src-chula-paper",
+          "role": "counterevidence",
+          "directness": "scholarly_article",
+          "locator": "1975 statement"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "Siam Square development",
+      "freshnessStatus": "not_applicable",
+      "storyEvidenceStatus": "unresolved",
+      "claimCap": "Omit exact origin year or attribute PMCU explicitly; do not synthesize",
+      "jsonPointers": [
+        "/internal-research-only"
+      ],
+      "status": "retained_research_only",
+      "publishable": false
+    },
+    {
+      "claimId": "si-claim-live-recheck",
+      "atomicClaim": "เวลา BTS เวลา BACC ตาราง Walking Street ซอย 7 และโปรแกรมที่ตั้งใจดูอยู่คนละหน้าและคนละผู้ดูแล จึงต้องดูข้อมูลล่าสุดแยกกัน",
+      "publicWording": "เวลา BTS เวลา BACC ตาราง Walking Street ซอย 7 และโปรแกรมที่ตั้งใจดูอยู่คนละหน้าและคนละผู้ดูแล จึงต้องดูข้อมูลล่าสุดแยกกัน",
+      "claimType": "planning_guardrail",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-bts",
+          "role": "direct",
+          "directness": "operator_schedule",
+          "locator": "train page"
+        },
+        {
+          "sourceId": "si-src-bacc-visit",
+          "role": "corroborating",
+          "directness": "institution_visit_page",
+          "locator": "visit page"
+        },
+        {
+          "sourceId": "si-src-pmcu-square",
+          "role": "corroborating",
+          "directness": "owner_lane_page",
+          "locator": "Walking Street section"
+        },
+        {
+          "sourceId": "si-src-pmcu-events",
+          "role": "counterevidence",
+          "directness": "unreliable_generic_calendar",
+          "locator": "calendar interface"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "trip",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "safe_planning_advice",
+      "claimCap": "Use a specific event page, not the rejected generic calendar",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/3/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "si-claim-public-commerce-seam",
+      "atomicClaim": "BACC ถนนเปิดโล่งของ PMCU และจุดแสดงที่ กทม. เปิดให้จองอยู่ใกล้กันแต่ใช้กติกาและผู้ดูแลคนละชุด; ความใกล้กันไม่ได้แปลว่าพื้นที่เหล่านี้มีโปรแกรมหรือการบริหารร่วมกัน",
+      "publicWording": "BACC ถนนเปิดโล่งของ PMCU และจุดแสดงที่ กทม. เปิดให้จองอยู่ใกล้กันแต่ใช้กติกาและผู้ดูแลคนละชุด; ความใกล้กันไม่ได้แปลว่าพื้นที่เหล่านี้มีโปรแกรมหรือการบริหารร่วมกัน",
+      "claimType": "place_system",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "si-src-bacc-about",
+          "role": "direct",
+          "directness": "civic_art_institution",
+          "locator": "mission/history"
+        },
+        {
+          "sourceId": "si-src-pmcu-square",
+          "role": "corroborating",
+          "directness": "managed_open_air_streets",
+          "locator": "Siam Square page"
+        },
+        {
+          "sourceId": "si-src-bma-publicspace",
+          "role": "corroborating",
+          "directness": "bookable_public_expression_point",
+          "locator": "space listing"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "multiple_contained_anchors",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_no_causality",
+      "claimCap": "Adjacency and distinct rules only; no shared management or causal effect",
+      "jsonPointers": [
+        "/body/supportedModules/story/chapters/2/body"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

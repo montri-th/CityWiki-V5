@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+  "conflicts": [
+    {
+      "conflictId": "cnk-conflict-scope",
+      "dimension": "locale-name and boundary meaning",
+      "propositions": [
+        "Charoen Nakhon is a named road and Gold Line corridor.",
+        "The supplied polygon covers one segment and cannot stand for the whole road or Khlong San."
+      ],
+      "status": "resolved",
+      "resolution": "Write the page as a numbered-soi road segment, cite the Gold Line as one layer, and refuse a mall-only identity.",
+      "rationale": "The supplied polygon is useful for research discovery and candidate-location checks but is not an administrative, cadastral, legal, or community-consensus boundary.",
+      "readerWording": "หน้านี้อ่านเจริญนครเป็นช่วงถนนและซอยเลขใน polygon ไม่ใช่ถนนทั้งสายหรือย่านของศูนย์การค้าแห่งเดียว",
+      "fieldTask": "Ask residents and local institutions how they name the same area; retain disagreement rather than redrawing the polygon as law."
+    },
+    {
+      "conflictId": "cnk-conflict-current",
+      "dimension": "current transport, works, and merchant operations",
+      "propositions": [
+        "Operator and district sources establish dated rail/stand/project identities.",
+        "Same-day rail service, stands, sidewalk condition, and merchants were not all independently verified."
+      ],
+      "status": "resolved",
+      "resolution": "Keep dates beside each fact and make every operational point optional/live-check.",
+      "rationale": "Stable identity does not prove daily operation.",
+      "readerWording": "รถไฟฟ้า วิน งานซอย และร้านมีหลักฐานตามวันที่ แต่ต้องตรวจสดก่อนใช้วางแผน",
+      "fieldTask": "Verify G1 exit, step-free continuity, numbered-soi crossings, stand activity, and merchant storefronts."
+    },
+    {
+      "conflictId": "cnk-conflict-gold-date-definition",
+      "dimension": "Gold Line official-opening versus service or timetable date",
+      "propositions": [
+        "The cited BTS history page states that the official opening ceremony was on 16 January 2021.",
+        "A separate BTS timetable document may carry an effective date of 16 December 2020, but that document is not cited in this workpack and does not by itself establish the first passenger-service date."
+      ],
+      "status": "resolved",
+      "resolution": "Use only the official-opening ceremony proposition from the cited BTS history page; do not state a passenger-service start date.",
+      "rationale": "An official-opening ceremony, a timetable effective date, and a passenger-service start date are different propositions and require their own exact sources.",
+      "readerWording": "หน้าประวัติของ BTS ยืนยันได้เฉพาะพิธีเปิดอย่างเป็นทางการวันที่ 16 มกราคม 2564; หน้านี้ยังไม่ยืนยันวันเริ่มให้บริการผู้โดยสาร",
+      "fieldTask": "If the passenger-service start history is needed, open and cite the exact primary timetable or service-start document separately."
+    }
+  ]
+}

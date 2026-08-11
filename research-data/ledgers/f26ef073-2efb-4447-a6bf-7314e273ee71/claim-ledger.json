@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "f26ef073-2efb-4447-a6bf-7314e273ee71",
+  "claims": [
+    {
+      "claimId": "bkn-claim-district",
+      "atomicClaim": "สำนักงานเขตบางเขนระบุว่าพื้นที่ปัจจุบันแบ่งเป็นแขวงอนุสาวรีย์กับแขวงท่าแร้ง ชื่อ “บางเขน” ในระดับเขตจึงใหญ่กว่าสถานี โรงเรียน หรือจุดหมายหนึ่งแห่ง",
+      "publicWording": "สำนักงานเขตบางเขนระบุว่าพื้นที่ปัจจุบันแบ่งเป็นแขวงอนุสาวรีย์กับแขวงท่าแร้ง ชื่อ “บางเขน” ในระดับเขตจึงใหญ่กว่าสถานี โรงเรียน หรือจุดหมายหนึ่งแห่ง",
+      "claimType": "current_district_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "current two-khwaeng list"
+        }
+      ],
+      "geographicGrain": "district administration",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "current district and khwaeng names only",
+      "jsonPointers": [
+        "/body/publicSeed/whyResolutionMattersTh",
+        "/body/publicSeed/safeToSayTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-laksi",
+      "atomicClaim": "สำนักงานเขตหลักสี่ระบุแขวงตลาดบางเขนเป็นหนึ่งในสองแขวงปัจจุบัน ชื่อบางเขนจึงยังอยู่ในหน่วยทางปกครองนอกเขตบางเขน โดยไม่ได้ทำให้สองหน่วยเป็นพื้นที่เดียวกัน",
+      "publicWording": "สำนักงานเขตหลักสี่ระบุแขวงตลาดบางเขนเป็นหนึ่งในสองแขวงปัจจุบัน ชื่อบางเขนจึงยังอยู่ในหน่วยทางปกครองนอกเขตบางเขน โดยไม่ได้ทำให้สองหน่วยเป็นพื้นที่เดียวกัน",
+      "claimType": "current_khwaeng_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-laksi",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "current Lak Si khwaeng list"
+        }
+      ],
+      "geographicGrain": "Lak Si khwaeng administration",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "current khwaeng name and collision only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-station",
+      "atomicClaim": "หน้าผู้ให้บริการที่อัปเดต 25 สิงหาคม 2565 วางสถานีบางเขนที่ถนนกำแพงเพชร 6 ตัดถนนงามวงศ์วาน ตรงข้ามมหาวิทยาลัยเกษตรศาสตร์ สถานีนี้เป็นหนึ่งจุดในเครือข่าย ส่วนเวลา ทางออก และลิฟต์ยังต้องเช็กในวันเดินทาง",
+      "publicWording": "หน้าผู้ให้บริการที่อัปเดต 25 สิงหาคม 2565 วางสถานีบางเขนที่ถนนกำแพงเพชร 6 ตัดถนนงามวงศ์วาน ตรงข้ามมหาวิทยาลัยเกษตรศาสตร์ สถานีนี้เป็นหนึ่งจุดในเครือข่าย ส่วนเวลา ทางออก และลิฟต์ยังต้องเช็กในวันเดินทาง",
+      "claimType": "dated_operator_station_identity",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-station",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station identity, location and update date"
+        }
+      ],
+      "geographicGrain": "single station node",
+      "freshnessStatus": "dated_2022_operator_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated station identity and location only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-campus",
+      "atomicClaim": "หน้ามหาวิทยาลัยใช้ชื่อ “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” กับที่อยู่ถนนงามวงศ์วาน แขวงลาดยาว เขตจตุจักร ชื่อสถาบันนี้เป็นอีกการใช้คำว่าบางเขน ไม่ใช่ขอบเขตเขตหรือสิทธิ์เดินผ่าน",
+      "publicWording": "หน้ามหาวิทยาลัยใช้ชื่อ “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” กับที่อยู่ถนนงามวงศ์วาน แขวงลาดยาว เขตจตุจักร ชื่อสถาบันนี้เป็นอีกการใช้คำว่าบางเขน ไม่ใช่ขอบเขตเขตหรือสิทธิ์เดินผ่าน",
+      "claimType": "institutional_name_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-campus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Thai campus name and address"
+        }
+      ],
+      "geographicGrain": "single university campus",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "source-given institution name and address only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-school",
+      "atomicClaim": "โรงเรียนบางเขน (ไว้สาลีอนุสรณ์) เป็นสถาบันในเขตหลักสี่ที่ประวัติหน้าโรงเรียนผูกกับชื่อตลาดบางเขน นี่เป็นชื่อของสถาบันหนึ่งแห่ง ไม่ใช่ทางสาธารณะหรือเสียงแทนคนทั้งพื้นที่",
+      "publicWording": "โรงเรียนบางเขน (ไว้สาลีอนุสรณ์) เป็นสถาบันในเขตหลักสี่ที่ประวัติหน้าโรงเรียนผูกกับชื่อตลาดบางเขน นี่เป็นชื่อของสถาบันหนึ่งแห่ง ไม่ใช่ทางสาธารณะหรือเสียงแทนคนทั้งพื้นที่",
+      "claimType": "institutional_name_history",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "school name and attributed history"
+        }
+      ],
+      "geographicGrain": "single municipal school",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "school identity and attributed history only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-canal",
+      "atomicClaim": "Project Stock แยกงานคลองบางเขนเป็นช่วงคลองบางบัว–คลองประปาและคลองประปา–แม่น้ำเจ้าพระยา ชื่อคลองจึงเป็นชั้นโครงสร้างพื้นฐานอีกชั้นหนึ่ง ไม่ใช่ขอบเขตเขต สถานี หรือวิทยาเขต",
+      "publicWording": "Project Stock แยกงานคลองบางเขนเป็นช่วงคลองบางบัว–คลองประปาและคลองประปา–แม่น้ำเจ้าพระยา ชื่อคลองจึงเป็นชั้นโครงสร้างพื้นฐานอีกชั้นหนึ่ง ไม่ใช่ขอบเขตเขต สถานี หรือวิทยาเขต",
+      "claimType": "waterway_name_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "bkn-src-canal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate named project segments"
+        }
+      ],
+      "geographicGrain": "municipal canal-project segments",
+      "freshnessStatus": "multi_year_plan",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "waterway name and segments only",
+      "jsonPointers": [
+        "/body/publicSeed/safeToSayTh/5/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "bkn-claim-unresolved",
+      "atomicClaim": "ชื่อ “บางเขน” พาไปคนละขนาดและคนละผู้ดูแลได้: เขตบางเขน แขวงตลาดบางเขน สถานีบางเขน โรงเรียนบางเขน (ไว้สาลีอนุสรณ์) คลองบางเขน และมหาวิทยาลัยเกษตรศาสตร์ บางเขนเป็นคนละหน่วย จึงต้องใช้ชื่อเต็มก่อนเลือกปลายทาง ทางเข้า หรือเรื่องเล่า",
+      "publicWording": "ชื่อ “บางเขน” พาไปคนละขนาดและคนละผู้ดูแลได้: เขตบางเขน แขวงตลาดบางเขน สถานีบางเขน โรงเรียนบางเขน (ไว้สาลีอนุสรณ์) คลองบางเขน และมหาวิทยาลัยเกษตรศาสตร์ บางเขนเป็นคนละหน่วย จึงต้องใช้ชื่อเต็มก่อนเลือกปลายทาง ทางเข้า หรือเรื่องเล่า",
+      "claimType": "unsuffixed_label_resolution_gap",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "bkn-src-district",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district scope"
+        },
+        {
+          "sourceId": "bkn-src-laksi",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "khwaeng scope"
+        },
+        {
+          "sourceId": "bkn-src-station",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station scope"
+        },
+        {
+          "sourceId": "bkn-src-campus",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "campus scope"
+        },
+        {
+          "sourceId": "bkn-src-school",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "school scope"
+        },
+        {
+          "sourceId": "bkn-src-canal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "canal scope"
+        }
+      ],
+      "geographicGrain": "cross-source entity-resolution conclusion",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "resolution question and withholding decision only",
+      "jsonPointers": [
+        "/body/publicSeed/labelInDatasetTh",
+        "/body/publicSeed/safeToSayTh/6/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 6
+    }
+  ]
+}

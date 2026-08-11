@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "71432a68-7978-4d55-9306-049d6109276e",
+  "conflicts": [
+    {
+      "conflictId": "sl9-conflict-station-name",
+      "topic": "same-name station versus actual park gate",
+      "positions": [
+        {
+          "sourceIds": [
+            "sl9-src-mrta"
+          ],
+          "statement": "The confirmed Exit 1 link ends at Seacon Square."
+        },
+        {
+          "sourceIds": [
+            "sl9-src-greener",
+            "sl9-src-foundation"
+          ],
+          "statement": "The park has separate identity, address, contacts and functions."
+        }
+      ],
+      "resolution": "Publish no station-to-park route until one gate, every crossing and the return are checked.",
+      "status": "omit_pending_field_check"
+    },
+    {
+      "conflictId": "sl9-conflict-nongbon",
+      "topic": "adjacent park and water-sports facility",
+      "positions": [
+        {
+          "sourceIds": [
+            "sl9-src-nongbon"
+          ],
+          "statement": "BMA records Bueng Nong Bon as a separately named facility."
+        },
+        {
+          "sourceIds": [
+            "sl9-src-greener"
+          ],
+          "statement": "The park page lists its own activities, fees and rules."
+        }
+      ],
+      "resolution": "Keep identities and operations separate; transfer no activity or fee.",
+      "status": "resolved_with_entity_separation"
+    }
+  ]
+}

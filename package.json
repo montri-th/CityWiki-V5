@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build && node scripts/build-pages-fallback.mjs && node scripts/verify-built-site.mjs",
     "preview": "vite preview",
-    "test": "node scripts/verify-public-release.mjs && node --test tests/adaptive-reader-contract.test.mjs tests/basemap-theme-contract.test.mjs tests/editorial-cross-review-builder.test.mjs tests/live-reader-link-policy.test.mjs tests/live-source-remediation-b2-c10-source.test.mjs tests/live-source-remediation-other-source.test.mjs tests/publication-pipeline-security.test.mjs",
+    "test": "node scripts/verify-public-release.mjs && node --test tests/adaptive-reader-contract.test.mjs tests/basemap-theme-contract.test.mjs tests/editorial-cross-review-builder.test.mjs tests/live-reader-link-policy.test.mjs tests/live-source-remediation-b2-c10-source.test.mjs tests/live-source-remediation-other-source.test.mjs tests/publication-pipeline-security.test.mjs tests/team-research-export.test.mjs",
     "test:release": "npm test",
-    "test:research": "node scripts/verify-public-release.mjs && node --test tests/*.test.mjs"
+    "test:research": "node scripts/verify-public-release.mjs && node --test tests/*.test.mjs",
+    "research:build": "node scripts/build-team-research-export.mjs",
+    "research:verify": "node --test tests/team-research-export.test.mjs"
   },
   "dependencies": {
     "@fontsource/arvo": "^5.3.0",

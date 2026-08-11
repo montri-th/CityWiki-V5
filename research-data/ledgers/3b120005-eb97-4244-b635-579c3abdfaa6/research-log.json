@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": false,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 35,
+    "attemptedCount": 35,
+    "openedAttemptCount": 6,
+    "zeroResultAttemptCount": 24,
+    "blockedOrFailedAttemptCount": 5,
+    "resultRecordCount": 17,
+    "openedResultRecordCount": 17,
+    "linkedSourceCount": 5,
+    "sourceLedgerCount": 5,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "rounds": [
+    {
+      "roundId": "R0",
+      "objective": "inspect CityMETER structured context without treating it as historical proof",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-ken-srt-gate-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "CityMETER structured record \"บางเขน SRT Bang Ken SRT\"",
+          "channel": "citymeter_structured",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator pages",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-ken-srt-source-01",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://www.srtet.co.th/th/station-information?id=5",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-source-result-01",
+              "resultUrl": "https://www.srtet.co.th/th/station-information?id=5",
+              "finalUrl": "https://www.srtet.co.th/th/station-information?id=5",
+              "disposition": "selected_source",
+              "sourceId": "bksrt-src-bangkhen",
+              "candidateIds": [
+                "bang-ken-srt-primitive-01",
+                "bang-ken-srt-primitive-06",
+                "bang-ken-srt-primitive-07",
+                "bang-ken-srt-primitive-10",
+                "bang-ken-srt-primitive-12"
+              ],
+              "claimIds": [
+                "bksrt-claim-bangkhen",
+                "bksrt-claim-gap"
+              ],
+              "createdCandidateIds": [
+                "bang-ken-srt-primitive-01",
+                "bang-ken-srt-primitive-06",
+                "bang-ken-srt-primitive-07",
+                "bang-ken-srt-primitive-10",
+                "bang-ken-srt-primitive-12"
+              ],
+              "createdClaimIds": [
+                "bksrt-claim-bangkhen",
+                "bksrt-claim-gap"
+              ],
+              "title": "สถานีบางเขน",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "lines 84–88 name Bang Khen station at Kamphaeng Phet 6–Ngam Wong Wan; lines 105–113 list exits 7 and 8 for Kasetsart University Bangkhen Campus; page updated 25 August 2022",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-source-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://www.srtet.co.th/th/station-information?id=3",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-source-result-02",
+              "resultUrl": "https://www.srtet.co.th/th/station-information?id=3",
+              "finalUrl": "https://www.srtet.co.th/th/station-information?id=3",
+              "disposition": "selected_source",
+              "sourceId": "bksrt-src-wat",
+              "candidateIds": [
+                "bang-ken-srt-primitive-02"
+              ],
+              "claimIds": [
+                "bksrt-claim-wat"
+              ],
+              "createdCandidateIds": [
+                "bang-ken-srt-primitive-02"
+              ],
+              "createdClaimIds": [
+                "bksrt-claim-wat"
+              ],
+              "title": "สถานีวัดเสมียนนารี",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "Wat Samian Nari station on Kamphaeng Phet 6 in Lat Yao, Chatuchak; page updated 26 August 2022",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-source-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://www.srtet.co.th/th/route-information",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-source-result-03",
+              "resultUrl": "https://www.srtet.co.th/th/route-information",
+              "finalUrl": "https://www.srtet.co.th/th/route-information",
+              "disposition": "selected_source",
+              "sourceId": "bksrt-src-route",
+              "candidateIds": [
+                "bang-ken-srt-primitive-03",
+                "bang-ken-srt-primitive-09",
+                "bang-ken-srt-primitive-11"
+              ],
+              "claimIds": [
+                "bksrt-claim-route"
+              ],
+              "createdCandidateIds": [
+                "bang-ken-srt-primitive-03",
+                "bang-ken-srt-primitive-09",
+                "bang-ken-srt-primitive-11"
+              ],
+              "createdClaimIds": [
+                "bksrt-claim-route"
+              ],
+              "title": "แผนที่สถานีรถไฟฟ้าชานเมืองสายสีแดง",
+              "publisher": "บริษัท รถไฟฟ้า ร.ฟ.ท. จำกัด",
+              "evidenceLocator": "route page separately lists Wat Samian Nari and Bang Khen as consecutive named stations",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-source-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://www.mocabangkok.com/contact-us/faq/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-source-result-04",
+              "resultUrl": "https://www.mocabangkok.com/contact-us/faq/",
+              "finalUrl": "https://www.mocabangkok.com/contact-us/faq/",
+              "disposition": "selected_source",
+              "sourceId": "bksrt-src-moca",
+              "candidateIds": [
+                "bang-ken-srt-primitive-04",
+                "bang-ken-srt-primitive-08"
+              ],
+              "claimIds": [
+                "bksrt-claim-moca"
+              ],
+              "createdCandidateIds": [
+                "bang-ken-srt-primitive-04",
+                "bang-ken-srt-primitive-08"
+              ],
+              "createdClaimIds": [
+                "bksrt-claim-moca"
+              ],
+              "title": "MOCA Bangkok FAQ",
+              "publisher": "Museum of Contemporary Art Bangkok",
+              "evidenceLocator": "FAQ states 499 Kamphaeng Phet 6 Road, Lat Yao, Chatuchak",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-source-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "channel": "operator_or_owner",
+          "query": "https://www.ku.ac.th/th/campus-information/",
+          "accessOutcome": "opened_results",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-source-result-05",
+              "resultUrl": "https://www.ku.ac.th/th/campus-information/",
+              "finalUrl": "https://www.ku.ac.th/th/campus-information/",
+              "disposition": "selected_source",
+              "sourceId": "bksrt-src-campus",
+              "candidateIds": [
+                "bang-ken-srt-primitive-05"
+              ],
+              "claimIds": [
+                "bksrt-claim-campus"
+              ],
+              "createdCandidateIds": [
+                "bang-ken-srt-primitive-05"
+              ],
+              "createdClaimIds": [
+                "bksrt-claim-campus"
+              ],
+              "title": "ข้อมูลวิทยาเขต: มหาวิทยาลัยเกษตรศาสตร์ บางเขน",
+              "publisher": "มหาวิทยาลัยเกษตรศาสตร์",
+              "evidenceLocator": "page lines 131–140 names “มหาวิทยาลัยเกษตรศาสตร์ บางเขน” at 50 Ngamwongwan Road, Lat Yao, Chatuchak",
+              "receiptOrigin": "fresh_targeted_research_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-02",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:go.th \"บางเขน SRT Bang Ken SRT\" exact public entity",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-03",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บางเขน SRT Bang Ken SRT\"",
+          "channel": "official_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-04",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" operator owner current access",
+          "channel": "operator_or_owner",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-07",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+          "channel": "news",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-15",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Facebook official",
+          "channel": "official_social",
+          "platform": "Facebook",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-27",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" official social recent reusable photo",
+          "channel": "official_social",
+          "platform": "Facebook/Instagram",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "open scholarly and attributable interpretation",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-ken-srt-gate-05",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-06",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" long-form local editorial history",
+          "channel": "reputable_editorial",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-20",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Pantip community account",
+          "channel": "community_web",
+          "platform": "Pantip",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-21",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" local webboard resident worker account",
+          "channel": "community_web",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-22",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Thai National Library archive",
+          "channel": "academic_archive",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-23",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Internet Archive historic page",
+          "channel": "community_web",
+          "platform": "Internet Archive",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "test named map, review and social channels",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-ken-srt-gate-08",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Google Maps current listing",
+          "channel": "map_platform",
+          "platform": "Google Maps",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-09",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Google Street View latest",
+          "channel": "map_platform",
+          "platform": "Google Street View",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-10",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" OpenStreetMap exact place",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-11",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Apple Maps exact place",
+          "channel": "map_platform",
+          "platform": "Apple Maps",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-12",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Michelin",
+          "channel": "review_platform",
+          "platform": "Michelin",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-13",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Wongnai",
+          "channel": "review_platform",
+          "platform": "Wongnai",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-14",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Tripadvisor",
+          "channel": "review_platform",
+          "platform": "Tripadvisor",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No review result was retained for quality, hours, access or shared place character.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-16",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Instagram recent",
+          "channel": "public_social_ugc",
+          "platform": "Instagram",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-17",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" TikTok recent",
+          "channel": "video_ugc",
+          "platform": "TikTok",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No canonical dated video suitable for a factual claim was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-18",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" YouTube recent",
+          "channel": "video_ugc",
+          "platform": "YouTube",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-19",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" public post X",
+          "channel": "public_social_ugc",
+          "platform": "X",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-24",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" current entrance crossing toilet seating return",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-25",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" current opening access official",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-28",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" commercial neighbourhood guide",
+          "channel": "search_engine",
+          "platform": null,
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-30",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "channel": "map_platform",
+          "platform": "OpenStreetMap / Overpass API",
+          "query": "geometry ring polygon POI enumeration for บางเขน SRT Bang Ken SRT; exact MultiPolygon components and holes; then POI names/categories/operators/addresses used as keyword follow-up seeds",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "bang-ken-srt-gate-result-30-01",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/7787093472",
+              "finalUrl": "https://www.openstreetmap.org/node/7787093472",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "วัดเสมียนนารี",
+              "evidenceLocator": "inside_polygon; osm_node_coordinate; public_transport/station",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-02",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/node/7787093474",
+              "finalUrl": "https://www.openstreetmap.org/node/7787093474",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "บางเขน",
+              "evidenceLocator": "inside_polygon; osm_node_coordinate; public_transport/station",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-03",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1049680248",
+              "finalUrl": "https://www.openstreetmap.org/way/1049680248",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "inside_polygon; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-04",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1049680249",
+              "finalUrl": "https://www.openstreetmap.org/way/1049680249",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "inside_polygon; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-05",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1049680250",
+              "finalUrl": "https://www.openstreetmap.org/way/1049680250",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "inside_polygon; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-06",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1049680251",
+              "finalUrl": "https://www.openstreetmap.org/way/1049680251",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "inside_polygon; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-07",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1212829140",
+              "finalUrl": "https://www.openstreetmap.org/way/1212829140",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "วัดเทวสุนทร",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; institution/place_of_worship",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-08",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/231663783",
+              "finalUrl": "https://www.openstreetmap.org/way/231663783",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "วัดเสมียนนารี",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; institution/place_of_worship",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-09",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/1049680247",
+              "finalUrl": "https://www.openstreetmap.org/way/1049680247",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-10",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/197532505",
+              "finalUrl": "https://www.openstreetmap.org/way/197532505",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "ทางรถไฟสายเหนือ/ตะวันออกเฉียงเหนือเดิม",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; public_transport/rail",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-11",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/31134625",
+              "finalUrl": "https://www.openstreetmap.org/way/31134625",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "โรงพยาบาลวิภาวดี",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; institution/hospital",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            },
+            {
+              "resultId": "bang-ken-srt-gate-result-30-12",
+              "candidateIds": [],
+              "claimIds": [],
+              "createdCandidateIds": [],
+              "createdClaimIds": [],
+              "verifiedAt": "2026-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/231663776",
+              "finalUrl": "https://www.openstreetmap.org/way/231663776",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Retained in the separate discovery index as a keyword lead, but rejected from public evidence, source, anchor, route and claim ledgers until a canonical authority page is reopened.",
+              "title": "โรงเรียนวัดเสมียนนารี",
+              "evidenceLocator": "outside_near_edge; overpass_computed_feature_centre; institution/school",
+              "receiptOrigin": "fresh_geometry_ring_poi_discovery_2026-08-10"
+            }
+          ],
+          "outcome": "Exact ring-aware enumeration retained 58 contained, 196 near-edge and 0 hole-excluded discovery rows. Map rows created no factual claim or public anchor. 3 POI-derived keyword lead(s) were followed to separately opened canonical sources recorded in this dossier.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test exact-file media evidence",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-ken-srt-gate-26",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "\"บางเขน SRT Bang Ken SRT\" Wikimedia Commons exact file",
+          "channel": "media_repository",
+          "platform": "Wikimedia Commons",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-ken-srt-gate-29",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "receiptOrigin": "fresh_targeted_research_2026-08-10",
+          "query": "site:openverse.org \"Bang Ken SRT\" Bangkok exact reusable photo",
+          "channel": "media_repository",
+          "platform": "Openverse",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "No exact file passed rights, original-file health, pixels, capture date, coordinate, privacy, crop, currentness and story-fit review together.",
+          "localeId": "3b120005-eb97-4244-b635-579c3abdfaa6",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "search_engine",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_with_result_level_receipts",
+      "note": "Selected, rejected, blocked and no-result outcomes are preserved without snippet support."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 5,
+    "queryAttempts": 35,
+    "executedQueryAttempts": 35,
+    "broadCandidateAttempts": 35,
+    "openedCanonicalSources": 5,
+    "independentOriginGroups": 5,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 12,
+    "selectedAnchors": 0,
+    "claims": 6,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "planningPrimitiveCount": 12,
+    "storySpineCount": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_fresh_targeted_research_has_open_gaps",
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero anchors",
+      "no route",
+      "no duration",
+      "no visit instruction",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "owner and intended rail entity behind Bang Ken SRT label",
+      "current exit side crossing surface and return at selected SRT station",
+      "current threshold and opening for selected nearby institution",
+      "plural resident worker operator validation of station-area meaning",
+      "media exact-file and rail-entity fit for Bang Ken SRT"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_entity_resolution_pack",
+    "reason": "Opened pages support a bounded identity/story draft, while unresolved current access and field conditions remain explicit; channel exhaustion and saturation are not claimed.",
+    "r5Triggered": true,
+    "r5Reason": "The remaining decisions require direct owner confirmation, current observation or an exact media file review."
+  }
+}

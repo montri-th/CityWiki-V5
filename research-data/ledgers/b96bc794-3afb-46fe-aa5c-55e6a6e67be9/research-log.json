@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 18,
+    "attemptedCount": 17,
+    "openedAttemptCount": 10,
+    "zeroResultAttemptCount": 6,
+    "blockedOrFailedAttemptCount": 1,
+    "resultRecordCount": 10,
+    "openedResultRecordCount": 10,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 8,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-north-r1-01",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-bem; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+              "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-bem",
+              "candidateIds": [
+                "byk-cand-1"
+              ],
+              "claimIds": [
+                "byk-claim-bem-name",
+                "byk-claim-unresolved"
+              ],
+              "title": "สถานีบางยี่ขัน BL05",
+              "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+              "evidenceLocator": "BL05 name and exit list",
+              "independenceGroup": "bem_blue_line_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r1-02",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-mrta; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-mrta",
+              "candidateIds": [
+                "byk-cand-2"
+              ],
+              "claimIds": [
+                "byk-claim-mrta-name",
+                "byk-claim-unresolved"
+              ],
+              "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "BL05 Bang Yi Khan station row",
+              "independenceGroup": "mrta_blue_line_authority",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r1-03",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-bma-map; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+              "finalUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-bma-map",
+              "candidateIds": [
+                "byk-cand-3"
+              ],
+              "claimIds": [
+                "byk-claim-khwaeng",
+                "byk-claim-unresolved"
+              ],
+              "title": "แผนที่แขวงบางยี่ขัน",
+              "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+              "evidenceLocator": "map title and khwaeng label",
+              "independenceGroup": "bma_city_planning",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r1-04",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r1-05",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ exact authority\" official exact-name search",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Queries for the exact Thai and English qualified names found no authoritative entity; a directional phrase about the north bank of a canal was rejected as a false positive.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-north-r2-01",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://wikicommunity.sac.or.th/community/2677",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-sac-bang; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/2677",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/2677",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-sac-bang",
+              "candidateIds": [
+                "byk-cand-4"
+              ],
+              "claimIds": [
+                "byk-claim-community",
+                "byk-claim-unresolved"
+              ],
+              "title": "ชุมชนบางยี่ขัน",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "name, administrative fields and imported record date",
+              "independenceGroup": "sac_wikicommunity_bang_yi_khan",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r2-02",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://wikicommunity.sac.or.th/community/784",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-sac-banpun; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/784",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/784",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-sac-banpun",
+              "candidateIds": [
+                "byk-cand-5"
+              ],
+              "claimIds": [
+                "byk-claim-specific-communities",
+                "byk-claim-unresolved"
+              ],
+              "title": "ชุมชนบ้านปูน",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "community name and record sections",
+              "independenceGroup": "sac_wikicommunity_ban_pun",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r2-03",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://wikicommunity.sac.or.th/community/127",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-sac-watdao; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/127",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/127",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-sac-watdao",
+              "candidateIds": [
+                "byk-cand-6"
+              ],
+              "claimIds": [
+                "byk-claim-specific-communities",
+                "byk-claim-unresolved"
+              ],
+              "title": "ชุมชนวัดดาวดึงษาราม",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "community identity page",
+              "independenceGroup": "sac_wikicommunity_wat_dao_dueng",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-north-r3-01",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-youtube-walk; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+              "finalUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-youtube-walk",
+              "candidateIds": [
+                "byk-cand-7"
+              ],
+              "claimIds": [],
+              "title": "Walk from MRT Bang Yi Khan toward Pinklao Bridge",
+              "publisher": "YouTube creator page",
+              "evidenceLocator": "July 2025 upload/capture context",
+              "independenceGroup": "youtube_bang_yi_khan_walk",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-02",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-youtube-vehicle; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+              "finalUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-youtube-vehicle",
+              "candidateIds": [
+                "byk-cand-7"
+              ],
+              "claimIds": [],
+              "title": "Local vehicle connection to MRT Bang Yi Khan",
+              "publisher": "YouTube creator page",
+              "evidenceLocator": "October 2025 video context",
+              "independenceGroup": "youtube_bang_yi_khan_vehicle",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-03",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact searches returned broader Bang Yi Khan references or false positives, not an authoritative North entity.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-04",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Fresh exact searches produced broad Bang Yi Khan references, not an entity named North.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-05",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-06",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-07",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r3-08",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Two dated Bang Yi Khan mobility videos were retained as discovery/counter-signals only; neither resolves the North label.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-yi-kan-north-r4_5-01",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened byk-src-commons-file; retained only the exact authority, place, date and claim caps recorded in its source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+              "disposition": "selected_source",
+              "sourceId": "byk-src-commons-file",
+              "candidateIds": [
+                "byk-cand-8"
+              ],
+              "claimIds": [],
+              "title": "MRT Bang Yi Khan – Station 3.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Rachasak Ragkamnerd; 28 December 2019; 6000×4000; CC BY-SA 4.0",
+              "independenceGroup": "wikimedia_commons_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-yi-kan-north-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-yi-kan-north-r4_5-02",
+          "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+          "query": "\"MRT Bang Yi Khan station image\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact rights metadata was inspected; hero use is rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9-receipt-09-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "The file depicts Bang Yi Khan station, not an independently resolved North entity, and the tested station point is outside the supplied line.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 18,
+    "executedQueryAttempts": 17,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 18,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 8,
+    "candidateBaskets": 7,
+    "storySpineCount": 0,
+    "selectedStorySpines": 0,
+    "rejectedStorySpines": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero selected anchors",
+      "zero route",
+      "zero duration",
+      "zero visit CTA",
+      "zero hero",
+      "no official/local acceptance claim"
+    ],
+    "unresolvedGaps": [
+      "North suffix provenance and owner",
+      "intended spatial grain",
+      "relationship to khwaeng Bang Yi Khan and specific communities",
+      "boundary regeneration and validation",
+      "human-readable name confirmed by authority and local sources"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_downgrade",
+    "reason": "17 strict relational receipt rows and 10 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

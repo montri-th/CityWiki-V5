@@ -1,0 +1,408 @@
+{
+  "locale": {
+    "localeId": "3f466d2d-9c21-4178-acfc-99ced90f1b03",
+    "rank": 9,
+    "slug": "yaowarat",
+    "name": {
+      "th": "เยาวราช",
+      "en": "Yaowarat"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "yao-cand-thianfah",
+      "name": "มูลนิธิเทียนฟ้า",
+      "candidateClass": "charitable_care_institution",
+      "basket": "care",
+      "sourceIds": [
+        "yao-src-thianfah"
+      ],
+      "coordinates": {
+        "lat": 13.7399,
+        "lon": 100.51237,
+        "source": "official address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "begin with care rather than consumption",
+      "visitorUse": "public exterior/context; medical service is not a visitor attraction",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 36.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-odeon",
+      "name": "ซุ้มประตูเฉลิมพระเกียรติ 6 รอบพระชนมพรรษา",
+      "candidateClass": "civic_orientation",
+      "basket": "orientation",
+      "sourceIds": [
+        "yao-src-bma-museum-pdf",
+        "yao-src-thaipbs-124"
+      ],
+      "coordinates": {
+        "lat": 13.73963,
+        "lon": 100.51305,
+        "source": "official learning document context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "orient the road without making the gate the whole story",
+      "visitorUse": "public orientation point",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 13.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-history-centre",
+      "name": "ศูนย์ประวัติศาสตร์เยาวราช ณ วัดไตรมิตร",
+      "candidateClass": "public_learning",
+      "basket": "learning",
+      "sourceIds": [
+        "yao-src-bma-museum-pdf",
+        "yao-src-bem-traimit"
+      ],
+      "coordinates": {
+        "lat": 13.73792,
+        "lon": 100.51384,
+        "source": "BMA location document and BEM route cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "give the road a historical scaffold before entering trade lanes",
+      "visitorUse": "learning stop; live-check hours/admission",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 37.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-plaengnam",
+      "name": "ถนนแปลงนาม",
+      "candidateClass": "community_trade_lane",
+      "basket": "street_relation",
+      "sourceIds": [
+        "yao-src-plaengnam-archive"
+      ],
+      "coordinates": {
+        "lat": 13.7428,
+        "lon": 100.51018,
+        "source": "community archive and exact-lane map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compress the relation between two main roads into one short lane",
+      "visitorUse": "controlled spillover connector; current shops not guaranteed",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 62.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-talat-kao",
+      "name": "แนวตลาดเก่าเยาวราช",
+      "candidateClass": "working_market_lane",
+      "basket": "trade",
+      "sourceIds": [
+        "yao-src-michelin-five",
+        "yao-src-thaipbs-124"
+      ],
+      "coordinates": {
+        "lat": 13.74209,
+        "lon": 100.50818,
+        "source": "editorial market/food context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "see work and supply before turning food into a list",
+      "visitorUse": "observe and buy without blocking trade; live-check individual vendors",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 135.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-wat-mangkon-frontage",
+      "name": "พื้นที่สาธารณะหน้าวัดมังกร",
+      "candidateClass": "designated_public_space",
+      "basket": "public_programme",
+      "sourceIds": [
+        "yao-src-bma-publicspace",
+        "yao-src-watportal-mangkon"
+      ],
+      "coordinates": {
+        "lat": 13.74386,
+        "lon": 100.50964,
+        "source": "BMA designated-space record and edge-location cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate a designated point from a promised performance",
+      "visitorUse": "check booking/event listing; worship and pedestrian flow take priority",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 116.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-ratchawong-interface",
+      "name": "ทางเชื่อมท่าเรือราชวงศ์",
+      "candidateClass": "transport_interface",
+      "basket": "arrival",
+      "sourceIds": [
+        "yao-src-bma-publicspace"
+      ],
+      "coordinates": {
+        "lat": 13.74034,
+        "lon": 100.50423,
+        "source": "BMA published access reference and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "river access is a decision layer, not a certainty",
+      "visitorUse": "live-check boat service and walking route",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 238.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-mrt-wat-mangkon",
+      "name": "MRT วัดมังกร",
+      "candidateClass": "transport_interface",
+      "basket": "arrival",
+      "sourceIds": [
+        "yao-src-bma-publicspace"
+      ],
+      "coordinates": {
+        "lat": 13.74338,
+        "lon": 100.50976,
+        "source": "BMA access reference and station map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate area arrival from end-to-end access",
+      "visitorUse": "check exit and surface route live",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 83.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-hua-lamphong-exit1",
+      "name": "MRT หัวลำโพง ทางออก 1",
+      "candidateClass": "controlled_arrival_spillover",
+      "basket": "arrival",
+      "sourceIds": [
+        "yao-src-bem-traimit"
+      ],
+      "coordinates": {
+        "lat": 13.73729,
+        "lon": 100.5172,
+        "source": "BEM operator route; outside/edge arrival point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make the Wat Traimit approach explicit",
+      "visitorUse": "arrival only; live-check exit state",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 233.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-food-editorial",
+      "name": "ชั้นร้านอาหารจากบทความ MICHELIN Guide",
+      "candidateClass": "dated_editorial_layer",
+      "basket": "food_discovery",
+      "sourceIds": [
+        "yao-src-michelin-five"
+      ],
+      "coordinates": {
+        "lat": 13.74192,
+        "lon": 100.50762,
+        "source": "article geography and boundary-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show why an editorial list has a date and a claim cap",
+      "visitorUse": "discovery only; verify each business separately",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 86,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-nextgen-layer",
+      "name": "เรื่องผู้ประกอบการรุ่นใหม่จากสารคดีปี 2565",
+      "candidateClass": "dated_participant_layer",
+      "basket": "business_change",
+      "sourceIds": [
+        "yao-src-thaipbs-nextgen"
+      ],
+      "coordinates": {
+        "lat": 13.74155,
+        "lon": 100.50705,
+        "source": "programme geography and boundary-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep change at participant scale",
+      "visitorUse": "context only; no current business promise",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 14.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "yao-cand-road-spine",
+      "name": "แนวถนนเยาวราชช่วงกลาง",
+      "candidateClass": "urban_commercial_spine",
+      "basket": "street_relation",
+      "sourceIds": [
+        "yao-src-thaipbs-124",
+        "yao-src-googlemaps"
+      ],
+      "coordinates": {
+        "lat": 13.74161,
+        "lon": 100.50718,
+        "source": "dated editorial context plus discovery-only map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold the care, learning, trade and food layers together",
+      "visitorUse": "orientation; traffic and crossing conditions require live check",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:3f466d2d-9c21-4178-acfc-99ced90f1b03",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 28.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/3f466d2d-9c21-4178-acfc-99ced90f1b03/candidate-ledger.json"
+  }
+}

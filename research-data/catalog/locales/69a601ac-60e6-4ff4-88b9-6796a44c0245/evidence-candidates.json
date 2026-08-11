@@ -1,0 +1,3087 @@
+{
+  "locale": {
+    "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+    "rank": 80,
+    "slug": "bang-bon-5-south",
+    "name": {
+      "th": "บางบอน 5-ใต้",
+      "en": "Bang Bon 5-South"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json",
+    "researchLog": "research-data/ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json",
+    "claimLedger": "research-data/ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "bb5-src-doe",
+      "publisher": "กรมการจัดหางาน",
+      "title": "รายชื่อบริษัทจัดหางานให้คนหางานเพื่อไปทำงานในต่างประเทศ ณ วันที่ 6 กรกฎาคม 2569",
+      "url": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "บัญชีกรมการจัดหางานวันที่ 6 กรกฎาคม 2569 ใช้ที่อยู่ซอยบางบอน 5 ซอย 5 ในแขวงบางบอนเหนือ",
+        "en": "Soi Bang Bon 5 Soi 5 address in Bang Bon Nuea"
+      }
+    },
+    {
+      "id": "bb5-src-bma-admin",
+      "publisher": "สำนักงานเขตบางบอน กรุงเทพมหานคร",
+      "title": "พื้นที่การปกครองและประชากร เขตบางบอน",
+      "url": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "รายชื่อแขวง 4 แขวง รวมบางบอนเหนือและบางบอนใต้",
+        "en": "four official khwaeng names including Bang Bon Nuea and Bang Bon Tai"
+      }
+    },
+    {
+      "id": "bb5-src-bma-soi5",
+      "publisher": "กรุงเทพมหานคร",
+      "title": "ปรับปรุงถนนบางบอน 5 ซอย 5",
+      "url": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อบางบอน 5 ซอย 5 ในโครงการ กทม. และรายงานงานลงวันที่",
+        "en": "municipal use of Bang Bon 5 Soi 5; dated work report"
+      }
+    },
+    {
+      "id": "bb5-src-bma-bridge",
+      "publisher": "กรุงเทพมหานคร",
+      "title": "โครงการถนนมาเจริญ–บางบอน 5 และสะพานข้ามคลองภาษีเจริญ",
+      "url": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อถนนบางบอน 5 และสะพานข้ามคลองที่ระบุชื่อ",
+        "en": "Bang Bon 5 as a road-network name; named canal crossing"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "bb5-claim-khwaeng",
+      "claimText": "สำนักงานเขตบางบอนแยกพื้นที่ปกครองเป็นสี่แขวง รวมทั้งบางบอนเหนือและบางบอนใต้ แต่รายชื่อนี้ไม่มีหน่วยชื่อ “บางบอน 5-ใต้” ถนนกับแขวงจึงยังเป็นคนละระดับของชื่อ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bb5-src-bma-admin"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bb5-claim-address",
+      "claimText": "บัญชีกรมการจัดหางานวันที่ 6 กรกฎาคม 2569 ใช้ที่อยู่ “ซอยบางบอน 5 ซอย 5” ในแขวงบางบอนเหนือ ที่อยู่หนึ่งแห่งบอกชื่อถนนและแขวง แต่ยังบอกไม่ได้ว่าคำว่า “ใต้” ตั้งใจหมายถึงช่วงใด",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bb5-src-doe"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bb5-claim-project",
+      "claimText": "กรุงเทพมหานครมีโครงการชื่อ “ปรับปรุงถนนบางบอน 5 ซอย 5” และรายงานงานวันที่ 27 พฤษภาคม 2569 แต่ขอบเขตโครงการหนึ่งช่วงไม่ได้บอกสภาพทางวันนี้หรือกำหนดความหมายของพื้นที่ฝั่งใต้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bb5-src-bma-soi5"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bb5-claim-corridor",
+      "claimText": "อีกโครงการของกรุงเทพมหานครเรียกมาเจริญ–บางบอน 5 ว่าเป็นโครงข่ายถนนแนวเหนือ–ใต้และระบุสะพานข้ามคลองภาษีเจริญ คำอธิบายทิศทางของถนนกับชื่อสะพานยังไม่ทำให้ “บางบอน 5-ใต้” เป็นชื่อย่าน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bb5-src-bma-bridge"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bb5-claim-unresolved",
+      "claimText": "“บางบอน 5-ใต้” อาจหมายถึงช่วงถนนด้านหนึ่ง พื้นที่ในแขวงบางบอนใต้ หรือชื่อที่ผู้สร้างข้อมูลใช้เอง—ก่อนนัดหมายจึงควรระบุเลขซอย แขวง และจุดหมายเต็ม และยังไม่ควรใช้ชื่อนี้แทนชุมชน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bb5-src-bma-admin",
+        "bb5-src-doe",
+        "bb5-src-bma-soi5",
+        "bb5-src-bma-bridge"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-bma-admin",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-bma-admin",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "69a601ac-60e6-4ff4-88b9-6796a44c0245\nbb5-src-bma-admin\nhttps://webportal.bangkok.go.th/bangbon/page/sub/25670/%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%A3"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%A3",
+          "raw": {
+            "sourceId": "bb5-src-bma-admin",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+            "title": "พื้นที่การปกครองและประชากร เขตบางบอน",
+            "publisher": "สำนักงานเขตบางบอน กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district list of khwaeng names",
+            "evidenceLocator": "lines 345–374 list Bang Bon Nuea, Bang Bon Tai, Khlong Bang Bon and Khlong Bang Phran; data date 1 January 2025",
+            "geographicScope": "Bang Bon district administrative grain",
+            "temporalScope": "district data dated 2025-01-01; page reopened 2026-08-10",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "khwaeng_names_only"
+            ],
+            "supports": [
+              "four official khwaeng names including Bang Bon Nuea and Bang Bon Tai"
+            ],
+            "limitations": [
+              "does not define Bang Bon 5-South or equate a road side with a khwaeng"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%A3",
+          "raw": {
+            "sourceId": "bb5-src-bma-admin",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+            "title": "พื้นที่การปกครองและประชากร เขตบางบอน",
+            "publisher": "สำนักงานเขตบางบอน กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district list of khwaeng names",
+            "evidenceLocator": "lines 345–374 list Bang Bon Nuea, Bang Bon Tai, Khlong Bang Bon and Khlong Bang Phran; data date 1 January 2025",
+            "geographicScope": "Bang Bon district administrative grain",
+            "temporalScope": "district data dated 2025-01-01; page reopened 2026-08-10",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "khwaeng_names_only"
+            ],
+            "supports": [
+              "four official khwaeng names including Bang Bon Nuea and Bang Bon Tai"
+            ],
+            "limitations": [
+              "does not define Bang Bon 5-South or equate a road side with a khwaeng"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/69a601ac-60e6-4ff4-88b9-6796a44c0245.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%A3",
+          "raw": {
+            "id": "bb5-src-bma-admin",
+            "publisher": "สำนักงานเขตบางบอน กรุงเทพมหานคร",
+            "title": "พื้นที่การปกครองและประชากร เขตบางบอน",
+            "url": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "รายชื่อแขวง 4 แขวง รวมบางบอนเหนือและบางบอนใต้",
+              "en": "four official khwaeng names including Bang Bon Nuea and Bang Bon Tai"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-bma-bridge",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-bma-bridge",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "69a601ac-60e6-4ff4-88b9-6796a44c0245\nbb5-src-bma-bridge\nhttps://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+          "raw": {
+            "sourceId": "bb5-src-bma-bridge",
+            "canonicalUrl": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+            "title": "โครงการถนนมาเจริญ–บางบอน 5 และสะพานข้ามคลองภาษีเจริญ",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal project naming and stated road-network relationship",
+            "evidenceLocator": "project page names Ma Charoen–Bang Bon 5 as a north–south road network and a bridge at Khlong Phasi Charoen",
+            "geographicScope": "one corridor-and-bridge project context",
+            "temporalScope": "project page reopened 2026-08-10; tracker dates and progress excluded",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "corridor_name",
+              "bridge_name",
+              "network_orientation"
+            ],
+            "supports": [
+              "Bang Bon 5 as a road-network name",
+              "named canal crossing"
+            ],
+            "limitations": [
+              "inconsistent tracker values excluded; no current access, whole-road condition or south-area definition"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+          "raw": {
+            "sourceId": "bb5-src-bma-bridge",
+            "canonicalUrl": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+            "title": "โครงการถนนมาเจริญ–บางบอน 5 และสะพานข้ามคลองภาษีเจริญ",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal project naming and stated road-network relationship",
+            "evidenceLocator": "project page names Ma Charoen–Bang Bon 5 as a north–south road network and a bridge at Khlong Phasi Charoen",
+            "geographicScope": "one corridor-and-bridge project context",
+            "temporalScope": "project page reopened 2026-08-10; tracker dates and progress excluded",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "corridor_name",
+              "bridge_name",
+              "network_orientation"
+            ],
+            "supports": [
+              "Bang Bon 5 as a road-network name",
+              "named canal crossing"
+            ],
+            "limitations": [
+              "inconsistent tracker values excluded; no current access, whole-road condition or south-area definition"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/69a601ac-60e6-4ff4-88b9-6796a44c0245.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+          "raw": {
+            "id": "bb5-src-bma-bridge",
+            "publisher": "กรุงเทพมหานคร",
+            "title": "โครงการถนนมาเจริญ–บางบอน 5 และสะพานข้ามคลองภาษีเจริญ",
+            "url": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อถนนบางบอน 5 และสะพานข้ามคลองที่ระบุชื่อ",
+              "en": "Bang Bon 5 as a road-network name; named canal crossing"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-bma-soi5",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-bma-soi5",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "69a601ac-60e6-4ff4-88b9-6796a44c0245\nbb5-src-bma-soi5\nhttps://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+          "raw": {
+            "sourceId": "bb5-src-bma-soi5",
+            "canonicalUrl": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+            "title": "ปรับปรุงถนนบางบอน 5 ซอย 5",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal civil-works project title and report scope",
+            "evidenceLocator": "project ID 57220; reports December 2025–May 2026; 27 May 2026 report mentions crushed stone and V-drain preparation",
+            "geographicScope": "one named Soi 5 civil-works project",
+            "temporalScope": "dated project reporting reopened 2026-08-10",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_project_segment",
+              "reported_work_only"
+            ],
+            "supports": [
+              "municipal use of Bang Bon 5 Soi 5",
+              "dated work report"
+            ],
+            "limitations": [
+              "not whole-road completion, current access, visitor entity or south boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+          "raw": {
+            "sourceId": "bb5-src-bma-soi5",
+            "canonicalUrl": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+            "title": "ปรับปรุงถนนบางบอน 5 ซอย 5",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated municipal civil-works project title and report scope",
+            "evidenceLocator": "project ID 57220; reports December 2025–May 2026; 27 May 2026 report mentions crushed stone and V-drain preparation",
+            "geographicScope": "one named Soi 5 civil-works project",
+            "temporalScope": "dated project reporting reopened 2026-08-10",
+            "independenceGroup": "bma_bangbon",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_project_segment",
+              "reported_work_only"
+            ],
+            "supports": [
+              "municipal use of Bang Bon 5 Soi 5",
+              "dated work report"
+            ],
+            "limitations": [
+              "not whole-road completion, current access, visitor entity or south boundary"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/69a601ac-60e6-4ff4-88b9-6796a44c0245.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+          "raw": {
+            "id": "bb5-src-bma-soi5",
+            "publisher": "กรุงเทพมหานคร",
+            "title": "ปรับปรุงถนนบางบอน 5 ซอย 5",
+            "url": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อบางบอน 5 ซอย 5 ในโครงการ กทม. และรายงานงานลงวันที่",
+              "en": "municipal use of Bang Bon 5 Soi 5; dated work report"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-doe",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-doe",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "69a601ac-60e6-4ff4-88b9-6796a44c0245\nbb5-src-doe\nhttps://www.doe.go.th/prd/download/download_by_pool_file/147120"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+          "raw": {
+            "sourceId": "bb5-src-doe",
+            "canonicalUrl": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+            "title": "รายชื่อบริษัทจัดหางานให้คนหางานเพื่อไปทำงานในต่างประเทศ ณ วันที่ 6 กรกฎาคม 2569",
+            "publisher": "กรมการจัดหางาน",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated official address wording only",
+            "evidenceLocator": "page 25, row 149: Soi Bang Bon 5, Soi 5; Bang Bon Nuea; Bang Bon District; live 200 application/pdf on 2026-08-10, 508,977 bytes, SHA-256 3c7d6d84dab66a2873eef57d6339849a0eba7d451251b306ad0e743520e23f9d",
+            "geographicScope": "one address in Bang Bon Nuea; not a public area boundary",
+            "temporalScope": "list dated 6 July 2026 and reopened 2026-08-10",
+            "independenceGroup": "doe_ipd_address_record",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "address_grain_only"
+            ],
+            "supports": [
+              "Soi Bang Bon 5 Soi 5 address in Bang Bon Nuea"
+            ],
+            "limitations": [
+              "personal, company, phone and licence details excluded; no south-area identity or public access"
+            ],
+            "publishedDate": "2026-07-06",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+          "raw": {
+            "sourceId": "bb5-src-doe",
+            "canonicalUrl": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+            "title": "รายชื่อบริษัทจัดหางานให้คนหางานเพื่อไปทำงานในต่างประเทศ ณ วันที่ 6 กรกฎาคม 2569",
+            "publisher": "กรมการจัดหางาน",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated official address wording only",
+            "evidenceLocator": "page 25, row 149: Soi Bang Bon 5, Soi 5; Bang Bon Nuea; Bang Bon District; live 200 application/pdf on 2026-08-10, 508,977 bytes, SHA-256 3c7d6d84dab66a2873eef57d6339849a0eba7d451251b306ad0e743520e23f9d",
+            "geographicScope": "one address in Bang Bon Nuea; not a public area boundary",
+            "temporalScope": "list dated 6 July 2026 and reopened 2026-08-10",
+            "independenceGroup": "doe_ipd_address_record",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "address_grain_only"
+            ],
+            "supports": [
+              "Soi Bang Bon 5 Soi 5 address in Bang Bon Nuea"
+            ],
+            "limitations": [
+              "personal, company, phone and licence details excluded; no south-area identity or public access"
+            ],
+            "publishedDate": "2026-07-06",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/69a601ac-60e6-4ff4-88b9-6796a44c0245.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+          "raw": {
+            "id": "bb5-src-doe",
+            "publisher": "กรมการจัดหางาน",
+            "title": "รายชื่อบริษัทจัดหางานให้คนหางานเพื่อไปทำงานในต่างประเทศ ณ วันที่ 6 กรกฎาคม 2569",
+            "url": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "บัญชีกรมการจัดหางานวันที่ 6 กรกฎาคม 2569 ใช้ที่อยู่ซอยบางบอน 5 ซอย 5 ในแขวงบางบอนเหนือ",
+              "en": "Soi Bang Bon 5 Soi 5 address in Bang Bon Nuea"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-iconrich-collision",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-iconrich-collision",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://iconrich.co.th/contact.php",
+          "raw": {
+            "sourceId": "bb5-src-iconrich-collision",
+            "canonicalUrl": "https://iconrich.co.th/contact.php",
+            "title": "ICON RICH contact page",
+            "publisher": "ICON RICH",
+            "channel": "operator_or_owner",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published address wording as a cross-province counter-signal only",
+            "evidenceLocator": "lines 23–26 pair Bang Bon 5 Soi 5 with Khae Rai, Krathum Baen, Samut Sakhon",
+            "geographicScope": "one workplace address in Samut Sakhon, outside the Bangkok target",
+            "temporalScope": "live owner page reopened 2026-08-10; tax and contact details excluded",
+            "independenceGroup": "iconrich_owner_address",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "cross_province_address_collision"
+            ],
+            "supports": [
+              "same road/soi wording appears in a Samut Sakhon address"
+            ],
+            "limitations": [
+              "wrong jurisdiction; not public access, target identity or a Bangkok address"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/4",
+          "exactCurrentMatch": false,
+          "url": "https://iconrich.co.th/contact.php",
+          "raw": {
+            "sourceId": "bb5-src-iconrich-collision",
+            "canonicalUrl": "https://iconrich.co.th/contact.php",
+            "title": "ICON RICH contact page",
+            "publisher": "ICON RICH",
+            "channel": "operator_or_owner",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "owner-published address wording as a cross-province counter-signal only",
+            "evidenceLocator": "lines 23–26 pair Bang Bon 5 Soi 5 with Khae Rai, Krathum Baen, Samut Sakhon",
+            "geographicScope": "one workplace address in Samut Sakhon, outside the Bangkok target",
+            "temporalScope": "live owner page reopened 2026-08-10; tax and contact details excluded",
+            "independenceGroup": "iconrich_owner_address",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "cross_province_address_collision"
+            ],
+            "supports": [
+              "same road/soi wording appears in a Samut Sakhon address"
+            ],
+            "limitations": [
+              "wrong jurisdiction; not public access, target identity or a Bangkok address"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-thairath-mwa",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-thairath-mwa",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://www.thairath.co.th/news/society/2932493",
+          "raw": {
+            "sourceId": "bb5-src-thairath-mwa",
+            "canonicalUrl": "https://www.thairath.co.th/news/society/2932493",
+            "title": "ประกาศงานประปาที่ระบุบางบอน 5 และซอย 5",
+            "publisher": "ไทยรัฐ",
+            "channel": "news",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated report of one attributed water-service disruption scope only",
+            "evidenceLocator": "May 2026 report names Bang Bon 5 and Soi 5 in one MWA service-disruption notice",
+            "geographicScope": "one dated utility-work scope; exact relation to target label unresolved",
+            "temporalScope": "published May 2026; event-bounded and reopened 2026-08-10",
+            "independenceGroup": "thairath_mwa_notice_2932493",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_disruption_name_usage"
+            ],
+            "supports": [
+              "Bang Bon 5 and Soi 5 named in one May 2026 utility notice"
+            ],
+            "limitations": [
+              "not a recurring condition, road boundary, current access or South identity"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://www.thairath.co.th/news/society/2932493",
+          "raw": {
+            "sourceId": "bb5-src-thairath-mwa",
+            "canonicalUrl": "https://www.thairath.co.th/news/society/2932493",
+            "title": "ประกาศงานประปาที่ระบุบางบอน 5 และซอย 5",
+            "publisher": "ไทยรัฐ",
+            "channel": "news",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated report of one attributed water-service disruption scope only",
+            "evidenceLocator": "May 2026 report names Bang Bon 5 and Soi 5 in one MWA service-disruption notice",
+            "geographicScope": "one dated utility-work scope; exact relation to target label unresolved",
+            "temporalScope": "published May 2026; event-bounded and reopened 2026-08-10",
+            "independenceGroup": "thairath_mwa_notice_2932493",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_disruption_name_usage"
+            ],
+            "supports": [
+              "Bang Bon 5 and Soi 5 named in one May 2026 utility notice"
+            ],
+            "limitations": [
+              "not a recurring condition, road boundary, current access or South identity"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "69a601ac-60e6-4ff4-88b9-6796a44c0245:id:bb5-src-yellowpages",
+      "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+      "sourceId": "bb5-src-yellowpages",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+          "raw": {
+            "sourceId": "bb5-src-yellowpages",
+            "canonicalUrl": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+            "title": "First Air directory record",
+            "publisher": "Thailand YellowPages",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "volatile directory address wording only",
+            "evidenceLocator": "listing displays Bang Bon 5 Soi 5 in an address field",
+            "geographicScope": "one directory point of unresolved jurisdiction and currentness",
+            "temporalScope": "volatile listing reopened 2026-08-10",
+            "independenceGroup": "yellowpages_firstair_listing",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "directory_address_counter_signal"
+            ],
+            "supports": [
+              "commercial directory use of Bang Bon 5 Soi 5 wording"
+            ],
+            "limitations": [
+              "not owner-confirmed current operation, label grain, public access or quality"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+          "raw": {
+            "sourceId": "bb5-src-yellowpages",
+            "canonicalUrl": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+            "title": "First Air directory record",
+            "publisher": "Thailand YellowPages",
+            "channel": "review_platform",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "volatile directory address wording only",
+            "evidenceLocator": "listing displays Bang Bon 5 Soi 5 in an address field",
+            "geographicScope": "one directory point of unresolved jurisdiction and currentness",
+            "temporalScope": "volatile listing reopened 2026-08-10",
+            "independenceGroup": "yellowpages_firstair_listing",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "directory_address_counter_signal"
+            ],
+            "supports": [
+              "commercial directory use of Bang Bon 5 Soi 5 wording"
+            ],
+            "limitations": [
+              "not owner-confirmed current operation, label grain, public access or quality"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record \"บางบอน 5-ใต้ Bang Bon 5-South\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-01",
+            "resultUrl": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+            "finalUrl": "https://www.doe.go.th/prd/download/download_by_pool_file/147120",
+            "disposition": "selected_source",
+            "sourceId": "bb5-src-doe",
+            "candidateIds": [
+              "bang-bon-5-south-primitive-01",
+              "bang-bon-5-south-primitive-07",
+              "bang-bon-5-south-primitive-11"
+            ],
+            "claimIds": [
+              "bb5-claim-address"
+            ],
+            "createdCandidateIds": [
+              "bang-bon-5-south-primitive-01",
+              "bang-bon-5-south-primitive-07",
+              "bang-bon-5-south-primitive-11"
+            ],
+            "createdClaimIds": [
+              "bb5-claim-address"
+            ],
+            "title": "รายชื่อบริษัทจัดหางานให้คนหางานเพื่อไปทำงานในต่างประเทศ ณ วันที่ 6 กรกฎาคม 2569",
+            "publisher": "กรมการจัดหางาน",
+            "evidenceLocator": "page 25, row 149: Soi Bang Bon 5, Soi 5; Bang Bon Nuea; Bang Bon District; live 200 application/pdf on 2026-08-10, 508,977 bytes, SHA-256 3c7d6d84dab66a2873eef57d6339849a0eba7d451251b306ad0e743520e23f9d",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-02",
+            "resultUrl": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+            "finalUrl": "https://webportal.bangkok.go.th/bangbon/page/sub/25670/พื้นที่การปกครองและประชากร",
+            "disposition": "selected_source",
+            "sourceId": "bb5-src-bma-admin",
+            "candidateIds": [
+              "bang-bon-5-south-primitive-02",
+              "bang-bon-5-south-primitive-08",
+              "bang-bon-5-south-primitive-09",
+              "bang-bon-5-south-primitive-12"
+            ],
+            "claimIds": [
+              "bb5-claim-khwaeng",
+              "bb5-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "bang-bon-5-south-primitive-02",
+              "bang-bon-5-south-primitive-08",
+              "bang-bon-5-south-primitive-09",
+              "bang-bon-5-south-primitive-12"
+            ],
+            "createdClaimIds": [
+              "bb5-claim-khwaeng",
+              "bb5-claim-unresolved"
+            ],
+            "title": "พื้นที่การปกครองและประชากร เขตบางบอน",
+            "publisher": "สำนักงานเขตบางบอน กรุงเทพมหานคร",
+            "evidenceLocator": "lines 345–374 list Bang Bon Nuea, Bang Bon Tai, Khlong Bang Bon and Khlong Bang Phran; data date 1 January 2025",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 4 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 4,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 4,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-03",
+            "resultUrl": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+            "finalUrl": "https://dp.bangkok.go.th/plans70/frontend/web/index.php?ID=57220&r=site%2Fprojectviewun",
+            "disposition": "selected_source",
+            "sourceId": "bb5-src-bma-soi5",
+            "candidateIds": [
+              "bang-bon-5-south-primitive-03",
+              "bang-bon-5-south-primitive-04",
+              "bang-bon-5-south-primitive-10"
+            ],
+            "claimIds": [
+              "bb5-claim-project"
+            ],
+            "createdCandidateIds": [
+              "bang-bon-5-south-primitive-03",
+              "bang-bon-5-south-primitive-04",
+              "bang-bon-5-south-primitive-10"
+            ],
+            "createdClaimIds": [
+              "bb5-claim-project"
+            ],
+            "title": "ปรับปรุงถนนบางบอน 5 ซอย 5",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "project ID 57220; reports December 2025–May 2026; 27 May 2026 report mentions crushed stone and V-drain preparation",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-04",
+            "resultUrl": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+            "finalUrl": "https://dp.bangkok.go.th/mobile/myproject.php?pid=10000000-7154",
+            "disposition": "selected_source",
+            "sourceId": "bb5-src-bma-bridge",
+            "candidateIds": [
+              "bang-bon-5-south-primitive-05",
+              "bang-bon-5-south-primitive-06"
+            ],
+            "claimIds": [
+              "bb5-claim-corridor"
+            ],
+            "createdCandidateIds": [
+              "bang-bon-5-south-primitive-05",
+              "bang-bon-5-south-primitive-06"
+            ],
+            "createdClaimIds": [
+              "bb5-claim-corridor"
+            ],
+            "title": "โครงการถนนมาเจริญ–บางบอน 5 และสะพานข้ามคลองภาษีเจริญ",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "project page names Ma Charoen–Bang Bon 5 as a north–south road network and a bridge at Khlong Phasi Charoen",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://iconrich.co.th/contact.php",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-05",
+            "resultUrl": "https://iconrich.co.th/contact.php",
+            "finalUrl": "https://iconrich.co.th/contact.php",
+            "disposition": "retained_counter_signal",
+            "sourceId": "bb5-src-iconrich-collision",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "ICON RICH contact page",
+            "publisher": "ICON RICH",
+            "evidenceLocator": "lines 23–26 pair Bang Bon 5 Soi 5 with Khae Rai, Krathum Baen, Samut Sakhon",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "news",
+        "query": "https://www.thairath.co.th/news/society/2932493",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-07",
+            "resultUrl": "https://www.thairath.co.th/news/society/2932493",
+            "finalUrl": "https://www.thairath.co.th/news/society/2932493",
+            "disposition": "retained_counter_signal",
+            "sourceId": "bb5-src-thairath-mwa",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "ประกาศงานประปาที่ระบุบางบอน 5 และซอย 5",
+            "publisher": "ไทยรัฐ",
+            "evidenceLocator": "May 2026 report names Bang Bon 5 and Soi 5 in one MWA service-disruption notice",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:go.th \"บางบอน 5-ใต้ Bang Bon 5-South\" exact public entity",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บางบอน 5-ใต้ Bang Bon 5-South\"",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-27",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" official social recent reusable photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-29",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "retired DOE Bang Bon 5 Soi 5 PDF",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-gate-result-29-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.doe.go.th/prd/assets/upload/files/ipd_th/0a448084e53e69f82d92121076e41b2d.pdf",
+            "finalUrl": "https://www.doe.go.th/prd/assets/upload/files/ipd_th/0a448084e53e69f82d92121076e41b2d.pdf",
+            "disposition": "rejected_other_documented_reason",
+            "rejectionReason": "The formerly selected DOE asset now returns 404 and cannot support the address wording.",
+            "receiptOrigin": "live_direct_open"
+          }
+        ],
+        "outcome": "Retired from selected sources; the current dated DOE download supplies the same address-grain observation.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/13",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-30",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Bang Bon 5 Soi 5 Bangkok budget PDF 69076",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact budget PDF returned an internal retrieval error; search snippets were excluded.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/1/attempts/14",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-31",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Bang Bon 5 garden address",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-gate-result-31-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://greener.bangkok.go.th/en/district/khet-bang-bon/",
+            "finalUrl": "https://greener.bangkok.go.th/en/district/khet-bang-bon/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "A garden address on Bang Bon 5 Soi 12 does not define the South label, current access or the target entity.",
+            "receiptOrigin": "live_direct_open"
+          }
+        ],
+        "outcome": "Retained only as an address-language counter-signal; no public claim created.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" local webboard resident worker account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Thai National Library archive",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Internet Archive historic page",
+        "channel": "community_web",
+        "platform": "Internet Archive",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-source-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "review_platform",
+        "query": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-bon-5-south-source-result-06",
+            "resultUrl": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+            "finalUrl": "https://www.yellowpages.co.th/profile/First-Air-93X7Cm4gl",
+            "disposition": "retained_counter_signal",
+            "sourceId": "bb5-src-yellowpages",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "First Air directory record",
+            "publisher": "Thailand YellowPages",
+            "evidenceLocator": "listing displays Bang Bon 5 Soi 5 in an address field",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Google Street View latest",
+        "channel": "map_platform",
+        "platform": "Google Street View",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours, access or shared place character.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video suitable for a factual claim was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" current entrance crossing toilet seating return",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/13",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" current opening access official",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/3/attempts/14",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-28",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" commercial neighbourhood guide",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/69a601ac-60e6-4ff4-88b9-6796a44c0245/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-bon-5-south-gate-32",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:openverse.org \"Bang Bon 5\" Bangkok",
+        "channel": "media_repository",
+        "platform": "Openverse",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "A fresh exact-name repository search returned no image that could be tied to Bang Bon 5-South rather than the road or a same-name address; no asset was created.",
+        "localeId": "69a601ac-60e6-4ff4-88b9-6796a44c0245",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record \"บางบอน 5-ใต้ Bang Bon 5-South\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "site:go.th \"บางบอน 5-ใต้ Bang Bon 5-South\" exact public entity",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page resolved the exact label at the intended grain."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บางบอน 5-ใต้ Bang Bon 5-South\"",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further municipal origin added a distinct claim within its authority scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened scholarly origin changed the entity or route decision."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Google Street View latest",
+        "channel": "map_platform",
+        "platform": "Google Street View",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours, access or shared place character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated post with sufficient place scope and consent context was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video suitable for a factual claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" local webboard resident worker account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated account could be made to speak for residents or workers at the intended scale."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Thai National Library archive",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional readable catalogue or primary document expanded the retained historical scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Internet Archive historic page",
+        "channel": "community_web",
+        "platform": "Internet Archive",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No archived page with a stable owner, date and relevant place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" current entrance crossing toilet seating return",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" current opening access official",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed current statement covered the intended area rather than one facility or event."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/26",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" official social recent reusable photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/27",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางบอน 5-ใต้ Bang Bon 5-South\" commercial neighbourhood guide",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/28",
+      "roundId": null,
+      "raw": {
+        "query": "retired DOE Bang Bon 5 Soi 5 PDF",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.doe.go.th/prd/assets/upload/files/ipd_th/0a448084e53e69f82d92121076e41b2d.pdf",
+            "finalUrl": "https://www.doe.go.th/prd/assets/upload/files/ipd_th/0a448084e53e69f82d92121076e41b2d.pdf",
+            "disposition": "rejected_other_documented_reason",
+            "rejectionReason": "The formerly selected DOE asset now returns 404 and cannot support the address wording.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Retired from selected sources; the current dated DOE download supplies the same address-grain observation."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/29",
+      "roundId": null,
+      "raw": {
+        "query": "Bang Bon 5 Soi 5 Bangkok budget PDF 69076",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact budget PDF returned an internal retrieval error; search snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/30",
+      "roundId": null,
+      "raw": {
+        "query": "Bang Bon 5 garden address",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://greener.bangkok.go.th/en/district/khet-bang-bon/",
+            "finalUrl": "https://greener.bangkok.go.th/en/district/khet-bang-bon/",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "A garden address on Bang Bon 5 Soi 12 does not define the South label, current access or the target entity.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Retained only as an address-language counter-signal; no public claim created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/31",
+      "roundId": null,
+      "raw": {
+        "query": "site:openverse.org \"Bang Bon 5\" Bangkok",
+        "channel": "media_repository",
+        "platform": "Openverse",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "A fresh exact-name repository search returned no image that could be tied to Bang Bon 5-South rather than the road or a same-name address; no asset was created."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

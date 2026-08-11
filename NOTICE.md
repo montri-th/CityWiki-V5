@@ -24,6 +24,12 @@ The locale map uses MapLibre GL JS with the OpenFreeMap public tile service. The
 
 The interactive map keeps the provider and data attribution supplied by OpenFreeMap visible in the map control. The CityWiki boundary is a separate GeoJSON overlay; the basemap does not validate, expand, or otherwise change its meaning.
 
+## Research-export discovery records
+
+The repository-only `research-data/` export contains a small number of derived OpenStreetMap/Overpass discovery receipts. OpenStreetMap data is © OpenStreetMap contributors and is available under the Open Database License (ODbL). The export does not include raw Overpass tiles or a bulk OSM extract. Candidate records are research observations, not verified entrances, legal boundaries, or public routes.
+
+Media-candidate rows preserve source, creator, and licence metadata where it was available. Inclusion as a research candidate or evidence source does not itself grant display rights; only assets that independently satisfy the recorded rights, spatial, crop, privacy, dignity, currentness, and story-fit gates may be projected.
+
 ## Software dependencies
 
 Third-party packages remain subject to their own licences. See `package.json`, `package-lock.json`, and each package's licence for details.

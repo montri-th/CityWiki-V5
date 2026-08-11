@@ -1,0 +1,714 @@
+{
+  "locale": {
+    "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+    "rank": 37,
+    "slug": "ratchayothin",
+    "name": {
+      "th": "รัชโยธิน",
+      "en": "Ratchayothin"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "ratch-cand-station",
+      "name": "สถานีรัชโยธิน",
+      "candidateClass": "transit_station",
+      "basket": "arrival",
+      "sourceIds": [
+        "ratch-src-bts-history",
+        "ratch-src-bts-map"
+      ],
+      "coordinates": {
+        "lat": 13.82985,
+        "lon": 100.5681,
+        "source": "operator network/chronology and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "set the 2019 station-opening date before choosing a live exit",
+      "visitorUse": "arrival; check live exits and service",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 60.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-intersection",
+      "name": "แยกรัชโยธิน",
+      "candidateClass": "urban_intersection",
+      "basket": "city_structure",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.82905,
+        "lon": 100.568,
+        "source": "named tunnel/intersection records and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the tunnel opening and four-lane configuration from a lawful public edge",
+      "visitorUse": "observe only from lawful public edge; crossing requires field judgement",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 23.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-major",
+      "name": "เมเจอร์ ซีนีเพล็กซ์ รัชโยธิน",
+      "candidateClass": "working_cinema",
+      "basket": "leisure_work",
+      "sourceIds": [
+        "ratch-src-major",
+        "ratch-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.8282,
+        "lon": 100.56875,
+        "source": "owner address and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show a working leisure anchor rather than a generic mall",
+      "visitorUse": "optional pause; check current shows and facilities",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 71.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-elephant",
+      "name": "Elephant Tower",
+      "candidateClass": "mixed_use_landmark",
+      "basket": "architecture",
+      "sourceIds": [
+        "ratch-src-elephant",
+        "ratch-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.82675,
+        "lon": 100.56855,
+        "source": "building database and dated exact-image place match",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the named building through its recorded height, floor count, completion year and broad mixed use",
+      "visitorUse": "exterior only; no interior access implied",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 224.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-scb",
+      "name": "ขอบ SCB Park Plaza",
+      "candidateClass": "working_office_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "ratch-src-scb"
+      ],
+      "coordinates": {
+        "lat": 13.83015,
+        "lon": 100.5651,
+        "source": "employer location description and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end with ordinary office movement, not a photo attraction",
+      "visitorUse": "public edge only; keep entrances clear",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 58.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-phahon24",
+      "name": "สถานีพหลโยธิน 24",
+      "candidateClass": "nearby_transit_station",
+      "basket": "return",
+      "sourceIds": [
+        "ratch-src-bts-history",
+        "ratch-src-bts-map",
+        "ratch-src-scb"
+      ],
+      "coordinates": {
+        "lat": 13.8241,
+        "lon": 100.5676,
+        "source": "operator sequence and employer transit relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "alternative return point",
+      "visitorUse": "return option; check live exits",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 340.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-west-ramp",
+      "name": "แนวทางลงอุโมงค์ฝั่งตะวันตก",
+      "candidateClass": "transport_infrastructure",
+      "basket": "movement",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.829,
+        "lon": 100.5632,
+        "source": "tunnel alignment and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make below-grade movement legible",
+      "visitorUse": "do not enter carriageway; public-edge observation only",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 266.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-east-ramp",
+      "name": "แนวทางขึ้นอุโมงค์ฝั่งตะวันออก",
+      "candidateClass": "transport_infrastructure",
+      "basket": "movement",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.829,
+        "lon": 100.5732,
+        "source": "tunnel alignment and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compare the two sides of the junction",
+      "visitorUse": "field lead; no route commitment",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 227.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-rail-view",
+      "name": "จุดตรวจความสัมพันธ์สถานีกับทางแยกจากพื้นที่สาธารณะ",
+      "candidateClass": "field_check_point",
+      "basket": "access",
+      "sourceIds": [
+        "ratch-src-bts-map",
+        "ratch-src-bts-history"
+      ],
+      "coordinates": {
+        "lat": 13.8279,
+        "lon": 100.56815,
+        "source": "operator alignment and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "verify the current station/intersection relationship before any spatial wording",
+      "visitorUse": "field task only; no route or physical-relation claim",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 130.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-cinema-entrance",
+      "name": "ทางเข้าหลักของอาคารโรงภาพยนตร์",
+      "candidateClass": "working_entrance",
+      "basket": "threshold",
+      "sourceIds": [
+        "ratch-src-major"
+      ],
+      "coordinates": {
+        "lat": 13.8284,
+        "lon": 100.56845,
+        "source": "owner branch page and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "distinguish a working threshold from an exterior scene",
+      "visitorUse": "keep queues and entrances clear",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 65.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-avenue-edge",
+      "name": "แนวอาคารพาณิชย์ข้างเมเจอร์",
+      "candidateClass": "commercial_edge",
+      "basket": "ordinary_commerce",
+      "sourceIds": [
+        "ratch-src-major",
+        "ratch-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.8274,
+        "lon": 100.5668,
+        "source": "owner description and platform discovery cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "contrast stable anchors with volatile tenants",
+      "visitorUse": "business-level status must be checked",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 246,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ratch-cand-field-crossing",
+      "name": "ทางข้ามที่ต้องตรวจจริงระหว่างสถานีกับจุดระดับพื้น",
+      "candidateClass": "field_check_point",
+      "basket": "access",
+      "sourceIds": [
+        "ratch-src-youtube-walk",
+        "ratch-src-thaipbs-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.82935,
+        "lon": 100.56845,
+        "source": "dated visual counter-signal and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the route honest about unverified crossings",
+      "visitorUse": "field task; no accessibility promise",
+      "risks": [],
+      "experiencePrimitive": false,
+      "boundary": {
+        "geometryId": "li-v1.1:bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 28.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "ratch-cand-station",
+      "name": "สถานีรัชโยธิน",
+      "candidateClass": "transit_station",
+      "basket": "arrival",
+      "sourceIds": [
+        "ratch-src-bts-history",
+        "ratch-src-bts-map"
+      ],
+      "coordinates": {
+        "lat": 13.82985,
+        "lon": 100.5681,
+        "source": "operator network/chronology and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "set the 2019 station-opening date before choosing a live exit",
+      "visitorUse": "arrival; check live exits and service",
+      "risks": [],
+      "spilloverAllowed": true,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-intersection",
+      "name": "แยกรัชโยธิน",
+      "candidateClass": "urban_intersection",
+      "basket": "city_structure",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.82905,
+        "lon": 100.568,
+        "source": "named tunnel/intersection records and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the tunnel opening and four-lane configuration from a lawful public edge",
+      "visitorUse": "observe only from lawful public edge; crossing requires field judgement",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-major",
+      "name": "เมเจอร์ ซีนีเพล็กซ์ รัชโยธิน",
+      "candidateClass": "working_cinema",
+      "basket": "leisure_work",
+      "sourceIds": [
+        "ratch-src-major",
+        "ratch-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.8282,
+        "lon": 100.56875,
+        "source": "owner address and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show a working leisure anchor rather than a generic mall",
+      "visitorUse": "optional pause; check current shows and facilities",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-elephant",
+      "name": "Elephant Tower",
+      "candidateClass": "mixed_use_landmark",
+      "basket": "architecture",
+      "sourceIds": [
+        "ratch-src-elephant",
+        "ratch-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.82675,
+        "lon": 100.56855,
+        "source": "building database and dated exact-image place match",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the named building through its recorded height, floor count, completion year and broad mixed use",
+      "visitorUse": "exterior only; no interior access implied",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-scb",
+      "name": "ขอบ SCB Park Plaza",
+      "candidateClass": "working_office_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "ratch-src-scb"
+      ],
+      "coordinates": {
+        "lat": 13.83015,
+        "lon": 100.5651,
+        "source": "employer location description and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end with ordinary office movement, not a photo attraction",
+      "visitorUse": "public edge only; keep entrances clear",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-phahon24",
+      "name": "สถานีพหลโยธิน 24",
+      "candidateClass": "nearby_transit_station",
+      "basket": "return",
+      "sourceIds": [
+        "ratch-src-bts-history",
+        "ratch-src-bts-map",
+        "ratch-src-scb"
+      ],
+      "coordinates": {
+        "lat": 13.8241,
+        "lon": 100.5676,
+        "source": "operator sequence and employer transit relation",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "alternative return point",
+      "visitorUse": "return option; check live exits",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-west-ramp",
+      "name": "แนวทางลงอุโมงค์ฝั่งตะวันตก",
+      "candidateClass": "transport_infrastructure",
+      "basket": "movement",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.829,
+        "lon": 100.5632,
+        "source": "tunnel alignment and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "make below-grade movement legible",
+      "visitorUse": "do not enter carriageway; public-edge observation only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-east-ramp",
+      "name": "แนวทางขึ้นอุโมงค์ฝั่งตะวันออก",
+      "candidateClass": "transport_infrastructure",
+      "basket": "movement",
+      "sourceIds": [
+        "ratch-src-thaipbs-tunnel",
+        "ratch-src-bma-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.829,
+        "lon": 100.5732,
+        "source": "tunnel alignment and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "compare the two sides of the junction",
+      "visitorUse": "field lead; no route commitment",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-rail-view",
+      "name": "จุดตรวจความสัมพันธ์สถานีกับทางแยกจากพื้นที่สาธารณะ",
+      "candidateClass": "field_check_point",
+      "basket": "access",
+      "sourceIds": [
+        "ratch-src-bts-map",
+        "ratch-src-bts-history"
+      ],
+      "coordinates": {
+        "lat": 13.8279,
+        "lon": 100.56815,
+        "source": "operator alignment and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "verify the current station/intersection relationship before any spatial wording",
+      "visitorUse": "field task only; no route or physical-relation claim",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-cinema-entrance",
+      "name": "ทางเข้าหลักของอาคารโรงภาพยนตร์",
+      "candidateClass": "working_entrance",
+      "basket": "threshold",
+      "sourceIds": [
+        "ratch-src-major"
+      ],
+      "coordinates": {
+        "lat": 13.8284,
+        "lon": 100.56845,
+        "source": "owner branch page and exact-place cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "distinguish a working threshold from an exterior scene",
+      "visitorUse": "keep queues and entrances clear",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-avenue-edge",
+      "name": "แนวอาคารพาณิชย์ข้างเมเจอร์",
+      "candidateClass": "commercial_edge",
+      "basket": "ordinary_commerce",
+      "sourceIds": [
+        "ratch-src-major",
+        "ratch-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.8274,
+        "lon": 100.5668,
+        "source": "owner description and platform discovery cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "contrast stable anchors with volatile tenants",
+      "visitorUse": "business-level status must be checked",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "candidateId": "ratch-cand-field-crossing",
+      "name": "ทางข้ามที่ต้องตรวจจริงระหว่างสถานีกับจุดระดับพื้น",
+      "candidateClass": "field_check_point",
+      "basket": "access",
+      "sourceIds": [
+        "ratch-src-youtube-walk",
+        "ratch-src-thaipbs-tunnel"
+      ],
+      "coordinates": {
+        "lat": 13.82935,
+        "lon": 100.56845,
+        "source": "dated visual counter-signal and polygon-guided task point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep the route honest about unverified crossings",
+      "visitorUse": "field task; no accessibility promise",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d/candidate-ledger.json"
+  }
+}

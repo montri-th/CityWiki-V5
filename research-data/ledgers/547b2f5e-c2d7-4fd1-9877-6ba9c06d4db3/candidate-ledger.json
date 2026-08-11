@@ -1,0 +1,535 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "547b2f5e-c2d7-4fd1-9877-6ba9c06d4db3",
+  "basketCoverage": {
+    "orientation_and_learning": 1,
+    "working_life": 2,
+    "faith_and_community": 4,
+    "entity_and_context": 1,
+    "sensory_evidence": 1,
+    "art_and_adaptation": 1,
+    "event_and_change": 1,
+    "practical_friction": 2,
+    "civic_etiquette": 1,
+    "food_and_pause": 1,
+    "river_edge": 2,
+    "controlled_spillover": 1
+  },
+  "candidates": [
+    {
+      "candidateId": "tn-cand-museum",
+      "name": "พิพิธภัณฑ์ชุมชนตลาดน้อย / พิพิธตลาดน้อย",
+      "candidateClass": "community_museum_anchor",
+      "basket": "orientation_and_learning",
+      "sourceIds": [
+        "tn-src-treasury",
+        "tn-src-map-museum"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.73504,
+        "lon": 100.51125,
+        "source": "tn-src-map-museum",
+        "precision": "map_feature_point"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 37,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A former machine shop turned community museum, useful as the interpretive hinge rather than the whole story.",
+      "visitorUse": "Current official hours are available, but recheck same-day notices and Monday closure.",
+      "risks": [
+        "Do not treat archived events as upcoming",
+        "Official hour text has duplicated wording; use the explicit table"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-soi-wanit-2",
+      "name": "แกนตรอกและงานช่างรอบซอยวานิช 2",
+      "candidateClass": "working_street_anchor",
+      "basket": "working_life",
+      "sourceIds": [
+        "tn-src-sac-community",
+        "tn-src-noise-study",
+        "tn-src-commons-street-2026",
+        "tn-src-reddit-current"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.734006,
+        "lon": 100.512031,
+        "source": "tn-src-commons-street-2026",
+        "precision": "camera_point_for_public_street_scene"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 60,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Keeps active work and ordinary passage in the foreground instead of treating the locale as a street-art set.",
+      "visitorUse": "Observe from public lanes, keep doorways clear and never enter a workshop without invitation.",
+      "risks": [
+        "Current prevalence is not quantified",
+        "Recent Commons image contains identifiable people and is not proof of a typical day"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-cho-su-kong",
+      "name": "ศาลเจ้าโจวซือกง",
+      "candidateClass": "active_faith_anchor",
+      "basket": "faith_and_community",
+      "sourceIds": [
+        "tn-src-treasury-cho",
+        "tn-src-commons-cho"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.734283,
+        "lon": 100.511795,
+        "source": "tn-src-commons-cho",
+        "precision": "camera_point_at_named_monument"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon_plus_named_monument_match",
+        "distanceToBoundaryM": 51,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "One living Hokkien faith node in a plural landscape.",
+      "visitorUse": "Exterior/threshold reading unless current access is explicitly shown; ask before photographing people or ritual.",
+      "risks": [
+        "Do not reduce active worship to decoration",
+        "No current opening-hours source"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-rong-kuak",
+      "name": "ศาลเจ้าโรงเกือก",
+      "candidateClass": "faith_edge_anchor",
+      "basket": "faith_and_community",
+      "sourceIds": [
+        "tn-src-treasury-rong",
+        "tn-src-bma-2022",
+        "tn-src-commons-rong"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.732847,
+        "lon": 100.512077,
+        "source": "tn-src-commons-rong",
+        "precision": "camera_point_at_named_shrine"
+      },
+      "boundary": {
+        "relation": "edge",
+        "method": "point_in_polygon_plus_named_shrine_match",
+        "distanceToBoundaryM": 5,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Makes the river-edge and faith layer tangible without claiming the full compound is inside.",
+      "visitorUse": "Treat as an edge stop; high-tide/flood conditions from 2022 are not current guidance.",
+      "risks": [
+        "Very close to boundary",
+        "No current ritual/access schedule"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-holy-rosary",
+      "name": "วัดแม่พระลูกประคำ (กาลหว่าร์)",
+      "candidateClass": "active_faith_anchor",
+      "basket": "faith_and_community",
+      "sourceIds": [
+        "tn-src-rosary-contact",
+        "tn-src-map-holy-rosary"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.73126,
+        "lon": 100.51348,
+        "source": "tn-src-map-holy-rosary",
+        "precision": "building_feature_centroid"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 74,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Shows that the locale's faith history is not a single Chinese lineage but a close, plural river settlement.",
+      "visitorUse": "Respect services and private prayer; no interior access promise without the church's current page or notice.",
+      "risks": [
+        "Culturio is heritage context, not current service information"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-community-point",
+      "name": "จุดอ้างอิงชุมชนตลาดน้อยในฐานข้อมูล SAC",
+      "candidateClass": "community_context_anchor",
+      "basket": "entity_and_context",
+      "sourceIds": [
+        "tn-src-sac-community"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 129,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Grounds community-level history at a contained reference point without pretending it is the boundary centroid.",
+      "visitorUse": "Not a destination pin.",
+      "risks": [
+        "Community point is not an entrance or official boundary"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-workshop-sound",
+      "name": "เสียงงานโลหะและเสียงบ้านในกรณีศึกษาชีวิตประจำวัน",
+      "candidateClass": "lived_experience_case",
+      "basket": "sensory_evidence",
+      "sourceIds": [
+        "tn-src-noise-study"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "study_locale_match_without_public_household_coordinate",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Adds sound and coexistence to a story otherwise dominated by visuals, explicitly as one resident's ethnographic case.",
+      "visitorUse": "Listen without mapping or exposing a participant's home.",
+      "risks": [
+        "One participant",
+        "Privacy: never infer or publish household location"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-street-art-layer",
+      "name": "สตรีทอาร์ตบนผนังโรงงานน้ำปลาในภาพปี 2020",
+      "candidateClass": "dated_visual_layer",
+      "basket": "art_and_adaptation",
+      "sourceIds": [
+        "tn-src-commons-streetart",
+        "tn-src-gov-walk"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "depicted_place_match; exact camera point unavailable",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A real visual layer, deliberately placed after work/faith rather than used as the locale definition.",
+      "visitorUse": "Confirm mural survival before routing; avoid obstructing homes or businesses for photos.",
+      "risks": [
+        "2020 image",
+        "Artwork may have changed",
+        "Copyright context requires careful reproduction"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-design-week-layer",
+      "name": "Bangkok Design Week 2026 ในย่านเจริญกรุง–ตลาดน้อย",
+      "candidateClass": "dated_event_layer",
+      "basket": "event_and_change",
+      "sourceIds": [
+        "tn-src-cea-2026"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "organizer_district_scope_broader_than_polygon",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Evidence that design programming reaches the area, not evidence that festival conditions are normal life.",
+      "visitorUse": "Past event only; seek a current event page before planning.",
+      "risks": [
+        "Organizer self-evaluation",
+        "Broader district scope"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-cleanliness-friction",
+      "name": "ความเห็นนักท่องเที่ยวไทยเรื่องความสะอาดและการจัดการสิ่งแวดล้อมในงานวิจัยปี 2024",
+      "candidateClass": "sample_based_friction",
+      "basket": "practical_friction",
+      "sourceIds": [
+        "tn-src-swu-study"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "study_locale_scope",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Counters a polished destination narrative with a method-visible environmental management question.",
+      "visitorUse": "Carry your own waste and do not universalize study ratings into a current cleanliness verdict.",
+      "risks": [
+        "404 Thai-tourist sample only",
+        "Dated 2024"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-rain-heat-friction",
+      "name": "ฝน แดด ทางเท้า และระยะเดินในสัญญาณรีวิวล่าสุด",
+      "candidateClass": "recent_friction_cluster",
+      "basket": "practical_friction",
+      "sourceIds": [
+        "tn-src-wanderlog",
+        "tn-src-lemon8",
+        "tn-src-reddit-route"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "multi-review locale match; no route proof",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Use to shape honest planning questions, not as fact about every lane.",
+      "visitorUse": "Draft may advise a weather check and conservative mobility expectations without claiming specific barriers.",
+      "risks": [
+        "Self-selected anecdotes",
+        "Questions are not hazards"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-multifaith-route",
+      "name": "เส้นอ่านศรัทธาหลายชุมชนระหว่างโจวซือกง โรงเกือก และกาลหว่าร์",
+      "candidateClass": "interpretive_route_primitive",
+      "basket": "faith_and_community",
+      "sourceIds": [
+        "tn-src-treasury-cho",
+        "tn-src-treasury-rong",
+        "tn-src-rosary-contact",
+        "tn-src-commons-cho",
+        "tn-src-commons-rong",
+        "tn-src-map-holy-rosary"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "three contained anchor points; pedestrian leg not field-tested",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A thematic sequence that makes plurality legible without ranking traditions.",
+      "visitorUse": "Not a turn-by-turn accessibility route; visit thresholds respectfully and verify services.",
+      "risks": [
+        "Active worship",
+        "Pedestrian network and opening access not verified"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-respect-active-space",
+      "name": "มารยาทต่อบ้าน ร้านทำงาน และพื้นที่ศรัทธา",
+      "candidateClass": "local_dignity_guardrail",
+      "basket": "civic_etiquette",
+      "sourceIds": [
+        "tn-src-gov-walk",
+        "tn-src-noise-study",
+        "tn-src-reddit-current"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "locale-wide behavior guardrail",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Local dignity is the route logic: observe working and sacred spaces without turning them into props.",
+      "visitorUse": "Ask before photographing people/interiors; keep doors, loading zones and worship thresholds clear.",
+      "risks": [
+        "Do not present etiquette as local people performing for visitors"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-current-workshop-signal",
+      "name": "สัญญาณปี 2026 ว่างานช่างและอะไหล่ยังปะปนกับคาเฟ่/สตรีทอาร์ต",
+      "candidateClass": "recent_counter_signal",
+      "basket": "working_life",
+      "sourceIds": [
+        "tn-src-reddit-current",
+        "tn-src-commons-street-2026"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "recent geotag plus individual observation",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Counter-hypothesis only until field/local source verifies present workshop pattern.",
+      "visitorUse": "Supports caution around working doorways, not an itinerary promise.",
+      "risks": [
+        "One UGC observer",
+        "Photo alone does not identify business activity"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-food-candidate",
+      "name": "ก๋วยเตี๋ยวกลางกรุง ตลาดน้อย",
+      "candidateClass": "food_discovery_candidate",
+      "basket": "food_and_pause",
+      "sourceIds": [
+        "tn-src-wongnai"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "listing discovery not yet coordinate-contained",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "None until operator status, coordinate and broader review evidence are reopened.",
+      "visitorUse": "None in draft.",
+      "risks": [
+        "Single review",
+        "Current price/hours/status unverified"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-river-edge-friction",
+      "name": "จุดเฝ้าระวังน้ำหนุนบริเวณโรงเกือกในข่าวเขตปี 2022",
+      "candidateClass": "dated_environmental_signal",
+      "basket": "river_edge",
+      "sourceIds": [
+        "tn-src-bma-2022"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "edge",
+        "method": "named_shrine_area match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Background question for field planning, not a current flood claim.",
+      "visitorUse": "Check current weather and BMA alerts separately.",
+      "risks": [
+        "2022 only"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-walkway-proposal",
+      "name": "โครงการทางเดินริมน้ำที่กล่าวถึงในข่าวเขตปี 2022",
+      "candidateClass": "unverified_project",
+      "basket": "river_edge",
+      "sourceIds": [
+        "tn-src-bma-2022"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "project footprint unavailable",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "None until current BMA project status and footprint are confirmed.",
+      "visitorUse": "Do not route on it.",
+      "risks": [
+        "Plan may be incomplete, changed or outside polygon"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tn-cand-song-wat",
+      "name": "ทรงวาด",
+      "candidateClass": "adjacent_locale",
+      "basket": "controlled_spillover",
+      "sourceIds": [
+        "tn-src-gov-walk",
+        "tn-src-cea-district"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "outside_do_not_include",
+        "method": "published_route_scope_vs_strict_polygon",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "May be linked as a separate locale later; never inherit its venues or route claims here.",
+      "visitorUse": "None in the contained Talat Noi route.",
+      "risks": [
+        "Frequent tourism-route leakage"
+      ],
+      "experiencePrimitive": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "deff5057-ff5e-43fc-bd4f-1c2ae0719719",
+  "conflicts": [
+    {
+      "conflictId": "ls-conflict-name-footprints",
+      "topic": "one name across khwaeng, station and institution footprints",
+      "positions": [
+        {
+          "sourceIds": [
+            "ls-src-bangkhae",
+            "ls-src-nongkhaem"
+          ],
+          "statement": "Lak Song is an administrative and historical area name."
+        },
+        {
+          "sourceIds": [
+            "ls-src-mrta",
+            "ls-src-bem"
+          ],
+          "statement": "Lak Song is a rail endpoint and station name."
+        },
+        {
+          "sourceIds": [
+            "ls-src-police"
+          ],
+          "statement": "Lak Song Police Station displays a Bang Khae Nuea address."
+        }
+      ],
+      "resolution": "Unresolved; require full destination, khwaeng and district rather than merging the footprints.",
+      "status": "open"
+    }
+  ]
+}

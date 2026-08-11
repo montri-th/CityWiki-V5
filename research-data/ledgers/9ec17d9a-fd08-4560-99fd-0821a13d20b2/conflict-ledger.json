@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9ec17d9a-fd08-4560-99fd-0821a13d20b2",
+  "conflicts": [
+    {
+      "conflictId": "bang-conflict-quarter-scope",
+      "topic": "wider historical quarter versus supplied reference cell",
+      "positions": [
+        {
+          "sourceIds": [
+            "bang-src-tat-day"
+          ],
+          "statement": "tourism framing uses a wider visitor quarter"
+        },
+        {
+          "sourceIds": [
+            "bang-src-community-seven"
+          ],
+          "statement": "community framing names seven groups with a different social extent"
+        }
+      ],
+      "resolution": "Use the supplied polygon only to contain this page and state that it is not a legal/community boundary.",
+      "status": "resolved_with_scope_note"
+    },
+    {
+      "conflictId": "bang-conflict-craft-present",
+      "topic": "historical craft identity versus current practice",
+      "positions": [
+        {
+          "sourceIds": [
+            "bang-src-sac-phan-thom"
+          ],
+          "statement": "1997 baseline already described much traditional work as having ceased decades earlier"
+        }
+      ],
+      "resolution": "Tell the craft as date-bound memory and require field evidence before naming current makers.",
+      "status": "resolved_by_tense_and_field_cap"
+    },
+    {
+      "conflictId": "bang-conflict-event-recurrence",
+      "topic": "dated events versus everyday availability",
+      "positions": [
+        {
+          "sourceIds": [
+            "bang-src-event-archive",
+            "bang-src-gcc-market",
+            "bang-src-bkkdw-2026"
+          ],
+          "statement": "all available programme evidence is date-specific"
+        }
+      ],
+      "resolution": "Omit recurring-event promises and teach the reader to check dated listings.",
+      "status": "resolved_by_omission"
+    }
+  ]
+}

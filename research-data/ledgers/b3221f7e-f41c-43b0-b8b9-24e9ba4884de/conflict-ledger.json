@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+  "conflicts": [
+    {
+      "conflictId": "sam-conflict-museum",
+      "dimension": "museum current location",
+      "propositions": [
+        "A legacy DASTA page describes a museum in Rommaninat Park.",
+        "The Corrections Department says the old location closed in 2014 and objects moved to a new Nonthaburi museum."
+      ],
+      "status": "resolved",
+      "resolution": "Treat Rommaninat as a park with former-prison fabric and state clearly that the museum moved.",
+      "rationale": "The later operator record directly governs museum status.",
+      "readerWording": "สวนรมณีนาถไม่ใช่พิพิธภัณฑ์ราชทัณฑ์ที่เปิดดำเนินการอยู่",
+      "fieldTask": "Confirm retained-building interpretation and current park signage with BMA."
+    },
+    {
+      "conflictId": "sam-conflict-access",
+      "dimension": "station feature versus whole-route accessibility",
+      "propositions": [
+        "BEM lists lift and ramp at Exit 2.",
+        "No source proves continuous pavements, crossings and destination entrances."
+      ],
+      "status": "resolved_for_public_wording",
+      "resolution": "Name the station feature only beside an explicit route-level field gap.",
+      "rationale": "A component cannot support an end-to-end claim.",
+      "readerWording": "ลิฟต์ที่สถานีไม่เท่ากับทางต่อเนื่องตลอดวง",
+      "fieldTask": "Field-test with wheelchair users, blind pedestrians and older adults."
+    },
+    {
+      "conflictId": "sam-conflict-time",
+      "dimension": "historic appearance versus building age",
+      "propositions": [
+        "BEM describes a Rama V-era design language.",
+        "The station is present transport infrastructure."
+      ],
+      "status": "resolved",
+      "resolution": "Describe design intent, never imply the station building survives from Rama V.",
+      "rationale": "Operator wording concerns design, not construction date.",
+      "readerWording": "หน้าตาย้อนยุคของสถานีคือการออกแบบร่วมสมัย ไม่ใช่หลักฐานอายุของอาคาร",
+      "fieldTask": "Check interpretive signage before adding further architectural detail."
+    },
+    {
+      "conflictId": "sam-conflict-park-hours",
+      "dimension": "current BMA park opening time",
+      "propositions": [
+        "The BMA public-space booking page states 05:00–21:00.",
+        "The BMA Greener Bangkok page states 04:00–21:00."
+      ],
+      "status": "unresolved_live_check_required",
+      "resolution": "Do not choose or average the times; show the conflict and require a same-day park notice or steward check.",
+      "rationale": "The two pages have the same city authority but different product owners and neither page resolves the other.",
+      "readerWording": "หน้าของเมืองให้เวลาไม่ตรงกัน จึงต้องตรวจประกาศสวนในวันไป",
+      "fieldTask": "Check the park notice or responsible office close to travel and record the observed opening window."
+    }
+  ]
+}

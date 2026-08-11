@@ -1,0 +1,348 @@
+{
+  "locale": {
+    "localeId": "f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+    "rank": 82,
+    "slug": "bang-yi-kan-south",
+    "name": {
+      "th": "บางยี่ขัน-ใต้",
+      "en": "Bang Yi Kan-South"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "south-cand-watdao",
+      "name": "วัดดาวดึงษาราม",
+      "candidateClass": "resolved_temple_not_resolved_cell",
+      "basket": "institution",
+      "sourceIds": [
+        "south-src-dra",
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76901,
+        "lon": 100.48891,
+        "source": "official institutional address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity reference only",
+      "visitorUse": "not a selected anchor until the cell meaning and current access are resolved",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 222.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "south-cand-community",
+      "name": "ชุมชนวัดดาวดึงษารามตามระเบียน",
+      "candidateClass": "dated_community_record",
+      "basket": "community_scope",
+      "sourceIds": [
+        "south-src-sac-watdao",
+        "south-src-bma"
+      ],
+      "coordinates": {
+        "lat": 13.76844,
+        "lon": 100.48934,
+        "source": "institutional community record and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "scope comparison only",
+      "visitorUse": "not a route; community privacy and current extent require confirmation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 232.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "south-cand-school",
+      "name": "สำนักเรียนวัดดาวดึงษาราม",
+      "candidateClass": "active_learning_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76887,
+        "lon": 100.48908,
+        "source": "official school site and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ordinary institutional use",
+      "visitorUse": "not a visitor stop; access and child/student privacy require operator confirmation",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 246.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "south-cand-paintings",
+      "name": "จิตรกรรมตามหมวดเว็บไซต์วัด",
+      "candidateClass": "operator_research_lead",
+      "basket": "heritage",
+      "sourceIds": [
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76908,
+        "lon": 100.48872,
+        "source": "operator content section placed at temple point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "research lead only",
+      "visitorUse": "no access or photography promise",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 202.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "south-cand-hidden-temple",
+      "name": "ชั้นกิจกรรม Hidden Temple พ.ศ. 2565",
+      "candidateClass": "expired_event_layer",
+      "basket": "temporary_time",
+      "sourceIds": [
+        "south-src-cea"
+      ],
+      "coordinates": {
+        "lat": 13.76902,
+        "lon": 100.48884,
+        "source": "dated programme context at named institution",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove event time-bounding",
+      "visitorUse": "historical programme only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 216.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "south-cand-wider-name",
+      "name": "บางยี่ขันในระเบียนกว้างกว่า",
+      "candidateClass": "scope_comparison",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "south-src-sac-bangyikhan"
+      ],
+      "coordinates": {
+        "lat": 13.768194,
+        "lon": 100.489211,
+        "source": "reference search point used only to compare naming scopes",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "do not substitute wider name for exact cell",
+      "visitorUse": "research task only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:f94dc953-a4c1-473e-9ca8-874fb2bccbb5",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 228.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "south-cand-watdao",
+      "name": "วัดดาวดึงษาราม",
+      "candidateClass": "resolved_temple_not_resolved_cell",
+      "basket": "institution",
+      "sourceIds": [
+        "south-src-dra",
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76901,
+        "lon": 100.48891,
+        "source": "official institutional address and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity reference only",
+      "visitorUse": "not a selected anchor until the cell meaning and current access are resolved",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "south-cand-community",
+      "name": "ชุมชนวัดดาวดึงษารามตามระเบียน",
+      "candidateClass": "dated_community_record",
+      "basket": "community_scope",
+      "sourceIds": [
+        "south-src-sac-watdao",
+        "south-src-bma"
+      ],
+      "coordinates": {
+        "lat": 13.76844,
+        "lon": 100.48934,
+        "source": "institutional community record and polygon-guided map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "scope comparison only",
+      "visitorUse": "not a route; community privacy and current extent require confirmation",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "south-cand-school",
+      "name": "สำนักเรียนวัดดาวดึงษาราม",
+      "candidateClass": "active_learning_institution",
+      "basket": "learning",
+      "sourceIds": [
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76887,
+        "lon": 100.48908,
+        "source": "official school site and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ordinary institutional use",
+      "visitorUse": "not a visitor stop; access and child/student privacy require operator confirmation",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "south-cand-paintings",
+      "name": "จิตรกรรมตามหมวดเว็บไซต์วัด",
+      "candidateClass": "operator_research_lead",
+      "basket": "heritage",
+      "sourceIds": [
+        "south-src-watdao"
+      ],
+      "coordinates": {
+        "lat": 13.76908,
+        "lon": 100.48872,
+        "source": "operator content section placed at temple point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "research lead only",
+      "visitorUse": "no access or photography promise",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "south-cand-hidden-temple",
+      "name": "ชั้นกิจกรรม Hidden Temple พ.ศ. 2565",
+      "candidateClass": "expired_event_layer",
+      "basket": "temporary_time",
+      "sourceIds": [
+        "south-src-cea"
+      ],
+      "coordinates": {
+        "lat": 13.76902,
+        "lon": 100.48884,
+        "source": "dated programme context at named institution",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove event time-bounding",
+      "visitorUse": "historical programme only",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "south-cand-wider-name",
+      "name": "บางยี่ขันในระเบียนกว้างกว่า",
+      "candidateClass": "scope_comparison",
+      "basket": "entity_resolution",
+      "sourceIds": [
+        "south-src-sac-bangyikhan"
+      ],
+      "coordinates": {
+        "lat": 13.768194,
+        "lon": 100.489211,
+        "source": "reference search point used only to compare naming scopes",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "do not substitute wider name for exact cell",
+      "visitorUse": "research task only",
+      "risks": [],
+      "spilloverAllowed": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/f94dc953-a4c1-473e-9ca8-874fb2bccbb5/candidate-ledger.json"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+  "locale": {
+    "rank": 67,
+    "slug": "charoen-nakorn",
+    "preferredNameTh": "เจริญนคร",
+    "preferredNameEn": "Charoen Nakorn"
+  },
+  "entityResolution": {
+    "preferredNameTh": "เจริญนคร",
+    "preferredNameEn": "Charoen Nakorn",
+    "aliases": [
+      "เจริญนคร",
+      "ถนนเจริญนคร",
+      "Charoen Nakhon",
+      "Charoen Nakorn",
+      "คลองสาน-เจริญนคร"
+    ],
+    "semanticFeature": "CityWiki reference segment along Charoen Nakhon Road and numbered sois south of the large retail headline, including the Krung Thon Buri G1 approach, everyday food, last-mile stands, and civic/community edges inside the supplied polygon",
+    "sameNameConfusions": [
+      "Charoen Nakhon may mean the full road, a development corridor, or a smaller everyday segment.",
+      "The CityWiki polygon does not equal Khlong San district, a khwaeng, or every place using a Charoen Nakhon address."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "cnk-src-bts-gold",
+      "cnk-src-thaipbs",
+      "cnk-src-bma-moto"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:74c1b8a4-c80b-426e-b868-02e646dcbbd9",
+    "geometryPath": "../../boundaries/74c1b8a4-c80b-426e-b868-02e646dcbbd9.geojson",
+    "geometrySha256": "9bb4df2b7d9a616c88d7e39e99645f2acf774958a913306c4bcf7d0e36192cbe",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.493041,
+      13.706794,
+      100.511035,
+      13.721083
+    ],
+    "bboxWSEN": [
+      100.493041,
+      13.706794,
+      100.511035,
+      13.721083
+    ],
+    "centroid": {
+      "lon": 100.501111,
+      "lat": 13.715053,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference segment is not the whole Charoen Nakhon Road.",
+    "Some institutional anchors sit on the edge and require exact entrance checks.",
+    "Broad change narratives cannot be projected onto every resident or parcel."
+  ]
+}

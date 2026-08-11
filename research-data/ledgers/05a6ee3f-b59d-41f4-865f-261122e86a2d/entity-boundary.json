@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "05a6ee3f-b59d-41f4-865f-261122e86a2d",
+  "locale": {
+    "rank": 19,
+    "slug": "silom",
+    "preferredNameTh": "สีลม",
+    "preferredNameEn": "Silom"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สีลม",
+    "preferredNameEn": "Silom",
+    "aliases": [
+      "สีลม",
+      "ถนนสีลม",
+      "ย่านสีลม",
+      "Silom",
+      "Si Lom"
+    ],
+    "semanticFeature": "a contained west-central Silom corridor where working markets, a living Hindu temple, public transit and an independent library reveal different uses of the same urban day",
+    "sameNameConfusions": [
+      "Silom may mean the full road, subdistrict, business district, nightlife district or this smaller reference corridor; the page covers only the supplied polygon.",
+      "Si Lom MRT station and much of the Sala Daeng/Patpong image sit outside this contained route and cannot stand in for it."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "silom-src-bma-temple",
+      "silom-src-bma-lalaisap",
+      "silom-src-neilson-contact",
+      "silom-src-bts-route"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:05a6ee3f-b59d-41f4-865f-261122e86a2d",
+    "geometryPath": "../../boundaries/05a6ee3f-b59d-41f4-865f-261122e86a2d.geojson",
+    "geometrySha256": "867bbc40f14df6d5896ca813d7c8b5662309c1dbe2873c406e832dc18a84b810",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.517625,
+      13.721207,
+      100.530925,
+      13.728703
+    ],
+    "bboxWSEN": [
+      100.517625,
+      13.721207,
+      100.530925,
+      13.728703
+    ],
+    "centroid": {
+      "lon": 100.523937,
+      "lat": 13.724622,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference polygon covers a smaller west-central corridor, not the entire Silom road, subdistrict or business district.",
+    "Si Lom MRT and Sala Daeng are wider-area arrivals outside the selected route.",
+    "Market, temple and library points have distinct operating and dignity constraints."
+  ]
+}

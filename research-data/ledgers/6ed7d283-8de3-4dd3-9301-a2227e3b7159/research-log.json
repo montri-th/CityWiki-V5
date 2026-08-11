@@ -1,0 +1,1489 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 26,
+    "attemptedCount": 24,
+    "openedAttemptCount": 21,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 0,
+    "resultRecordCount": 21,
+    "openedResultRecordCount": 21,
+    "linkedSourceCount": 19,
+    "sourceLedgerCount": 19,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 13,
+    "linkedClaimCount": 10,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "The prior aggregate note is disclosed for provenance only; it contributes no attempt, result, source, candidate, claim, adequacy or saturation count.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "itsarapab-r1-01",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=32",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 5,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-bem; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=32",
+              "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=32",
+              "disposition": "selected_source",
+              "sourceId": "its-src-bem",
+              "candidateIds": [
+                "its-cand-station",
+                "its-cand-exit1",
+                "its-cand-exit2",
+                "its-cand-boat-lead",
+                "its-cand-dilfallah"
+              ],
+              "claimIds": [
+                "its-claim-exits",
+                "its-claim-station-access"
+              ],
+              "title": "สถานีอิสรภาพ BL32",
+              "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+              "evidenceLocator": "BL32 page: Exit 1/2 destination lists, escalator, lift, ramp and boat-connection fields",
+              "independenceGroup": "bem_blue_line_operator",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 5,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-02",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-mrta; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+              "disposition": "selected_source",
+              "sourceId": "its-src-mrta",
+              "candidateIds": [
+                "its-cand-station",
+                "its-cand-exit1",
+                "its-cand-exit2"
+              ],
+              "claimIds": [
+                "its-claim-mrta"
+              ],
+              "title": "รถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+              "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+              "evidenceLocator": "BL32 Itsaraphap entry: Exit 1 Soi 34 and Exit 2 Wat Ratchasittharam/Soi 23",
+              "independenceGroup": "mrta_blue_line_authority",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-03",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://webportal.bangkok.go.th/bangkokyai/page/sub/5453/%25E0%25B8%259B%25E0%25B8%25A3%25E0%25B8%25B0%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%2595%25E0%25B8%25B4%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B9%2580%25E0%25B8%259B%25E0%25B9%2587%25E0%25B8%2599%25E0%25B8%25A1%25E0%25B8%25B2",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened its-src-bma-history; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/5453/%25E0%25B8%259B%25E0%25B8%25A3%25E0%25B8%25B0%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%2595%25E0%25B8%25B4%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B9%2580%25E0%25B8%259B%25E0%25B9%2587%25E0%25B8%2599%25E0%25B8%25A1%25E0%25B8%25B2",
+              "finalUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/5453/%25E0%25B8%259B%25E0%25B8%25A3%25E0%25B8%25B0%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%2595%25E0%25B8%25B4%25E0%25B8%2584%25E0%25B8%25A7%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B9%2580%25E0%25B8%259B%25E0%25B9%2587%25E0%25B8%2599%25E0%25B8%25A1%25E0%25B8%25B2",
+              "disposition": "selected_source",
+              "sourceId": "its-src-bma-history",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "ประวัติความเป็นมาเขตบางกอกใหญ่",
+              "publisher": "สำนักงานเขตบางกอกใหญ่ กรุงเทพมหานคร",
+              "evidenceLocator": "district history page",
+              "independenceGroup": "bangkok_metropolitan_itsaraphap_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-04",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1460/%25E0%25B8%25AA%25E0%25B8%2596%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588-%25E0%25B8%25AB%25E0%25B8%2599%25E0%25B9%2588%25E0%25B8%25A7%25E0%25B8%2587%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588%25E0%25B8%25AA%25E0%25B8%25B3%25E0%25B8%2584%25E0%25B8%25B1%25E0%25B8%258D",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened its-src-bma-places; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1460/%25E0%25B8%25AA%25E0%25B8%2596%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588-%25E0%25B8%25AB%25E0%25B8%2599%25E0%25B9%2588%25E0%25B8%25A7%25E0%25B8%2587%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588%25E0%25B8%25AA%25E0%25B8%25B3%25E0%25B8%2584%25E0%25B8%25B1%25E0%25B8%258D",
+              "finalUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1460/%25E0%25B8%25AA%25E0%25B8%2596%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588-%25E0%25B8%25AB%25E0%25B8%2599%25E0%25B9%2588%25E0%25B8%25A7%25E0%25B8%2587%25E0%25B8%25B2%25E0%25B8%2599%25E0%25B8%2597%25E0%25B8%25B5%25E0%25B9%2588%25E0%25B8%25AA%25E0%25B8%25B3%25E0%25B8%2584%25E0%25B8%25B1%25E0%25B8%258D",
+              "disposition": "selected_source",
+              "sourceId": "its-src-bma-places",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "สถานที่และหน่วยงานสำคัญ เขตบางกอกใหญ่",
+              "publisher": "สำนักงานเขตบางกอกใหญ่ กรุงเทพมหานคร",
+              "evidenceLocator": "important-place index",
+              "independenceGroup": "bangkok_metropolitan_itsaraphap_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-05",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1498/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-bma-watratch; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1498/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1",
+              "finalUrl": "https://webportal.bangkok.go.th/bangkokyai/page/sub/1498/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1",
+              "disposition": "selected_source",
+              "sourceId": "its-src-bma-watratch",
+              "candidateIds": [
+                "its-cand-watratch"
+              ],
+              "claimIds": [
+                "its-claim-watratch"
+              ],
+              "title": "วัดราชสิทธาราม",
+              "publisher": "สำนักงานเขตบางกอกใหญ่ กรุงเทพมหานคร",
+              "evidenceLocator": "temple identity/history page",
+              "independenceGroup": "bangkok_metropolitan_itsaraphap_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-06",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.thailandtravel.or.jp/wat-hong-rattanaram/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-tat-wathong; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thailandtravel.or.jp/wat-hong-rattanaram/",
+              "finalUrl": "https://www.thailandtravel.or.jp/wat-hong-rattanaram/",
+              "disposition": "selected_source",
+              "sourceId": "its-src-tat-wathong",
+              "candidateIds": [
+                "its-cand-wathong"
+              ],
+              "claimIds": [
+                "its-claim-wathong"
+              ],
+              "title": "Wat Hong Rattanaram",
+              "publisher": "Tourism Authority of Thailand, Japan Office",
+              "evidenceLocator": "temple identity/address section",
+              "independenceGroup": "tat_japan_wat_hong",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-07",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=50520&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-policy; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=50520&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?ID=50520&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "its-src-policy",
+              "candidateIds": [
+                "its-cand-safe-return"
+              ],
+              "claimIds": [
+                "its-claim-project"
+              ],
+              "title": "โครงการบริการเดินทางกลับอย่างปลอดภัยบริเวณ MRT อิสรภาพ",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "project identity, location and project period fields",
+              "independenceGroup": "bangkok_metropolitan_itsaraphap_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-08",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"อิสรภาพ วัดหงส์ วัดราชสิทธาราม official\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable, clearly governed exact page was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-09",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"อิสรภาพ วัดหงส์ วัดราชสิทธาราม official\" Instagram",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable, clearly governed exact page was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r1-10",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.cicot.or.th/th/mosque/detail/235/2/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%9F%E0%B8%B1%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B8%AB%E0%B9%8C",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Opened the exact official directory page and retained only its identity, subdistrict and embedded reference point; no visit permission was inferred.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.cicot.or.th/th/mosque/detail/235/2/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%9F%E0%B8%B1%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B8%AB%E0%B9%8C",
+              "finalUrl": "https://www.cicot.or.th/th/mosque/detail/235/2/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%9F%E0%B8%B1%E0%B8%A5%E0%B8%A5%E0%B8%B2%E0%B8%AB%E0%B9%8C",
+              "disposition": "selected_source",
+              "sourceId": "its-src-cicot-dilfallah",
+              "candidateIds": [
+                "its-cand-dilfallah"
+              ],
+              "claimIds": [
+                "its-claim-dilfallah"
+              ],
+              "title": "ทำเนียบมัสยิด: มัสยิดดินฟัลลาห์",
+              "publisher": "สำนักงานคณะกรรมการกลางอิสลามแห่งประเทศไทย",
+              "evidenceLocator": "title, Wat Arun subdistrict and embedded map destination",
+              "independenceGroup": "central_islamic_council_mosque_directory",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "itsarapab-r1-10-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "itsarapab-r2-01",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://wikicommunity.sac.or.th/community/519",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-sac-banmon; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://wikicommunity.sac.or.th/community/519",
+              "finalUrl": "https://wikicommunity.sac.or.th/community/519",
+              "disposition": "selected_source",
+              "sourceId": "its-src-sac-banmon",
+              "candidateIds": [
+                "its-cand-banmon"
+              ],
+              "claimIds": [
+                "its-claim-banmon"
+              ],
+              "title": "ชุมชนวัดประดิษฐาราม (บ้านมอญ)",
+              "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+              "evidenceLocator": "Ban Mon name, Itsaraphap Road address, point 13.7341/100.4876 and 2023 authorship/review fields",
+              "independenceGroup": "sac_ban_mon_record",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r2-02",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://traffic.bangkok.go.th/project/Bike/006.pdf",
+          "channel": "academic_archive",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-bike-study; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://traffic.bangkok.go.th/project/Bike/006.pdf",
+              "finalUrl": "https://traffic.bangkok.go.th/project/Bike/006.pdf",
+              "disposition": "selected_source",
+              "sourceId": "its-src-bike-study",
+              "candidateIds": [
+                "its-cand-bike-study"
+              ],
+              "claimIds": [
+                "its-claim-study"
+              ],
+              "title": "การศึกษาเส้นทางเดินและจักรยานบริเวณท่าพระ–อิสรภาพ",
+              "publisher": "สำนักการจราจรและขนส่ง กรุงเทพมหานคร",
+              "evidenceLocator": "Itsaraphap corridor recommendations and mapped study conditions",
+              "independenceGroup": "bangkok_metropolitan_itsaraphap_origin",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r2-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r2-03",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.wikidata.org/wiki/Q25537502",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 7,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-wd-station; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q25537502",
+              "finalUrl": "https://www.wikidata.org/wiki/Q25537502",
+              "disposition": "selected_source",
+              "sourceId": "its-src-wd-station",
+              "candidateIds": [
+                "its-cand-station",
+                "its-cand-exit1",
+                "its-cand-exit2",
+                "its-cand-boat-lead",
+                "its-cand-road-seam",
+                "its-cand-safe-return",
+                "its-cand-bike-study"
+              ],
+              "claimIds": [],
+              "title": "Itsaraphap MRT station (Q25537502)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°44′18″N 100°29′9″E; BL32; Itsaraphap Road",
+              "independenceGroup": "wikidata_itsaraphap_station",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r2-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 7,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r2-04",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.wikidata.org/wiki/Q13020879",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-wd-wathong; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q13020879",
+              "finalUrl": "https://www.wikidata.org/wiki/Q13020879",
+              "disposition": "selected_source",
+              "sourceId": "its-src-wd-wathong",
+              "candidateIds": [
+                "its-cand-wathong"
+              ],
+              "claimIds": [],
+              "title": "Wat Hong Rattanaram (Q13020879)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°44′22.2″N 100°29′17.2″E",
+              "independenceGroup": "wikidata_wat_hong",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r2-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r2-05",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.wikidata.org/wiki/Q23777322",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-wd-watratch; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wikidata.org/wiki/Q23777322",
+              "finalUrl": "https://www.wikidata.org/wiki/Q23777322",
+              "disposition": "selected_source",
+              "sourceId": "its-src-wd-watratch",
+              "candidateIds": [
+                "its-cand-watratch"
+              ],
+              "claimIds": [],
+              "title": "Wat Ratchasittharam (Q23777322)",
+              "publisher": "Wikidata",
+              "evidenceLocator": "13°44′13″N 100°29′4″E",
+              "independenceGroup": "wikidata_wat_ratch",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r2-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "itsarapab-r3-01",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.wongnai.com/places/mrt-itsaraphap",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened its-src-wongnai; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/places/mrt-itsaraphap",
+              "finalUrl": "https://www.wongnai.com/places/mrt-itsaraphap",
+              "disposition": "selected_source",
+              "sourceId": "its-src-wongnai",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "MRT อิสรภาพ",
+              "publisher": "Wongnai",
+              "evidenceLocator": "station place page and surrounding results",
+              "independenceGroup": "wongnai_mrt_itsaraphap",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-02",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://www.youtube.com/watch?v=C-fHBDq0YzA",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened its-src-youtube; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.youtube.com/watch?v=C-fHBDq0YzA",
+              "finalUrl": "https://www.youtube.com/watch?v=C-fHBDq0YzA",
+              "disposition": "selected_source",
+              "sourceId": "its-src-youtube",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "สำรวจทางออกสถานีอิสรภาพ",
+              "publisher": "YouTube creator page",
+              "evidenceLocator": "video page and upload context",
+              "independenceGroup": "youtube_itsaraphap_exit_survey",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-03",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"อิสรภาพ MRT\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable per-result Google Maps URL was preserved; exact Wikidata points and operator identity are used instead, with no map-review claim.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-04",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"MRT อิสรภาพ\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The exact Wongnai place page was opened and capped to discovery/counter-signal.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/places/mrt-itsaraphap",
+              "finalUrl": "https://www.wongnai.com/places/mrt-itsaraphap",
+              "disposition": "rejected_duplicate_origin",
+              "sourceId": "its-src-wongnai",
+              "rejectionReason": "The broad station page is already retained for discovery only and contributes no second origin.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-05",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"อิสรภาพ วัดหงส์ วัดราชสิทธาราม\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically opened Michelin result was preserved; no Michelin claim is made.",
+          "accessOutcome": "not_attempted_with_reason",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-06",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"อิสรภาพ วัดหงส์ วัดราชสิทธาราม official\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable, clearly governed exact page was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r3-07",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "\"สถานีอิสรภาพ ทางออก\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "The exact station survey video was reopened and kept only as an older visual lead.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159-receipt-07-01",
+              "resultUrl": "https://www.youtube.com/watch?v=C-fHBDq0YzA",
+              "finalUrl": "https://www.youtube.com/watch?v=C-fHBDq0YzA",
+              "disposition": "rejected_duplicate_origin",
+              "sourceId": "its-src-youtube",
+              "rejectionReason": "The older exit survey is already retained as a visual lead and does not support present access.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-09"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "itsarapab-r4_5-01",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://commons.wikimedia.org/wiki/Category%3AItsaraphap_Station",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened its-src-commons-station; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/Category%3AItsaraphap_Station",
+              "finalUrl": "https://commons.wikimedia.org/wiki/Category%3AItsaraphap_Station",
+              "disposition": "selected_source",
+              "sourceId": "its-src-commons-station",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "Category:Itsaraphap Station",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "category members and category description",
+              "independenceGroup": "commons_itsaraphap_station_category",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r4_5-02",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://commons.wikimedia.org/wiki/Category%3AThanon_Itsaraphap",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-commons-road; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/Category%3AThanon_Itsaraphap",
+              "finalUrl": "https://commons.wikimedia.org/wiki/Category%3AThanon_Itsaraphap",
+              "disposition": "selected_source",
+              "sourceId": "its-src-commons-road",
+              "candidateIds": [
+                "its-cand-road-seam"
+              ],
+              "claimIds": [],
+              "title": "Category:Thanon Itsaraphap",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "category scope and members",
+              "independenceGroup": "commons_itsaraphap_road_category",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r4_5-03",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://commons.wikimedia.org/wiki/File%3AWat_Hong_Rattanaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%87%E0%B8%A9%E0%B9%8C%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF_04.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-commons-wathong; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AWat_Hong_Rattanaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%87%E0%B8%A9%E0%B9%8C%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF_04.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AWat_Hong_Rattanaram_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%87%E0%B8%A9%E0%B9%8C%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF_04.jpg",
+              "disposition": "selected_source",
+              "sourceId": "its-src-commons-wathong",
+              "candidateIds": [
+                "its-cand-wathong",
+                "its-cand-wathong-camera"
+              ],
+              "claimIds": [
+                "its-claim-image"
+              ],
+              "title": "File:Wat Hong Rattanaram ... 04.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Chainwit.; CC BY-SA 4.0; 3024×4032; 29 July 2019; 13.739228/100.488311",
+              "independenceGroup": "commons_wat_hong_exact_file",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r4_5-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "itsarapab-r4_5-04",
+          "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+          "query": "https://commons.wikimedia.org/wiki/Category%3AWat_Ratchasittharam",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-09",
+          "executedAt": "2026-08-09",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened its-src-commons-watratch-cat; retained only the publisher, geography, date and claim caps recorded in the source row.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/Category%3AWat_Ratchasittharam",
+              "finalUrl": "https://commons.wikimedia.org/wiki/Category%3AWat_Ratchasittharam",
+              "disposition": "selected_source",
+              "sourceId": "its-src-commons-watratch-cat",
+              "candidateIds": [
+                "its-cand-watratch",
+                "its-cand-watratch-media"
+              ],
+              "claimIds": [],
+              "title": "Category:Wat Ratchasittharam",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "category coordinate approximately 13.736944/100.484514",
+              "independenceGroup": "commons_wat_ratch_category",
+              "receiptOrigin": "saved_opened_page_record",
+              "verifiedAt": "2026-08-09",
+              "resultId": "itsarapab-r4_5-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 26,
+    "executedQueryAttempts": 24,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 26,
+    "openedCanonicalSources": 19,
+    "independentOriginGroups": 15,
+    "retainedSupportedCandidates": 13,
+    "candidateBaskets": 10,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 4,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "no continuous step-free claim",
+      "no guaranteed boat transfer",
+      "Ban Mon contextual only",
+      "no current worship access promise",
+      "media withheld"
+    ],
+    "unresolvedGaps": [
+      "exact exit thresholds and crossings",
+      "continuous clear path and ramps after station",
+      "current worship access and ceremony timing",
+      "pier operator and return service",
+      "shade, seating and toilets along the route",
+      "final media crop/privacy/story-fit approval"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "24 strict relational receipt rows and 21 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

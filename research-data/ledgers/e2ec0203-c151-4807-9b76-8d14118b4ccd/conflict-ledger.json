@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e2ec0203-c151-4807-9b76-8d14118b4ccd",
+  "conflicts": [
+    {
+      "conflictId": "kadi-conflict-spelling",
+      "topic": "preferred spelling",
+      "positions": [
+        {
+          "sourceIds": [
+            "kadi-src-sac-community"
+          ],
+          "statement": "multiple Thai and Romanized forms occur"
+        },
+        {
+          "sourceIds": [
+            "kadi-src-tat-route-2026"
+          ],
+          "statement": "TAT uses Kudi Chin"
+        }
+      ],
+      "resolution": "Use กะดีจีน as supplied display name and expose common aliases for search; no spelling is treated as proof of a different place.",
+      "status": "resolved_with_aliases"
+    },
+    {
+      "conflictId": "kadi-conflict-name-origin",
+      "topic": "origin of the name",
+      "positions": [
+        {
+          "sourceIds": [
+            "kadi-src-sac-community"
+          ],
+          "statement": "institutional record preserves multiple explanations"
+        }
+      ],
+      "resolution": "Keep the plurality explicit and omit a single-origin declaration.",
+      "status": "resolved_by_attribution"
+    },
+    {
+      "conflictId": "kadi-conflict-compact-versus-accessible",
+      "topic": "compact route versus accessible route",
+      "positions": [
+        {
+          "sourceIds": [
+            "kadi-src-tat-route-2026"
+          ],
+          "statement": "published visitor sequence links anchors"
+        },
+        {
+          "sourceIds": [
+            "kadi-src-sarasatr-access"
+          ],
+          "statement": "study records narrow, rough and obstructed portions"
+        }
+      ],
+      "resolution": "Publish a short route with an adjacent warning that compact does not mean step-free; field audit remains required.",
+      "status": "resolved_with_cap"
+    },
+    {
+      "conflictId": "kadi-conflict-tourism-agency",
+      "topic": "tourism narrative versus community agency",
+      "positions": [
+        {
+          "sourceIds": [
+            "kadi-src-chula-participation"
+          ],
+          "statement": "sample-bounded mismatch and limited participation finding"
+        }
+      ],
+      "resolution": "Do not turn residents, worship or homes into scenery; foreground work, worship and consent.",
+      "status": "resolved_as_editorial_constraint"
+    }
+  ]
+}

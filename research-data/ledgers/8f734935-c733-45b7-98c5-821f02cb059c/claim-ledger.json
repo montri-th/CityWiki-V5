@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "8f734935-c733-45b7-98c5-821f02cb059c",
+  "claims": [
+    {
+      "claimId": "raj-claim-name-gap",
+      "atomicClaim": "กรุงเทพมหานครใช้ชื่อถนนราชมนตรีและคลองราชมนตรีกับคนละสิ่ง แต่ยังไม่พบชื่อสถานที่สาธารณะ “ราชมนตรี-ใต้” หรือจุดเริ่มและจุดจบของคำว่าใต้",
+      "publicWording": "กรุงเทพมหานครใช้ชื่อถนนราชมนตรีและคลองราชมนตรีกับคนละสิ่ง แต่ยังไม่พบชื่อสถานที่สาธารณะ “ราชมนตรี-ใต้” หรือจุดเริ่มและจุดจบของคำว่าใต้",
+      "claimType": "directional_name_gap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-bma-map",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "road name"
+        },
+        {
+          "sourceId": "raj-src-canal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "canal and community contexts"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "road, canal and programme records",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "documents name mismatch; no target definition",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "raj-claim-project-cap",
+      "atomicClaim": "ระเบียนปี 2569 ระบุโครงการปรับปรุงซอยแยกจากถนนราชมนตรีถึงสุดทางสาธารณะ แต่โครงการหนึ่งแนวไม่บอกว่าส่วน “ใต้” คือที่ใดหรือสภาพทางทั้งหมดเสร็จพร้อมใช้แล้ว",
+      "publicWording": "ระเบียนปี 2569 ระบุโครงการปรับปรุงซอยแยกจากถนนราชมนตรีถึงสุดทางสาธารณะ แต่โครงการหนึ่งแนวไม่บอกว่าส่วน “ใต้” คือที่ใดหรือสภาพทางทั้งหมดเสร็จพร้อมใช้แล้ว",
+      "claimType": "current_project_scope",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-project",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project title and dynamic progress"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one branch-soi project",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project scope and reported status only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "raj-claim-railing-cap",
+      "atomicClaim": "สำนักงานเขตบันทึกการติดตั้งราวกันตกริมคลองราชมนตรีใกล้ตลาดบางแคเมื่อ 5 มิถุนายน 2568 ราวที่ติดตั้ง ณ จุดนั้นไม่ได้แปลว่าทางริมคลองต่อเนื่องหรือปลอดภัยในวันนี้",
+      "publicWording": "สำนักงานเขตบันทึกการติดตั้งราวกันตกริมคลองราชมนตรีใกล้ตลาดบางแคเมื่อ 5 มิถุนายน 2568 ราวที่ติดตั้ง ณ จุดนั้นไม่ได้แปลว่าทางริมคลองต่อเนื่องหรือปลอดภัยในวันนี้",
+      "claimType": "dated_point_intervention",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-railing",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated railing installation"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one canal-side point",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated intervention only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "raj-claim-communities",
+      "atomicClaim": "กิจกรรมริมคลองเดือนพฤศจิกายน 2568 กล่าวถึงคลองราชมนตรี ตลาดบางแค และชุมชนที่มีชื่อแยกกัน จึงห้ามรวมคลอง ตลาด และทุกชุมชนเป็นพื้นที่หรือเสียงเดียวกัน",
+      "publicWording": "กิจกรรมริมคลองเดือนพฤศจิกายน 2568 กล่าวถึงคลองราชมนตรี ตลาดบางแค และชุมชนที่มีชื่อแยกกัน จึงห้ามรวมคลอง ตลาด และทุกชุมชนเป็นพื้นที่หรือเสียงเดียวกัน",
+      "claimType": "named_grain_plurality",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-canal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named canal, market and community contexts"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "several named local contexts",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "name plurality only; no consensus or boundary",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "raj-claim-utility-cap",
+      "atomicClaim": "ประกาศการประปาเดือนพฤษภาคม 2569 ใช้คลองราชมนตรีเป็นจุดอ้างอิงบนแนวถนนบางแวก แต่เป็นความเปลี่ยนแปลงตามวัน ไม่ใช่สภาพถาวรหรือคำจำกัดความของราชมนตรี-ใต้",
+      "publicWording": "ประกาศการประปาเดือนพฤษภาคม 2569 ใช้คลองราชมนตรีเป็นจุดอ้างอิงบนแนวถนนบางแวก แต่เป็นความเปลี่ยนแปลงตามวัน ไม่ใช่สภาพถาวรหรือคำจำกัดความของราชมนตรี-ใต้",
+      "claimType": "dated_utility_disruption",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-mwa",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated corridor notice"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one utility corridor",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated disruption only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "raj-claim-synthesis",
+      "atomicClaim": "ก่อนใช้ชื่อราชมนตรี-ใต้วางแผน ต้องระบุให้ได้ว่าหมายถึงฝั่งถนน ฝั่งคลอง ตลาด หรือชุมชนใด และจุดข้าม งานก่อสร้าง กับทางกลับทำงานอย่างไร; ตอนนี้ชื่อนี้ยังไม่พอให้เลือกจุดนัด จุดยุติ ระยะที่เดินไหว หรือทางกลับ",
+      "publicWording": "ก่อนใช้ชื่อราชมนตรี-ใต้วางแผน ต้องระบุให้ได้ว่าหมายถึงฝั่งถนน ฝั่งคลอง ตลาด หรือชุมชนใด และจุดข้าม งานก่อสร้าง กับทางกลับทำงานอย่างไร; ตอนนี้ชื่อนี้ยังไม่พอให้เลือกจุดนัด จุดยุติ ระยะที่เดินไหว หรือทางกลับ",
+      "claimType": "field_verification_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "raj-src-bma-map",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "road grain"
+        },
+        {
+          "sourceId": "raj-src-project",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "project grain"
+        },
+        {
+          "sourceId": "raj-src-canal",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "canal and communities"
+        },
+        {
+          "sourceId": "raj-src-mwa",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "dated disruption"
+        }
+      ],
+      "independenceCount": 4,
+      "geographicGrain": "opened evidence set",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification agenda only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

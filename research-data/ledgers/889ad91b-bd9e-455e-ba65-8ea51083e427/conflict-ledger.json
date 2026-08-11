@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+  "conflicts": [
+    {
+      "conflictId": "ctk-conflict-park-identity",
+      "topic": "photos and activities conflated with adjacent parks",
+      "positions": [
+        {
+          "sourceIds": [
+            "ctk-src-reddit"
+          ],
+          "statement": "2026 commenters identify some posted photos as Queen Sirikit or Wachirabenchathat Park."
+        },
+        {
+          "sourceIds": [
+            "ctk-src-greener",
+            "ctk-src-commons-park"
+          ],
+          "statement": "Operator page and exact geotagged file support Chatuchak Park-specific content."
+        }
+      ],
+      "resolution": "Use only exact park sources/files; reject adjacent-park imagery and cycling claims.",
+      "status": "resolved_by_exact_entity"
+    },
+    {
+      "conflictId": "ctk-conflict-shade",
+      "topic": "shade as a universal condition",
+      "positions": [
+        {
+          "sourceIds": [
+            "ctk-src-tripadvisor"
+          ],
+          "statement": "One 2025 reviewer reports exposure; another reports finding shade."
+        }
+      ],
+      "resolution": "Attribute the variation and withhold any universal shade/heat promise.",
+      "status": "resolved_by_attribution_and_variability"
+    }
+  ]
+}

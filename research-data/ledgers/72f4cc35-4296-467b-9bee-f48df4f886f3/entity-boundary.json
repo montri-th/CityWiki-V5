@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+  "locale": {
+    "rank": 53,
+    "slug": "wachira-dhammasatit",
+    "preferredNameTh": "วชิรธรรมสาธิต",
+    "preferredNameEn": "Wachira Dhammasatit"
+  },
+  "entityResolution": {
+    "preferredNameTh": "วชิรธรรมสาธิต",
+    "preferredNameEn": "Wachira Dhammasatit",
+    "aliases": [
+      "วชิรธรรมสาธิต",
+      "วชิรธรรมสาธิต 101/1",
+      "Wachira Dhammasatit",
+      "Wachiratham Sathit"
+    ],
+    "semanticFeature": "unresolved name shared across a long road, branch sois, a temple, learning institution, markets and possible community references",
+    "sameNameConfusions": [
+      "Sukhumvit 101/1/Wachira Dhammasatit Road is not the same entity as the temple.",
+      "A library, school, market or branch-soi address cannot define the whole area.",
+      "Station proximity cannot establish the intended referent or a continuous route."
+    ],
+    "status": "entity_resolution_required_multiple_non_equivalent_public_grains",
+    "evidenceSourceIds": [
+      "wac-src-library",
+      "wac-src-plan",
+      "wac-src-temple-project",
+      "wac-src-procurement",
+      "wac-src-market-monitor",
+      "wac-src-onab"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:72f4cc35-4296-467b-9bee-f48df4f886f3",
+    "geometryPath": "../../boundaries/72f4cc35-4296-467b-9bee-f48df4f886f3.geojson",
+    "geometrySha256": "48a7b568a35fffda3860193689152fa2dba530dd675e8a2021802f92b49be8ec",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.610676,
+      13.6844,
+      100.638052,
+      13.703339
+    ],
+    "bboxWSEN": [
+      100.610676,
+      13.6844,
+      100.638052,
+      13.703339
+    ],
+    "centroid": {
+      "lon": 100.625068,
+      "lat": 13.693167,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference shape spans portions of a long road and several point entities but cannot turn them into one community or visitor experience."
+  ]
+}

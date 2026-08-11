@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+  "claims": [
+    {
+      "claimId": "tpn-claim-broad-name",
+      "atomicClaim": "หน้าสถาบันและหน่วยงานที่เปิดอ่านสำหรับฉบับนี้ใช้ชื่อ “ตลาดพลู” กับชุมชนหรือย่านในความหมายกว้าง ส่วน “ตลาดพลูเหนือ” ยังคงเป็นป้ายอ้างอิงของ CityWiki ไม่ใช่ชื่อพื้นที่สาธารณะที่หน้าเหล่านั้นกำหนดไว้แยกต่างหาก",
+      "publicWording": "หน้าสถาบันและหน่วยงานที่เปิดอ่านสำหรับฉบับนี้ใช้ชื่อ “ตลาดพลู” กับชุมชนหรือย่านในความหมายกว้าง ส่วน “ตลาดพลูเหนือ” ยังคงเป็นป้ายอ้างอิงของ CityWiki ไม่ใช่ชื่อพื้นที่สาธารณะที่หน้าเหล่านั้นกำหนดไว้แยกต่างหาก",
+      "claimType": "entity_resolution",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tpn-src-sac",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community title/scope"
+        },
+        {
+          "sourceId": "tpn-src-bma-education",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official educational area title"
+        },
+        {
+          "sourceId": "tpn-src-chula",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "thesis title/scope"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "broad_area_vs_qualified_product_cell",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "documented absence across opened sources; not proof no local usage exists",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tpn-claim-sac-point",
+      "atomicClaim": "ฐานข้อมูลชุมชน ศมส. ให้จุดอ้างอิงของชุมชนตลาดพลูหนึ่งจุด แต่จุดเดียวไม่สามารถแบ่งเหนือ–ใต้หรือแทนขอบเขตชุมชนได้",
+      "publicWording": "ฐานข้อมูลชุมชน ศมส. ให้จุดอ้างอิงของชุมชนตลาดพลูหนึ่งจุด แต่จุดเดียวไม่สามารถแบ่งเหนือ–ใต้หรือแทนขอบเขตชุมชนได้",
+      "claimType": "spatial_reference",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tpn-src-sac",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "community record point and scope"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single_reference_point",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "query/fieldwork seed only; not boundary evidence",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tpn-claim-bma-fieldwork",
+      "atomicClaim": "ในปี 2569 สำนักการวางผังฯ ลงพื้นที่ตลาดพลูเพื่อจัดทำแผนที่ย่านแบบมีส่วนร่วม แสดงว่างานกำหนดความหมายเชิงพื้นที่ยังต้องอาศัยการลงพื้นที่และเสียงคนในย่าน",
+      "publicWording": "ในปี 2569 สำนักการวางผังฯ ลงพื้นที่ตลาดพลูเพื่อจัดทำแผนที่ย่านแบบมีส่วนร่วม แสดงว่างานกำหนดความหมายเชิงพื้นที่ยังต้องอาศัยการลงพื้นที่และเสียงคนในย่าน",
+      "claimType": "dated_fieldwork_signal",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tpn-src-bma-fieldwork",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated activity and stated purpose"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "broad_talat_phlu_fieldwork",
+      "freshnessStatus": "dated_current",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "supports need for participatory mapping; does not validate supplied polygon",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tpn-claim-transport-entities",
+      "atomicClaim": "สถานีรถไฟตลาดพลูและ BTS ตลาดพลูเป็นหน่วยขนส่งที่มีชื่อของตนเอง แต่ชื่อสถานีไม่ควรถูกใช้แทนขอบเขตตลาดประวัติศาสตร์หรือพื้นที่ “เหนือ” โดยอัตโนมัติ",
+      "publicWording": "สถานีรถไฟตลาดพลูและ BTS ตลาดพลูเป็นหน่วยขนส่งที่มีชื่อของตนเอง แต่ชื่อสถานีไม่ควรถูกใช้แทนขอบเขตตลาดประวัติศาสตร์หรือพื้นที่ “เหนือ” โดยอัตโนมัติ",
+      "claimType": "entity_resolution_transport",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tpn-src-srt",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "official railway tool/line context"
+        },
+        {
+          "sourceId": "tpn-src-bts-guide",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "operator station identity"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "transport_entities_vs_area",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "identity distinction only; no live service claim",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tpn-claim-food-broad",
+      "atomicClaim": "งานวิจัยปี 2568 มองอาหารตลาดพลูผ่านเรื่องพหุวัฒนธรรมในระดับย่านกว้าง จึงไม่ได้ชี้เฉพาะร้านหรือจุดภายใน “ตลาดพลูเหนือ”",
+      "publicWording": "งานวิจัยปี 2568 มองอาหารตลาดพลูผ่านเรื่องพหุวัฒนธรรมในระดับย่านกว้าง จึงไม่ได้ชี้เฉพาะร้านหรือจุดภายใน “ตลาดพลูเหนือ”",
+      "claimType": "academic_interpretation",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "tpn-src-dru-food",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "article title, abstract and study scope"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "broad_talat_phlu_food_landscape",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "research framing only; no current shop claims",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "tpn-claim-tat-access-limit",
+      "atomicClaim": "บทความ ททท. ปี 2568 วางสถานีรถไฟและ BTS เป็นคนละแนวทางเข้าถึงตลาดพลู แต่ไม่ได้ให้เส้นทางย่อยหรือสถานะร้านที่เปิดอยู่ในพื้นที่เหนือ",
+      "publicWording": "บทความ ททท. ปี 2568 วางสถานีรถไฟและ BTS เป็นคนละแนวทางเข้าถึงตลาดพลู แต่ไม่ได้ให้เส้นทางย่อยหรือสถานะร้านที่เปิดอยู่ในพื้นที่เหนือ",
+      "claimType": "dated_visitor_context",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "tpn-src-tat-2025",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "published broad access and anchor context"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "broad_talat_phlu",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_source_limited_public_wording",
+      "claimCap": "dated approach distinction; no current operation or north-cell allocation",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

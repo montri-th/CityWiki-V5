@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e72716f7-5237-4aa7-aa09-c213fdae78fb",
+  "locale": {
+    "rank": 30,
+    "slug": "klong-kanom-chine",
+    "preferredNameTh": "คลองขนมจีน",
+    "preferredNameEn": "Klong Kanom Chine"
+  },
+  "entityResolution": {
+    "preferredNameTh": "คลองขนมจีน",
+    "preferredNameEn": "Klong Kanom Chine",
+    "aliases": [
+      "คลองขนมจีน",
+      "คลองขนมจีน บางกอกน้อย",
+      "Khlong Khanom Chin",
+      "Klong Kanom Chine"
+    ],
+    "semanticFeature": "named Bangkok Noi canal and its immediate mouth/network context, while the intended visitor-facing product entity remains unresolved",
+    "sameNameConfusions": [
+      "A same-name canal in Sena district, Ayutthaya is a different waterway.",
+      "The name may refer to the canal, the community at its mouth, or a wider remembered landscape; these are not interchangeable.",
+      "The supplied polygon contains a research cell but does not turn a waterway into a walkable district."
+    ],
+    "status": "entity_resolution_required_between_canal_community_and_visitor_feature",
+    "evidenceSourceIds": [
+      "klong-src-bangkoknoi-list",
+      "klong-src-bma-budget",
+      "klong-src-veridian",
+      "klong-src-prd-ayutthaya"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:e72716f7-5237-4aa7-aa09-c213fdae78fb",
+    "geometryPath": "../../boundaries/e72716f7-5237-4aa7-aa09-c213fdae78fb.geojson",
+    "geometrySha256": "559385b55a5beaeec46b817a28f10e048e5151b7a8e0d5a3db16b88da41f83c8",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.483859,
+      13.761068,
+      100.490223,
+      13.764308
+    ],
+    "bboxWSEN": [
+      100.483859,
+      13.761068,
+      100.490223,
+      13.764308
+    ],
+    "centroid": {
+      "lon": 100.487366,
+      "lat": 13.762499,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The polygon has a cosmetic QA note but exact checksum and topology pass.",
+    "It can contain research points but cannot turn the canal, community name or water infrastructure into a legal or publicly accessible district."
+  ]
+}

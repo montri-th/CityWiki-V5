@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+  "locale": {
+    "rank": 1,
+    "slug": "sao-chingcha",
+    "preferredNameTh": "เสาชิงช้า",
+    "preferredNameEn": "Sao Chingcha"
+  },
+  "entityResolution": {
+    "preferredNameTh": "เสาชิงช้า",
+    "preferredNameEn": "Sao Chingcha",
+    "aliases": [
+      "เสาชิงช้า",
+      "Sao Chingcha",
+      "Giant Swing area",
+      "ตรอกหม้อ–สามแพร่ง"
+    ],
+    "semanticFeature": "Locale Insight reference locale used for CityWiki content containment; not an administrative, cadastral or legal unit",
+    "sameNameConfusions": [
+      "เสาชิงช้าอาจหมายถึงตัวโบราณสถานเพียงจุดเดียว แต่ CityWiki locale ครอบคลุมระบบพื้นที่รอบวัดสุทัศน์ ตรอกหม้อ และสามแพร่งตาม Locale Insight geometry",
+      "ไม่ใช่ขอบเขตแขวงเสาชิงช้าตามกฎหมายหรือเขตปกครอง"
+    ],
+    "status": "resolved_for_product_locale",
+    "evidenceSourceIds": [
+      "sao-src-fad-swing",
+      "sao-src-bma-learning",
+      "sao-src-sac-trok-mor"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:a1bc9581-28a1-4724-9b47-a6b57a1fa144",
+    "geometryPath": "../../boundaries/a1bc9581-28a1-4724-9b47-a6b57a1fa144.geojson",
+    "geometrySha256": "9d6a831717bed2e7fc8b5dd840203773bf3da871db9cf4ce9f06aeca86da7e6f",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.493551,
+      13.747329,
+      100.505956,
+      13.757646
+    ],
+    "bboxWSEN": [
+      100.493551,
+      13.747329,
+      100.505956,
+      13.757646
+    ],
+    "centroid": {
+      "lon": 100.499354,
+      "lat": 13.752431,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned Locale Insight locale boundary for CityWiki reference and point containment",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "EPSG:4326 was inferred and owner-accepted rather than declared by the generator.",
+    "Coordinates represent places/entrances, not parcels.",
+    "End-to-end accessible route geometry has not been field-audited."
+  ]
+}

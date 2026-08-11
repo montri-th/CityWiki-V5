@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "c3662aa6-192e-4651-94c3-2b1359e916ca",
+  "conflicts": [
+    {
+      "conflictId": "tob-conflict-semantics",
+      "topic": "former factory identity versus current public park versus continuing TOAT institution",
+      "positions": [
+        {
+          "sourceIds": [
+            "tob-src-toat-history"
+          ],
+          "statement": "broad former land and transfer history"
+        },
+        {
+          "sourceIds": [
+            "tob-src-greener",
+            "tob-src-bma-publicspace"
+          ],
+          "statement": "current public park identity"
+        },
+        {
+          "sourceIds": [
+            "tob-src-toat-hospital"
+          ],
+          "statement": "continuing TOAT-affiliated care institution"
+        }
+      ],
+      "resolution": "Do not rename the cell Benjakitti Park or former factory until the product owner defines its intended feature.",
+      "status": "unresolved_requires_owner_semantics"
+    },
+    {
+      "conflictId": "tob-conflict-hours",
+      "topic": "different municipal park-hour fields",
+      "positions": [
+        {
+          "sourceIds": [
+            "tob-src-bma-publicspace"
+          ],
+          "statement": "older-looking 05:00–21:00 field"
+        },
+        {
+          "sourceIds": [
+            "tob-src-greener"
+          ],
+          "statement": "current Greener Bangkok page lists 04:30–22:00"
+        }
+      ],
+      "resolution": "If a future park page is authorized, use Greener Bangkok with a same-day check and record the older field as stale/conflicting.",
+      "status": "resolved_by_source_freshness"
+    },
+    {
+      "conflictId": "tob-conflict-performance",
+      "topic": "design claims versus measured performance",
+      "positions": [
+        {
+          "sourceIds": [
+            "tob-src-hep"
+          ],
+          "statement": "designer article describes intended stormwater and ecological functions"
+        },
+        {
+          "sourceIds": [
+            "tob-src-jars"
+          ],
+          "statement": "2025 case study says long-term empirical proof and monitoring remain needed"
+        }
+      ],
+      "resolution": "Describe design intent and preserve the study’s explicit uncertainty; do not claim measured success.",
+      "status": "resolved_by_claim_cap"
+    }
+  ]
+}

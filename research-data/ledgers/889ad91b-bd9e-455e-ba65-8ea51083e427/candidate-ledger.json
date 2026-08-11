@@ -1,0 +1,481 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+  "candidates": [
+    {
+      "candidateId": "ctk-cand-bts",
+      "name": "สถานี BTS หมอชิต",
+      "candidateClass": "arrival_lead",
+      "basket": "arrival",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-bts"
+      ],
+      "coordinates": {
+        "lat": 13.802611,
+        "lon": 100.553806,
+        "source": "Wikidata Q873641 exact station point plus operator-listed arrival",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "เริ่มจากการรู้ว่าสถานีเป็นเพียงต้นทาง แล้วให้ทางข้ามจริงเป็นผู้เลือกประตูสวน",
+      "visitorUse": "ตรวจทางออก ลิฟต์ ทางข้าม และประตู; ไม่มีคำรับรองทางไร้ขั้นต่อเนื่อง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 6.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-mrt",
+      "name": "สถานี MRT สวนจตุจักร",
+      "candidateClass": "return_lead",
+      "basket": "arrival",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-mrt"
+      ],
+      "coordinates": {
+        "lat": 13.801389,
+        "lon": 100.550556,
+        "source": "Wikidata Q6633742 exact station point plus operator-listed arrival",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้เป็นทางกลับทางเลือกเพื่อไม่บังคับย้อนเส้นเดิมเมื่ออากาศหรือทางเดินไม่เหมาะ",
+      "visitorUse": "ตรวจทางออก ลิฟต์ ทางข้าม และบริการวันเดินทาง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 175.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-park-point",
+      "name": "สวนจตุจักร",
+      "candidateClass": "ordinary_public_park",
+      "basket": "ordinary_use",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-bma-park",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "Wikidata Q1936390 exact park point cross-checked with municipal identity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ตั้งแกนที่การเดิน วิ่ง พัก และใช้พื้นที่ซ้ำ ไม่ใช่การไล่เก็บจุดข้างสวน",
+      "visitorUse": "ทำตามกติกาและป้ายล่าสุด; ไม่สมมติร่มเงา ที่นั่ง หรือห้องน้ำทุกช่วง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-interior-photo",
+      "name": "จุดภาพ Chatuchak Park (I)",
+      "candidateClass": "dated_visual_pause",
+      "basket": "visual_question",
+      "sourceIds": [
+        "ctk-src-commons-park"
+      ],
+      "coordinates": {
+        "lat": 13.806118,
+        "lon": 100.554222,
+        "source": "exact Commons camera point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้ภาพมีวันที่เป็นคำถามว่าพื้นที่สาธารณะเปลี่ยนตามฤดูและการดูแลอย่างไร",
+      "visitorUse": "ภาพปี 2566 ใช้เป็นภาพประกอบที่มีวันที่ ไม่ใช่จุดแวะและไม่รับรองพื้นผิวหรือสภาพวันนี้",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 145.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-fountain",
+      "name": "น้ำพุในภาพ พ.ศ. 2549",
+      "candidateClass": "historic_park_object",
+      "basket": "time_layer",
+      "sourceIds": [
+        "ctk-src-commons-fountain"
+      ],
+      "coordinates": {
+        "lat": 13.803889,
+        "lon": 100.553056,
+        "source": "exact Commons camera point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ให้วัตถุธรรมดามีเวลา และยอมรับว่าการทำงานปัจจุบันยังไม่ยืนยัน",
+      "visitorUse": "อย่าพึ่งว่าน้ำพุเปิด; ใช้เป็นจุดสังเกตเมื่อเห็นจริงเท่านั้น",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 133.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-arrival-view",
+      "name": "มุมสวนกับสถานีหมอชิต",
+      "candidateClass": "arrival_visual_relation",
+      "basket": "city_relation",
+      "sourceIds": [
+        "ctk-src-commons-arrival",
+        "ctk-src-wd-bts"
+      ],
+      "coordinates": {
+        "lat": 13.802803,
+        "lon": 100.553008,
+        "source": "exact Commons camera point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ทำให้เห็นระยะใกล้ทางภาพโดยไม่แปลงเป็นคำรับรองทางข้าม",
+      "visitorUse": "ตรวจสัญญาณจราจร ทางลาด และประตูจริง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 78.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-literary",
+      "name": "สวนวรรณคดี",
+      "candidateClass": "literary_planting",
+      "basket": "cultural_planting",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "operator-named feature placed at park-level point; exact feature pin not asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "เชื่อมการปลูกพรรณไม้กับการอ่านวรรณคดีโดยไม่แต่งว่าดอกอะไรบานวันนี้",
+      "visitorUse": "มองจากป้าย/สิ่งที่พบจริง; ไม่รับรองฤดูกาลหรือความสมบูรณ์",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-flower-clock",
+      "name": "นาฬิกาดอกไม้",
+      "candidateClass": "seasonal_named_feature",
+      "basket": "cultural_planting",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "operator-named feature placed at park-level point; exact feature pin not asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้เป็นคำถามเรื่องการดูแลพืชและฤดูกาล ไม่ใช่ภาพรับรอง",
+      "visitorUse": "ตรวจของจริงและไม่เหยียบแปลงปลูกเพื่อถ่ายภาพ",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-clocktower",
+      "name": "หอนาฬิกาของสวนจตุจักร",
+      "candidateClass": "entity_disambiguated_feature",
+      "basket": "orientation",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "operator-named park feature at park-level point; not the market clock-tower coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "สอนให้ตรวจ entity ก่อนใช้ภาพหอนาฬิกาจากผลค้นหา",
+      "visitorUse": "อย่าใช้ภาพหอนาฬิกาตลาดจตุจักรแทนสวน",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-asean",
+      "name": "ประติมากรรมอาเซียน",
+      "candidateClass": "named_public_art",
+      "basket": "public_art",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "operator-named feature placed at park-level point; exact sculpture pin not asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "เพิ่มชั้นศิลปะสาธารณะโดยไม่สร้างคำอธิบายความหมายที่ไม่มีแหล่ง",
+      "visitorUse": "ไม่ปีนหรือจัดฉากรบกวนผู้ใช้พื้นที่",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-pond",
+      "name": "สระน้ำและสนามหญ้า",
+      "candidateClass": "rest_and_water_feature",
+      "basket": "rest",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "operator-named features at park-level point; no bank/surface pin asserted",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้พื้นที่พักเป็นส่วนของชีวิตประจำวัน ไม่ใช่ฉากกิจกรรมที่ต้องแน่น",
+      "visitorUse": "ตรวจป้าย ขอบน้ำ พื้นผิว และจุดนั่ง; ไม่รับรองความปลอดภัยริมสระ",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-rules",
+      "name": "กติกาพื้นที่ร่วมกัน",
+      "candidateClass": "shared_space_protocol",
+      "basket": "care",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "park-level point used for an operator-rule decision, not a signboard coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ทำให้ข้อห้ามเป็นส่วนของคุณภาพสวน: พื้นที่ร่วมกันอยู่ได้เพราะทุกคนลดบางอย่าง",
+      "visitorUse": "ทำตามป้ายล่าสุด โดยเฉพาะสัตว์เลี้ยง จักรยาน โดรน การขาย และควัน",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "ctk-cand-toilet",
+      "name": "จุดตรวจห้องน้ำ",
+      "candidateClass": "facility_verification",
+      "basket": "comfort",
+      "sourceIds": [
+        "ctk-src-greener",
+        "ctk-src-toilet-news",
+        "ctk-src-wd-park"
+      ],
+      "coordinates": {
+        "lat": 13.808056,
+        "lon": 100.555556,
+        "source": "park-level facility lead; exact toilet entrance is deliberately not pinned",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "วางความต่างระหว่าง “มีในรายการ” กับ “เปิดใช้ได้วันนี้” ไว้ข้างกัน",
+      "visitorUse": "ตรวจป้ายและสภาพจริงก่อนพึ่งเป็นจุดหลักของทริป",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:889ad91b-bd9e-455e-ba65-8ea51083e427",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 125.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "ordinary_use",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "visual_question",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "time_layer",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "city_relation",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "cultural_planting",
+      "candidateCount": 2,
+      "selectedAnchorCount": 2
+    },
+    {
+      "basket": "orientation",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "public_art",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "rest",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "care",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "comfort",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    }
+  ]
+}

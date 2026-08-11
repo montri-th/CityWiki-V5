@@ -1,0 +1,2395 @@
+{
+  "locale": {
+    "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+    "rank": 23,
+    "slug": "bang-yi-kan-north",
+    "name": {
+      "th": "บางยี่ขัน-เหนือ",
+      "en": "Bang Yi Kan-North"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json",
+    "researchLog": "research-data/ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json",
+    "claimLedger": "research-data/ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "byk-src-bem",
+      "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+      "title": "สถานีบางยี่ขัน BL05",
+      "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อสถานีบางยี่ขัน BL05 โดยไม่มีคำว่า “เหนือ”",
+        "en": "Bang Yi Khan station BL05, without the “North” suffix"
+      }
+    },
+    {
+      "id": "byk-src-mrta",
+      "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+      "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+      "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+      "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อบางยี่ขัน BL05 ในบัญชีสถานีของ รฟม.",
+        "en": "Bang Yi Khan BL05 in MRTA’s station inventory"
+      }
+    },
+    {
+      "id": "byk-src-bma-map",
+      "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+      "title": "แผนที่แขวงบางยี่ขัน",
+      "url": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+      "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อแขวงบางยี่ขันบนแผนที่ผังเมืองกรุงเทพมหานคร",
+        "en": "Khwaeng Bang Yi Khan on Bangkok’s planning map"
+      }
+    },
+    {
+      "id": "byk-src-sac-bang",
+      "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+      "title": "ชุมชนบางยี่ขัน",
+      "url": "https://wikicommunity.sac.or.th/community/2677",
+      "sourceType": "grade_B__community_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ชื่อชุมชนบางยี่ขันตามระดับของระเบียนชุมชน",
+        "en": "Bang Yi Khan community at the community record’s own scale"
+      }
+    },
+    {
+      "id": "byk-src-sac-banpun",
+      "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+      "title": "ชุมชนบ้านปูน",
+      "url": "https://wikicommunity.sac.or.th/community/784",
+      "sourceType": "grade_B__community_web__opened_canonical__reader_card",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "บ้านปูนในฐานะชุมชนที่มีชื่อเฉพาะของตน",
+        "en": "Ban Pun as a community with its own specific name"
+      }
+    },
+    {
+      "id": "byk-src-sac-watdao",
+      "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+      "title": "ชุมชนวัดดาวดึงษาราม",
+      "url": "https://wikicommunity.sac.or.th/community/127",
+      "sourceType": "grade_B__community_web__opened_canonical__citation_only",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": "one specific community lead"
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "byk-claim-bem-name",
+      "claimText": "BEM ใช้ชื่อสถานีว่า “บางยี่ขัน / Bang Yi Khan” สำหรับ BL05 และไม่ใช้คำว่า “เหนือ” ในชื่อสถานี",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-bem"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "byk-claim-mrta-name",
+      "claimText": "บัญชีสถานีของ รฟม. ใช้ชื่อ “บางยี่ขัน (BL05)” และไม่ได้ใช้ชื่อ “บางยี่ขัน-เหนือ”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-mrta"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "byk-claim-khwaeng",
+      "claimText": "แผนที่ผังเมืองของกรุงเทพมหานครใช้ชื่อ “แขวงบางยี่ขัน” แต่ไม่แสดงหน่วยทางการชื่อ “บางยี่ขัน-เหนือ”",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-bma-map"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "byk-claim-community",
+      "claimText": "ระเบียนของ ศมส. ใช้ชื่อ “ชุมชนบางยี่ขัน” ที่ขอบเขตของระเบียนเอง และมีข้อมูลบางส่วนไม่สมบูรณ์ จึงไม่สามารถเติมความหมายคำว่า “เหนือ” ให้ชุดนี้ได้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-sac-bang"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "byk-claim-specific-communities",
+      "claimText": "บ้านปูนและชุมชนวัดดาวดึงษารามปรากฏเป็นชุมชนที่มีชื่อเฉพาะในระเบียนคนละหน้า จึงห้ามใช้ชื่อใดชื่อหนึ่งแทนพื้นที่ “บางยี่ขัน-เหนือ” ทั้งหมด",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-sac-banpun",
+        "byk-src-sac-watdao"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "byk-claim-unresolved",
+      "claimText": "หน้า BEM, รฟม. และผังเมืองกรุงเทพฯ ใช้ชื่อ “บางยี่ขัน” ส่วนระเบียนชุมชนใช้ชื่อชุมชนเฉพาะ ยังไม่พบที่มาของคำว่า “เหนือ” หรือข้อมูลว่าชื่อนี้เป็นชื่อทางการหรือชื่อที่คนในพื้นที่ใช้ร่วมกัน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "byk-src-bem",
+        "byk-src-mrta",
+        "byk-src-bma-map",
+        "byk-src-sac-bang",
+        "byk-src-sac-banpun",
+        "byk-src-sac-watdao"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-bem",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-bem",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-bem\nhttps://metro.bemplc.co.th/Line-Maps?Line=1&Station=5"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+          "raw": {
+            "sourceId": "byk-src-bem",
+            "canonicalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "title": "สถานีบางยี่ขัน BL05",
+            "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "station identity, exits and station facilities",
+            "evidenceLocator": "BL05 name and exit list",
+            "geographicScope": "Bang Yi Khan station",
+            "temporalScope": "live operator page reopened 2026-08-10",
+            "independenceGroup": "bem_blue_line_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_name",
+              "station_exit_orientation"
+            ],
+            "supports": [
+              "บางยี่ขัน / Bang Yi Khan"
+            ],
+            "limitations": [
+              "does not define a North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+          "raw": {
+            "sourceId": "byk-src-bem",
+            "canonicalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "title": "สถานีบางยี่ขัน BL05",
+            "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "station identity, exits and station facilities",
+            "evidenceLocator": "BL05 name and exit list",
+            "geographicScope": "Bang Yi Khan station",
+            "temporalScope": "live operator page reopened 2026-08-10",
+            "independenceGroup": "bem_blue_line_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_name",
+              "station_exit_orientation"
+            ],
+            "supports": [
+              "บางยี่ขัน / Bang Yi Khan"
+            ],
+            "limitations": [
+              "does not define a North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+          "raw": {
+            "id": "byk-src-bem",
+            "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+            "title": "สถานีบางยี่ขัน BL05",
+            "url": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อสถานีบางยี่ขัน BL05 โดยไม่มีคำว่า “เหนือ”",
+              "en": "Bang Yi Khan station BL05, without the “North” suffix"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-bma-map",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-bma-map",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-bma-map\nhttps://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+          "raw": {
+            "sourceId": "byk-src-bma-map",
+            "canonicalUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "title": "แผนที่แขวงบางยี่ขัน",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official planning map and khwaeng name",
+            "evidenceLocator": "map title and khwaeng label",
+            "geographicScope": "official khwaeng Bang Yi Khan map",
+            "temporalScope": "planning map as published",
+            "independenceGroup": "bma_city_planning",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "official_khwaeng_name"
+            ],
+            "supports": [
+              "แขวงบางยี่ขัน"
+            ],
+            "limitations": [
+              "no North sub-entity; does not validate product geometry"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+          "raw": {
+            "sourceId": "byk-src-bma-map",
+            "canonicalUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "title": "แผนที่แขวงบางยี่ขัน",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official planning map and khwaeng name",
+            "evidenceLocator": "map title and khwaeng label",
+            "geographicScope": "official khwaeng Bang Yi Khan map",
+            "temporalScope": "planning map as published",
+            "independenceGroup": "bma_city_planning",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "official_khwaeng_name"
+            ],
+            "supports": [
+              "แขวงบางยี่ขัน"
+            ],
+            "limitations": [
+              "no North sub-entity; does not validate product geometry"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+          "raw": {
+            "id": "byk-src-bma-map",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "title": "แผนที่แขวงบางยี่ขัน",
+            "url": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อแขวงบางยี่ขันบนแผนที่ผังเมืองกรุงเทพมหานคร",
+              "en": "Khwaeng Bang Yi Khan on Bangkok’s planning map"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-commons-file",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-commons-file",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/8",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+          "raw": {
+            "sourceId": "byk-src-commons-file",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "title": "MRT Bang Yi Khan – Station 3.jpg",
+            "publisher": "Wikimedia Commons",
+            "channel": "media_repository",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "exact-file rights and capture metadata",
+            "evidenceLocator": "Rachasak Ragkamnerd; 28 December 2019; 6000×4000; CC BY-SA 4.0",
+            "geographicScope": "station subject, outside the supplied line by approximately 151 m at the tested point",
+            "temporalScope": "captured 28 December 2019",
+            "independenceGroup": "wikimedia_commons_file",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_metadata_only"
+            ],
+            "supports": [
+              "station image metadata"
+            ],
+            "limitations": [
+              "cannot represent an unresolved North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/8",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+          "raw": {
+            "sourceId": "byk-src-commons-file",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "title": "MRT Bang Yi Khan – Station 3.jpg",
+            "publisher": "Wikimedia Commons",
+            "channel": "media_repository",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "exact-file rights and capture metadata",
+            "evidenceLocator": "Rachasak Ragkamnerd; 28 December 2019; 6000×4000; CC BY-SA 4.0",
+            "geographicScope": "station subject, outside the supplied line by approximately 151 m at the tested point",
+            "temporalScope": "captured 28 December 2019",
+            "independenceGroup": "wikimedia_commons_file",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_metadata_only"
+            ],
+            "supports": [
+              "station image metadata"
+            ],
+            "limitations": [
+              "cannot represent an unresolved North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-mrta",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-mrta",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-mrta\nhttps://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "byk-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "authority station inventory",
+            "evidenceLocator": "BL05 Bang Yi Khan station row",
+            "geographicScope": "Blue Line station inventory",
+            "temporalScope": "authority page reopened 2026-08-10",
+            "independenceGroup": "mrta_blue_line_authority",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_inventory"
+            ],
+            "supports": [
+              "บางยี่ขัน BL05"
+            ],
+            "limitations": [
+              "does not define Bang Yi Kan-North"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "sourceId": "byk-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "authority station inventory",
+            "evidenceLocator": "BL05 Bang Yi Khan station row",
+            "geographicScope": "Blue Line station inventory",
+            "temporalScope": "authority page reopened 2026-08-10",
+            "independenceGroup": "mrta_blue_line_authority",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_inventory"
+            ],
+            "supports": [
+              "บางยี่ขัน BL05"
+            ],
+            "limitations": [
+              "does not define Bang Yi Kan-North"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+          "raw": {
+            "id": "byk-src-mrta",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "url": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "sourceType": "grade_A__official_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อบางยี่ขัน BL05 ในบัญชีสถานีของ รฟม.",
+              "en": "Bang Yi Khan BL05 in MRTA’s station inventory"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-sac-bang",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-sac-bang",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-sac-bang\nhttps://wikicommunity.sac.or.th/community/2677"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/2677",
+          "raw": {
+            "sourceId": "byk-src-sac-bang",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "title": "ชุมชนบางยี่ขัน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional community record",
+            "evidenceLocator": "name, administrative fields and imported record date",
+            "geographicScope": "record-defined Bang Yi Khan community context",
+            "temporalScope": "record imported 16 June 2025; incomplete sections remain",
+            "independenceGroup": "sac_wikicommunity_bang_yi_khan",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "attributed_community_record"
+            ],
+            "supports": [
+              "Bang Yi Khan name and record geography"
+            ],
+            "limitations": [
+              "cannot resolve North suffix or whole supplied area"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/2677",
+          "raw": {
+            "sourceId": "byk-src-sac-bang",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "title": "ชุมชนบางยี่ขัน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional community record",
+            "evidenceLocator": "name, administrative fields and imported record date",
+            "geographicScope": "record-defined Bang Yi Khan community context",
+            "temporalScope": "record imported 16 June 2025; incomplete sections remain",
+            "independenceGroup": "sac_wikicommunity_bang_yi_khan",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "attributed_community_record"
+            ],
+            "supports": [
+              "Bang Yi Khan name and record geography"
+            ],
+            "limitations": [
+              "cannot resolve North suffix or whole supplied area"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/2677",
+          "raw": {
+            "id": "byk-src-sac-bang",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "title": "ชุมชนบางยี่ขัน",
+            "url": "https://wikicommunity.sac.or.th/community/2677",
+            "sourceType": "grade_B__community_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ชื่อชุมชนบางยี่ขันตามระดับของระเบียนชุมชน",
+              "en": "Bang Yi Khan community at the community record’s own scale"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-sac-banpun",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-sac-banpun",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-sac-banpun\nhttps://wikicommunity.sac.or.th/community/784"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/784",
+          "raw": {
+            "sourceId": "byk-src-sac-banpun",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/784",
+            "title": "ชุมชนบ้านปูน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional named-community record",
+            "evidenceLocator": "community name and record sections",
+            "geographicScope": "record-defined Ban Pun community",
+            "temporalScope": "institutional record; current voice/access unverified",
+            "independenceGroup": "sac_wikicommunity_ban_pun",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "specific_community_identity"
+            ],
+            "supports": [
+              "Ban Pun as a specific named community"
+            ],
+            "limitations": [
+              "must not be equated with the whole area or North suffix"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/784",
+          "raw": {
+            "sourceId": "byk-src-sac-banpun",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/784",
+            "title": "ชุมชนบ้านปูน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional named-community record",
+            "evidenceLocator": "community name and record sections",
+            "geographicScope": "record-defined Ban Pun community",
+            "temporalScope": "institutional record; current voice/access unverified",
+            "independenceGroup": "sac_wikicommunity_ban_pun",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "specific_community_identity"
+            ],
+            "supports": [
+              "Ban Pun as a specific named community"
+            ],
+            "limitations": [
+              "must not be equated with the whole area or North suffix"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/784",
+          "raw": {
+            "id": "byk-src-sac-banpun",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "title": "ชุมชนบ้านปูน",
+            "url": "https://wikicommunity.sac.or.th/community/784",
+            "sourceType": "grade_B__community_web__opened_canonical__reader_card",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "บ้านปูนในฐานะชุมชนที่มีชื่อเฉพาะของตน",
+              "en": "Ban Pun as a community with its own specific name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-sac-watdao",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-sac-watdao",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b96bc794-3afb-46fe-aa5c-55e6a6e67be9\nbyk-src-sac-watdao\nhttps://wikicommunity.sac.or.th/community/127"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/127",
+          "raw": {
+            "sourceId": "byk-src-sac-watdao",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/127",
+            "title": "ชุมชนวัดดาวดึงษาราม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional named-community record",
+            "evidenceLocator": "community identity page",
+            "geographicScope": "record-defined Wat Dao Duengsaram community",
+            "temporalScope": "institutional record; current voice/access unverified",
+            "independenceGroup": "sac_wikicommunity_wat_dao_dueng",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "specific_community_identity"
+            ],
+            "supports": [
+              "one specific community lead"
+            ],
+            "limitations": [
+              "does not define a North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/127",
+          "raw": {
+            "sourceId": "byk-src-sac-watdao",
+            "canonicalUrl": "https://wikicommunity.sac.or.th/community/127",
+            "title": "ชุมชนวัดดาวดึงษาราม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "channel": "community_web",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "institutional named-community record",
+            "evidenceLocator": "community identity page",
+            "geographicScope": "record-defined Wat Dao Duengsaram community",
+            "temporalScope": "institutional record; current voice/access unverified",
+            "independenceGroup": "sac_wikicommunity_wat_dao_dueng",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "specific_community_identity"
+            ],
+            "supports": [
+              "one specific community lead"
+            ],
+            "limitations": [
+              "does not define a North entity"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b96bc794-3afb-46fe-aa5c-55e6a6e67be9.json#/evidence/sources/5",
+          "exactCurrentMatch": true,
+          "url": "https://wikicommunity.sac.or.th/community/127",
+          "raw": {
+            "id": "byk-src-sac-watdao",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "title": "ชุมชนวัดดาวดึงษาราม",
+            "url": "https://wikicommunity.sac.or.th/community/127",
+            "sourceType": "grade_B__community_web__opened_canonical__citation_only",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": "one specific community lead"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-youtube-vehicle",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-youtube-vehicle",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/7",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+          "raw": {
+            "sourceId": "byk-src-youtube-vehicle",
+            "canonicalUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "title": "Local vehicle connection to MRT Bang Yi Khan",
+            "publisher": "YouTube creator page",
+            "channel": "video_ugc",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated mobility counter-signal only",
+            "evidenceLocator": "October 2025 video context",
+            "geographicScope": "creator-framed connection to station",
+            "temporalScope": "October 2025 only",
+            "independenceGroup": "youtube_bang_yi_khan_vehicle",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_mobility_counter_signal"
+            ],
+            "supports": [
+              "mobility verification question"
+            ],
+            "limitations": [
+              "operator, exact route and currentness unverified"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/7",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+          "raw": {
+            "sourceId": "byk-src-youtube-vehicle",
+            "canonicalUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "title": "Local vehicle connection to MRT Bang Yi Khan",
+            "publisher": "YouTube creator page",
+            "channel": "video_ugc",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated mobility counter-signal only",
+            "evidenceLocator": "October 2025 video context",
+            "geographicScope": "creator-framed connection to station",
+            "temporalScope": "October 2025 only",
+            "independenceGroup": "youtube_bang_yi_khan_vehicle",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_mobility_counter_signal"
+            ],
+            "supports": [
+              "mobility verification question"
+            ],
+            "limitations": [
+              "operator, exact route and currentness unverified"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9:id:byk-src-youtube-walk",
+      "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+      "sourceId": "byk-src-youtube-walk",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/source-ledger.json#/sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+          "raw": {
+            "sourceId": "byk-src-youtube-walk",
+            "canonicalUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "title": "Walk from MRT Bang Yi Khan toward Pinklao Bridge",
+            "publisher": "YouTube creator page",
+            "channel": "video_ugc",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated visual route lead only",
+            "evidenceLocator": "July 2025 upload/capture context",
+            "geographicScope": "creator-framed route from station toward Pinklao Bridge",
+            "temporalScope": "July 2025 visual context",
+            "independenceGroup": "youtube_bang_yi_khan_walk",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_visual_counter_signal"
+            ],
+            "supports": [
+              "field questions"
+            ],
+            "limitations": [
+              "not entity resolution or present safety/access"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c6-specs.mjs#sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+          "raw": {
+            "sourceId": "byk-src-youtube-walk",
+            "canonicalUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "title": "Walk from MRT Bang Yi Khan toward Pinklao Bridge",
+            "publisher": "YouTube creator page",
+            "channel": "video_ugc",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated visual route lead only",
+            "evidenceLocator": "July 2025 upload/capture context",
+            "geographicScope": "creator-framed route from station toward Pinklao Bridge",
+            "temporalScope": "July 2025 visual context",
+            "independenceGroup": "youtube_bang_yi_khan_walk",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "dated_visual_counter_signal"
+            ],
+            "supports": [
+              "field questions"
+            ],
+            "limitations": [
+              "not entity resolution or present safety/access"
+            ],
+            "language": "th",
+            "publishedDate": null,
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "saved_opened_page_record"
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r1-01",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-bem; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-bem",
+            "candidateIds": [
+              "byk-cand-1"
+            ],
+            "claimIds": [
+              "byk-claim-bem-name",
+              "byk-claim-unresolved"
+            ],
+            "title": "สถานีบางยี่ขัน BL05",
+            "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+            "evidenceLocator": "BL05 name and exit list",
+            "independenceGroup": "bem_blue_line_operator",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r1-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/0/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r1-02",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-mrta; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-mrta",
+            "candidateIds": [
+              "byk-cand-2"
+            ],
+            "claimIds": [
+              "byk-claim-mrta-name",
+              "byk-claim-unresolved"
+            ],
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "BL05 Bang Yi Khan station row",
+            "independenceGroup": "mrta_blue_line_authority",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r1-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/0/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r1-03",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-bma-map; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "finalUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-bma-map",
+            "candidateIds": [
+              "byk-cand-3"
+            ],
+            "claimIds": [
+              "byk-claim-khwaeng",
+              "byk-claim-unresolved"
+            ],
+            "title": "แผนที่แขวงบางยี่ขัน",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "evidenceLocator": "map title and khwaeng label",
+            "independenceGroup": "bma_city_planning",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r1-03-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/0/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r1-04",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/0/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r1-05",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ exact authority\" official exact-name search",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Queries for the exact Thai and English qualified names found no authoritative entity; a directional phrase about the north bank of a canal was rejected as a false positive.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r2-01",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://wikicommunity.sac.or.th/community/2677",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-sac-bang; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-bang",
+            "candidateIds": [
+              "byk-cand-4"
+            ],
+            "claimIds": [
+              "byk-claim-community",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนบางยี่ขัน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "name, administrative fields and imported record date",
+            "independenceGroup": "sac_wikicommunity_bang_yi_khan",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r2-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r2-02",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://wikicommunity.sac.or.th/community/784",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-sac-banpun; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/784",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/784",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-banpun",
+            "candidateIds": [
+              "byk-cand-5"
+            ],
+            "claimIds": [
+              "byk-claim-specific-communities",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนบ้านปูน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "community name and record sections",
+            "independenceGroup": "sac_wikicommunity_ban_pun",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r2-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r2-03",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://wikicommunity.sac.or.th/community/127",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-sac-watdao; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/127",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/127",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-watdao",
+            "candidateIds": [
+              "byk-cand-6"
+            ],
+            "claimIds": [
+              "byk-claim-specific-communities",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนวัดดาวดึงษาราม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "community identity page",
+            "independenceGroup": "sac_wikicommunity_wat_dao_dueng",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r2-03-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-01",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-youtube-walk; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "finalUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-youtube-walk",
+            "candidateIds": [
+              "byk-cand-7"
+            ],
+            "claimIds": [],
+            "title": "Walk from MRT Bang Yi Khan toward Pinklao Bridge",
+            "publisher": "YouTube creator page",
+            "evidenceLocator": "July 2025 upload/capture context",
+            "independenceGroup": "youtube_bang_yi_khan_walk",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r3-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-02",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-youtube-vehicle; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "finalUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-youtube-vehicle",
+            "candidateIds": [
+              "byk-cand-7"
+            ],
+            "claimIds": [],
+            "title": "Local vehicle connection to MRT Bang Yi Khan",
+            "publisher": "YouTube creator page",
+            "evidenceLocator": "October 2025 video context",
+            "independenceGroup": "youtube_bang_yi_khan_vehicle",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r3-02-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-03",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Exact searches returned broader Bang Yi Khan references or false positives, not an authoritative North entity.",
+        "accessOutcome": "not_attempted_with_reason",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-04",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Fresh exact searches produced broad Bang Yi Khan references, not an entity named North.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-05",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-06",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-07",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/2/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r3-08",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Two dated Bang Yi Khan mobility videos were retained as discovery/counter-signals only; neither resolves the North label.",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r4_5-01",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 0,
+        "informationGain": "material",
+        "outcome": "Reopened byk-src-commons-file; retained only the exact authority, place, date and claim caps recorded in its source row.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-commons-file",
+            "candidateIds": [
+              "byk-cand-8"
+            ],
+            "claimIds": [],
+            "title": "MRT Bang Yi Khan – Station 3.jpg",
+            "publisher": "Wikimedia Commons",
+            "evidenceLocator": "Rachasak Ragkamnerd; 28 December 2019; 6000×4000; CC BY-SA 4.0",
+            "independenceGroup": "wikimedia_commons_file",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10",
+            "resultId": "bang-yi-kan-north-r4_5-01-result-01"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b96bc794-3afb-46fe-aa5c-55e6a6e67be9/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-yi-kan-north-r4_5-02",
+        "localeId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9",
+        "query": "\"MRT Bang Yi Khan station image\" Wikimedia Commons",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "outcome": "Exact rights metadata was inspected; hero use is rejected.",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9-receipt-09-01",
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The file depicts Bang Yi Khan station, not an independently resolved North entity, and the tested station point is outside the supplied line.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+        "channel": "operator_or_owner",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=5",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-bem",
+            "candidateIds": [
+              "byk-cand-1"
+            ],
+            "claimIds": [
+              "byk-claim-bem-name",
+              "byk-claim-unresolved"
+            ],
+            "title": "สถานีบางยี่ขัน BL05",
+            "publisher": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน)",
+            "evidenceLocator": "BL05 name and exit list",
+            "independenceGroup": "bem_blue_line_operator",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-bem; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-chaloem-ratchamongkhon/11050",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-mrta",
+            "candidateIds": [
+              "byk-cand-2"
+            ],
+            "claimIds": [
+              "byk-claim-mrta-name",
+              "byk-claim-unresolved"
+            ],
+            "title": "โครงการรถไฟฟ้ามหานคร สายเฉลิมรัชมงคล",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "BL05 Bang Yi Khan station row",
+            "independenceGroup": "mrta_blue_line_authority",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-mrta; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "roundId": "R1",
+        "query": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "finalUrl": "https://cityplangis.bangkok.go.th/cpdPortal/wp-content/uploads/2019/08/1001.pdf",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-bma-map",
+            "candidateIds": [
+              "byk-cand-3"
+            ],
+            "claimIds": [
+              "byk-claim-khwaeng",
+              "byk-claim-unresolved"
+            ],
+            "title": "แผนที่แขวงบางยี่ขัน",
+            "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+            "evidenceLocator": "map title and khwaeng label",
+            "independenceGroup": "bma_city_planning",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-bma-map; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://wikicommunity.sac.or.th/community/2677",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/2677",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-bang",
+            "candidateIds": [
+              "byk-cand-4"
+            ],
+            "claimIds": [
+              "byk-claim-community",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนบางยี่ขัน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "name, administrative fields and imported record date",
+            "independenceGroup": "sac_wikicommunity_bang_yi_khan",
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-sac-bang; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://wikicommunity.sac.or.th/community/784",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/784",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/784",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-banpun",
+            "candidateIds": [
+              "byk-cand-5"
+            ],
+            "claimIds": [
+              "byk-claim-specific-communities",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนบ้านปูน",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "community name and record sections",
+            "independenceGroup": "sac_wikicommunity_ban_pun",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-sac-banpun; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "roundId": "R2",
+        "query": "https://wikicommunity.sac.or.th/community/127",
+        "channel": "community_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://wikicommunity.sac.or.th/community/127",
+            "finalUrl": "https://wikicommunity.sac.or.th/community/127",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-sac-watdao",
+            "candidateIds": [
+              "byk-cand-6"
+            ],
+            "claimIds": [
+              "byk-claim-specific-communities",
+              "byk-claim-unresolved"
+            ],
+            "title": "ชุมชนวัดดาวดึงษาราม",
+            "publisher": "ศูนย์มานุษยวิทยาสิรินธร (องค์การมหาชน)",
+            "evidenceLocator": "community identity page",
+            "independenceGroup": "sac_wikicommunity_wat_dao_dueng",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-sac-watdao; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "finalUrl": "https://www.youtube.com/watch?v=WgF-tLaHQHQ",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-youtube-walk",
+            "candidateIds": [
+              "byk-cand-7"
+            ],
+            "claimIds": [],
+            "title": "Walk from MRT Bang Yi Khan toward Pinklao Bridge",
+            "publisher": "YouTube creator page",
+            "evidenceLocator": "July 2025 upload/capture context",
+            "independenceGroup": "youtube_bang_yi_khan_walk",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-youtube-walk; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "finalUrl": "https://www.youtube.com/watch?v=9VvHWUpkHYQ",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-youtube-vehicle",
+            "candidateIds": [
+              "byk-cand-7"
+            ],
+            "claimIds": [],
+            "title": "Local vehicle connection to MRT Bang Yi Khan",
+            "publisher": "YouTube creator page",
+            "evidenceLocator": "October 2025 video context",
+            "independenceGroup": "youtube_bang_yi_khan_vehicle",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-youtube-vehicle; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/8",
+      "roundId": "R4.5",
+      "raw": {
+        "roundId": "R4.5",
+        "query": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "disposition": "selected_source",
+            "sourceId": "byk-src-commons-file",
+            "candidateIds": [
+              "byk-cand-8"
+            ],
+            "claimIds": [],
+            "title": "MRT Bang Yi Khan – Station 3.jpg",
+            "publisher": "Wikimedia Commons",
+            "evidenceLocator": "Rachasak Ragkamnerd; 28 December 2019; 6000×4000; CC BY-SA 4.0",
+            "independenceGroup": "wikimedia_commons_file",
+            "receiptOrigin": "saved_opened_page_record",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Reopened byk-src-commons-file; retained only the exact authority, place, date and claim caps recorded in its source row."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Google Maps",
+        "channel": "map_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "not_attempted_with_reason",
+        "resultRecords": [],
+        "outcome": "Exact searches returned broader Bang Yi Khan references or false positives, not an authoritative North entity.",
+        "platform": "Google Maps"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Wongnai",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Fresh exact searches produced broad Bang Yi Khan references, not an entity named North.",
+        "platform": "Wongnai"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Michelin",
+        "channel": "review_platform",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+        "platform": "Michelin"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Facebook",
+        "channel": "official_social",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+        "platform": "Facebook"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/13",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" Instagram",
+        "channel": "public_social_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "platform": "Instagram"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/14",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" TikTok",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonically readable exact result suitable for factual support was found.",
+        "platform": "TikTok"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/15",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ Bang Yi Kan-North\" YouTube",
+        "channel": "video_ugc",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Two dated Bang Yi Khan mobility videos were retained as discovery/counter-signals only; neither resolves the North label.",
+        "platform": "YouTube"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/16",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"บางยี่ขัน-เหนือ exact authority\" official exact-name search",
+        "channel": "official_web",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Queries for the exact Thai and English qualified names found no authoritative entity; a directional phrase about the north bank of a canal was rejected as a false positive.",
+        "platform": "official exact-name search"
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c6-specs.mjs#attempts/17",
+      "roundId": "R3",
+      "raw": {
+        "roundId": "R3",
+        "query": "\"MRT Bang Yi Khan station image\" Wikimedia Commons",
+        "channel": "media_repository",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "b96bc794-3afb-46fe-aa5c-55e6a6e67be9-receipt-09-01",
+            "resultUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File%3AMRT_Bang_Yi_Khan_%E2%80%93_Station_3.jpg",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The file depicts Bang Yi Khan station, not an independently resolved North entity, and the tested station point is outside the supplied line.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Exact rights metadata was inspected; hero use is rejected.",
+        "platform": "Wikimedia Commons"
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

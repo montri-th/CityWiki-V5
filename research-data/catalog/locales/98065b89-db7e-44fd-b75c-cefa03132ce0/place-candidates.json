@@ -1,0 +1,672 @@
+{
+  "locale": {
+    "localeId": "98065b89-db7e-44fd-b75c-cefa03132ce0",
+    "rank": 70,
+    "slug": "thonglor-north",
+    "name": {
+      "th": "ทองหล่อ-เหนือ",
+      "en": "Thonglor-North"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "tln-cand-pocket-park",
+      "name": "Vadhana Pocket Park ซอยทองหล่อ 10",
+      "candidateClass": "pocket_park",
+      "basket": "public_space",
+      "sourceIds": [
+        "tln-src-bma-park"
+      ],
+      "coordinates": {
+        "lat": 13.735999,
+        "lon": 100.581025,
+        "source": "official park identity plus contained reference point; entrance pending",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 243,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "hours, shade, entrance, and accessibility pending",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-commons",
+      "name": "theCOMMONS Thonglor",
+      "candidateClass": "mixed_use_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "tln-src-commons-owner",
+        "tln-src-mapcarta-commons"
+      ],
+      "coordinates": {
+        "lat": 13.73497,
+        "lon": 100.58216,
+        "source": "owner address plus mapped place point",
+        "precision": "place_point_not_parcel",
+        "status": "source_linked_point_not_selected_as_anchor"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 171.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "source-linked evidence lead only; no story sequence authorized",
+      "visitorUse": "none_pending_research_adequacy_and_field_verification",
+      "risks": [
+        "vendor hours and crowd vary",
+        "not selected as a visitor anchor or planning primitive"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-road-mid",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-road-mid)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-bma-road"
+      ],
+      "coordinates": {
+        "lat": 13.738034,
+        "lon": 100.583048,
+        "source": "official corridor plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 405.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "clear width and crossings pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-khlong-peng",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-khlong-peng)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-thaipbs-khlong"
+      ],
+      "coordinates": {
+        "lat": 13.740068,
+        "lon": 100.583048,
+        "source": "dated reporting geography plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 317.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "route may not be open or safe",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-pier-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-pier-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-marine-pier"
+      ],
+      "coordinates": {
+        "lat": 13.742103,
+        "lon": 100.58507,
+        "source": "dated pier inventory plus contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 122.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "service, fare, steps, and exact entrance pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-soi17",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-soi17)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-commons-owner"
+      ],
+      "coordinates": {
+        "lat": 13.733965,
+        "lon": 100.583048,
+        "source": "owner address relationship plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 107.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "crossing pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-food-livecheck",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-food-livecheck)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-wongnai-list",
+        "tln-src-michelin-fuego"
+      ],
+      "coordinates": {
+        "lat": 13.735999,
+        "lon": 100.58507,
+        "source": "venue discovery plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 176,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "operations/ranking excluded",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-police-edge",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-police-edge)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-mapcarta-commons"
+      ],
+      "coordinates": {
+        "lat": 13.73593,
+        "lon": 100.58362,
+        "source": "mapped vicinity point; exact institution source pending",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 296.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not public stop until official source clears",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-north-sidewalk",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-north-sidewalk)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-bma-road"
+      ],
+      "coordinates": {
+        "lat": 13.740068,
+        "lon": 100.58507,
+        "source": "official extent plus contained point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 341.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "clear width/shade pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-canal-turn",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-canal-turn)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-thaipbs-khlong"
+      ],
+      "coordinates": {
+        "lat": 13.742103,
+        "lon": 100.583048,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 170.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "access/safety pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-south-return",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-south-return)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-bma-park"
+      ],
+      "coordinates": {
+        "lat": 13.733965,
+        "lon": 100.581025,
+        "source": "contained reference point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 25.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "not timed",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    },
+    {
+      "candidateId": "tln-cand-pier-counter",
+      "name": "สมมติฐานพิกัดภายในขอบเขต (tln-cand-pier-counter)",
+      "candidateClass": "reference_coordinate_hypothesis",
+      "basket": "spatial_hypothesis",
+      "sourceIds": [
+        "tln-src-marine-pier"
+      ],
+      "coordinates": {
+        "lat": 13.742103,
+        "lon": 100.587093,
+        "source": "contained pier-vicinity point",
+        "precision": "place_point_not_parcel",
+        "status": "hypothesis_inside_reference_boundary_not_named_threshold"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:98065b89-db7e-44fd-b75c-cefa03132ce0",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 71.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "field_verify",
+      "publishable": false,
+      "storyUse": "evidence lead only; no story anchor or sequence authorized",
+      "visitorUse": "none_pending_named_threshold_verification",
+      "risks": [
+        "edge and service pending",
+        "coordinate is a research hypothesis and must not count as a supported candidate, anchor, stop, route, or visitor instruction"
+      ]
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "tln-cand-pocket-park",
+      "name": "Vadhana Pocket Park ซอยทองหล่อ 10",
+      "candidateClass": "pocket_park",
+      "basket": "public_space",
+      "sourceIds": [
+        "tln-src-bma-park"
+      ],
+      "lat": 13.735999,
+      "lon": 100.581025,
+      "coordinateSource": "official park identity plus contained reference point; entrance pending",
+      "selected": false,
+      "storyUse": "begin with a public-space counterpoint to the luxury brand",
+      "visitorUse": "rest/orientation after live check",
+      "risks": [
+        "hours, shade, entrance, and accessibility pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-commons",
+      "name": "theCOMMONS Thonglor",
+      "candidateClass": "mixed_use_anchor",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "tln-src-commons-owner",
+        "tln-src-mapcarta-commons"
+      ],
+      "lat": 13.73497,
+      "lon": 100.58216,
+      "coordinateSource": "owner address plus mapped place point",
+      "selected": false,
+      "storyUse": "observe mixed use without letting one property define the locale",
+      "visitorUse": "optional food/rest live check",
+      "risks": [
+        "vendor hours and crowd vary"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-road-mid",
+      "name": "แนวสุขุมวิท 55 ช่วงกลาง",
+      "candidateClass": "road_segment",
+      "basket": "mobility",
+      "sourceIds": [
+        "tln-src-bma-road"
+      ],
+      "lat": 13.738034,
+      "lon": 100.583048,
+      "coordinateSource": "official corridor plus contained point",
+      "selected": false,
+      "storyUse": "test the stated footpath against present friction",
+      "visitorUse": "walkability check",
+      "risks": [
+        "clear width and crossings pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-khlong-peng",
+      "name": "ขอบสาธารณะใกล้คลองเป้ง",
+      "candidateClass": "connection_question",
+      "basket": "water",
+      "sourceIds": [
+        "tln-src-thaipbs-khlong"
+      ],
+      "lat": 13.740068,
+      "lon": 100.583048,
+      "coordinateSource": "dated reporting geography plus contained point",
+      "selected": false,
+      "storyUse": "turn a proposed connection into an honest field question",
+      "visitorUse": "exterior/check-only",
+      "risks": [
+        "route may not be open or safe"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-pier-edge",
+      "name": "แนวท่าซอยทองหล่อ",
+      "candidateClass": "pier_edge",
+      "basket": "return",
+      "sourceIds": [
+        "tln-src-marine-pier"
+      ],
+      "lat": 13.742103,
+      "lon": 100.58507,
+      "coordinateSource": "dated pier inventory plus contained reference point",
+      "selected": false,
+      "storyUse": "end with a live transport question, not a service promise",
+      "visitorUse": "same-day return check",
+      "risks": [
+        "service, fare, steps, and exact entrance pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-soi17",
+      "name": "ปากซอยทองหล่อ 17",
+      "candidateClass": "soi_threshold",
+      "basket": "orientation",
+      "sourceIds": [
+        "tln-src-commons-owner"
+      ],
+      "lat": 13.733965,
+      "lon": 100.583048,
+      "coordinateSource": "owner address relationship plus contained point",
+      "selected": false,
+      "storyUse": "mark mixed-use threshold",
+      "visitorUse": "orientation",
+      "risks": [
+        "crossing pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-food-livecheck",
+      "name": "จุดอาหารทองหล่อสำหรับตรวจสด",
+      "candidateClass": "merchant_live_check",
+      "basket": "food_and_economy",
+      "sourceIds": [
+        "tln-src-wongnai-list",
+        "tln-src-michelin-fuego"
+      ],
+      "lat": 13.735999,
+      "lon": 100.58507,
+      "coordinateSource": "venue discovery plus contained point",
+      "selected": false,
+      "storyUse": "keep food optional",
+      "visitorUse": "skip if unavailable",
+      "risks": [
+        "operations/ranking excluded"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-police-edge",
+      "name": "ขอบสาธารณะใกล้สถานีตำรวจทองหล่อ",
+      "candidateClass": "public_service_edge",
+      "basket": "civic_service",
+      "sourceIds": [
+        "tln-src-mapcarta-commons"
+      ],
+      "lat": 13.73593,
+      "lon": 100.58362,
+      "coordinateSource": "mapped vicinity point; exact institution source pending",
+      "selected": false,
+      "storyUse": "research civic/public-service layer",
+      "visitorUse": "orientation only",
+      "risks": [
+        "not public stop until official source clears"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-north-sidewalk",
+      "name": "แนวบาทวิถีช่วงเหนือ",
+      "candidateClass": "footpath_check",
+      "basket": "friction",
+      "sourceIds": [
+        "tln-src-bma-road"
+      ],
+      "lat": 13.740068,
+      "lon": 100.58507,
+      "coordinateSource": "official extent plus contained point",
+      "selected": false,
+      "storyUse": "measure rather than claim walkability",
+      "visitorUse": "field check",
+      "risks": [
+        "clear width/shade pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-canal-turn",
+      "name": "จุดกลับก่อนทางคลองที่ไม่ยืนยัน",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "tln-src-thaipbs-khlong"
+      ],
+      "lat": 13.742103,
+      "lon": 100.583048,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "avoid converting a proposal into a route",
+      "visitorUse": "turn back",
+      "risks": [
+        "access/safety pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-south-return",
+      "name": "จุดกลับช่วงซอย 10",
+      "candidateClass": "turnaround",
+      "basket": "return",
+      "sourceIds": [
+        "tln-src-bma-park"
+      ],
+      "lat": 13.733965,
+      "lon": 100.581025,
+      "coordinateSource": "contained reference point",
+      "selected": false,
+      "storyUse": "preserve short fallback",
+      "visitorUse": "return",
+      "risks": [
+        "not timed"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "tln-cand-pier-counter",
+      "name": "จุดตรวจท่าเรืออีกช่วงเวลา",
+      "candidateClass": "transport_countercheck",
+      "basket": "time",
+      "sourceIds": [
+        "tln-src-marine-pier"
+      ],
+      "lat": 13.742103,
+      "lon": 100.587093,
+      "coordinateSource": "contained pier-vicinity point",
+      "selected": false,
+      "storyUse": "separate dated inventory from current service",
+      "visitorUse": "research-only",
+      "risks": [
+        "edge and service pending"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/98065b89-db7e-44fd-b75c-cefa03132ce0/candidate-ledger.json"
+  }
+}

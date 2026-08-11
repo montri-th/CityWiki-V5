@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "1d671f78-108c-4bcb-9da8-a29a3117e931",
+  "claimProjectionPolicy": "all_publishable_claims",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass",
+      "evidence": "li-v1.1:1d671f78-108c-4bcb-9da8-a29a3117e931; exact reference bytes packaged; zero selected anchors"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "27 strict attempts; 31 result records; 19/19 source rows linked"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok and YouTube have explicit outcomes; OSM ring rows remain discovery-only."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "19 opened canonical source rows"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "16 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass",
+      "evidence": "13 candidates across 7 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "0 selected anchors; routes are withheld"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "5 public claims with source support"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "pass",
+      "evidence": "5 spines; 1 selected; 1 rejected"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "pass",
+      "evidence": "12 trials; 11 evidence-bound alternatives; 12 classes"
+    },
+    {
+      "checkId": "saturation",
+      "status": "pass",
+      "evidence": "Exact source openings and named-platform outcomes are represented at result level, while field access, owner answers and current conditions remain open."
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no image is displayed without exact rights, location, privacy and story-fit review."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "No PII or private threshold is exposed; work, worship, study and residence are not scenery."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "not_active, noindex, publicationAuthorized false; route, duration, CTA and hero withheld"
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 27,
+    "executedQueryAttempts": 27,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 19,
+    "independentOriginGroups": 16,
+    "candidates": 13,
+    "retainedSupportedCandidates": 8,
+    "baskets": 7,
+    "claims": 12,
+    "publishableClaims": 5,
+    "planningPrimitiveCount": 6,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 11,
+    "charmClasses": 12,
+    "selectedAnchors": 0,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "entity_resolution_pack",
+  "destinationReadinessAfterSignoff": "not_route_ready_until_field_and_live_checks",
+  "failedGateCodes": [
+    "INDEPENDENT_EXACT_READER_REVIEW_PENDING",
+    "END_TO_END_ACCESS_RETURN_PENDING",
+    "FINAL_MEDIA_SELECTION_PENDING"
+  ],
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 27,
+    "attemptedCount": 27,
+    "openedAttemptCount": 20,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 31,
+    "openedResultRecordCount": 31,
+    "linkedSourceCount": 19,
+    "sourceLedgerCount": 19,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 13,
+    "linkedClaimCount": 12,
+    "countReconciliationPassed": true
+  },
+  "saturationClaimed": false,
+  "reviewNotes": [
+    "Research gate authorizes an evidence-bound draft or pack, not activation or indexed publication.",
+    "Locale Insight geometry and POIs guide scope and search only; they do not establish administration, access, route or community consensus.",
+    "Every selected public claim is bound to an opened source; volatile conditions retain their dates and caps.",
+    "Route, duration, CTA and media remain withheld."
+  ]
+}

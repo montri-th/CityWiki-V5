@@ -1,0 +1,3021 @@
+{
+  "locale": {
+    "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+    "rank": 81,
+    "slug": "bang-pai-west",
+    "name": {
+      "th": "บางไผ่-ตะวันตก",
+      "en": "Bang Pai-West"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json",
+    "researchLog": "research-data/ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json",
+    "claimLedger": "research-data/ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "bpw-src-bma-admin",
+      "publisher": "สำนักงานเขตบางแค กรุงเทพมหานคร",
+      "title": "ประวัติความเป็นมาของสำนักงานเขตบางแค",
+      "url": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "แขวงบางไผ่ในรายชื่อ 4 แขวงของเขตบางแค",
+        "en": "Bang Phai as one of four Bang Khae khwaeng"
+      }
+    },
+    {
+      "id": "bpw-src-bma-school",
+      "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+      "title": "โรงเรียนบางไผ่",
+      "url": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "โรงเรียนและที่อยู่ที่ใช้ชื่อบางไผ่",
+        "en": "Bang Phai School and its Bang Waek Road address"
+      }
+    },
+    {
+      "id": "bpw-src-bma-health",
+      "publisher": "กรุงเทพมหานคร",
+      "title": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่",
+      "url": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "ศูนย์บริการสาขาบางไผ่และพื้นที่หมู่ 1–2 ที่หน่วยงานระบุ",
+        "en": "Bang Phai branch and Moo 1–2 catchment"
+      }
+    },
+    {
+      "id": "bpw-src-mrta",
+      "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+      "title": "สถานีคลองบางไผ่ PP01",
+      "url": "https://www.mrta.co.th/th/mrt-station/11077",
+      "sourceType": "grade_A__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "สถานีคลองบางไผ่ที่อยู่ในนนทบุรี",
+        "en": "Khlong Bang Phai station is in Nonthaburi"
+      }
+    },
+    {
+      "id": "bpw-src-phichit",
+      "publisher": "เทศบาลตำบลบางไผ่",
+      "title": "เทศบาลตำบลบางไผ่",
+      "url": "https://www.bangphai.go.th/board",
+      "sourceType": "grade_A__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "เทศบาลชื่อบางไผ่อีกแห่งในจังหวัดพิจิตร",
+        "en": "same-name municipality in Phichit"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "bpw-claim-admin",
+      "claimText": "สำนักงานเขตบางแคระบุบางไผ่เป็นหนึ่งในสี่แขวงของเขต แต่ไม่มีแขวงชื่อ “บางไผ่-ตะวันตก” ชื่อที่เติมทิศจึงยังต้องหาว่าใครใช้และแบ่งด้วยอะไร",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-bma-admin"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bpw-claim-school",
+      "claimText": "โรงเรียนบางไผ่มีที่อยู่บนถนนบางแวก แขวงบางไผ่ เขตบางแค ที่อยู่นี้บอกตำแหน่งโรงเรียนหนึ่งแห่ง ไม่ได้ทำให้พื้นที่รอบโรงเรียนเป็น “บางไผ่-ตะวันตก” และโรงเรียนไม่ใช่ทางผ่านหรือจุดถ่ายภาพ",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-bma-school"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bpw-claim-health",
+      "claimText": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่ระบุพื้นที่รับผิดชอบบางไผ่หมู่ 1–2 นี่เป็นขอบเขตบริการของหน่วยงานหนึ่ง ไม่ใช่ขอบเขตของแขวงทั้งแขวงหรือขอบพื้นที่ฝั่งตะวันตก",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-bma-health"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bpw-claim-nonthaburi",
+      "claimText": "สถานีคลองบางไผ่ PP01 ของรถไฟฟ้าสายสีม่วงอยู่ที่บางรักพัฒนา อำเภอบางบัวทอง จังหวัดนนทบุรี ไม่ใช่แขวงบางไผ่ เขตบางแค การค้นด้วยชื่อสั้นจึงอาจพาไปผิดจังหวัด",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-mrta"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bpw-claim-phichit",
+      "claimText": "ยังมีเทศบาลตำบลบางไผ่อยู่ที่อำเภอบางมูลนาก จังหวัดพิจิตรอีกแห่ง ชื่อ “บางไผ่” จึงต้องมาพร้อมเขต จังหวัด หรือชื่อสถาบันทุกครั้งที่ใช้เป็นจุดหมาย",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-phichit"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "bpw-claim-unresolved",
+      "claimText": "สำหรับพื้นที่กรุงเทพฯ ข้อมูลตรงระบุได้เพียงแขวงบางไผ่ สถาบันบางแห่ง และเขตบริการบางช่วง ส่วนคำว่า “ตะวันตก” ยังไม่บอกว่าแบ่งด้วยคลอง ถนน เขตบริการ หรือภาษาของคนในพื้นที่",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "bpw-src-bma-admin",
+        "bpw-src-bma-school",
+        "bpw-src-bma-health"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-bma-admin",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-bma-admin",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a1d60bff-12fb-4f3d-b2fa-003ed33a8302\nbpw-src-bma-admin\nhttps://webportal.bangkok.go.th/bangkhae/page/sub/29012/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95",
+          "raw": {
+            "sourceId": "bpw-src-bma-admin",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+            "title": "ประวัติความเป็นมาของสำนักงานเขตบางแค",
+            "publisher": "สำนักงานเขตบางแค กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district history and khwaeng list",
+            "evidenceLocator": "lines 354–356 list four khwaeng including Bang Phai",
+            "geographicScope": "Bang Khae district administrative grain",
+            "temporalScope": "live page reopened 2026-08-10",
+            "independenceGroup": "bma_bangkhae",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "khwaeng_identity_only"
+            ],
+            "supports": [
+              "Bang Phai as one of four Bang Khae khwaeng"
+            ],
+            "limitations": [
+              "does not name or define Bang Pai-West"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95",
+          "raw": {
+            "sourceId": "bpw-src-bma-admin",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+            "title": "ประวัติความเป็นมาของสำนักงานเขตบางแค",
+            "publisher": "สำนักงานเขตบางแค กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "official district history and khwaeng list",
+            "evidenceLocator": "lines 354–356 list four khwaeng including Bang Phai",
+            "geographicScope": "Bang Khae district administrative grain",
+            "temporalScope": "live page reopened 2026-08-10",
+            "independenceGroup": "bma_bangkhae",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "khwaeng_identity_only"
+            ],
+            "supports": [
+              "Bang Phai as one of four Bang Khae khwaeng"
+            ],
+            "limitations": [
+              "does not name or define Bang Pai-West"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a1d60bff-12fb-4f3d-b2fa-003ed33a8302.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95",
+          "raw": {
+            "id": "bpw-src-bma-admin",
+            "publisher": "สำนักงานเขตบางแค กรุงเทพมหานคร",
+            "title": "ประวัติความเป็นมาของสำนักงานเขตบางแค",
+            "url": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "แขวงบางไผ่ในรายชื่อ 4 แขวงของเขตบางแค",
+              "en": "Bang Phai as one of four Bang Khae khwaeng"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-bma-health",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-bma-health",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a1d60bff-12fb-4f3d-b2fa-003ed33a8302\nbpw-src-bma-health\nhttps://webportal.bangkok.go.th/healthcenter40/page/sub/8894/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9C%E0%B9%88"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9C%E0%B9%88",
+          "raw": {
+            "sourceId": "bpw-src-bma-health",
+            "canonicalUrl": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+            "title": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal health-branch identity, address and stated service catchment",
+            "evidenceLocator": "lines 127–180 identify Bang Phai branch and responsibility for Bang Phai Moo 1–2",
+            "geographicScope": "one health branch and a stated two-moo service catchment",
+            "temporalScope": "live page reopened 2026-08-10; population and patient details excluded",
+            "independenceGroup": "bma_health_bangphai",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_identity",
+              "service_catchment_only"
+            ],
+            "supports": [
+              "Bang Phai branch and Moo 1–2 catchment"
+            ],
+            "limitations": [
+              "not whole-khwaeng identity, west boundary, patient story or visitor access"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9C%E0%B9%88",
+          "raw": {
+            "sourceId": "bpw-src-bma-health",
+            "canonicalUrl": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+            "title": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่",
+            "publisher": "กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal health-branch identity, address and stated service catchment",
+            "evidenceLocator": "lines 127–180 identify Bang Phai branch and responsibility for Bang Phai Moo 1–2",
+            "geographicScope": "one health branch and a stated two-moo service catchment",
+            "temporalScope": "live page reopened 2026-08-10; population and patient details excluded",
+            "independenceGroup": "bma_health_bangphai",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "facility_identity",
+              "service_catchment_only"
+            ],
+            "supports": [
+              "Bang Phai branch and Moo 1–2 catchment"
+            ],
+            "limitations": [
+              "not whole-khwaeng identity, west boundary, patient story or visitor access"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a1d60bff-12fb-4f3d-b2fa-003ed33a8302.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9C%E0%B9%88",
+          "raw": {
+            "id": "bpw-src-bma-health",
+            "publisher": "กรุงเทพมหานคร",
+            "title": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่",
+            "url": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "ศูนย์บริการสาขาบางไผ่และพื้นที่หมู่ 1–2 ที่หน่วยงานระบุ",
+              "en": "Bang Phai branch and Moo 1–2 catchment"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-bma-school",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-bma-school",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a1d60bff-12fb-4f3d-b2fa-003ed33a8302\nbpw-src-bma-school\nhttps://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+          "raw": {
+            "sourceId": "bpw-src-bma-school",
+            "canonicalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+            "title": "โรงเรียนบางไผ่",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal school identity and address",
+            "evidenceLocator": "lines 6–14: Bang Waek Road, Bang Phai, Bang Khae; K1–P6 school",
+            "geographicScope": "one public school address",
+            "temporalScope": "live record reopened 2026-08-10; staff and contact details excluded",
+            "independenceGroup": "bma_education_bangphai",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "school_identity",
+              "public_address"
+            ],
+            "supports": [
+              "Bang Phai School and its Bang Waek Road address"
+            ],
+            "limitations": [
+              "not a visitor anchor, west boundary, route or permission to enter"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+          "raw": {
+            "sourceId": "bpw-src-bma-school",
+            "canonicalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+            "title": "โรงเรียนบางไผ่",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal school identity and address",
+            "evidenceLocator": "lines 6–14: Bang Waek Road, Bang Phai, Bang Khae; K1–P6 school",
+            "geographicScope": "one public school address",
+            "temporalScope": "live record reopened 2026-08-10; staff and contact details excluded",
+            "independenceGroup": "bma_education_bangphai",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "school_identity",
+              "public_address"
+            ],
+            "supports": [
+              "Bang Phai School and its Bang Waek Road address"
+            ],
+            "limitations": [
+              "not a visitor anchor, west boundary, route or permission to enter"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a1d60bff-12fb-4f3d-b2fa-003ed33a8302.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+          "raw": {
+            "id": "bpw-src-bma-school",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "title": "โรงเรียนบางไผ่",
+            "url": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "โรงเรียนและที่อยู่ที่ใช้ชื่อบางไผ่",
+              "en": "Bang Phai School and its Bang Waek Road address"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-commons-sign",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-commons-sign",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+          "raw": {
+            "sourceId": "bpw-src-commons-sign",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+            "title": "Bang Khae–Thawi Watthana boundary sign",
+            "publisher": "Wikimedia Commons contributor",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated user photograph and file metadata as a boundary-question counter-signal only",
+            "evidenceLocator": "file page shows a sign between Bang Phai/Bang Khae and Thawi Watthana near Bang Waek/Khlong Thawi Watthana",
+            "geographicScope": "one photographed boundary-sign setting of unresolved exact current relation",
+            "temporalScope": "dated user image reopened 2026-08-10; current sign and camera relation not revalidated",
+            "independenceGroup": "commons_bangkhae_thawiwatthana_file",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_counter_signal_only"
+            ],
+            "supports": [
+              "a dated photograph of a sign near the western edge"
+            ],
+            "limitations": [
+              "not current administrative proof, West-area identity, route or suitable hero"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/6",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+          "raw": {
+            "sourceId": "bpw-src-commons-sign",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+            "title": "Bang Khae–Thawi Watthana boundary sign",
+            "publisher": "Wikimedia Commons contributor",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated user photograph and file metadata as a boundary-question counter-signal only",
+            "evidenceLocator": "file page shows a sign between Bang Phai/Bang Khae and Thawi Watthana near Bang Waek/Khlong Thawi Watthana",
+            "geographicScope": "one photographed boundary-sign setting of unresolved exact current relation",
+            "temporalScope": "dated user image reopened 2026-08-10; current sign and camera relation not revalidated",
+            "independenceGroup": "commons_bangkhae_thawiwatthana_file",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_counter_signal_only"
+            ],
+            "supports": [
+              "a dated photograph of a sign near the western edge"
+            ],
+            "limitations": [
+              "not current administrative proof, West-area identity, route or suitable hero"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-mrta",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-mrta",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a1d60bff-12fb-4f3d-b2fa-003ed33a8302\nbpw-src-mrta\nhttps://www.mrta.co.th/th/mrt-station/11077"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-station/11077",
+          "raw": {
+            "sourceId": "bpw-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-station/11077",
+            "title": "สถานีคลองบางไผ่ PP01",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail operator station identity and jurisdiction",
+            "evidenceLocator": "station page places Khlong Bang Phai in Bang Rak Phatthana, Bang Bua Thong, Nonthaburi",
+            "geographicScope": "one rail station in Nonthaburi",
+            "temporalScope": "operator page reopened 2026-08-10; service details excluded",
+            "independenceGroup": "mrta_station_registry",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "jurisdiction_collision"
+            ],
+            "supports": [
+              "Khlong Bang Phai station is in Nonthaburi"
+            ],
+            "limitations": [
+              "wrong entity for Bang Phai khwaeng in Bangkok; no route transfer"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-station/11077",
+          "raw": {
+            "sourceId": "bpw-src-mrta",
+            "canonicalUrl": "https://www.mrta.co.th/th/mrt-station/11077",
+            "title": "สถานีคลองบางไผ่ PP01",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "channel": "operator_or_owner",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "rail operator station identity and jurisdiction",
+            "evidenceLocator": "station page places Khlong Bang Phai in Bang Rak Phatthana, Bang Bua Thong, Nonthaburi",
+            "geographicScope": "one rail station in Nonthaburi",
+            "temporalScope": "operator page reopened 2026-08-10; service details excluded",
+            "independenceGroup": "mrta_station_registry",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "station_identity",
+              "jurisdiction_collision"
+            ],
+            "supports": [
+              "Khlong Bang Phai station is in Nonthaburi"
+            ],
+            "limitations": [
+              "wrong entity for Bang Phai khwaeng in Bangkok; no route transfer"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a1d60bff-12fb-4f3d-b2fa-003ed33a8302.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.mrta.co.th/th/mrt-station/11077",
+          "raw": {
+            "id": "bpw-src-mrta",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "title": "สถานีคลองบางไผ่ PP01",
+            "url": "https://www.mrta.co.th/th/mrt-station/11077",
+            "sourceType": "grade_A__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "สถานีคลองบางไผ่ที่อยู่ในนนทบุรี",
+              "en": "Khlong Bang Phai station is in Nonthaburi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-phichit",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-phichit",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "a1d60bff-12fb-4f3d-b2fa-003ed33a8302\nbpw-src-phichit\nhttps://www.bangphai.go.th/board"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.bangphai.go.th/board",
+          "raw": {
+            "sourceId": "bpw-src-phichit",
+            "canonicalUrl": "https://www.bangphai.go.th/board",
+            "title": "เทศบาลตำบลบางไผ่",
+            "publisher": "เทศบาลตำบลบางไผ่",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "local-government identity and jurisdiction",
+            "evidenceLocator": "municipality page identifies Bang Phai Municipality in Bang Mun Nak, Phichit",
+            "geographicScope": "a separate Bang Phai in Phichit",
+            "temporalScope": "live page reopened 2026-08-10; personnel details excluded",
+            "independenceGroup": "bangphai_phichit_municipality",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "jurisdiction_collision_only"
+            ],
+            "supports": [
+              "same-name municipality in Phichit"
+            ],
+            "limitations": [
+              "wrong entity for Bangkok; no personal contact details retained"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.bangphai.go.th/board",
+          "raw": {
+            "sourceId": "bpw-src-phichit",
+            "canonicalUrl": "https://www.bangphai.go.th/board",
+            "title": "เทศบาลตำบลบางไผ่",
+            "publisher": "เทศบาลตำบลบางไผ่",
+            "channel": "official_web",
+            "grade": "A",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "local-government identity and jurisdiction",
+            "evidenceLocator": "municipality page identifies Bang Phai Municipality in Bang Mun Nak, Phichit",
+            "geographicScope": "a separate Bang Phai in Phichit",
+            "temporalScope": "live page reopened 2026-08-10; personnel details excluded",
+            "independenceGroup": "bangphai_phichit_municipality",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "jurisdiction_collision_only"
+            ],
+            "supports": [
+              "same-name municipality in Phichit"
+            ],
+            "limitations": [
+              "wrong entity for Bangkok; no personal contact details retained"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/a1d60bff-12fb-4f3d-b2fa-003ed33a8302.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://www.bangphai.go.th/board",
+          "raw": {
+            "id": "bpw-src-phichit",
+            "publisher": "เทศบาลตำบลบางไผ่",
+            "title": "เทศบาลตำบลบางไผ่",
+            "url": "https://www.bangphai.go.th/board",
+            "sourceType": "grade_A__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "เทศบาลชื่อบางไผ่อีกแห่งในจังหวัดพิจิตร",
+              "en": "same-name municipality in Phichit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302:id:bpw-src-sac-pdf",
+      "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+      "sourceId": "bpw-src-sac-pdf",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+          "raw": {
+            "sourceId": "bpw-src-sac-pdf",
+            "canonicalUrl": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+            "title": "เอกสารวิจัยบทที่ 5 ที่กล่าวถึงบางแคและบางไผ่",
+            "publisher": "ฐานข้อมูลงานวิจัย ศูนย์มานุษยวิทยาสิรินธร",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "older secondary administrative/agricultural context only",
+            "evidenceLocator": "chapter PDF contains historical Bang Khae/Bang Phai administrative and agricultural context",
+            "geographicScope": "older Bang Khae/Bang Phai context of unresolved relation to the supplied west label",
+            "temporalScope": "historical secondary material reopened 2026-08-10; no current persona or access inference",
+            "independenceGroup": "sac_research_302_ch5",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "historical_context_counter_signal"
+            ],
+            "supports": [
+              "older Bang Phai context for further source tracing"
+            ],
+            "limitations": [
+              "not current conditions, a West identity, resident consensus or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c14-specs.mjs#sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+          "raw": {
+            "sourceId": "bpw-src-sac-pdf",
+            "canonicalUrl": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+            "title": "เอกสารวิจัยบทที่ 5 ที่กล่าวถึงบางแคและบางไผ่",
+            "publisher": "ฐานข้อมูลงานวิจัย ศูนย์มานุษยวิทยาสิรินธร",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "older secondary administrative/agricultural context only",
+            "evidenceLocator": "chapter PDF contains historical Bang Khae/Bang Phai administrative and agricultural context",
+            "geographicScope": "older Bang Khae/Bang Phai context of unresolved relation to the supplied west label",
+            "temporalScope": "historical secondary material reopened 2026-08-10; no current persona or access inference",
+            "independenceGroup": "sac_research_302_ch5",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "historical_context_counter_signal"
+            ],
+            "supports": [
+              "older Bang Phai context for further source tracing"
+            ],
+            "limitations": [
+              "not current conditions, a West identity, resident consensus or route"
+            ],
+            "publishedDate": null,
+            "language": "th",
+            "sourceCategory": "research_counter_signal",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record \"บางไผ่-ตะวันตก Bang Pai-West\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-01",
+            "resultUrl": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+            "finalUrl": "https://webportal.bangkok.go.th/bangkhae/page/sub/29012/ประวัติความเป็นมาของสำนักงานเขต",
+            "disposition": "selected_source",
+            "sourceId": "bpw-src-bma-admin",
+            "candidateIds": [
+              "bang-pai-west-primitive-02",
+              "bang-pai-west-primitive-08",
+              "bang-pai-west-primitive-09",
+              "bang-pai-west-primitive-11",
+              "bang-pai-west-primitive-12"
+            ],
+            "claimIds": [
+              "bpw-claim-admin",
+              "bpw-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "bang-pai-west-primitive-02",
+              "bang-pai-west-primitive-08",
+              "bang-pai-west-primitive-09",
+              "bang-pai-west-primitive-11",
+              "bang-pai-west-primitive-12"
+            ],
+            "createdClaimIds": [
+              "bpw-claim-admin",
+              "bpw-claim-unresolved"
+            ],
+            "title": "ประวัติความเป็นมาของสำนักงานเขตบางแค",
+            "publisher": "สำนักงานเขตบางแค กรุงเทพมหานคร",
+            "evidenceLocator": "lines 354–356 list four khwaeng including Bang Phai",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 2 atomic claim row(s) and 5 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 5,
+        "newClaimCount": 2,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 5,
+            "newClaimCount": 2
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-02",
+            "resultUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+            "finalUrl": "https://saronline.bangkok.go.th/web/portal.htm?id=776&mode=searchschoolDetail",
+            "disposition": "selected_source",
+            "sourceId": "bpw-src-bma-school",
+            "candidateIds": [
+              "bang-pai-west-primitive-03",
+              "bang-pai-west-primitive-06",
+              "bang-pai-west-primitive-10"
+            ],
+            "claimIds": [
+              "bpw-claim-school"
+            ],
+            "createdCandidateIds": [
+              "bang-pai-west-primitive-03",
+              "bang-pai-west-primitive-06",
+              "bang-pai-west-primitive-10"
+            ],
+            "createdClaimIds": [
+              "bpw-claim-school"
+            ],
+            "title": "โรงเรียนบางไผ่",
+            "publisher": "สำนักการศึกษา กรุงเทพมหานคร",
+            "evidenceLocator": "lines 6–14: Bang Waek Road, Bang Phai, Bang Khae; K1–P6 school",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-03",
+            "resultUrl": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+            "finalUrl": "https://webportal.bangkok.go.th/healthcenter40/page/sub/8894/สาขา-บางไผ่",
+            "disposition": "selected_source",
+            "sourceId": "bpw-src-bma-health",
+            "candidateIds": [
+              "bang-pai-west-primitive-04",
+              "bang-pai-west-primitive-07"
+            ],
+            "claimIds": [
+              "bpw-claim-health"
+            ],
+            "createdCandidateIds": [
+              "bang-pai-west-primitive-04",
+              "bang-pai-west-primitive-07"
+            ],
+            "createdClaimIds": [
+              "bpw-claim-health"
+            ],
+            "title": "ศูนย์บริการสาธารณสุข 40 สาขาบางไผ่",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "lines 127–180 identify Bang Phai branch and responsibility for Bang Phai Moo 1–2",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 2 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 2,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 2,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://www.mrta.co.th/th/mrt-station/11077",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-04",
+            "resultUrl": "https://www.mrta.co.th/th/mrt-station/11077",
+            "finalUrl": "https://www.mrta.co.th/th/mrt-station/11077",
+            "disposition": "selected_source",
+            "sourceId": "bpw-src-mrta",
+            "candidateIds": [
+              "bang-pai-west-primitive-01"
+            ],
+            "claimIds": [
+              "bpw-claim-nonthaburi"
+            ],
+            "createdCandidateIds": [
+              "bang-pai-west-primitive-01"
+            ],
+            "createdClaimIds": [
+              "bpw-claim-nonthaburi"
+            ],
+            "title": "สถานีคลองบางไผ่ PP01",
+            "publisher": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย",
+            "evidenceLocator": "station page places Khlong Bang Phai in Bang Rak Phatthana, Bang Bua Thong, Nonthaburi",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://www.bangphai.go.th/board",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-05",
+            "resultUrl": "https://www.bangphai.go.th/board",
+            "finalUrl": "https://www.bangphai.go.th/board",
+            "disposition": "selected_source",
+            "sourceId": "bpw-src-phichit",
+            "candidateIds": [
+              "bang-pai-west-primitive-05"
+            ],
+            "claimIds": [
+              "bpw-claim-phichit"
+            ],
+            "createdCandidateIds": [
+              "bang-pai-west-primitive-05"
+            ],
+            "createdClaimIds": [
+              "bpw-claim-phichit"
+            ],
+            "title": "เทศบาลตำบลบางไผ่",
+            "publisher": "เทศบาลตำบลบางไผ่",
+            "evidenceLocator": "municipality page identifies Bang Phai Municipality in Bang Mun Nak, Phichit",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 1 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 1,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 1,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:go.th \"บางไผ่-ตะวันตก Bang Pai-West\" exact public entity",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page resolved the exact label at the intended grain.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บางไผ่-ตะวันตก Bang Pai-West\"",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further municipal origin added a distinct claim within its authority scope.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-27",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" official social recent reusable photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-29",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "คลองบางไผ่ ขุดลอก เขตบางแค 2569 policy tracker",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-gate-result-29-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?DEP=50400000&r=site%2Findexprojkpilist1_2569",
+            "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?DEP=50400000&r=site%2Findexprojkpilist1_2569",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The district tracker opened but yielded no exact Khlong Bang Phai match from which a bounded claim could be made.",
+            "receiptOrigin": "live_direct_open"
+          }
+        ],
+        "outcome": "No claim, route or condition was reconstructed from the dynamic district index.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/1/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-30",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Bang Phai purple line transit route",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-gate-result-30-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://www.mrta.co.th/en/news-release/19755",
+            "finalUrl": "https://www.mrta.co.th/en/news-release/19755",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The transit hub is Khlong Bang Phai in Nonthaburi and cannot define the Bangkok target or a route to it.",
+            "receiptOrigin": "live_direct_open"
+          }
+        ],
+        "outcome": "Retained only as a jurisdiction collision; no route or access claim created.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-source-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "academic_archive",
+        "query": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-06",
+            "resultUrl": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+            "finalUrl": "https://sac-research.sac.or.th/file_thb/302-ch5.pdf",
+            "disposition": "retained_counter_signal",
+            "sourceId": "bpw-src-sac-pdf",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "เอกสารวิจัยบทที่ 5 ที่กล่าวถึงบางแคและบางไผ่",
+            "publisher": "ฐานข้อมูลงานวิจัย ศูนย์มานุษยวิทยาสิรินธร",
+            "evidenceLocator": "chapter PDF contains historical Bang Khae/Bang Phai administrative and agricultural context",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened scholarly origin changed the entity or route decision.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" local webboard resident worker account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated account could be made to speak for residents or workers at the intended scale.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Thai National Library archive",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional readable catalogue or primary document expanded the retained historical scope.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Internet Archive historic page",
+        "channel": "community_web",
+        "platform": "Internet Archive",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No archived page with a stable owner, date and relevant place grain was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Google Street View latest",
+        "channel": "map_platform",
+        "platform": "Google Street View",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours, access or shared place character.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated post with sufficient place scope and consent context was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video suitable for a factual claim was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/11",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" current entrance crossing toilet seating return",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/12",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" current opening access official",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed current statement covered the intended area rather than one facility or event.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/3/attempts/13",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-28",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" commercial neighbourhood guide",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-pai-west-source-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "media_repository",
+        "query": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "bang-pai-west-source-result-07",
+            "resultUrl": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+            "finalUrl": "https://commons.wikimedia.org/wiki/File:Bang_Khae%E2%80%93Thawi_Watthana.jpg",
+            "disposition": "retained_counter_signal",
+            "sourceId": "bpw-src-commons-sign",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Bang Khae–Thawi Watthana boundary sign",
+            "publisher": "Wikimedia Commons contributor",
+            "evidenceLocator": "file page shows a sign between Bang Phai/Bang Khae and Thawi Watthana near Bang Waek/Khlong Thawi Watthana",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/a1d60bff-12fb-4f3d-b2fa-003ed33a8302/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "bang-pai-west-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "a1d60bff-12fb-4f3d-b2fa-003ed33a8302",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record \"บางไผ่-ตะวันตก Bang Pai-West\"",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Structured context was used only to expand search terms and test containment; it supplied no public-provenance civic, historical or behavioural claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "site:go.th \"บางไผ่-ตะวันตก Bang Pai-West\" exact public entity",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical official page resolved the exact label at the intended grain."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "site:bangkok.go.th OR site:webportal.bangkok.go.th \"บางไผ่-ตะวันตก Bang Pai-West\"",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further municipal origin added a distinct claim within its authority scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly governed page confirmed the intended entity together with current threshold, access and return."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" site:ac.th OR site:tci-thaijo.org OR site:doi.nrct.go.th",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional opened scholarly origin changed the entity or route decision."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form result survived place-grain, date and claim-cap review."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" ข่าว 2568 2569 ทางเข้า ทางเท้า",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained for a current entrance, continuous path or recurring-condition claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Google Maps current listing",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic surface did not yield a stable canonical record; hours, reviews, coordinates and routes were not reconstructed from snippets."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Google Street View latest",
+        "channel": "map_platform",
+        "platform": "Google Street View",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No capture with a verifiable date and end-to-end coverage was retained as current path evidence."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" OpenStreetMap exact place",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, entrance, route or accessibility assertion."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Apple Maps exact place",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into an entity, coordinate, entrance, route or operation claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Michelin",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact result suitable for an entity, quality or operation claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional canonical listing added a claim beyond any explicitly opened result recorded in this dossier."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for quality, hours, access or shared place character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "Page governance and currentness could not be validated through the login/dynamic surface; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Instagram recent",
+        "channel": "public_social_ugc",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated post with sufficient place scope and consent context was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video suitable for a factual claim was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No directly readable dated video with independently verifiable place and claim scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" public post X",
+        "channel": "public_social_ugc",
+        "platform": "X",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface yielded no stable post with sufficient authorship, date and place grain."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Pantip community account",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No readable first-person account with verifiable date, authorship and exact place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" local webboard resident worker account",
+        "channel": "community_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated account could be made to speak for residents or workers at the intended scale."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Thai National Library archive",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional readable catalogue or primary document expanded the retained historical scope."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Internet Archive historic page",
+        "channel": "community_web",
+        "platform": "Internet Archive",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No archived page with a stable owner, date and relevant place grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" current entrance crossing toilet seating return",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface, toilet, seating and return together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" current opening access official",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed current statement covered the intended area rather than one facility or event."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed rights, original-file health, pixels, capture date, camera coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/26",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" official social recent reusable photo",
+        "channel": "official_social",
+        "platform": "Facebook/Instagram",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "No governed post exposed reusable rights, original dimensions and a precise capture location."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/27",
+      "roundId": null,
+      "raw": {
+        "query": "\"บางไผ่-ตะวันตก Bang Pai-West\" commercial neighbourhood guide",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Commercial catchments and promotional personae were not accepted as community boundaries or resident voices."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/28",
+      "roundId": null,
+      "raw": {
+        "query": "คลองบางไผ่ ขุดลอก เขตบางแค 2569 policy tracker",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?DEP=50400000&r=site%2Findexprojkpilist1_2569",
+            "finalUrl": "https://policy.bangkok.go.th/tracking/frontend/web/index.php?DEP=50400000&r=site%2Findexprojkpilist1_2569",
+            "disposition": "rejected_unverifiable_claim",
+            "rejectionReason": "The district tracker opened but yielded no exact Khlong Bang Phai match from which a bounded claim could be made.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "No claim, route or condition was reconstructed from the dynamic district index."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c14-specs.mjs#attempts/29",
+      "roundId": null,
+      "raw": {
+        "query": "Bang Phai purple line transit route",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://www.mrta.co.th/en/news-release/19755",
+            "finalUrl": "https://www.mrta.co.th/en/news-release/19755",
+            "disposition": "rejected_wrong_entity",
+            "rejectionReason": "The transit hub is Khlong Bang Phai in Nonthaburi and cannot define the Bangkok target or a route to it.",
+            "candidateIds": [],
+            "claimIds": [],
+            "receiptOrigin": "live_direct_open",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Retained only as a jurisdiction collision; no route or access claim created."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "5ddd1186-4a1f-4fa9-bbc3-3dbcbfcb87d7",
+  "conflicts": [
+    {
+      "conflictId": "tpn-conflict-qualifier",
+      "topic": "north-qualified name",
+      "positions": [
+        {
+          "sourceIds": [
+            "tpn-src-sac",
+            "tpn-src-bma-education",
+            "tpn-src-chula",
+            "tpn-src-tat-2025"
+          ],
+          "statement": "sources use broad ตลาดพลู"
+        },
+        {
+          "sourceIds": [],
+          "statement": "supplied product label adds เหนือ"
+        }
+      ],
+      "resolution": "Keep the north label as an internal fieldwork hypothesis until residents/owner define it and anchors can be allocated.",
+      "status": "unresolved_requires_fieldwork"
+    },
+    {
+      "conflictId": "tpn-conflict-stations",
+      "topic": "station names versus neighborhood boundary",
+      "positions": [
+        {
+          "sourceIds": [
+            "tpn-src-srt"
+          ],
+          "statement": "SRT tool supplies railway-line context"
+        },
+        {
+          "sourceIds": [
+            "tpn-src-bts-guide"
+          ],
+          "statement": "BTS defines its own Talat Phlu station"
+        }
+      ],
+      "resolution": "Treat both as separate transport entities; neither defines the market or north cell.",
+      "status": "resolved_as_non_equivalence"
+    }
+  ]
+}

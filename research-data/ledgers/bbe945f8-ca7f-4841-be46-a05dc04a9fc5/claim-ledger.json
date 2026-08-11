@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bbe945f8-ca7f-4841-be46-a05dc04a9fc5",
+  "claims": [
+    {
+      "claimId": "sgh-claim-two-names",
+      "atomicClaim": "ทำเนียบผู้ให้บริการเขียนชื่อท่าว่า “Krung Thon Bridge (Sang Hee)” ทำให้ชื่อสะพานกรุงธนกับชื่อซังฮี้สัมพันธ์กันในหลักฐานผู้ให้บริการโดยตรง",
+      "publicWording": "ทำเนียบผู้ให้บริการเขียนชื่อท่าว่า “Krung Thon Bridge (Sang Hee)” ทำให้ชื่อสะพานกรุงธนกับชื่อซังฮี้เป็นชื่อคู่กันตามทำเนียบผู้ให้บริการ",
+      "claimType": "operator_naming",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sgh-src-operator-directory",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "pier directory row"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator pier-name row",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "name relationship only; no historical etymology or route",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sgh-claim-operator-directory",
+      "atomicClaim": "ทำเนียบเดียวกันยืนยันว่ามีท่าชื่อนี้ในเครือข่าย แต่ไม่ได้ระบุฝั่งขึ้นเรือ ทางข้าม ทางไร้ขั้น หรือฝั่งสำหรับกลับในแผนของผู้อ่าน",
+      "publicWording": "ทำเนียบเดียวกันบอกว่ามีท่าชื่อนี้ในเครือข่าย แต่ไม่ได้ระบุฝั่งขึ้นเรือ ทางข้าม ทางไร้ขั้น หรือฝั่งสำหรับกลับในแผนของผู้อ่าน",
+      "claimType": "pier_directory_with_access_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sgh-src-operator-directory",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "pier row and route icons"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator directory",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "network presence only; bank and path withheld",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/0/text",
+        "/body/supportedModules/story/chapters/0/body",
+        "/body/supportedModules/routeDraft/steps/0/text",
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sgh-claim-schedule-cap",
+      "atomicClaim": "หน้าตารางเรือระบุวันที่มีผล 24 มิถุนายน 2569 และแยกวันให้บริการของสายต่างกัน; ตารางระดับเครือข่ายนี้ยังไม่ยืนยันว่าทุกสายหรือทุกเที่ยวจอดซังฮี้ตามเวลาที่ผู้อ่านต้องการ",
+      "publicWording": "หน้าตารางเรือระบุวันที่มีผล 24 มิถุนายน 2569 และแยกวันให้บริการของสายต่างกัน; ตารางระดับเครือข่ายนี้ยังตอบไม่ได้ว่าทุกสายหรือทุกเที่ยวจอดซังฮี้ตามเวลาที่ผู้อ่านต้องการ",
+      "claimType": "dated_operator_schedule_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sgh-src-operator-schedule",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "effective date and service-day rows"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "operator network schedule",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated network service only; exact pier departure/return recheck",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sgh-claim-reopening-history",
+      "atomicClaim": "ประกาศของสำนักงานนโยบายและแผนการขนส่งและจราจรบันทึกว่าท่าด้านเหนือเปิดใช้อีกครั้งวันที่ 24 กุมภาพันธ์ 2565 หลังความเสียหาย; นี่เป็นประวัติความผันผวน ไม่ใช่ข่าวว่าท่ากำลังซ่อมวันนี้",
+      "publicWording": "ประกาศของสำนักงานนโยบายและแผนการขนส่งและจราจรบันทึกว่าท่าด้านเหนือเปิดใช้อีกครั้งวันที่ 24 กุมภาพันธ์ 2565 หลังความเสียหาย; นี่เป็นประวัติความผันผวน ไม่ใช่ข่าวว่าท่ากำลังซ่อมวันนี้",
+      "claimType": "dated_reopening_history",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sgh-src-otp-reopen",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated reopening notice"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "north-side pier in 2022",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "history only; current status withheld",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/3/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sgh-claim-survey",
+      "atomicClaim": "รายงานกรมเจ้าท่าปี 2566 มีแถวของท่าสะพานกรุงธนหรือซังฮี้ด้านใต้ แต่แถวนั้นมีผู้ตอบเพียง 2 ราย จึงใช้ตั้งคำถามได้และใช้แทนประสบการณ์ของผู้โดยสารทั้งหมดไม่ได้",
+      "publicWording": "รายงานกรมเจ้าท่าปี 2566 มีแถวของท่าสะพานกรุงธนหรือซังฮี้ด้านใต้ แต่แถวนั้นมีผู้ตอบเพียง 2 ราย จึงใช้ตั้งคำถามได้และใช้แทนประสบการณ์ของผู้โดยสารทั้งหมดไม่ได้",
+      "claimType": "survey_grain_disclosure",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "sgh-src-marine-survey",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "P30 south-side row with n=2"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "two respondents at one pier side",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "tiny-sample survey context only",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/2/text",
+        "/body/supportedModules/story/chapters/2/body",
+        "/body/supportedModules/routeDraft/steps/2/text",
+        "/body/supportedModules/noticingDraft/4/detail",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "sgh-claim-synthesis",
+      "atomicClaim": "หลักฐานทำให้ซังฮี้อ่านได้ในฐานะชื่อที่เชื่อมสะพานกับท่าเรือ แต่ยังไม่พอทำเส้นทาง เพราะฝั่งขึ้น ฝั่งกลับ ทางต่อ และการเข้าถึงแบบต่อเนื่องยังไม่ยืนยัน",
+      "publicWording": "ซังฮี้จึงอ่านได้ในฐานะชื่อที่เชื่อมสะพานกับท่าเรือ แต่ยังไม่พอทำเส้นทาง เพราะฝั่งขึ้น ฝั่งกลับ ทางต่อ และการเข้าถึงแบบต่อเนื่องยังตอบไม่ได้",
+      "claimType": "evidence_bound_river_threshold_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "sgh-src-operator-directory",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "named pier"
+        },
+        {
+          "sourceId": "sgh-src-operator-schedule",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "dated network schedule"
+        },
+        {
+          "sourceId": "sgh-src-otp-reopen",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "historical side-specific volatility"
+        },
+        {
+          "sourceId": "sgh-src-marine-survey",
+          "role": "context_only",
+          "directness": "indirect",
+          "locator": "south-side survey grain"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "named bridge-pier relationship",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "story synthesis; no route, accessibility or exact bank promise",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1/text",
+        "/body/supportedModules/story/chapters/1/body",
+        "/body/supportedModules/routeDraft/steps/1/text",
+        "/body/supportedModules/noticingDraft/5/detail",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

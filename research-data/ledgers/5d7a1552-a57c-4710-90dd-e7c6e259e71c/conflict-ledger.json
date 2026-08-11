@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "5d7a1552-a57c-4710-90dd-e7c6e259e71c",
+  "conflicts": [
+    {
+      "conflictId": "npr-conflict-grain",
+      "topic": "whole-road label versus district segment, point address and station node",
+      "positions": [
+        {
+          "sourceIds": [
+            "npr-src-cityplan",
+            "npr-src-sac"
+          ],
+          "statement": "The name belongs to a long road with a historical origin."
+        },
+        {
+          "sourceIds": [
+            "npr-src-huai"
+          ],
+          "statement": "A district page describes one particular segment and its address use."
+        },
+        {
+          "sourceIds": [
+            "npr-src-health2"
+          ],
+          "statement": "A Ratchathewi facility uses the same road name at one point address."
+        },
+        {
+          "sourceIds": [
+            "npr-src-mrta"
+          ],
+          "statement": "Phetchaburi BL21 is one station node at an intersection."
+        }
+      ],
+      "resolution": "Unresolved; require the intended segment and story owner before treating the supplied label as a locale.",
+      "status": "open"
+    }
+  ]
+}

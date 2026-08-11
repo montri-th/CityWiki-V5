@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "05a6ee3f-b59d-41f4-865f-261122e86a2d",
+  "conflicts": [
+    {
+      "conflictId": "silom-conflict-market-hours",
+      "dimension": "current market daypart",
+      "propositions": [
+        "BMA 2018 describes Lalai Sap at lunch.",
+        "TAT 2020 describes a weekday market.",
+        "No current operator page for the market was opened."
+      ],
+      "status": "resolved",
+      "resolution": "Publish only the dated pattern and require a current check.",
+      "rationale": "Two dated official descriptions corroborate past context, not today’s hours.",
+      "readerWording": "แหล่งปี 2561 และ 2563 ช่วยอธิบายตลาดวันทำงานในอดีต แต่ไม่ใช่ตารางวันนี้",
+      "fieldTask": "Verify market presence, days, aisle and vendor pattern on two current weekdays."
+    },
+    {
+      "conflictId": "silom-conflict-soi20-hours",
+      "dimension": "morning market status",
+      "propositions": [
+        "One 2025 reviewer describes a morning market.",
+        "Platform hours are not independent operator evidence."
+      ],
+      "status": "resolved",
+      "resolution": "Attribute the user signal and omit definitive hours.",
+      "rationale": "Single-user UGC cannot establish universal current operations.",
+      "readerWording": "ใช้สีลมซอย 20 เป็นจุดเลือกหลังตรวจสด ไม่ใช่คำรับประกันตลาดเช้า",
+      "fieldTask": "Open an owner/community source or field-check across several mornings."
+    }
+  ]
+}

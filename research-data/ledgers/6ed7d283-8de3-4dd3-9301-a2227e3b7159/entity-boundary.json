@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+  "locale": {
+    "rank": 14,
+    "slug": "itsarapab",
+    "preferredNameTh": "อิสรภาพ",
+    "preferredNameEn": "Itsarapab"
+  },
+  "entityResolution": {
+    "preferredNameTh": "อิสรภาพ",
+    "preferredNameEn": "Itsarapab",
+    "aliases": [
+      "อิสรภาพ BL32",
+      "Itsaraphap",
+      "Itsaraphap Road"
+    ],
+    "semanticFeature": "station-centred seam among active religious, civic and water-linked institutions within the supplied reference geometry",
+    "sameNameConfusions": [
+      "The road continues far beyond the selected station-centred story area.",
+      "Ban Mon/Wat Pradittharam is contextual spillover and cannot substitute for the in-area Wat Hong–Wat Ratch seam.",
+      "Station accessibility is not end-to-end accessibility."
+    ],
+    "status": "resolved_station_centred_story_with_route_and_worship_caps",
+    "evidenceSourceIds": [
+      "its-src-bem",
+      "its-src-mrta",
+      "its-src-wd-station",
+      "its-src-wd-wathong",
+      "its-src-wd-watratch",
+      "its-src-cicot-dilfallah"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+    "geometryPath": "../../boundaries/6ed7d283-8de3-4dd3-9301-a2227e3b7159.geojson",
+    "geometrySha256": "fd60f5e0bbd75ef3e89072a7d678705df426861a767fe68eb60f396066cc2e1b",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.472425,
+      13.729472,
+      100.489352,
+      13.746761
+    ],
+    "bboxWSEN": [
+      100.472425,
+      13.729472,
+      100.489352,
+      13.746761
+    ],
+    "centroid": {
+      "lon": 100.480642,
+      "lat": 13.738207,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The versioned reference geometry is used only to contain the station-centred story and test points; it has no administrative, legal, cadastral or consensus meaning.",
+    "The SAC Ban Mon point is explicit contextual spillover and not a selected anchor."
+  ]
+}

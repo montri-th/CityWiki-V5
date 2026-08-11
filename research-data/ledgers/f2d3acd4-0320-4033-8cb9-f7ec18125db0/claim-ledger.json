@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "f2d3acd4-0320-4033-8cb9-f7ec18125db0",
+  "claims": [
+    {
+      "claimId": "rce-claim-roads",
+      "atomicClaim": "ทำเนียบสำนักงานเขตดินแดงแยกถนนรัชดาภิเษก ประชาราษฎร์บำเพ็ญ และประชาสงเคราะห์เป็นคนละสายพร้อมช่วงรับผิดชอบ; เอกสารนี้ไม่ใช้ชื่อ “Ratchada-East” เป็นพื้นที่เดียว",
+      "publicWording": "ทำเนียบสำนักงานเขตดินแดงแยกถนนรัชดาภิเษก ประชาราษฎร์บำเพ็ญ และประชาสงเคราะห์เป็นคนละสายพร้อมช่วงรับผิดชอบ; เอกสารนี้ไม่ใช้ชื่อ “Ratchada-East” เป็นพื้นที่เดียว",
+      "claimType": "named_road_grain",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-dindaeng-roads",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 396–410"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named road segments",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no directional-area entity",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "rce-claim-district",
+      "atomicClaim": "สำนักงานเขตห้วยขวางบอกว่ารัชดาภิเษกเป็นถนนสายหลัก แนวเขต และแนวรถไฟฟ้าในบริบทระดับเขต; บริบทนี้กว้างกว่าชื่อ “Ratchada-East” และไม่บอกว่าคำว่า East เริ่มตรงไหน",
+      "publicWording": "สำนักงานเขตห้วยขวางบอกว่ารัชดาภิเษกเป็นถนนสายหลัก แนวเขต และแนวรถไฟฟ้าในบริบทระดับเขต; บริบทนี้กว้างกว่าชื่อ “Ratchada-East” และไม่บอกว่าคำว่า East เริ่มตรงไหน",
+      "claimType": "district_level_context",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-huaikhwang-info",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 458–500 and 665–670"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "district",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no product-label validation",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "rce-claim-station-sequence",
+      "atomicClaim": "หน้าการรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทยแยกสถานีรัชดาภิเษก สุทธิสาร ห้วยขวาง ศูนย์วัฒนธรรมแห่งประเทศไทย และพระราม 9 พร้อมทางออกต่างกัน จึงยังเลือกสถานีเดียวเป็นประตูของ “Ratchada-East” ไม่ได้",
+      "publicWording": "หน้าการรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทยแยกสถานีรัชดาภิเษก สุทธิสาร ห้วยขวาง ศูนย์วัฒนธรรมแห่งประเทศไทย และพระราม 9 พร้อมทางออกต่างกัน จึงยังเลือกสถานีเดียวเป็นประตูของ “Ratchada-East” ไม่ได้",
+      "claimType": "multiple_station_contexts",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-mrta-stations",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "lines 357–431"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "five distinct stations",
+      "freshnessStatus": "current_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no selected arrival",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "rce-claim-one-station-cap",
+      "atomicClaim": "หน้าผู้เดินรถของสถานีห้วยขวางยืนยันได้เพียงตัวตนของสถานีหนึ่งแห่ง; มันไม่อาจรับรองทางต่อเนื่องตลอดพื้นที่ยาวหรือแทนสถานีอื่นที่อาจเกี่ยวข้อง",
+      "publicWording": "หน้าผู้เดินรถของสถานีห้วยขวางบอกได้เพียงตัวตนของสถานีหนึ่งแห่ง; มันไม่อาจบอกทางต่อเนื่องตลอดพื้นที่ยาวหรือแทนสถานีอื่นที่อาจเกี่ยวข้อง",
+      "claimType": "station_specific_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-bem-huai-khwang",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station-specific page"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "single station",
+      "freshnessStatus": "current_page",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no continuous-area inference",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "rce-claim-two-districts",
+      "atomicClaim": "แผนสำนักงานเขตดินแดงปี 2569 กับข้อมูลสำนักงานเขตห้วยขวางพูดคนละขอบงานราชการที่แตะบริบทเดียวกัน; ชื่อทางการเหล่านี้ไม่ควรถูกกลืนเป็นย่านเดียวเพราะคำว่า “East”",
+      "publicWording": "แผนสำนักงานเขตดินแดงปี 2569 กับข้อมูลสำนักงานเขตห้วยขวางพูดคนละขอบงานราชการที่แตะบริบทเดียวกัน; ชื่อทางการเหล่านี้ไม่ควรถูกกลืนเป็นย่านเดียวเพราะคำว่า “East”",
+      "claimType": "administrative_context_collision",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-dindaeng-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district context"
+        },
+        {
+          "sourceId": "rce-src-huaikhwang-info",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district context"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two district contexts",
+      "freshnessStatus": "current_dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no merged visitor entity",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "rce-claim-resolution",
+      "atomicClaim": "หลักฐานที่เปิดอ่านยืนยันถนน สถานี และเขตหลายชุด แต่ยังไม่ยืนยันว่าคนในพื้นที่หรือผู้ดูแลใช้ชื่อ “Ratchada-East” หมายถึงแนวใด; จึงยังไม่ควรกำหนดจุดแวะ ทางเดิน เวลา หรือคำชวนไป",
+      "publicWording": "เอกสารเหล่านี้ระบุถนน สถานี และเขตหลายชุด แต่ยังตอบไม่ได้ว่าคนในพื้นที่หรือผู้ดูแลใช้ชื่อ “Ratchada-East” หมายถึงแนวใด; จึงยังไม่ควรกำหนดจุดแวะ ทางเดิน เวลา หรือคำชวนไป",
+      "claimType": "field_and_entity_gap_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "rce-src-dindaeng-roads",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named roads"
+        },
+        {
+          "sourceId": "rce-src-mrta-stations",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "station sequence"
+        },
+        {
+          "sourceId": "rce-src-huaikhwang-info",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district context"
+        }
+      ],
+      "independenceCount": 3,
+      "geographicGrain": "unresolved directional label",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "zero anchors, route, duration and CTA",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+  "locale": {
+    "rank": 59,
+    "slug": "luang-paeng-east",
+    "preferredNameTh": "หลวงแพ่ง-ตะวันออก",
+    "preferredNameEn": "Luang Paeng-East"
+  },
+  "entityResolution": {
+    "preferredNameTh": "หลวงแพ่ง-ตะวันออก",
+    "preferredNameEn": "Luang Paeng-East",
+    "aliases": [
+      "หลวงแพ่ง-ตะวันออก",
+      "ถนนหลวงแพ่ง",
+      "คลองหลวงแพ่ง",
+      "ตลาดเก่าหลวงแพ่ง",
+      "Luang Phaeng",
+      "Luang Paeng-East"
+    ],
+    "semanticFeature": "CityWiki eastern reference segment where Luang Phaeng Road, Khlong Prawet Burirom, Wat Ratchakosa, and the Bangkok-side edge of the old Luang Phaeng settlement meet the supplied polygon",
+    "sameNameConfusions": [
+      "“ตะวันออก” is a CityWiki segment label, not an official khwaeng or community name.",
+      "The old Luang Phaeng settlement extends across Bangkok and Chachoengsao; source coordinates and jurisdiction must remain visible."
+    ],
+    "status": "resolved_for_product_locale_with_public_scope_caveat",
+    "evidenceSourceIds": [
+      "lpe-src-bma-general",
+      "lpe-src-onep-community",
+      "lpe-src-sac-community"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6",
+    "geometryPath": "../../boundaries/f18b769a-d6e4-48f5-91b9-ffb5f7f2bdc6.geojson",
+    "geometrySha256": "110fe3c75ec81f7036e2965971b9ede822310004986da791df3b41ee7f4188cc",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.818415,
+      13.696864,
+      100.852145,
+      13.723847
+    ],
+    "bboxWSEN": [
+      100.818415,
+      13.696864,
+      100.852145,
+      13.723847
+    ],
+    "centroid": {
+      "lon": 100.837015,
+      "lat": 13.711433,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The product segment is not an official subdivision.",
+    "ONEP and SAC records describe broader and partly different geographies.",
+    "The eastern provincial edge requires explicit source geography beside every place claim."
+  ]
+}

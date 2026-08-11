@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 20,
+    "attemptedCount": 20,
+    "openedAttemptCount": 15,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 15,
+    "openedResultRecordCount": 15,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-rak-r1-01",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://learning.bangkok.go.th/location/loca_2373/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 4,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-learning; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://learning.bangkok.go.th/location/loca_2373/",
+              "finalUrl": "https://learning.bangkok.go.th/location/loca_2373/",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-learning",
+              "candidateIds": [
+                "brk-cand-1",
+                "brk-cand-2",
+                "brk-cand-3",
+                "brk-cand-4"
+              ],
+              "claimIds": [
+                "brk-claim-house-museum",
+                "brk-claim-hours-cap",
+                "brk-claim-synthesis"
+              ],
+              "title": "พิพิธภัณฑ์ชาวบางกอก",
+              "publisher": "Bangkok Learning City",
+              "evidenceLocator": "former residence donated as a museum; 273 Charoen Krung 43; Tuesday–Sunday 09:00–16:00",
+              "independenceGroup": "bma_learning_city",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 4,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-02",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://webportal.bangkok.go.th/bangrak/page/sub/2948",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-district; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2948",
+              "finalUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2948",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-district",
+              "candidateIds": [
+                "brk-cand-5"
+              ],
+              "claimIds": [
+                "brk-claim-district-history"
+              ],
+              "title": "พิพิธภัณฑ์ชาวบางกอก",
+              "publisher": "สำนักงานเขตบางรัก",
+              "evidenceLocator": "building and exhibit description; page updated 11 March 2018",
+              "independenceGroup": "bang_rak_district_portal",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-03",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/5.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-museum-study; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/5.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/5.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.pdf",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-museum-study",
+              "candidateIds": [
+                "brk-cand-6"
+              ],
+              "claimIds": [
+                "brk-claim-district-history"
+              ],
+              "title": "รายงานการศึกษาพิพิธภัณฑ์ในกรุงเทพมหานคร",
+              "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+              "evidenceLocator": "74-page report; museum-system typology and planning context",
+              "independenceGroup": "bma_city_planning_museum_study",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-04",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://library.tcdc.or.th/page/visit/bkk_contact",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-tcdc-postal; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://library.tcdc.or.th/page/visit/bkk_contact",
+              "finalUrl": "https://library.tcdc.or.th/page/visit/bkk_contact",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-tcdc-postal",
+              "candidateIds": [
+                "brk-cand-7"
+              ],
+              "claimIds": [
+                "brk-claim-postal-contrast",
+                "brk-claim-synthesis"
+              ],
+              "title": "TCDC Bangkok at the Grand Postal Building",
+              "publisher": "Thailand Creative & Design Center",
+              "evidenceLocator": "Grand Postal Building; Tuesday–Sunday 10:30–19:00",
+              "independenceGroup": "tcdc_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-05",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://creativecity.cea.or.th/th/district-projects/re-vendor-ck32",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-cea-vendor; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://creativecity.cea.or.th/th/district-projects/re-vendor-ck32",
+              "finalUrl": "https://creativecity.cea.or.th/th/district-projects/re-vendor-ck32",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-cea-vendor",
+              "candidateIds": [
+                "brk-cand-8",
+                "brk-cand-9"
+              ],
+              "claimIds": [
+                "brk-claim-vendor-programme",
+                "brk-claim-synthesis"
+              ],
+              "title": "Re-Vendor: CK32",
+              "publisher": "สำนักงานส่งเสริมเศรษฐกิจสร้างสรรค์",
+              "evidenceLocator": "published 9 August 2025; programme reports working with 17 vendors",
+              "independenceGroup": "cea_creative_district_programme",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-06",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://www.assumption-cathedral.com/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-cathedral; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.assumption-cathedral.com/",
+              "finalUrl": "https://www.assumption-cathedral.com/",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-cathedral",
+              "candidateIds": [
+                "brk-cand-10"
+              ],
+              "claimIds": [
+                "brk-claim-synthesis"
+              ],
+              "title": "Assumption Cathedral",
+              "publisher": "Assumption Cathedral",
+              "evidenceLocator": "2026 announcements and photography-permission link",
+              "independenceGroup": "assumption_cathedral_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-07",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r1-08",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"Bang Rak museum tourism study\" BMA City Planning",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Unreadable exact result rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-09-01",
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/6.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/354/%E0%B8%B7study/68/6.%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7.pdf",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Large exact PDF did not reopen; no tourism-system claim was reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "bang-rak-r2-01",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"Bangkokian Museum institutional record\" SAC museum database",
+          "channel": "community_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Older institutional lead rejected after canonical redirect.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-08-01",
+              "resultUrl": "https://museum.sac.or.th/MuseumDetail?MID=v2K%2FNWIm%2FkoyuwvSJEuJ4Q%3D%3D",
+              "finalUrl": "https://museum.sac.or.th/MuseumDetail?MID=v2K%2FNWIm%2FkoyuwvSJEuJ4Q%3D%3D",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "Canonical request redirected to an index instead of an inspectable museum record.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-rak-r3-01",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://www.lemon8-app.com/%40mellowwander/7370985324782174737?region=th",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "outcome": "Reopened brk-src-lemon8; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.lemon8-app.com/%40mellowwander/7370985324782174737?region=th",
+              "finalUrl": "https://www.lemon8-app.com/%40mellowwander/7370985324782174737?region=th",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-lemon8",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "พิพิธภัณฑ์ชาวบางกอกจากมุมผู้ใช้หนึ่งคน",
+              "publisher": "Lemon8 contributor",
+              "evidenceLocator": "20 May 2024 first-person museum account",
+              "independenceGroup": "lemon8_single_account_2024",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-02",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Map discovery could not govern the institution or route.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-01-01",
+              "resultUrl": "https://www.google.com/maps/search/?api=1&query=Bangkokian%20Museum",
+              "finalUrl": "https://www.google.com/maps/search/?api=1&query=Bangkokian%20Museum",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "Search/geocoding result was not retained as an authority for hours, entrance or path.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-03",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact discovery result rejected as unreadable governance support.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/attractions/bangkokian-museum",
+              "finalUrl": "https://www.wongnai.com/attractions/bangkokian-museum",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Dynamic result could not be audited result-level for current facts.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-04",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-05",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-06",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-07",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"บางรัก พิพิธภัณฑ์ชาวบางกอก Bang Rak Bangkokian Museum\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact readable result was retained for a claim.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r3-08",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"Bangkokian Museum visitor perception\" Lemon8",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "One dated first-person result retained only as a question-generating perception, not factual support.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-10-01",
+              "resultUrl": "https://www.lemon8-app.com/%40mellowwander/7370985324782174737?region=th",
+              "finalUrl": "https://www.lemon8-app.com/%40mellowwander/7370985324782174737?region=th",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-lemon8",
+              "candidateIds": [
+                "brk-cand-1"
+              ],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "bang-rak-r4_5-01",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office,_BKK.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-commons-prior; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office,_BKK.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office,_BKK.jpg",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-commons-prior",
+              "candidateIds": [
+                "brk-cand-11"
+              ],
+              "claimIds": [],
+              "title": "Bangkok General Post Office, BKK.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "exact 5167×2685 original visually revalidated; no recognisable people",
+              "independenceGroup": "wikimedia_commons_files",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r4_5-02",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "https://commons.wikimedia.org/wiki/File%3ABangkokian_Museum_%282026%29_01.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened brk-src-commons-museum; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ABangkokian_Museum_%282026%29_01.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ABangkokian_Museum_%282026%29_01.jpg",
+              "disposition": "selected_source",
+              "sourceId": "brk-src-commons-museum",
+              "candidateIds": [
+                "brk-cand-12"
+              ],
+              "claimIds": [],
+              "title": "Bangkokian Museum (2026) 01.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Medelam; 4 February 2026 17:03; 4000×2856; CC BY-SA 4.0; 13.728398,100.518151",
+              "independenceGroup": "wikimedia_commons_files",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "bang-rak-r4_5-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "bang-rak-r4_5-03",
+          "localeId": "184a78b7-c0ed-4f47-825a-7689219dc8b9",
+          "query": "\"Bangkok General Post Office BKK\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Prior hero fully revalidated and withheld.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "184a78b7-c0ed-4f47-825a-7689219dc8b9-receipt-11-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office,_BKK.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office,_BKK.jpg",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact original passed rights and privacy but depicts the wrong institution for the selected small-house story.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 20,
+    "executedQueryAttempts": 20,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 20,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 8,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no visit CTA",
+      "no landmark loop",
+      "prior postal hero withheld and replacement fully revalidated"
+    ],
+    "unresolvedGaps": [
+      "special closures and current house rules",
+      "interior steps and mobility support",
+      "rail/bus-to-door crossing and return",
+      "visitor capacity and quiet alternatives",
+      "current local/community voice"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "20 strict relational receipt rows and 15 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

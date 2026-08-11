@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9ec17d9a-fd08-4560-99fd-0821a13d20b2",
+  "locale": {
+    "rank": 2,
+    "slug": "bang-lam-poo",
+    "preferredNameTh": "บางลำพู",
+    "preferredNameEn": "Bang Lam Poo"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางลำพู",
+    "preferredNameEn": "Bang Lam Poo",
+    "aliases": [
+      "บางลำพู",
+      "Banglamphu",
+      "Bang Lamphu",
+      "Bang Lam Poo"
+    ],
+    "semanticFeature": "museum-fort-canal-community landscape within the supplied reference boundary, with inhabited and working areas treated as constraints rather than attractions",
+    "sameNameConfusions": [
+      "Banglamphu can mean a road/retail area, a museum/community constellation, or a wider historical quarter.",
+      "The supplied geometry is a reference boundary for story containment, not an administrative or community-consensus boundary."
+    ],
+    "status": "resolved_for_product_scope_with_public_boundary_caveat",
+    "evidenceSourceIds": [
+      "bang-src-museum-home",
+      "bang-src-community-seven",
+      "bang-src-tat-day"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:9ec17d9a-fd08-4560-99fd-0821a13d20b2",
+    "geometryPath": "../../boundaries/9ec17d9a-fd08-4560-99fd-0821a13d20b2.geojson",
+    "geometrySha256": "ded75b4a5912ee4ac0d3b7de866bf2bf7c2bee751a4a37b7b47bfa6356c73f3c",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.491538,
+      13.755684,
+      100.505886,
+      13.764812
+    ],
+    "bboxWSEN": [
+      100.491538,
+      13.755684,
+      100.505886,
+      13.764812
+    ],
+    "centroid": {
+      "lon": 100.498168,
+      "lat": 13.759807,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Geometry carries a cosmetic QA note but topology and exact checksum pass; no selected anchor may rely on a legal-boundary interpretation."
+  ]
+}

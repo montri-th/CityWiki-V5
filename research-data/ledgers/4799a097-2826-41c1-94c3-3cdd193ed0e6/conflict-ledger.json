@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "4799a097-2826-41c1-94c3-3cdd193ed0e6",
+  "conflicts": [
+    {
+      "conflictId": "somanas-conflict-name",
+      "topic": "Wat Somanas Wihan versus Wat Somanas Ratchaworawihan naming",
+      "positions": [
+        {
+          "sourceIds": [
+            "somanas-src-onab",
+            "somanas-src-sac-murals"
+          ],
+          "statement": "institutional records use Wat Somanas Wihan/short forms"
+        },
+        {
+          "sourceIds": [
+            "somanas-src-finearts-memory",
+            "somanas-src-commons"
+          ],
+          "statement": "other records use the royal-temple name"
+        }
+      ],
+      "resolution": "Keep the dataset’s preferred name and publish aliases for search; do not treat spelling variation as separate places.",
+      "status": "resolved_as_aliases"
+    },
+    {
+      "conflictId": "somanas-conflict-art-spectacle",
+      "topic": "art-historical description versus respectful presentation",
+      "positions": [
+        {
+          "sourceIds": [
+            "somanas-src-sac-murals"
+          ],
+          "statement": "database lists ten corpse-meditation types and interprets realism"
+        },
+        {
+          "sourceIds": [
+            "somanas-src-onab"
+          ],
+          "statement": "site is a working religious institution"
+        }
+      ],
+      "resolution": "Describe the meditation method and visual innovation without graphic enumeration in the reader story; worship and permission govern viewing.",
+      "status": "resolved_with_dignity_cap"
+    },
+    {
+      "conflictId": "somanas-conflict-access",
+      "topic": "known interior artwork versus current access/photography",
+      "positions": [
+        {
+          "sourceIds": [
+            "somanas-src-sac-murals",
+            "somanas-src-chula-viharn"
+          ],
+          "statement": "sources identify interior works and spaces"
+        }
+      ],
+      "resolution": "Use conditional route language and require current signs/ceremony/photography check; exterior-only fallback is complete.",
+      "status": "unresolved_live_access"
+    }
+  ]
+}

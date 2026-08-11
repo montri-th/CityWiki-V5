@@ -1,0 +1,390 @@
+{
+  "locale": {
+    "localeId": "a3984617-1191-4de0-b732-44cc41894887",
+    "rank": 89,
+    "slug": "rajavithi",
+    "name": {
+      "th": "ราชวิถี",
+      "en": "Rajavithi"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "rajavithi-primitive-01",
+      "name": "เมื่อหน้าเดียวมีเปอร์เซ็นต์ไม่ตรงกัน วันที่รายงานงานมีประโยชน์กว่าตัวเลขสวย ๆ",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_conflicting_metric",
+      "sourceIds": [
+        "rv-src-bma-skywalk"
+      ],
+      "claimIds": [
+        "rv-claim-project"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound conflicting_metric editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-02",
+      "name": "ราชวิถีเป็นหนึ่งในสี่ถนนที่มาบรรจบ ไม่ใช่ชื่อของทางแยกทั้งหมด",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_junction_precision",
+      "sourceIds": [
+        "rv-src-bma-monument"
+      ],
+      "claimIds": [
+        "rv-claim-junction"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound junction_precision editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-03",
+      "name": "เมื่อชื่อถนนกลายเป็นชื่อโรงพยาบาล คำว่า “คนในภาพ” ต้องเปลี่ยนเป็นเรื่องความยินยอม",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_privacy_turn",
+      "sourceIds": [
+        "rv-src-hospital-privacy"
+      ],
+      "claimIds": [
+        "rv-claim-hospital"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound privacy_turn editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-04",
+      "name": "เมษายนเป็นกำหนดเดิม กรกฎาคมเป็นรายงานงานใหม่กว่า—สองเดือนนี้ห้ามถูกบีบเป็นคำว่าเสร็จ",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_timeline_conflict",
+      "sourceIds": [
+        "rv-src-nation-2025",
+        "rv-src-bma-skywalk"
+      ],
+      "claimIds": [
+        "rv-claim-schedule-conflict"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound timeline_conflict editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-05",
+      "name": "การปิดถนนหนึ่งคืนบอกผลกระทบของวันนั้น ไม่ได้ปิดราชวิถีไว้ตลอดไป",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_dated_disruption",
+      "sourceIds": [
+        "rv-src-thairath-2025"
+      ],
+      "claimIds": [
+        "rv-claim-night-closure"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound dated_disruption editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-06",
+      "name": "คำบอกทางถึงคลินิกหนึ่งแห่งจบที่ประตูของคลินิก ไม่ได้จบคำถามของทั้งถนน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_facility_scope",
+      "sourceIds": [
+        "rv-src-mahidol-clinic"
+      ],
+      "claimIds": [
+        "rv-claim-facility-directions"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound facility_scope editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-07",
+      "name": "ช่วงอนุสาวรีย์ชัยฯ–ตึกชัยเป็นขอบเขตโครงการ ไม่ใช่คำตอบว่าราชวิถีเริ่มและจบตรงไหน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_project_boundary_cap",
+      "sourceIds": [
+        "rv-src-bma-skywalk",
+        "rv-src-bma-monument"
+      ],
+      "claimIds": [
+        "rv-claim-project",
+        "rv-claim-junction"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound project_boundary_cap editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-08",
+      "name": "ถ้าทางไปต้องผ่านงานก่อสร้าง ทางกลับต้องถูกตรวจพร้อมกัน ไม่ใช่เดาแยกครึ่งทาง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_return_logic",
+      "sourceIds": [
+        "rv-src-bma-skywalk",
+        "rv-src-mahidol-clinic"
+      ],
+      "claimIds": [
+        "rv-claim-project",
+        "rv-claim-facility-directions"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound return_logic editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-09",
+      "name": "แยกถนน ช่วงงาน ทางแยก และโรงพยาบาลก่อนถามว่าจะเล่าราชวิถีในขนาดใด",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_rv-spine-grains",
+      "sourceIds": [
+        "rv-src-bma-skywalk",
+        "rv-src-bma-monument",
+        "rv-src-hospital-privacy"
+      ],
+      "claimIds": [
+        "rv-claim-project",
+        "rv-claim-junction",
+        "rv-claim-hospital"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for rv-spine-grains; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-10",
+      "name": "วางกำหนดเมษายน 2569 ข้างรายงานงานเดือนกรกฎาคม แล้วไม่ประกาศสถานะที่หลักฐานยังขัดกัน",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_rv-spine-dates",
+      "sourceIds": [
+        "rv-src-nation-2025",
+        "rv-src-bma-skywalk"
+      ],
+      "claimIds": [
+        "rv-claim-schedule-conflict",
+        "rv-claim-project"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for rv-spine-dates; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-11",
+      "name": "เทียบคำบอกทางของคลินิกกับช่วงก่อสร้างเพื่อเห็นขอบเขตของคำว่าไปถึง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_rv-spine-directions",
+      "sourceIds": [
+        "rv-src-mahidol-clinic",
+        "rv-src-bma-skywalk"
+      ],
+      "claimIds": [
+        "rv-claim-facility-directions",
+        "rv-claim-project"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for rv-spine-directions; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "rajavithi-primitive-12",
+      "name": "Unresolved owner-and-grain decision boundary",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "decision_boundary",
+      "sourceIds": [
+        "rv-src-bma-skywalk",
+        "rv-src-bma-monument",
+        "rv-src-hospital-privacy",
+        "rv-src-nation-2025",
+        "rv-src-thairath-2025",
+        "rv-src-mahidol-clinic"
+      ],
+      "claimIds": [
+        "rv-claim-project",
+        "rv-claim-junction",
+        "rv-claim-hospital",
+        "rv-claim-schedule-conflict",
+        "rv-claim-night-closure",
+        "rv-claim-facility-directions"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Records the editorial decision that blocks route, duration and access promises.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/a3984617-1191-4de0-b732-44cc41894887/candidate-ledger.json"
+  }
+}

@@ -1,0 +1,1182 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 20,
+    "attemptedCount": 20,
+    "openedAttemptCount": 15,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 19,
+    "openedResultRecordCount": 19,
+    "linkedSourceCount": 9,
+    "sourceLedgerCount": 9,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klongtoei-market-r1-01",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://www.thaigov.go.th/th/news/165901",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-gov-lease; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.thaigov.go.th/th/news/165901",
+              "finalUrl": "https://www.thaigov.go.th/th/news/165901",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-gov-lease",
+              "candidateIds": [
+                "ktm-cand-1",
+                "ktm-cand-2"
+              ],
+              "claimIds": [
+                "ktm-claim-lease",
+                "ktm-claim-synthesis"
+              ],
+              "title": "ติดตามการบริหารพื้นที่ตลาดคลองเตยและแนวทางสัญญาเช่า",
+              "publisher": "รัฐบาลไทย",
+              "evidenceLocator": "3 July 2026 statement naming Khlong Toei Market (2551) Co., Ltd., approximately 10.18 rai, lease end 28 October 2028 and renewal consideration",
+              "independenceGroup": "thai_government_market_policy",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-02",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://www.bangkokbiznews.com/health/social/1099450",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-waste-worker; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.bangkokbiznews.com/health/social/1099450",
+              "finalUrl": "https://www.bangkokbiznews.com/health/social/1099450",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-waste-worker",
+              "candidateIds": [
+                "ktm-cand-3",
+                "ktm-cand-4"
+              ],
+              "claimIds": [
+                "ktm-claim-waste-work",
+                "ktm-claim-synthesis"
+              ],
+              "title": "เสียงจากคนด่านหน้าที่อยู่เบื้องหลังการเก็บขยะ",
+              "publisher": "กรุงเทพธุรกิจ",
+              "evidenceLocator": "worker describes produce waste from the market and food waste being taken for compost",
+              "independenceGroup": "bangkokbiznews_worker_interview",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-03",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://webportal.bangkok.go.th/khlongtoei/page/sub/93/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C/2/info/467302/%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%81%E0%B8%9C%E0%B8%87%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-1",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-district-cleanup; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/khlongtoei/page/sub/93/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C/2/info/467302/%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%81%E0%B8%9C%E0%B8%87%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-1",
+              "finalUrl": "https://webportal.bangkok.go.th/khlongtoei/page/sub/93/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C/2/info/467302/%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%81%E0%B8%9C%E0%B8%87%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2-1",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-district-cleanup",
+              "candidateIds": [
+                "ktm-cand-5"
+              ],
+              "claimIds": [
+                "ktm-claim-sidewalk-change"
+              ],
+              "title": "ทำความสะอาดทางเท้าหลังรื้อแผงค้า ตลาดคลองเตย 1",
+              "publisher": "สำนักงานเขตคลองเตย",
+              "evidenceLocator": "18 March 2025 title records cleanup after stall removal",
+              "independenceGroup": "khlong_toei_district_news",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-04",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://thestandard.co/klongtoey-market-sidewalks-cleanup/",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-standard-sidewalk; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://thestandard.co/klongtoey-market-sidewalks-cleanup/",
+              "finalUrl": "https://thestandard.co/klongtoey-market-sidewalks-cleanup/",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-standard-sidewalk",
+              "candidateIds": [
+                "ktm-cand-6",
+                "ktm-cand-7"
+              ],
+              "claimIds": [
+                "ktm-claim-sidewalk-change",
+                "ktm-claim-synthesis"
+              ],
+              "title": "จัดระเบียบทางเท้าตลาดคลองเตยและย้ายผู้ค้า",
+              "publisher": "THE STANDARD",
+              "evidenceLocator": "17 March 2025 report: 35 vendors, drainage and hygiene concerns, 120-day plan",
+              "independenceGroup": "the_standard_reporting",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-05",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://www.dit.go.th/th/market/fresh-market/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-dit-catalog; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.dit.go.th/th/market/fresh-market/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2/",
+              "finalUrl": "https://www.dit.go.th/th/market/fresh-market/%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87/%E0%B8%81%E0%B8%A3-%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3/%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%A2/",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-dit-catalog",
+              "candidateIds": [
+                "ktm-cand-10"
+              ],
+              "claimIds": [
+                "ktm-claim-catalog-conflict"
+              ],
+              "title": "ระเบียนตลาดคลองเตย",
+              "publisher": "กรมการค้าภายใน",
+              "evidenceLocator": "entry updated 31 August 2025 combines 24-hour text with zero size and a 2024 promotion/founding field",
+              "independenceGroup": "dit_market_catalog",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-06",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=24",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-bem; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=24",
+              "finalUrl": "https://metro.bemplc.co.th/Line-Maps?Line=1&Station=24",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-bem",
+              "candidateIds": [
+                "ktm-cand-11"
+              ],
+              "claimIds": [
+                "ktm-claim-synthesis"
+              ],
+              "title": "สถานีคลองเตย BL24",
+              "publisher": "BEM",
+              "evidenceLocator": "BL24 exits 1–2 and listed lifts/ramps",
+              "independenceGroup": "bem_blue_line_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-07",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r1-08",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"Khlong Toei 2026 enforcement\" RYT9",
+          "channel": "news",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact result rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-10-01",
+              "resultUrl": "https://www.ryt9.com/s/prg/12789250",
+              "finalUrl": "https://www.ryt9.com/s/prg/12789250",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Syndicated exact page was unreadable; complaint allegations and current enforcement were excluded.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klongtoei-market-r3-01",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://www.reddit.com/r/Bangkok/comments/1unqz3f/i_love_khlong_toei_market/",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-reddit-ingredients; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.reddit.com/r/Bangkok/comments/1unqz3f/i_love_khlong_toei_market/",
+              "finalUrl": "https://www.reddit.com/r/Bangkok/comments/1unqz3f/i_love_khlong_toei_market/",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-reddit-ingredients",
+              "candidateIds": [
+                "ktm-cand-8"
+              ],
+              "claimIds": [
+                "ktm-claim-ugc-work",
+                "ktm-claim-synthesis"
+              ],
+              "title": "I love Khlong Toei Market",
+              "publisher": "Reddit contributor",
+              "evidenceLocator": "July/August 2026 post about buying cooking ingredients and observing seasonality in a working market",
+              "independenceGroup": "reddit_single_account_2026",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r3-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-02",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://www.lemon8-app.com/%40poyrkc/7532158353155113480?region=th",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-lemon8-work; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.lemon8-app.com/%40poyrkc/7532158353155113480?region=th",
+              "finalUrl": "https://www.lemon8-app.com/%40poyrkc/7532158353155113480?region=th",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-lemon8-work",
+              "candidateIds": [
+                "ktm-cand-9"
+              ],
+              "claimIds": [
+                "ktm-claim-ugc-work"
+              ],
+              "title": "ตลาดคลองเตยจากมุมผู้ใช้หนึ่งคน",
+              "publisher": "Lemon8 contributor",
+              "evidenceLocator": "28 July 2025 post mentions carts, narrow working passages and photography advice",
+              "independenceGroup": "lemon8_single_account_2025",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r3-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-03",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable exact result could govern entrance, hours or last-mile path.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-04",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact place and review results reopened or recorded, then rejected as governance/currentness support.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/places/klong-toey-market",
+              "finalUrl": "https://www.wongnai.com/places/klong-toey-market",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "Place page retained as discovery only; current hours, ranking and entrance not governed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-02-02",
+              "resultUrl": "https://www.wongnai.com/reviews/3f64a39f19e140a9a4baaf8995a62a54",
+              "finalUrl": "https://www.wongnai.com/reviews/3f64a39f19e140a9a4baaf8995a62a54",
+              "disposition": "rejected_stale_or_undated",
+              "rejectionReason": "Older first-person carts and narrow-lane observations cannot govern current universal conditions.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-05",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-06",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-07",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-08",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"ตลาดคลองเตย Khlong Toei Market\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 4,
+          "openedCount": 4,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Four exact results were recorded and rejected after fetch failure.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-07-01",
+              "resultUrl": "https://www.youtube.com/shorts/gk72euswAOE",
+              "finalUrl": "https://www.youtube.com/shorts/gk72euswAOE",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact page did not reopen readably; no video claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-07-02",
+              "resultUrl": "https://www.youtube.com/watch?v=YBGQgSFH4rI",
+              "finalUrl": "https://www.youtube.com/watch?v=YBGQgSFH4rI",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact page did not reopen readably; no video claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-07-03",
+              "resultUrl": "https://www.youtube.com/watch?v=zsmwwmIEJr0",
+              "finalUrl": "https://www.youtube.com/watch?v=zsmwwmIEJr0",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact page did not reopen readably; no video claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-07-04",
+              "resultUrl": "https://www.youtube.com/watch?v=cmOHo2hwCuk",
+              "finalUrl": "https://www.youtube.com/watch?v=cmOHo2hwCuk",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact page did not reopen readably; no video claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 4,
+              "openedCount": 4,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-09",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"Khlong Toei orientation discussion\" Reddit",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact rejected result retained.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-08-01",
+              "resultUrl": "https://www.reddit.com/r/Thailand/comments/1lc6kcp",
+              "finalUrl": "https://www.reddit.com/r/Thailand/comments/1lc6kcp",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact thread did not reopen reliably; map/orientation claims excluded.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r3-10",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"Khlong Toei traveller reviews\" Tripadvisor",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No review claim promoted.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-09-01",
+              "resultUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d2588000-Reviews-Khlong_Toei_Market-Bangkok.html",
+              "finalUrl": "https://www.tripadvisor.com/Attraction_Review-g293916-d2588000-Reviews-Khlong_Toei_Market-Bangkok.html",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact review stream was not readable enough for author/date/result-level support.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "klongtoei-market-r4_5-01",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "https://commons.wikimedia.org/wiki/File%3AKlong_Toey_Market_Bangkok.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened ktm-src-commons-old; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKlong_Toey_Market_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKlong_Toey_Market_Bangkok.jpg",
+              "disposition": "selected_source",
+              "sourceId": "ktm-src-commons-old",
+              "candidateIds": [
+                "ktm-cand-12"
+              ],
+              "claimIds": [],
+              "title": "Klong Toey Market Bangkok.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Kounosu; 7 April 2007; 1600×960; CC BY-SA 3.0; 13.718363,100.560608",
+              "independenceGroup": "wikimedia_commons_file",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "klongtoei-market-r4_5-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "klongtoei-market-r4_5-02",
+          "localeId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5",
+          "query": "\"Klong Toey Market Bangkok\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Prior hero fully revalidated and withheld.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "d553ab57-abc8-4b95-a7a1-8b66e60253d5-receipt-11-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3AKlong_Toey_Market_Bangkok.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3AKlong_Toey_Market_Bangkok.jpg",
+              "disposition": "rejected_rights_or_privacy",
+              "rejectionReason": "Exact page and exact original reopened; recognisable workers/customers and a child, 2007 currentness and weak story fit fail hero gates.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 20,
+    "executedQueryAttempts": 20,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 20,
+    "openedCanonicalSources": 9,
+    "independentOriginGroups": 9,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 9,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no visit CTA",
+      "no superlative",
+      "no universal freshness or cleanliness",
+      "prior hero withheld"
+    ],
+    "unresolvedGaps": [
+      "current operator hours and entrances",
+      "station-to-market crossing and return",
+      "current cart and wet-surface conditions",
+      "toilets and rest points",
+      "permission-aware current media"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "20 strict relational receipt rows and 19 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

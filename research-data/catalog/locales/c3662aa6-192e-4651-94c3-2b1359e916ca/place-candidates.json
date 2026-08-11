@@ -1,0 +1,410 @@
+{
+  "locale": {
+    "localeId": "c3662aa6-192e-4651-94c3-2b1359e916ca",
+    "rank": 88,
+    "slug": "tobacco",
+    "name": {
+      "th": "ยาสูบ",
+      "en": "Tobacco"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "tob-cand-forest",
+      "name": "สวนป่าเบญจกิติ",
+      "candidateClass": "resolved_public_park_not_resolved_cell",
+      "basket": "current_public_use",
+      "sourceIds": [
+        "tob-src-greener",
+        "tob-src-hep",
+        "tob-src-jars"
+      ],
+      "coordinates": {
+        "lat": 13.73012,
+        "lon": 100.55482,
+        "source": "municipal park identity and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "current-use comparator only",
+      "visitorUse": "not a selected anchor until exact cell semantics are resolved",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 273,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-wetland",
+      "name": "ระบบพื้นที่ชุ่มน้ำตามงานออกแบบ",
+      "candidateClass": "design_strategy_layer",
+      "basket": "water_design",
+      "sourceIds": [
+        "tob-src-hep",
+        "tob-src-jars"
+      ],
+      "coordinates": {
+        "lat": 13.72974,
+        "lon": 100.55418,
+        "source": "project design geography and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "design intent with performance caveat",
+      "visitorUse": "research layer only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 199.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-factory-memory",
+      "name": "ชั้นความทรงจำโรงงานยาสูบเดิม",
+      "candidateClass": "former_industrial_land_layer",
+      "basket": "industrial_history",
+      "sourceIds": [
+        "tob-src-toat-history",
+        "tob-src-bma-publicspace",
+        "tob-src-hep"
+      ],
+      "coordinates": {
+        "lat": 13.72901,
+        "lon": 100.55593,
+        "source": "owner history and reference search point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity-resolution comparison",
+      "visitorUse": "not a route or parcel claim",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 378.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-hospital",
+      "name": "โรงพยาบาลสวนเบญจกิติ",
+      "candidateClass": "active_care_institution",
+      "basket": "continuing_institution",
+      "sourceIds": [
+        "tob-src-toat-hospital"
+      ],
+      "coordinates": {
+        "lat": 13.72511,
+        "lon": 100.55732,
+        "source": "TOAT Rama IV address context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove that the former-site story is not simply “all park now”",
+      "visitorUse": "not a visitor stop; patient privacy and care access have priority",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 5.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-old-roads",
+      "name": "แนวถนนโรงงานเดิมตามงานออกแบบ",
+      "candidateClass": "industrial_reuse_layer",
+      "basket": "industrial_history",
+      "sourceIds": [
+        "tob-src-jars",
+        "tob-src-bma-publicspace"
+      ],
+      "coordinates": {
+        "lat": 13.72854,
+        "lon": 100.55493,
+        "source": "academic design figures and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "research how industrial structure was reused",
+      "visitorUse": "no route until exact product semantics and current access are checked",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 265.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-commons-view",
+      "name": "จุดถ่ายภาพ Commons พ.ศ. 2564",
+      "candidateClass": "dated_media_point",
+      "basket": "media",
+      "sourceIds": [
+        "tob-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.729985,
+        "lon": 100.553727,
+        "source": "exact camera metadata on Commons file page",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "rights/location evidence only",
+      "visitorUse": "not a recommended viewpoint",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 154,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "tob-cand-park-hours",
+      "name": "ชั้นข้อมูลเวลาสวนปัจจุบัน",
+      "candidateClass": "volatile_operation_layer",
+      "basket": "operations",
+      "sourceIds": [
+        "tob-src-greener"
+      ],
+      "coordinates": {
+        "lat": 13.73012,
+        "lon": 100.55482,
+        "source": "operator page anchored to park entity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that current public use is one layer, not the label definition",
+      "visitorUse": "live-check only",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:c3662aa6-192e-4651-94c3-2b1359e916ca",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 273,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "candidateId": "tob-cand-forest",
+      "name": "สวนป่าเบญจกิติ",
+      "candidateClass": "resolved_public_park_not_resolved_cell",
+      "basket": "current_public_use",
+      "sourceIds": [
+        "tob-src-greener",
+        "tob-src-hep",
+        "tob-src-jars"
+      ],
+      "coordinates": {
+        "lat": 13.73012,
+        "lon": 100.55482,
+        "source": "municipal park identity and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "current-use comparator only",
+      "visitorUse": "not a selected anchor until exact cell semantics are resolved",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-wetland",
+      "name": "ระบบพื้นที่ชุ่มน้ำตามงานออกแบบ",
+      "candidateClass": "design_strategy_layer",
+      "basket": "water_design",
+      "sourceIds": [
+        "tob-src-hep",
+        "tob-src-jars"
+      ],
+      "coordinates": {
+        "lat": 13.72974,
+        "lon": 100.55418,
+        "source": "project design geography and map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "design intent with performance caveat",
+      "visitorUse": "research layer only",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-factory-memory",
+      "name": "ชั้นความทรงจำโรงงานยาสูบเดิม",
+      "candidateClass": "former_industrial_land_layer",
+      "basket": "industrial_history",
+      "sourceIds": [
+        "tob-src-toat-history",
+        "tob-src-bma-publicspace",
+        "tob-src-hep"
+      ],
+      "coordinates": {
+        "lat": 13.72901,
+        "lon": 100.55593,
+        "source": "owner history and reference search point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "entity-resolution comparison",
+      "visitorUse": "not a route or parcel claim",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-hospital",
+      "name": "โรงพยาบาลสวนเบญจกิติ",
+      "candidateClass": "active_care_institution",
+      "basket": "continuing_institution",
+      "sourceIds": [
+        "tob-src-toat-hospital"
+      ],
+      "coordinates": {
+        "lat": 13.72511,
+        "lon": 100.55732,
+        "source": "TOAT Rama IV address context and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "prove that the former-site story is not simply “all park now”",
+      "visitorUse": "not a visitor stop; patient privacy and care access have priority",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-old-roads",
+      "name": "แนวถนนโรงงานเดิมตามงานออกแบบ",
+      "candidateClass": "industrial_reuse_layer",
+      "basket": "industrial_history",
+      "sourceIds": [
+        "tob-src-jars",
+        "tob-src-bma-publicspace"
+      ],
+      "coordinates": {
+        "lat": 13.72854,
+        "lon": 100.55493,
+        "source": "academic design figures and exact-place map cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "research how industrial structure was reused",
+      "visitorUse": "no route until exact product semantics and current access are checked",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-commons-view",
+      "name": "จุดถ่ายภาพ Commons พ.ศ. 2564",
+      "candidateClass": "dated_media_point",
+      "basket": "media",
+      "sourceIds": [
+        "tob-src-commons"
+      ],
+      "coordinates": {
+        "lat": 13.729985,
+        "lon": 100.553727,
+        "source": "exact camera metadata on Commons file page",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "rights/location evidence only",
+      "visitorUse": "not a recommended viewpoint",
+      "risks": [],
+      "spilloverAllowed": false
+    },
+    {
+      "candidateId": "tob-cand-park-hours",
+      "name": "ชั้นข้อมูลเวลาสวนปัจจุบัน",
+      "candidateClass": "volatile_operation_layer",
+      "basket": "operations",
+      "sourceIds": [
+        "tob-src-greener"
+      ],
+      "coordinates": {
+        "lat": 13.73012,
+        "lon": 100.55482,
+        "source": "operator page anchored to park entity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "show that current public use is one layer, not the label definition",
+      "visitorUse": "live-check only",
+      "risks": [],
+      "spilloverAllowed": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/c3662aa6-192e-4651-94c3-2b1359e916ca/candidate-ledger.json"
+  }
+}

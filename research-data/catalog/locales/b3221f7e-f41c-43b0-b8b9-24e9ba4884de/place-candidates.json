@@ -1,0 +1,646 @@
+{
+  "locale": {
+    "localeId": "b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+    "rank": 18,
+    "slug": "samyot",
+    "name": {
+      "th": "สามยอด",
+      "en": "Sam Yot"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "sam-cand-station",
+      "name": "สถานีสามยอด",
+      "candidateClass": "public_transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "sam-src-bem-station",
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.7470886,
+        "lon": 100.501895,
+        "source": "BEM station location plus OSM point cross-check fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 97.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start by reading an intentionally designed facade as present infrastructure",
+      "visitorUse": "choose exit for the planned loop",
+      "risks": [
+        "lift status and street continuation unverified"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-exit2",
+      "name": "ขอบทางออก 2 ถนนเจริญกรุง",
+      "candidateClass": "station_access_edge",
+      "basket": "access",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.74692,
+        "lon": 100.50172,
+        "source": "BEM exit direction with boundary-relative point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 116.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "test the difference between station feature and street continuity",
+      "visitorUse": "use lift or ramp only after live check",
+      "risks": [
+        "exact crossing and surface unverified"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-oldsiam",
+      "name": "ดิ โอลด์ สยาม พลาซ่า",
+      "candidateClass": "working_commercial_institution",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "sam-src-oldsiam",
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.7459799,
+        "lon": 100.5000657,
+        "source": "owner page plus OSM place centroid fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 109.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read a current commercial institution without turning tenant mix into permanence",
+      "visitorUse": "optional indoor pause when operator confirms",
+      "risks": [
+        "operations and private thresholds vary"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-chalermkrung",
+      "name": "ขอบศาลาเฉลิมกรุง",
+      "candidateClass": "cultural_institution_edge",
+      "basket": "culture",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.7468338,
+        "lon": 100.5000864,
+        "source": "BEM named exit destination plus OSM point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 39.3,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "removed from route because the declared BEM source does not name it",
+      "visitorUse": "none until directly sourced",
+      "risks": [
+        "unsupported named anchor; not public"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-park",
+      "name": "สวนรมณีนาถ",
+      "candidateClass": "public_park_reuse",
+      "basket": "civic_memory",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-corrections",
+        "sam-src-bma-greener-park"
+      ],
+      "coordinates": {
+        "lat": 13.7476489,
+        "lon": 100.5032735,
+        "source": "BMA park record plus OSM park-edge point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 26,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate retained structures, present park use and moved museum",
+      "visitorUse": "end in a public green space under city rules",
+      "risks": [
+        "same-day closure and archaeology-zone restrictions"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-exit1",
+      "name": "ขอบทางออก 1 ถนนมหาไชย",
+      "candidateClass": "station_exit",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.74725,
+        "lon": 100.50217,
+        "source": "BEM exit-direction point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 78.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "alternative for park-first route",
+      "visitorUse": "choose only after crossing review",
+      "risks": []
+    },
+    {
+      "candidateId": "sam-cand-exit3",
+      "name": "ขอบทางออก 3 ถนนอุณากรรณ",
+      "candidateClass": "station_exit",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.74674,
+        "lon": 100.50142,
+        "source": "BEM exit-direction point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 137.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "alternative for Old Siam-first route",
+      "visitorUse": "choose only after crossing review",
+      "risks": []
+    },
+    {
+      "candidateId": "sam-cand-mega",
+      "name": "เมก้า พลาซ่า",
+      "candidateClass": "working_commercial_institution",
+      "basket": "commerce",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.7454183,
+        "lon": 100.5023764,
+        "source": "BEM named destination context plus OSM centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 107.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain another active commercial use without listicle expansion",
+      "visitorUse": "optional only",
+      "risks": []
+    },
+    {
+      "candidateId": "sam-cand-park-gate",
+      "name": "ลานหน้าประตูคุกเก่าในสวนรมณีนาถ",
+      "candidateClass": "park_threshold",
+      "basket": "threshold",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-bma-greener-park"
+      ],
+      "coordinates": {
+        "lat": 13.7473,
+        "lon": 100.50302,
+        "source": "BMA exact named park feature plus park-edge point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 65.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "let one surviving gate-facing forecourt carry the old-prison trace",
+      "visitorUse": "observe from the park area allowed that day",
+      "risks": [
+        "exact open area and event use require same-day check"
+      ]
+    },
+    {
+      "candidateId": "sam-cand-former-building",
+      "name": "แนวอาคารเรือนจำเดิม",
+      "candidateClass": "retained_civic_structure",
+      "basket": "architecture",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-corrections"
+      ],
+      "coordinates": {
+        "lat": 13.74778,
+        "lon": 100.50352,
+        "source": "BMA park context point only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "edge",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 8.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "look from allowed space without claiming museum access",
+      "visitorUse": "no interior entry assumption",
+      "risks": []
+    },
+    {
+      "candidateId": "sam-cand-unakan",
+      "name": "แนวถนนอุณากรรณ",
+      "candidateClass": "route_segment",
+      "basket": "street_relationship",
+      "sourceIds": [
+        "sam-src-bem-map",
+        "sam-src-bike-study"
+      ],
+      "coordinates": {
+        "lat": 13.74554,
+        "lon": 100.50072,
+        "source": "BEM exit context and dated BMA study",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 142.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "hold a route question for field testing",
+      "visitorUse": "not selected until surfaces checked",
+      "risks": []
+    },
+    {
+      "candidateId": "sam-cand-klongthom-edge",
+      "name": "ขอบคลองถม",
+      "candidateClass": "wider_commercial_context",
+      "basket": "wider_context",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "coordinates": {
+        "lat": 13.74621,
+        "lon": 100.50382,
+        "source": "BEM named exit destination and OSM point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:b3221f7e-f41c-43b0-b8b9-24e9ba4884de",
+        "relation": "outside_do_not_include",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 12.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mark wider context without stretching the short loop",
+      "visitorUse": "not part of core route",
+      "risks": []
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "sam-cand-station",
+      "name": "สถานีสามยอด",
+      "candidateClass": "public_transit_arrival",
+      "basket": "arrival",
+      "sourceIds": [
+        "sam-src-bem-station",
+        "sam-src-bem-map"
+      ],
+      "lat": 13.7470886,
+      "lon": 100.501895,
+      "coordinateSource": "BEM station location plus OSM point cross-check fetched 2026-08-09",
+      "selected": true,
+      "storyUse": "start by reading an intentionally designed facade as present infrastructure",
+      "visitorUse": "choose exit for the planned loop",
+      "risks": [
+        "lift status and street continuation unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-exit2",
+      "name": "ขอบทางออก 2 ถนนเจริญกรุง",
+      "candidateClass": "station_access_edge",
+      "basket": "access",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.74692,
+      "lon": 100.50172,
+      "coordinateSource": "BEM exit direction with boundary-relative point",
+      "selected": true,
+      "storyUse": "test the difference between station feature and street continuity",
+      "visitorUse": "use lift or ramp only after live check",
+      "risks": [
+        "exact crossing and surface unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-oldsiam",
+      "name": "ดิ โอลด์ สยาม พลาซ่า",
+      "candidateClass": "working_commercial_institution",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "sam-src-oldsiam",
+        "sam-src-bem-map"
+      ],
+      "lat": 13.7459799,
+      "lon": 100.5000657,
+      "coordinateSource": "owner page plus OSM place centroid fetched 2026-08-09",
+      "selected": true,
+      "storyUse": "read a current commercial institution without turning tenant mix into permanence",
+      "visitorUse": "optional indoor pause when operator confirms",
+      "risks": [
+        "operations and private thresholds vary"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-chalermkrung",
+      "name": "ขอบศาลาเฉลิมกรุง",
+      "candidateClass": "cultural_institution_edge",
+      "basket": "culture",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.7468338,
+      "lon": 100.5000864,
+      "coordinateSource": "BEM named exit destination plus OSM point cross-check",
+      "selected": false,
+      "storyUse": "removed from route because the declared BEM source does not name it",
+      "visitorUse": "none until directly sourced",
+      "risks": [
+        "unsupported named anchor; not public"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-park",
+      "name": "สวนรมณีนาถ",
+      "candidateClass": "public_park_reuse",
+      "basket": "civic_memory",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-corrections",
+        "sam-src-bma-greener-park"
+      ],
+      "lat": 13.7476489,
+      "lon": 100.5032735,
+      "coordinateSource": "BMA park record plus OSM park-edge point",
+      "selected": true,
+      "storyUse": "separate retained structures, present park use and moved museum",
+      "visitorUse": "end in a public green space under city rules",
+      "risks": [
+        "same-day closure and archaeology-zone restrictions"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-exit1",
+      "name": "ขอบทางออก 1 ถนนมหาไชย",
+      "candidateClass": "station_exit",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.74725,
+      "lon": 100.50217,
+      "coordinateSource": "BEM exit-direction point",
+      "selected": false,
+      "storyUse": "alternative for park-first route",
+      "visitorUse": "choose only after crossing review",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-exit3",
+      "name": "ขอบทางออก 3 ถนนอุณากรรณ",
+      "candidateClass": "station_exit",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.74674,
+      "lon": 100.50142,
+      "coordinateSource": "BEM exit-direction point",
+      "selected": false,
+      "storyUse": "alternative for Old Siam-first route",
+      "visitorUse": "choose only after crossing review",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-mega",
+      "name": "เมก้า พลาซ่า",
+      "candidateClass": "working_commercial_institution",
+      "basket": "commerce",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.7454183,
+      "lon": 100.5023764,
+      "coordinateSource": "BEM named destination context plus OSM centroid",
+      "selected": false,
+      "storyUse": "retain another active commercial use without listicle expansion",
+      "visitorUse": "optional only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-park-gate",
+      "name": "ลานหน้าประตูคุกเก่าในสวนรมณีนาถ",
+      "candidateClass": "park_threshold",
+      "basket": "threshold",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-bma-greener-park"
+      ],
+      "lat": 13.7473,
+      "lon": 100.50302,
+      "coordinateSource": "BMA exact named park feature plus park-edge point cross-check",
+      "selected": true,
+      "storyUse": "let one surviving gate-facing forecourt carry the old-prison trace",
+      "visitorUse": "observe from the park area allowed that day",
+      "risks": [
+        "exact open area and event use require same-day check"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-former-building",
+      "name": "แนวอาคารเรือนจำเดิม",
+      "candidateClass": "retained_civic_structure",
+      "basket": "architecture",
+      "sourceIds": [
+        "sam-src-bma-park",
+        "sam-src-corrections"
+      ],
+      "lat": 13.74778,
+      "lon": 100.50352,
+      "coordinateSource": "BMA park context point only",
+      "selected": false,
+      "storyUse": "look from allowed space without claiming museum access",
+      "visitorUse": "no interior entry assumption",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-unakan",
+      "name": "แนวถนนอุณากรรณ",
+      "candidateClass": "route_segment",
+      "basket": "street_relationship",
+      "sourceIds": [
+        "sam-src-bem-map",
+        "sam-src-bike-study"
+      ],
+      "lat": 13.74554,
+      "lon": 100.50072,
+      "coordinateSource": "BEM exit context and dated BMA study",
+      "selected": false,
+      "storyUse": "hold a route question for field testing",
+      "visitorUse": "not selected until surfaces checked",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "sam-cand-klongthom-edge",
+      "name": "ขอบคลองถม",
+      "candidateClass": "wider_commercial_context",
+      "basket": "wider_context",
+      "sourceIds": [
+        "sam-src-bem-map"
+      ],
+      "lat": 13.74621,
+      "lon": 100.50382,
+      "coordinateSource": "BEM named exit destination and OSM point cross-check",
+      "selected": false,
+      "storyUse": "mark wider context without stretching the short loop",
+      "visitorUse": "not part of core route",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/b3221f7e-f41c-43b0-b8b9-24e9ba4884de/candidate-ledger.json"
+  }
+}

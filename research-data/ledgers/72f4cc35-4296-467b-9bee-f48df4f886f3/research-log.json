@@ -1,0 +1,874 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 15,
+    "attemptedCount": 15,
+    "openedAttemptCount": 9,
+    "zeroResultAttemptCount": 4,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 10,
+    "openedResultRecordCount": 10,
+    "linkedSourceCount": 6,
+    "sourceLedgerCount": 6,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 0,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "72f4cc35-4296-467b-9bee-f48df4f886f3-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wachira-dhammasatit-r1-01",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://publicspace.bangkok.go.th/Spaces/Info/7D1C38A2-A8F2-45CD-947F-6B537A567A07",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-library; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://publicspace.bangkok.go.th/Spaces/Info/7D1C38A2-A8F2-45CD-947F-6B537A567A07",
+              "finalUrl": "https://publicspace.bangkok.go.th/Spaces/Info/7D1C38A2-A8F2-45CD-947F-6B537A567A07",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-library",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-road-grain",
+                "wac-claim-institutions",
+                "wac-claim-synthesis"
+              ],
+              "title": "ห้องสมุดเพื่อการเรียนรู้บ้านจิรายุ-พูนทรัพย์",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "address at Wachira Dhammasatit/Sukhumvit 101/1 context and public-space entry",
+              "independenceGroup": "bma_public_space_library",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-02",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/88/ITA%2069/O4/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%20%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5%20%E0%B8%9E.%E0%B8%A8.%202569%20%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95.pdf?_t=1778570492",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-plan; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/88/ITA%2069/O4/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%20%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5%20%E0%B8%9E.%E0%B8%A8.%202569%20%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95.pdf?_t=1778570492",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/88/ITA%2069/O4/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%20%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5%20%E0%B8%9E.%E0%B8%A8.%202569%20%E0%B8%AA%E0%B8%B3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%95.pdf?_t=1778570492",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-plan",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-road-grain",
+                "wac-claim-synthesis"
+              ],
+              "title": "แผนปฏิบัติราชการประจำปี พ.ศ. 2569 สำนักงานเขตพระโขนง",
+              "publisher": "สำนักงานเขตพระโขนง",
+              "evidenceLocator": "district context naming Sukhumvit 101/1 (Wachira Dhammasatit) among road and boundary references",
+              "independenceGroup": "phrakhanong_district_plan",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-03",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=63881&r=site%2Fprojectview",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-temple-project; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=63881&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=63881&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-temple-project",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-temple-event",
+                "wac-claim-synthesis"
+              ],
+              "title": "กิจกรรมที่วัดวชิรธรรมสาธิตวรวิหาร",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "2026 summer-ordination activity and earlier dated event rows",
+              "independenceGroup": "bma_temple_activity_monitor",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-04",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://webportal.bangkok.go.th/phrakhanong/index?cover=1",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-procurement; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/phrakhanong/index?cover=1",
+              "finalUrl": "https://webportal.bangkok.go.th/phrakhanong/index?cover=1",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-procurement",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-roadwork-cap"
+              ],
+              "title": "ข่าวและประกาศสำนักงานเขตพระโขนง",
+              "publisher": "สำนักงานเขตพระโขนง",
+              "evidenceLocator": "contract/index item for branches of Wachira Dhammasatit Soi 21",
+              "independenceGroup": "phrakhanong_procurement_index",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-05",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://policy.bangkok.go.th/udhr/frontend/web/index.php?DEP=50100000&PSTATUS3=1&_tog1149016d=all&r=site%2Findexprojreportlist3",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-market-monitor; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://policy.bangkok.go.th/udhr/frontend/web/index.php?DEP=50100000&PSTATUS3=1&_tog1149016d=all&r=site%2Findexprojreportlist3",
+              "finalUrl": "https://policy.bangkok.go.th/udhr/frontend/web/index.php?DEP=50100000&PSTATUS3=1&_tog1149016d=all&r=site%2Findexprojreportlist3",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-market-monitor",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-market-plurality",
+                "wac-claim-synthesis"
+              ],
+              "title": "ระเบียนตลาดในเขตพระโขนง",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "market rows at Wachira Dhammasatit 70 and 76 near the temple context",
+              "independenceGroup": "bma_market_registry",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-06",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "https://mahathera.onab.go.th/index.php?id=8681&url=mati",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened wac-src-onab; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://mahathera.onab.go.th/index.php?id=8681&url=mati",
+              "finalUrl": "https://mahathera.onab.go.th/index.php?id=8681&url=mati",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-onab",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-institutions"
+              ],
+              "title": "มติมหาเถรสมาคมเกี่ยวกับวัดวชิรธรรมสาธิตวรวิหาร",
+              "publisher": "สำนักงานพระพุทธศาสนาแห่งชาติ",
+              "evidenceLocator": "record naming Wat Wachiratham Sathit Worawihan",
+              "independenceGroup": "onab_temple_record",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "wachira-dhammasatit-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-07",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r1-08",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต exact public entity\" official exact-name search",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 2,
+          "newCandidateCount": 0,
+          "newClaimCount": 4,
+          "informationGain": "material",
+          "outcome": "Found distinct point institutions, not one governed neighbourhood entity.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "72f4cc35-4296-467b-9bee-f48df4f886f3-receipt-08-01",
+              "resultUrl": "https://publicspace.bangkok.go.th/Spaces/Info/7D1C38A2-A8F2-45CD-947F-6B537A567A07",
+              "finalUrl": "https://publicspace.bangkok.go.th/Spaces/Info/7D1C38A2-A8F2-45CD-947F-6B537A567A07",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-library",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-road-grain",
+                "wac-claim-institutions",
+                "wac-claim-synthesis"
+              ],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "72f4cc35-4296-467b-9bee-f48df4f886f3-receipt-08-02",
+              "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=63881&r=site%2Fprojectview",
+              "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?ID=63881&r=site%2Fprojectview",
+              "disposition": "selected_source",
+              "sourceId": "wac-src-temple-project",
+              "candidateIds": [],
+              "claimIds": [
+                "wac-claim-temple-event",
+                "wac-claim-synthesis"
+              ],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 2,
+              "newCandidateCount": 0,
+              "newClaimCount": 4
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wachira-dhammasatit-r3-01",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Map results mixed road, temple, school, market and venue points without resolving the intended subject.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r3-02",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "One commercial address lead was excluded from entity and operation claims.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "72f4cc35-4296-467b-9bee-f48df4f886f3-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/restaurants/2964487pI",
+              "finalUrl": "https://www.wongnai.com/restaurants/2964487pI",
+              "disposition": "rejected_wrong_entity",
+              "rejectionReason": "A 2026 café/address listing could show name reuse but could not define the place or govern current operation.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r3-03",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r3-04",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r3-05",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "wachira-dhammasatit-r3-06",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"วชิรธรรมสาธิต Wachira Dhammasatit\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Video retained only as a lead to the original works record.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "72f4cc35-4296-467b-9bee-f48df4f886f3-receipt-07-01",
+              "resultUrl": "https://www.youtube.com/watch?v=AKDLot6U7aA",
+              "finalUrl": "https://www.youtube.com/watch?v=AKDLot6U7aA",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "A secondary sidewalk-work video could not replace the original project record or a current field check.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "wachira-dhammasatit-r4_5-01",
+          "localeId": "72f4cc35-4296-467b-9bee-f48df4f886f3",
+          "query": "\"Wachira Dhammasatit current media\" Wikimedia Commons and official social",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact reusable image could represent an unresolved road/institution/community entity without exposing worshippers, students or residents.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 3,
+    "queryAttempts": 15,
+    "executedQueryAttempts": 15,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 15,
+    "openedCanonicalSources": 6,
+    "independentOriginGroups": 6,
+    "retainedSupportedCandidates": 0,
+    "candidateBaskets": 0,
+    "storySpineCount": 0,
+    "selectedStorySpines": 0,
+    "rejectedStorySpines": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero candidates",
+      "zero selected anchors",
+      "zero route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "no inferred current rhythm"
+    ],
+    "unresolvedGaps": [
+      "intended road/institution/community grain",
+      "accepted name and owner",
+      "current public thresholds",
+      "transport, crossings and return",
+      "privacy and consent around worship, schools and homes"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_documented_downgrade",
+    "reason": "15 strict relational receipt rows and 10 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

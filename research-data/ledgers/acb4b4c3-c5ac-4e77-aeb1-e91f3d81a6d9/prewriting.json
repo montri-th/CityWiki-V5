@@ -1,0 +1,525 @@
+{
+  "schemaVersion": "citywiki-prewriting-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "acb4b4c3-c5ac-4e77-aeb1-e91f3d81a6d9",
+  "generationMode": "may_prompt_2_0_plus_citywiki_2_4_geometry_seeded_evidence_bound",
+  "readerContract": {
+    "primaryReader": "คนไทยที่มีเวลาครึ่งวันและอยากเข้าใจย่านก่อนตัดสินใจว่าจะลงเรือ เดิน หรือพักตรงไหน โดยไม่ต้องไล่อ่านสิบหน้า",
+    "secondaryReader": "ผู้มาเยือนต่างชาติที่ต้องการ cultural bridge ซึ่งไม่ลดท่าช้างเหลือเพียงทางเข้าพระบรมมหาราชวัง",
+    "mainJob": "ทำให้ผู้อ่านเห็นระบบของพื้นที่—แม่น้ำ ท่า ถนน อาคารแถว และมหาวิทยาลัย—แล้ววางแผนการมาถึงที่ตรวจสอบได้",
+    "mainAnxiety": "ขึ้นผิดท่า เจอตารางเปลี่ยน หรือได้บทความท่องเที่ยวที่ใช้สถานที่ดังข้างเคียงกลบความจริงของย่าน",
+    "mainDecision": "ท่าช้างเหมาะเป็นจุดเริ่มต้นของการอ่านเมืองริมน้ำหรือเป็นเพียงจุดเปลี่ยนเรือสำหรับทริปนี้",
+    "mainActionAfterReading": "เลือกผู้ให้บริการเรือ ตรวจ N9/เวลาในวันไป และเดินแกนสั้นจากท่าไปวังท่าพระกับแนวถนนมหาราชอย่างเคารพพื้นที่ใช้งานจริง"
+  },
+  "placeTruth": {
+    "literalIdentity": "ย่านขนาดเล็กที่ปลายถนนหน้าพระลานต่อถนนมหาราชและท่าเรือเจ้าพระยา โดยมีพื้นที่สาธารณะ อาคารแถว โครงการพาณิชย์ และมหาวิทยาลัยอยู่ในระยะใกล้กัน",
+    "visitorExpectation": "จุดลงเรือก่อนเข้าพระบรมมหาราชวัง หรือแถวร้านอาหารริมน้ำ",
+    "expectationCorrection": "คุณค่าของท่าช้างอยู่ที่การเห็นหลายระบบต่อกันในพื้นที่สั้น: ท่าเรือไม่ได้จบที่โป๊ะ แต่ไหลเข้าสู่ถนน วังท่าพระ การเรียนศิลปะ และหน้าร้าน",
+    "deepestLocalSystem": "river-to-street interchange ที่แยกโครงสร้างท่าเหนือ–ใต้และเชื่อมแกนหน้าพระลาน–มหาราช",
+    "strongestHumanDetail": "ลานริมน้ำขนาด 30×10 เมตรเปิดให้จองการแสดงขนาดเล็กได้ แต่การมีช่องจองไม่ได้แปลว่าจะมีโชว์ทุกวัน",
+    "strongestSpatialDetail": "หอสมุดวังท่าพระอธิบายแนวสายตาที่เชื่อมอาคารใหม่กับประตูวัง กำแพงวัด และอาคารอนุรักษ์",
+    "honestDrawback": "ข้อมูลเรือและสภาพการเข้าถึงเปลี่ยนได้ตามผู้ให้บริการ เวลา และระดับน้ำ; หลักฐานปัจจุบันยังไม่พอจะสัญญาเส้นทางไร้ขั้นต่าง",
+    "localAgencyOrDignity": "เล่าให้เห็นมหาวิทยาลัย ผู้ดูแลพื้นที่สาธารณะ ผู้ประกอบการ และคนเดินทางเป็นผู้ใช้งานร่วมกัน ไม่เปลี่ยนย่านเป็นฉากวังสำหรับนักท่องเที่ยว",
+    "mustNotDefineThePlace": "พระบรมมหาราชวังเพียงอย่างเดียว ร้านดังเพียงร้านเดียว หรือภาพคนแน่นโดยไม่มีหลักฐานวันเวลา"
+  },
+  "experienceInventory": {
+    "supportedScenes": [
+      {
+        "sceneId": "tc-scene-arrival",
+        "scene": "ขึ้นจาก N9 แล้วอ่านการเชื่อมท่า–หน้าพระลาน–มหาราช",
+        "claimIds": [
+          "tc-claim-n9-current",
+          "tc-claim-pier-street-connection"
+        ]
+      },
+      {
+        "sceneId": "tc-scene-public-space",
+        "scene": "หยุดที่ลานริมน้ำในฐานะพื้นที่ผ่านและพื้นที่กิจกรรมขนาดเล็ก",
+        "claimIds": [
+          "tc-claim-plaza-bookable"
+        ]
+      },
+      {
+        "sceneId": "tc-scene-campus",
+        "scene": "เดินดูรอยต่อวังท่าพระ อาคารมหาวิทยาลัย และแนวสายตาของหอสมุดจากพื้นที่สาธารณะ",
+        "claimIds": [
+          "tc-claim-campus-history",
+          "tc-claim-campus-visual-seam",
+          "tc-claim-public-entry-cap"
+        ]
+      },
+      {
+        "sceneId": "tc-scene-frontage",
+        "scene": "อ่านแนวอาคารแถวและหน้าร้านเป็นชั้นที่ทำให้ท่าเรือยังเป็นถนนของผู้คน",
+        "claimIds": [
+          "tc-claim-rowhouse-seam"
+        ]
+      }
+    ],
+    "planningPrimitives": [
+      "current N9 operator check",
+      "pier-to-street orientation",
+      "public-space expectation cap",
+      "campus access cap",
+      "short contained walking spine",
+      "optional Tha Maharaj pause"
+    ],
+    "omittedUntilVerified": [
+      "current cross-river ferry destinations",
+      "continuous step-free route",
+      "typical crowd/daypart rhythm",
+      "best restaurants",
+      "guaranteed busking performance"
+    ]
+  },
+  "storySpines": [
+    {
+      "spineId": "tc-spine-1",
+      "title": "ท่าที่ไม่จบตรงโป๊ะ",
+      "thesis": "อ่านท่าช้างเป็นประตูที่น้ำ ถนน การค้า และการเรียนศิลปะต่อกัน ไม่ใช่หมุดเปลี่ยนเรือ [ta-chang:1]",
+      "supportingClaimIds": [
+        "tc-claim-locale-identity",
+        "tc-claim-name-history",
+        "tc-claim-pier-street-connection"
+      ],
+      "readerPayoff": "เข้าใจว่าควรชะลอและมองอะไรในระยะเดินสั้น",
+      "risk": "ต้องไม่โรแมนติไซส์ความคึกคักหรืออ้างจังหวะคนโดยไม่มี field evidence",
+      "rank": 1,
+      "status": "selected",
+      "score": {
+        "total": 90
+      },
+      "decisionRationale": "Alternative 1 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "tc-src-sac",
+        "tc-src-marine-port",
+        "tc-src-su-rattanakosin",
+        "tc-src-owner"
+      ]
+    },
+    {
+      "spineId": "tc-spine-2",
+      "title": "จากชื่อท่าหลวงสู่พื้นที่ร่วมสมัย",
+      "thesis": "เริ่มจากชื่อในประวัติศาสตร์ แล้วตัดมาที่โครงสร้างท่าและลานสาธารณะซึ่งยังจัดการสิทธิการผ่านในปัจจุบัน [ta-chang:2]",
+      "supportingClaimIds": [
+        "tc-claim-name-history",
+        "tc-claim-pier-street-connection",
+        "tc-claim-two-pier-faces"
+      ],
+      "readerPayoff": "เห็นความต่อเนื่องโดยไม่ทำให้เรื่องเก่ากลายเป็นข้อเท็จจริงปัจจุบัน",
+      "risk": "ชื่อและประวัติศาสตร์ต้องคงระดับ attribution",
+      "rank": 2,
+      "status": "rejected_evidence_cap",
+      "score": {
+        "total": 85
+      },
+      "decisionRationale": "Alternative 2 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "tc-src-su-rattanakosin",
+        "tc-src-owner",
+        "tc-src-marine-port",
+        "tc-src-marine-annual"
+      ]
+    },
+    {
+      "spineId": "tc-spine-3",
+      "title": "หนึ่งช่วงถนน สี่ภาษาเมือง",
+      "thesis": "เรือพูดภาษาการเดินทาง อาคารแถวพูดภาษาการค้า วังท่าพระพูดภาษาศิลปะ และลานสาธารณะพูดภาษาการอยู่ร่วมกัน [ta-chang:3]",
+      "supportingClaimIds": [
+        "tc-claim-pier-street-connection",
+        "tc-claim-two-pier-faces",
+        "tc-claim-n9-current"
+      ],
+      "readerPayoff": "โครงเล่าอบอุ่นและจำง่ายสำหรับ bilingual adaptation",
+      "risk": "ภาษากวีต้องตามหลังข้อเท็จจริง ไม่ใช่แทนที่ข้อเท็จจริง",
+      "rank": 3,
+      "status": "retained_alternative",
+      "score": {
+        "total": 80
+      },
+      "decisionRationale": "Alternative 3 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "tc-src-marine-port",
+        "tc-src-marine-annual",
+        "tc-src-touristboat"
+      ]
+    },
+    {
+      "spineId": "tc-spine-4",
+      "title": "กติกาของพื้นที่ร่วม",
+      "thesis": "ใช้ข้อมูลลานจองแสดง ข้อกำหนดงานถ่ายทำที่แยกกันชัด และวังท่าพระที่ควรอ่านจากพื้นที่สาธารณะก่อน เป็นแกนเล่าว่าข้อกำหนดแต่ละชนิดมีขอบเขตอย่างไร [ta-chang:4]",
+      "supportingClaimIds": [
+        "tc-claim-two-pier-faces",
+        "tc-claim-n9-current",
+        "tc-claim-live-recheck"
+      ],
+      "readerPayoff": "ได้มารยาทและ live check ที่นำไปใช้จริงโดยไม่สัญญา access เกินหลักฐาน",
+      "risk": "โครงนี้อาจทำให้สถานที่ดูเหมือนรายการกฎและลดทอนความอยากรู้ก่อนการตัดสินใจ",
+      "rank": 4,
+      "trialStatus": "rejected",
+      "trialScore": {
+        "evidenceFit": 5,
+        "placeSpecificity": 4,
+        "readerUsefulness": 4,
+        "emotionalPull": 2,
+        "dignitySafety": 5,
+        "total": 20,
+        "max": 25
+      },
+      "rejectionReason": "หลักฐานแน่นและมีประโยชน์ แต่ procedural เกินไปสำหรับ spine หลัก; เก็บเป็นชั้น respect/comfort",
+      "status": "retained_alternative",
+      "score": {
+        "total": 75
+      },
+      "decisionRationale": "Alternative 4 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "tc-src-marine-annual",
+        "tc-src-marine-port",
+        "tc-src-touristboat",
+        "tc-src-expressboat"
+      ]
+    },
+    {
+      "spineId": "tc-spine-5",
+      "title": "หมุดที่ย่อเมืองเกินไป",
+      "thesis": "เริ่มจาก N9 และการแยกท่าเหนือ–ใต้ แล้วคลี่หมุดเดียวออกเป็นทางต่อถนนและจุดพักริมน้ำ [ta-chang:5]",
+      "supportingClaimIds": [
+        "tc-claim-n9-current",
+        "tc-claim-live-recheck",
+        "tc-claim-plaza-bookable"
+      ],
+      "readerPayoff": "แก้ความสับสนเรื่องท่าและให้ route shape ที่จับต้องได้",
+      "risk": "อาจกลายเป็นคู่มือเปลี่ยนเรือและปล่อยให้วังท่าพระกับแนวอาคารแถวหายจากตัวตนของ locale",
+      "rank": 5,
+      "trialStatus": "rejected",
+      "trialScore": {
+        "evidenceFit": 5,
+        "placeSpecificity": 5,
+        "readerUsefulness": 5,
+        "emotionalPull": 3,
+        "dignitySafety": 4,
+        "total": 22,
+        "max": 25
+      },
+      "rejectionReason": "เหมาะเป็น route spine แต่แคบเกินไปเป็นเรื่องหลัก เพราะทำให้ท่าช้างกลับไปเหลือเรื่องคมนาคม",
+      "status": "retained_alternative",
+      "score": {
+        "total": 70
+      },
+      "decisionRationale": "Alternative 5 tests a distinct reader question within the source cap.",
+      "sourceIds": [
+        "tc-src-touristboat",
+        "tc-src-expressboat",
+        "tc-src-bma-publicspace"
+      ]
+    }
+  ],
+  "hookTrials": [
+    {
+      "hookId": "tc-hook-1",
+      "text": "ท่าช้างดูเหมือนจุดลงเรือ จนกระทั่งคุณหันหลังให้แม่น้ำ",
+      "status": "selected_evidence_bound",
+      "supportingClaimIds": [
+        "tc-claim-locale-identity"
+      ],
+      "why": "Corrects the obvious expectation without insulting it.",
+      "class": "expectation_flip",
+      "decisionRationale": "Trial 1 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "tc-src-sac",
+        "tc-src-marine-port"
+      ]
+    },
+    {
+      "hookId": "tc-hook-2",
+      "text": "หมุด N9 บนแผนที่เล็กกว่าความจริง: ใต้หมุดนั้นมีท่าเหนือ ท่าใต้ ถนนสองสาย และมหาวิทยาลัยหนึ่งแห่ง",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "tc-claim-name-history",
+        "tc-claim-pier-street-connection"
+      ],
+      "why": "Evidence-rich but slightly dense.",
+      "class": "ordinary_detail",
+      "decisionRationale": "Trial 2 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "tc-src-su-rattanakosin",
+        "tc-src-owner",
+        "tc-src-marine-port"
+      ]
+    },
+    {
+      "hookId": "tc-hook-3",
+      "text": "ที่ท่าช้าง แม่น้ำไม่ได้เป็นฉากหลัง มันเป็นประตูหน้า",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "tc-claim-pier-street-connection",
+        "tc-claim-two-pier-faces",
+        "tc-claim-n9-current"
+      ],
+      "why": "Memorable and transferable only because the local system supports it.",
+      "class": "name_tension",
+      "decisionRationale": "Trial 3 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "tc-src-marine-port",
+        "tc-src-marine-annual",
+        "tc-src-touristboat"
+      ]
+    },
+    {
+      "hookId": "tc-hook-4",
+      "text": "ก่อนจะถามว่าเรือลำไหนมา ลองถามว่าท่านี้พาเมืองมาชนกันอย่างไร",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "tc-claim-two-pier-faces"
+      ],
+      "why": "Good for essay mode, weaker for a planner.",
+      "class": "spatial_relation",
+      "decisionRationale": "Trial 4 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "tc-src-marine-annual",
+        "tc-src-marine-port"
+      ]
+    },
+    {
+      "hookId": "tc-hook-5",
+      "text": "ถนนสั้น ๆ ระหว่างวังท่าพระกับเจ้าพระยาเก็บเรื่องของเมืองไว้มากกว่าหนึ่งยุค",
+      "status": "retained_evidence_bound",
+      "supportingClaimIds": [
+        "tc-claim-n9-current",
+        "tc-claim-live-recheck"
+      ],
+      "why": "Warm but needs the sharper N9/practical follow-through.",
+      "class": "governance_detail",
+      "decisionRationale": "Trial 5 keeps a distinct local detail while respecting the claim cap.",
+      "sourceIds": [
+        "tc-src-touristboat",
+        "tc-src-expressboat"
+      ]
+    },
+    {
+      "hookId": "tc-hook-6",
+      "text": "ลาน 30×10 เมตรมีช่องจองการแสดง แต่ช่องจองไม่ได้บอกว่าจะมีโชว์ในวันที่คุณมา",
+      "status": "retained_evidence_bound",
+      "score": {
+        "evidenceFit": 5,
+        "placeSpecificity": 5,
+        "readerPull": 4,
+        "identityCoverage": 2,
+        "total": 16,
+        "max": 20
+      },
+      "why": "รายละเอียดจริงและจำง่าย แต่แคบเกินไปเป็นประตูเข้า locale และเสี่ยงทำให้ผู้อ่านคาดหวังว่าจะมีการแสดง",
+      "class": "dated_layer",
+      "decisionRationale": "Trial 6 keeps a distinct local detail while respecting the claim cap.",
+      "supportingClaimIds": [
+        "tc-claim-live-recheck",
+        "tc-claim-plaza-bookable",
+        "tc-claim-filming-nonobstruction"
+      ],
+      "sourceIds": [
+        "tc-src-touristboat",
+        "tc-src-expressboat",
+        "tc-src-bma-publicspace"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-7",
+      "text": "ท่าช้าง: กทม—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 7 อย่างไร",
+      "reason": "Trial 7 tests the reader pull of tc-claim-plaza-bookable without adding route or operation claims.",
+      "class": "respect_cue",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 7 tests the reader pull of tc-claim-plaza-bookable without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-plaza-bookable"
+      ],
+      "sourceIds": [
+        "tc-src-bma-publicspace"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-8",
+      "text": "ท่าช้าง: ในส่วนขออนุญาตถ่ายทำซึ่งแยกจากตารางจองดนตรี หน้า กทม—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 8 อย่างไร",
+      "reason": "Trial 8 tests the reader pull of tc-claim-filming-nonobstruction without adding route or operation claims.",
+      "class": "reader_decision",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 8 tests the reader pull of tc-claim-filming-nonobstruction without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-filming-nonobstruction",
+        "tc-claim-campus-history"
+      ],
+      "sourceIds": [
+        "tc-src-bma-publicspace",
+        "tc-src-su-about",
+        "tc-src-su-archaeology"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-9",
+      "text": "ท่าช้าง: มหาวิทยาลัยศิลปากรบันทึกว่าวังท่าพระเป็นฐานของคณะยุคแรกและเป็นที่ตั้งที่คณะโบราณคดีย้ายเข้ามา พื้นที่เรียนรู้จึงเป็นส่วนหนึ่งของเรื่องท่าช้าง ไม่ใช่เพียงฉากอาคารเก่า—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 9 อย่างไร",
+      "reason": "Trial 9 tests the reader pull of tc-claim-campus-history without adding route or operation claims.",
+      "class": "human_work",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 9 tests the reader pull of tc-claim-campus-history without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-campus-history",
+        "tc-claim-campus-visual-seam",
+        "tc-claim-rowhouse-seam"
+      ],
+      "sourceIds": [
+        "tc-src-su-about",
+        "tc-src-su-archaeology",
+        "tc-src-su-library",
+        "tc-src-su-rattanakosin",
+        "tc-src-bma-publicspace"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-10",
+      "text": "ท่าช้าง: หอสมุดวังท่าพระอธิบายอาคารของตนว่าเปิดความสัมพันธ์ทางสายตาไปยังประตูวัง กำแพงวัด และอาคารอนุรักษ์—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 10 อย่างไร",
+      "reason": "Trial 10 tests the reader pull of tc-claim-campus-visual-seam without adding route or operation claims.",
+      "class": "threshold_question",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 10 tests the reader pull of tc-claim-campus-visual-seam without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-campus-visual-seam"
+      ],
+      "sourceIds": [
+        "tc-src-su-library"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-11",
+      "text": "ท่าช้าง: คลังรัตนโกสินทร์ของมหาวิทยาลัยศิลปากรบันทึกแนวอาคารแถวเก่าและการค้าในพื้นที่ท่าช้าง ทำให้ทางลงเรืออ่านได้ทั้งเป็นแนวคมนาคมและหน้าถนนของผู้คน—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 11 อย่างไร",
+      "reason": "Trial 11 tests the reader pull of tc-claim-rowhouse-seam without adding route or operation claims.",
+      "class": "scale_contrast",
+      "status": "retained_evidence_bound",
+      "decisionRationale": "Trial 11 tests the reader pull of tc-claim-rowhouse-seam without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-rowhouse-seam",
+        "tc-claim-walkable-pier-chain"
+      ],
+      "sourceIds": [
+        "tc-src-su-rattanakosin",
+        "tc-src-bma-publicspace",
+        "tc-src-thamaharaj",
+        "tc-src-marine-port"
+      ]
+    },
+    {
+      "hookId": "ta-chang-hook-added-12",
+      "text": "ท่าช้าง: ผู้ดูแลท่ามหาราชแนะนำผู้มาเยือนให้เดินจาก N9 ท่าช้างไปยังพื้นที่ของตน—รายละเอียดนี้เปลี่ยนคำถามของผู้อ่านข้อที่ 12 อย่างไร",
+      "reason": "Trial 12 tests the reader pull of tc-claim-walkable-pier-chain without adding route or operation claims.",
+      "class": "honest_limit",
+      "status": "rejected_evidence_cap",
+      "decisionRationale": "Trial 12 tests the reader pull of tc-claim-walkable-pier-chain without adding route or operation claims.",
+      "supportingClaimIds": [
+        "tc-claim-walkable-pier-chain",
+        "tc-claim-public-entry-cap",
+        "tc-claim-locale-identity"
+      ],
+      "sourceIds": [
+        "tc-src-thamaharaj",
+        "tc-src-marine-port",
+        "tc-src-su-library",
+        "tc-src-su-about",
+        "tc-src-sac"
+      ]
+    }
+  ],
+  "selectedStorySpineId": "tc-spine-1",
+  "selectedHookId": "tc-hook-1",
+  "routeSpine": {
+    "thesis": "withheld_until_arrival_crossing_surface_threshold_return_and_current_operation_are_known",
+    "routeWithheld": true,
+    "selectedCandidateIds": [],
+    "arrivalLogic": "not_published",
+    "returnLogic": "not_published",
+    "mainFriction": "current access and end-to-end return are not known"
+  },
+  "smallTrueThings": [
+    {
+      "smallTrueThingId": "ta-chang-truth-1",
+      "text": "ท่าช้างในหน้านี้อ่านเป็นรอยต่อขนาดสั้นระหว่างปลายถนนหน้าพระลาน ถนนมหาราช และแนวท่าเรือเจ้าพระยา",
+      "claimId": "tc-claim-locale-identity",
+      "class": "expectation_flip",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-2",
+      "text": "แหล่งของมหาวิทยาลัยและผู้ดูแลพื้นที่เชื่อมชื่อท่าช้างกับการใช้ท่าน้ำหลวงในอดีต; เรื่องนี้เป็นประวัติของชื่อ ไม่ใช่กิจกรรมที่ยังเกิดขึ้นในปัจจุบัน",
+      "claimId": "tc-claim-name-history",
+      "class": "ordinary_detail",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-3",
+      "text": "บัญชีโครงสร้างกรมเจ้าท่าปี 2567 ระบุท่าช้างใต้เชื่อมกับถนนหน้าพระลานและถนนมหาราช ทำให้เห็นจุดต่อระหว่างแม่น้ำกับถนนอย่างเป็นรูปธรรม",
+      "claimId": "tc-claim-pier-street-connection",
+      "class": "name_tension",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-4",
+      "text": "บัญชีกรมเจ้าท่าปี 2567 แยกท่าช้างเหนือกับท่าช้างใต้ออกจากกัน; ชื่อเดียวบนแผนที่จึงไม่ควรถูกใช้เดาว่าต้องขึ้นเรือที่โครงสร้างใด",
+      "claimId": "tc-claim-two-pier-faces",
+      "class": "spatial_relation",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-5",
+      "text": "ข้อมูลในตาราง Chao Phraya Tourist Boat ณ วันที่ 9 สิงหาคม 2569 ระบุจุดจอด N9 ท่าช้างและเวลาเที่ยวเรือ; ข้อมูลนี้เป็นของ Tourist Boat ไม่ครอบคลุมเรือข้ามฟากหรือผู้ให้บริการรายอื่น",
+      "claimId": "tc-claim-n9-current",
+      "class": "governance_detail",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-6",
+      "text": "ชื่อท่า เวลาเที่ยวสุดท้าย และค่าโดยสารเปลี่ยนได้ตามผู้ให้บริการและวันเดินทาง จึงควรดูจากหน้าของบริการที่จะใช้โดยตรง",
+      "claimId": "tc-claim-live-recheck",
+      "class": "dated_layer",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-7",
+      "text": "กทม. ลงรายการลานริมน้ำท่าช้างขนาด 30×10 เมตรพร้อมช่วงจองการแสดง; ช่องจองบอกความสามารถของพื้นที่ ส่วนโปรแกรมแต่ละวันขึ้นกับรายการกิจกรรม",
+      "claimId": "tc-claim-plaza-bookable",
+      "class": "respect_cue",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-8",
+      "text": "ในส่วนขออนุญาตถ่ายทำซึ่งแยกจากตารางจองดนตรี หน้า กทม. กำหนดให้งานถ่ายทำไม่ปิดหรือกีดขวางทางสาธารณะ; เงื่อนไขนี้เป็นของงานถ่ายทำ ไม่ใช่กฎรวมของทุกกิจกรรมในย่าน",
+      "claimId": "tc-claim-filming-nonobstruction",
+      "class": "reader_decision",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-9",
+      "text": "มหาวิทยาลัยศิลปากรบันทึกว่าวังท่าพระเป็นฐานของคณะยุคแรกและเป็นที่ตั้งที่คณะโบราณคดีย้ายเข้ามา พื้นที่เรียนรู้จึงเป็นส่วนหนึ่งของเรื่องท่าช้าง ไม่ใช่เพียงฉากอาคารเก่า",
+      "claimId": "tc-claim-campus-history",
+      "class": "human_work",
+      "status": "publishable_supported"
+    },
+    {
+      "smallTrueThingId": "ta-chang-truth-10",
+      "text": "หอสมุดวังท่าพระอธิบายอาคารของตนว่าเปิดความสัมพันธ์ทางสายตาไปยังประตูวัง กำแพงวัด และอาคารอนุรักษ์; มุมที่เห็นจริงย่อมต่างกันตามตำแหน่งและพื้นที่ที่เปิด",
+      "claimId": "tc-claim-campus-visual-seam",
+      "class": "threshold_question",
+      "status": "publishable_supported"
+    }
+  ],
+  "nonTransferableSentences": [
+    "ท่าช้างในหน้านี้อ่านเป็นรอยต่อขนาดสั้นระหว่างปลายถนนหน้าพระลาน ถนนมหาราช และแนวท่าเรือเจ้าพระยา",
+    "แหล่งของมหาวิทยาลัยและผู้ดูแลพื้นที่เชื่อมชื่อท่าช้างกับการใช้ท่าน้ำหลวงในอดีต; เรื่องนี้เป็นประวัติของชื่อ ไม่ใช่กิจกรรมที่ยังเกิดขึ้นในปัจจุบัน",
+    "บัญชีโครงสร้างกรมเจ้าท่าปี 2567 ระบุท่าช้างใต้เชื่อมกับถนนหน้าพระลานและถนนมหาราช ทำให้เห็นจุดต่อระหว่างแม่น้ำกับถนนอย่างเป็นรูปธรรม",
+    "บัญชีกรมเจ้าท่าปี 2567 แยกท่าช้างเหนือกับท่าช้างใต้ออกจากกัน; ชื่อเดียวบนแผนที่จึงไม่ควรถูกใช้เดาว่าต้องขึ้นเรือที่โครงสร้างใด"
+  ],
+  "draftGate": {
+    "status": "pass",
+    "outputType": "source_limited_planning_draft",
+    "indexPolicy": "noindex",
+    "publicationAuthorized": false,
+    "routeWithheld": true
+  }
+}

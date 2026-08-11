@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "71432a68-7978-4d55-9306-049d6109276e",
+  "locale": {
+    "rank": 56,
+    "slug": "suan-luang-rama-ix",
+    "preferredNameTh": "สวนหลวง ร.9",
+    "preferredNameEn": "Suan Luang Rama IX"
+  },
+  "entityResolution": {
+    "preferredNameTh": "สวนหลวง ร.9",
+    "preferredNameEn": "Suan Luang Rama IX",
+    "aliases": [
+      "สวนหลวง ร.9",
+      "สวนหลวง ร.๙",
+      "Suan Luang Rama IX",
+      "King Rama IX Park"
+    ],
+    "semanticFeature": "Suan Luang Rama IX Park, distinguished from the same-name Yellow Line station, Seacon Square connection and adjacent Bueng Nong Bon facility",
+    "sameNameConfusions": [
+      "Suan Luang Rama IX station Exit 1 connects to Seacon Square, not automatically to a park gate.",
+      "Bueng Nong Bon Water Sports Center is a separately named facility.",
+      "Seasonal images and old BTS directions cannot govern current arrival or garden condition."
+    ],
+    "status": "resolved_named_park_adjacent_entities_and_end_to_end_arrival_unverified",
+    "evidenceSourceIds": [
+      "sl9-src-greener",
+      "sl9-src-foundation",
+      "sl9-src-nongbon",
+      "sl9-src-mrta"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:71432a68-7978-4d55-9306-049d6109276e",
+    "geometryPath": "../../boundaries/71432a68-7978-4d55-9306-049d6109276e.geojson",
+    "geometrySha256": "d6a89d9a29f048706594cfaa3a051d3d03fb535fac8655e2d12163d48eb98739",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.653003,
+      13.679089,
+      100.669806,
+      13.70042
+    ],
+    "bboxWSEN": [
+      100.653003,
+      13.679089,
+      100.669806,
+      13.70042
+    ],
+    "centroid": {
+      "lon": 100.660481,
+      "lat": 13.692062,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The reference search frame contains park area, while the station-to-mall link and adjacent facility operate at separate points and must never become route anchors by name similarity."
+  ]
+}

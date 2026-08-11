@@ -1,0 +1,483 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+  "candidates": [
+    {
+      "candidateId": "its-cand-station",
+      "name": "สถานีอิสรภาพ BL32",
+      "candidateClass": "arrival_orientation",
+      "basket": "arrival",
+      "sourceIds": [
+        "its-src-bem",
+        "its-src-mrta",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "Wikidata Q25537502 exact station point cross-checked against BEM/MRTA identity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "เริ่มจากสถานีในฐานะเครื่องมืออ่านถนนสองฝั่ง ไม่ใช่เพียงทางผ่านไปแลนด์มาร์กอื่น",
+      "visitorUse": "ตรวจสถานะบริการและป้ายวันเดินทาง; ลิฟต์ของสถานีไม่รับรองทางต่อทั้งหมด",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-exit1",
+      "name": "จุดตัดสินใจทางออก 1",
+      "candidateClass": "exit_decision",
+      "basket": "station_interface",
+      "sourceIds": [
+        "its-src-bem",
+        "its-src-mrta",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "station place point; this is an in-station decision primitive, not a surveyed doorway coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "อ่านรายชื่อวัด มัสยิด ตำรวจ และท่าเรือเป็นสถาบันคนละแบบก่อนเลือกว่าจะออกฝั่งใด",
+      "visitorUse": "ใช้ป้ายจริง; ไม่รับรองทางเท้า ทางเรือ หรือทางไร้ขั้นหลังพ้นสถานี",
+      "risks": [],
+      "experiencePrimitive": true,
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-exit2",
+      "name": "จุดตัดสินใจทางออก 2",
+      "candidateClass": "exit_decision",
+      "basket": "station_interface",
+      "sourceIds": [
+        "its-src-bem",
+        "its-src-mrta",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "station place point; this is an in-station decision primitive, not a surveyed doorway coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้รายชื่อวัดราชสิทธาราม วัดใหม่พิเรนทร์ และมัสยิดดิลฟัลลาห์ตั้งคำถามเรื่องสถาบันเก่ารอบถนน",
+      "visitorUse": "ใช้ป้ายจริงและตรวจทางข้าม; ไม่สัญญาทางเดินต่อเนื่อง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-boat-lead",
+      "name": "เบาะแสทางเรือจากทางออก 1",
+      "candidateClass": "transfer_lead",
+      "basket": "mobility",
+      "sourceIds": [
+        "its-src-bem",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "station place point for the operator-listed transfer lead; pier threshold is not pinned",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ทำให้ถนนสัมพันธ์กับทางน้ำโดยไม่สมมติว่าเรือเปิดหรือทางเดินถึงท่าปลอดภัย",
+      "visitorUse": "ตรวจผู้ให้บริการเรือ ทางถึงท่า และเที่ยวกลับแยกต่างหาก",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-wathong",
+      "name": "วัดหงส์รัตนาราม",
+      "candidateClass": "active_worship_institution",
+      "basket": "worship",
+      "sourceIds": [
+        "its-src-tat-wathong",
+        "its-src-wd-wathong",
+        "its-src-commons-wathong"
+      ],
+      "coordinates": {
+        "lat": 13.7395,
+        "lon": 100.488111,
+        "source": "Wikidata Q13020879 exact place point cross-checked with TAT identity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ให้สถาบันศาสนาเป็นสถานที่ที่มีพิธีและผู้ดูแล ไม่ใช่ฉากประกอบสถานี",
+      "visitorUse": "พิธีและผู้สักการะมาก่อนภาพ; ตรวจทางเข้า เวลา และการถ่ายภาพกับวัด",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 90.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-wathong-camera",
+      "name": "จุดกล้องภาพวัดหงส์ พ.ศ. 2562",
+      "candidateClass": "dated_media_view",
+      "basket": "visual_question",
+      "sourceIds": [
+        "its-src-commons-wathong"
+      ],
+      "coordinates": {
+        "lat": 13.739228,
+        "lon": 100.488311,
+        "source": "exact Commons file EXIF camera point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้เปรียบเทียบมุมภาพที่มีวันที่กับสิ่งที่เห็นจริง โดยไม่อ้างสภาพปัจจุบัน",
+      "visitorUse": "งานสื่อภายในเท่านั้นจนกว่าจะผ่าน crop/privacy/story-fit review",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 57.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-watratch",
+      "name": "วัดราชสิทธาราม",
+      "candidateClass": "active_worship_institution",
+      "basket": "worship",
+      "sourceIds": [
+        "its-src-bma-watratch",
+        "its-src-wd-watratch",
+        "its-src-commons-watratch-cat"
+      ],
+      "coordinates": {
+        "lat": 13.736944,
+        "lon": 100.484444,
+        "source": "Wikidata Q23777322 exact place point cross-checked with BMA identity",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "จบแกนเรื่องที่วัดอีกฝั่งเพื่อเห็นว่าถนนเชื่อมสถาบันเก่าโดยไม่ทำให้ทุกแห่งเป็นเส้นเดียวอัตโนมัติ",
+      "visitorUse": "เคารพพิธี ป้าย และพื้นที่ปิด; ทางข้ามและทางกลับต้องตรวจจริง",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 337.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-watratch-media",
+      "name": "จุดหมวดภาพวัดราชสิทธาราม",
+      "candidateClass": "media_discovery_point",
+      "basket": "visual_question",
+      "sourceIds": [
+        "its-src-commons-watratch-cat"
+      ],
+      "coordinates": {
+        "lat": 13.736944,
+        "lon": 100.484514,
+        "source": "Commons category point; exact reusable file not yet selected",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ชี้ว่าภาพต้องลงถึงระดับไฟล์ ไม่ใช่ใช้หมวดภาพแทนหลักฐาน",
+      "visitorUse": "ไม่ใช้แสดงผลจนกว่าจะเลือกไฟล์และตรวจสิทธิ์ครบ",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 330.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-banmon",
+      "name": "บ้านมอญ/วัดประดิษฐารามในระเบียน ศมส.",
+      "candidateClass": "contextual_community_spillover",
+      "basket": "community_context",
+      "sourceIds": [
+        "its-src-sac-banmon"
+      ],
+      "coordinates": {
+        "lat": 13.7341,
+        "lon": 100.4876,
+        "source": "SAC published community point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ใช้ทดสอบว่าถนนอิสรภาพยาวกว่าช่วงที่กำลังเล่า และไม่ควรยืมเรื่องชุมชนมาปิดช่องว่าง",
+      "visitorUse": "บริบทเท่านั้น ไม่เป็นจุดแวะ; ความเป็นส่วนตัวและขอบเขตปัจจุบันต้องยืนยัน",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 92.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-road-seam",
+      "name": "ถนนอิสรภาพที่จุดสถานี",
+      "candidateClass": "urban_seam",
+      "basket": "city_relation",
+      "sourceIds": [
+        "its-src-wd-station",
+        "its-src-commons-road"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "exact station point on Itsaraphap Road; road-wide category is context only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "อ่านถนนเป็นรอยต่อของวัด มัสยิด ตำรวจ และทางน้ำ แทนการเรียงสถานที่เที่ยว",
+      "visitorUse": "ถนนเป็นโครงข่ายสัญจรจริง; ไม่ยืนกีดขวางและตรวจทางข้าม",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-safe-return",
+      "name": "ชั้นข้อมูลโครงการเดินทางกลับปลอดภัย",
+      "candidateClass": "dated_project_layer",
+      "basket": "time_layer",
+      "sourceIds": [
+        "its-src-policy",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "project-framed station area placed at the exact station point, not a service-stop coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "แยกโครงการตามช่วงเวลาออกจากคำรับรองบริการถาวร",
+      "visitorUse": "อย่าพึ่งบริการโดยไม่ตรวจประกาศและผู้ให้บริการปัจจุบัน",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-bike-study",
+      "name": "ชั้นข้อเสนอเดินและจักรยาน",
+      "candidateClass": "study_layer",
+      "basket": "planning_history",
+      "sourceIds": [
+        "its-src-bike-study",
+        "its-src-wd-station"
+      ],
+      "coordinates": {
+        "lat": 13.738333,
+        "lon": 100.485833,
+        "source": "study corridor referenced at exact station point; not an as-built facility coordinate",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ชวนมองความต่างระหว่างข้อเสนอเมืองกับสิ่งที่สร้างและดูแลจริง",
+      "visitorUse": "ไม่ใช้เป็นหลักฐานว่ามีเลน ทางลาด หรือทางเดินแล้ว",
+      "risks": [],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 267.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    },
+    {
+      "candidateId": "its-cand-dilfallah",
+      "name": "มัสยิดดินฟัลลาห์ (สะกดตามทำเนียบทางการ)",
+      "candidateClass": "active_worship_institution",
+      "basket": "faith",
+      "sourceIds": [
+        "its-src-cicot-dilfallah",
+        "its-src-bem"
+      ],
+      "coordinates": {
+        "lat": 13.737182,
+        "lon": 100.48542,
+        "source": "exact destination point embedded by the official mosque-directory page",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "ทำให้รายชื่อสถาบันบนป้ายสถานีมีจุดอ้างอิงจริงอีกชนิดหนึ่ง โดยไม่เปลี่ยนศาสนสถานเป็นจุดแวะที่รับประกันการเข้า",
+      "visitorUse": "อ่านความสัมพันธ์จากพื้นที่สาธารณะและป้าย หากไม่มีคำเชิญหรือคำแนะนำจากผู้ดูแล ให้หยุดนอกเขตศาสนสถาน",
+      "risks": [
+        "active worship",
+        "no public-access evidence",
+        "name spelling differs across operator and directory"
+      ],
+      "boundary": {
+        "geometryId": "li-v1.1:6ed7d283-8de3-4dd3-9301-a2227e3b7159",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 255.2,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      }
+    }
+  ],
+  "basketCoverage": [
+    {
+      "basket": "arrival",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    },
+    {
+      "basket": "station_interface",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "mobility",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "worship",
+      "candidateCount": 2,
+      "selectedAnchorCount": 2
+    },
+    {
+      "basket": "visual_question",
+      "candidateCount": 2,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "community_context",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "city_relation",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "time_layer",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "planning_history",
+      "candidateCount": 1,
+      "selectedAnchorCount": 0
+    },
+    {
+      "basket": "faith",
+      "candidateCount": 1,
+      "selectedAnchorCount": 1
+    }
+  ]
+}

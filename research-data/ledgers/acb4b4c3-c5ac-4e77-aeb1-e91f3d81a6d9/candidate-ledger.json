@@ -1,0 +1,470 @@
+{
+  "schemaVersion": "citywiki-candidate-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "acb4b4c3-c5ac-4e77-aeb1-e91f3d81a6d9",
+  "basketCoverage": {
+    "arrival_and_orientation": 1,
+    "public_space": 1,
+    "culture_and_learning": 2,
+    "rest_and_services": 2,
+    "urban_form": 2,
+    "local_system": 1,
+    "current_rhythm": 1,
+    "civic_etiquette": 1,
+    "practical_friction": 1,
+    "food_and_pause": 1,
+    "controlled_spillover": 2,
+    "entity_safety": 1
+  },
+  "candidates": [
+    {
+      "candidateId": "tc-cand-tha-chang-pier",
+      "name": "ท่าเรือท่าช้าง N9 / โครงสร้างท่าช้างเหนือ–ใต้",
+      "candidateClass": "mobility_anchor",
+      "basket": "arrival_and_orientation",
+      "sourceIds": [
+        "tc-src-marine-annual",
+        "tc-src-marine-port",
+        "tc-src-touristboat",
+        "tc-src-mapcarta-pier"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.7528,
+        "lon": 100.48851,
+        "source": "tc-src-mapcarta-pier",
+        "precision": "map_feature_centroid"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 22,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Open with the locale as a river-to-street threshold, not as a checklist attraction.",
+      "visitorUse": "N9 is confirmed on the tourist-boat timetable; all other boats and times must be rechecked live.",
+      "risks": [
+        "Do not merge the north and south structures into one service claim",
+        "Pier accessibility was not field-tested"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-riverside-plaza",
+      "name": "ลานอเนกประสงค์ริมน้ำท่าช้าง",
+      "candidateClass": "public_space_anchor",
+      "basket": "public_space",
+      "sourceIds": [
+        "tc-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.75272,
+        "lon": 100.48857,
+        "source": "tc-src-bma-publicspace",
+        "precision": "parcel_approximation_from_official_location"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon_plus_official_parcel_match",
+        "distanceToBoundaryM": 29,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A small civic hinge where river movement and public passage meet.",
+      "visitorUse": "Treat listed busking windows as bookable slots, not promised performances.",
+      "risks": [
+        "Event presence is not guaranteed",
+        "Keep passage clear"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-wang-tha-phra",
+      "name": "มหาวิทยาลัยศิลปากร วังท่าพระ",
+      "candidateClass": "institutional_culture_anchor",
+      "basket": "culture_and_learning",
+      "sourceIds": [
+        "tc-src-su-about",
+        "tc-src-su-archaeology",
+        "tc-src-su-library",
+        "tc-src-su-rattanakosin"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.75308,
+        "lon": 100.49016,
+        "source": "institutional_address_plus_map_coordinate_seed",
+        "precision": "campus_anchor"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 77,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Shows that art education and preserved palace fabric occupy the same short street seam as river commerce.",
+      "visitorUse": "Read the exterior relationship; never promise public entry without an official visitor notice.",
+      "risks": [
+        "Campus access varies",
+        "Respect academic operations and photography rules"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-tha-maharaj",
+      "name": "ท่ามหาราช",
+      "candidateClass": "riverside_commercial_edge",
+      "basket": "rest_and_services",
+      "sourceIds": [
+        "tc-src-thamaharaj",
+        "tc-src-marine-port"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.75489,
+        "lon": 100.4887,
+        "source": "owner_location_page_plus_openstreetmap_seed",
+        "precision": "site_centroid"
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "point_in_polygon",
+        "distanceToBoundaryM": 34,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A contemporary service layer along the same river edge; supporting scene, not the locale's soul.",
+      "visitorUse": "Possible pause point near N9; verify tenant and transport details live.",
+      "risks": [
+        "Owner-promotional framing",
+        "Do not let chain tenants replace the neighborhood story"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-na-phra-lan",
+      "name": "รอยต่อถนนหน้าพระลาน–ถนนมหาราช",
+      "candidateClass": "spatial_connector",
+      "basket": "urban_form",
+      "sourceIds": [
+        "tc-src-sac",
+        "tc-src-su-rattanakosin",
+        "tc-src-marine-port"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "named_street_intersection_containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Explains why a compact locale can connect palace frontage, university, rowhouses and river transit.",
+      "visitorUse": "Use as the orientation sentence between pier and campus.",
+      "risks": [
+        "Avoid assigning the entire palace frontage to the locale"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-rowhouses",
+      "name": "แนวอาคารแถวเก่าริมถนนมหาราช",
+      "candidateClass": "built_form_scene",
+      "basket": "urban_form",
+      "sourceIds": [
+        "tc-src-su-rattanakosin",
+        "tc-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "source-described frontage matched to polygon",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A human-scale frontage that keeps the river approach from reading as infrastructure alone.",
+      "visitorUse": "Observe façades and active businesses from public space.",
+      "risks": [
+        "Do not state individual building ages without building-specific records"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-wangluang",
+      "name": "ท่าช้างวังหลวง",
+      "candidateClass": "adaptive_commercial_project",
+      "basket": "rest_and_services",
+      "sourceIds": [
+        "tc-src-owner"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "owner_address_and_locale_match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Use only as an owner-attributed restoration/commercial layer.",
+      "visitorUse": "Potential facilities and river pause; verify current opening and lift operation.",
+      "risks": [
+        "Owner history must stay attributed",
+        "Do not infer neighborhood-wide accessibility"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-library-sightline",
+      "name": "แนวสายตาหอสมุดวังท่าพระ–ประตูวัง–กำแพงวัด",
+      "candidateClass": "small_true_spatial_detail",
+      "basket": "culture_and_learning",
+      "sourceIds": [
+        "tc-src-su-library"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "institutional_site_description",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "A non-generic detail for the story spine: one building is designed in visual conversation with older edges.",
+      "visitorUse": "Exterior reading only unless an official access notice is checked.",
+      "risks": [
+        "Do not imply the sightline is accessible from every point"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-north-south-piers",
+      "name": "ท่าช้างเหนือและท่าช้างใต้ในบัญชีปี 2567",
+      "candidateClass": "infrastructure_system",
+      "basket": "local_system",
+      "sourceIds": [
+        "tc-src-marine-annual",
+        "tc-src-marine-port"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "edge",
+        "method": "official_pier_inventory_match",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Reveals that the river threshold has multiple operational faces rather than one abstract pin.",
+      "visitorUse": "Useful orientation only; current boarding point depends on operator.",
+      "risks": [
+        "2024 snapshot",
+        "Do not publish current ferry destinations without live confirmation"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-busking-slots",
+      "name": "ช่วงเวลาจองแสดงดนตรี ณ ลานริมน้ำ",
+      "candidateClass": "programmed_public_space_signal",
+      "basket": "current_rhythm",
+      "sourceIds": [
+        "tc-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "official_space_parcel",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Shows that the plaza can be booked for small performances without implying that a performance occurs on any visit.",
+      "visitorUse": "Never plan a visit around a performance unless a specific booking is confirmed.",
+      "risks": [
+        "Availability is not occurrence"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-public-passage-rule",
+      "name": "ข้อกำหนดงานถ่ายทำไม่ให้กีดขวางทางสาธารณะ",
+      "candidateClass": "filming_permit_guardrail",
+      "basket": "civic_etiquette",
+      "sourceIds": [
+        "tc-src-bma-publicspace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "official_page_separate_filming_permit_section",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Provides a separately scoped filming-etiquette fact; it must not be merged with the busking booking record.",
+      "visitorUse": "For a filming request at the designated space, keep the public route unobstructed.",
+      "risks": [
+        "Rule belongs to the filming-permit section, not the busking slot",
+        "Do not generalize it into a neighborhood law"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-live-route-recheck",
+      "name": "จุดตรวจตารางเรือแบบวันต่อวัน",
+      "candidateClass": "planning_guardrail",
+      "basket": "practical_friction",
+      "sourceIds": [
+        "tc-src-touristboat",
+        "tc-src-expressboat",
+        "tc-src-reddit-route"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "pier_anchor_inherited",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Keep operational uncertainty visible instead of forcing a false seamless route.",
+      "visitorUse": "Check the chosen operator, stop and last departure on the travel day.",
+      "risks": [
+        "UGC is only a confusion signal",
+        "Operator pages can change"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-food-cluster",
+      "name": "ร้านอาหารและจุดพักตามแนวท่าช้าง–ท่ามหาราช",
+      "candidateClass": "food_cluster_hypothesis",
+      "basket": "food_and_pause",
+      "sourceIds": [
+        "tc-src-thamaharaj"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "owner_site_only",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Do not name a 'best' restaurant until current operator/review triangulation is complete.",
+      "visitorUse": "General pause option only.",
+      "risks": [
+        "CityMETER restaurant seeds are not current public proof",
+        "Tenant churn"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-grand-palace-spillover",
+      "name": "พระบรมมหาราชวัง",
+      "candidateClass": "adjacent_major_destination",
+      "basket": "controlled_spillover",
+      "sourceIds": [
+        "tc-src-palace"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "separate_official_site_and_boundary_review",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A neighboring planning context, never the locale's hero or identity shortcut.",
+      "visitorUse": "Link only as an optional adjacent visit with its own official rules.",
+      "risks": [
+        "Fame leakage",
+        "Ticket and dress-code planning belong to the palace page"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-wang-lang",
+      "name": "วังหลัง",
+      "candidateClass": "cross_river_extension",
+      "basket": "controlled_spillover",
+      "sourceIds": [
+        "tc-src-marine-port"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "outside_do_not_include",
+        "method": "opposite_bank_boundary_check",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Mention only as an opposite-bank direction if a current ferry operator confirms it.",
+      "visitorUse": "Do not include in the locale route yet.",
+      "risks": [
+        "2024 route snapshot only",
+        "Cross-river service changes"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "tc-cand-wongnai-collision",
+      "name": "ท่าช้าง บางลำพู (รายการผิดเอนทิตี)",
+      "candidateClass": "rejected_collision",
+      "basket": "entity_safety",
+      "sourceIds": [
+        "tc-src-wongnai-collision"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "outside_do_not_include",
+        "method": "address_and_category_resolution",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "None.",
+      "visitorUse": "None.",
+      "risks": [
+        "Same-name nightlife venue on Khao San Road"
+      ],
+      "experiencePrimitive": true
+    }
+  ]
+}

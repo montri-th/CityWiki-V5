@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "9d8062bb-f8a9-431d-8b97-06f855e178cf",
+  "claims": [
+    {
+      "claimId": "r3e-claim-footpath-kpi",
+      "atomicClaim": "ระเบียน กทม. หมายเลข 4136 และ 4155 แสดงว่ามีงานทางเท้าพระรามที่ 3 มากกว่าหนึ่งขอบเขตโครงการ; สถานะในระบบไม่ยืนยันว่าทางต่อกัน ใช้ได้จริง หรือไม่มีสิ่งกีดขวางวันนี้",
+      "publicWording": "ระเบียน กทม. หมายเลข 4136 และ 4155 แสดงว่ามีงานทางเท้าพระรามที่ 3 มากกว่าหนึ่งขอบเขตโครงการ; สถานะในระบบไม่ได้บอกว่าทางต่อกัน ใช้ได้จริง หรือไม่มีสิ่งกีดขวางวันนี้",
+      "claimType": "multiple_dated_footpath_projects",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3e-src-footpath-4136",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "project scope"
+        },
+        {
+          "sourceId": "r3e-src-footpath-4155",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "separate project scope"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "two project records",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "project existence only; no present continuity",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3e-claim-yannawa-project",
+      "atomicClaim": "ระเบียนเขตยานนาวาหมายเลข 13007 ระบุแนวพระราม 3 จากวัดช่องลมถึงนราธิวาสและถนนยานนาวาจากสาธุประดิษฐ์ถึงพระราม 3 พร้อมรายงาน KPI ร้อยละ 100; ตัวเลขนี้ไม่แทนการตรวจขอบทาง พื้นผิว ทางข้าม หรือร่มเงา",
+      "publicWording": "ระเบียนเขตยานนาวาหมายเลข 13007 ระบุแนวพระราม 3 จากวัดช่องลมถึงนราธิวาสและถนนยานนาวาจากสาธุประดิษฐ์ถึงพระราม 3 พร้อมรายงาน KPI ร้อยละ 100; ตัวเลขนี้ไม่แทนการตรวจขอบทาง พื้นผิว ทางข้าม หรือร่มเงา",
+      "claimType": "dated_district_scope_and_kpi",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3e-src-yannawa-sidewalk",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "scope rows and KPI"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "project-defined paths",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "reported KPI, not live physical audit",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3e-claim-district-sidewalk",
+      "atomicClaim": "สำนักงานเขตยานนาวามีหน้าบริการและประกาศปัจจุบัน แต่หน้าแรกไม่ได้กำหนดพื้นที่ชื่อ “พระราม 3-ตะวันออก” หรือรับรองทางเดินของชุดข้อมูลนี้",
+      "publicWording": "สำนักงานเขตยานนาวามีหน้าบริการและประกาศปัจจุบัน แต่หน้าแรกไม่ได้กำหนดพื้นที่ชื่อ “พระราม 3-ตะวันออก” หรือบอกทางเดินของชุดข้อมูลนี้",
+      "claimType": "district_portal_scope_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "r3e-src-yannawa-portal",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "district identity"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "district institution",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "office context; product label and path unresolved",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3e-claim-brt-plan",
+      "atomicClaim": "แผน กทม. ตั้งชื่อ B7 พระราม 3, B8 วัดด่าน และ B9 วัดปริวาส ส่วนเอกสารจัดซื้อยืนยันว่ามีชุดงานระบบ BRT; ทั้งสองเป็นหลักฐานแผนและงานจัดซื้อ ไม่ใช่หลักฐานว่าเสร็จ เปิด หรือเชื่อมทางเท้าถึงกันแล้ว",
+      "publicWording": "แผน กทม. ตั้งชื่อ B7 พระราม 3, B8 วัดด่าน และ B9 วัดปริวาส ส่วนเอกสารจัดซื้อบอกว่ามีชุดงานระบบ BRT; ทั้งสองเป็นข้อมูลเรื่องแผนและงานจัดซื้อ ไม่ใช่ข้อมูลว่างานเสร็จ เปิด หรือเชื่อมทางเท้าถึงกันแล้ว",
+      "claimType": "dated_brt_plan_and_procurement",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3e-src-bma-brt-plan",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "planned station names"
+        },
+        {
+          "sourceId": "r3e-src-bma-procurement",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "procurement scope"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "plan and procurement package",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "no completion or access",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3e-claim-timetable-stale",
+      "atomicClaim": "หน้าตาราง BRT ของผู้ให้บริการระบุว่ามีผลตั้งแต่ 1 พฤศจิกายน 2564 ขณะที่หน้าแผนที่ยืนยันได้เพียงโครงข่าย; จึงไม่ควรนำเวลานี้ไปสัญญาเที่ยวปัจจุบันหรือเที่ยวกลับสุดท้าย",
+      "publicWording": "หน้าตาราง BRT ของผู้ให้บริการระบุว่ามีผลตั้งแต่ 1 พฤศจิกายน 2564 ขณะที่หน้าแผนที่บอกได้เพียงโครงข่าย; จึงไม่ควรนำเวลานี้ไปสัญญาเที่ยวปัจจุบันหรือเที่ยวกลับสุดท้าย",
+      "claimType": "stale_operator_timetable_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3e-src-bts-timetable",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "effective date"
+        },
+        {
+          "sourceId": "r3e-src-bts-route",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "network map"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "operator network pages",
+      "freshnessStatus": "stale",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "current times withheld",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "r3e-claim-synthesis",
+      "atomicClaim": "หลักฐานมีโครงการทางเท้า แผนสถานี งานจัดซื้อ และโครงข่าย BRT แต่ยังไม่ยืนยันว่าชื่อ “พระราม 3-ตะวันออก” หมายถึงจุดใด ทางไหนต่อเนื่อง จุดขึ้นลงใดใช้ได้ และกลับโดยไม่พึ่งรถส่วนตัวอย่างไร",
+      "publicWording": "เอกสารระบุโครงการทางเท้า แผนสถานี งานจัดซื้อ และโครงข่าย BRT แต่ยังตอบไม่ได้ว่าชื่อ “พระราม 3-ตะวันออก” หมายถึงจุดใด ทางไหนต่อเนื่อง จุดขึ้นลงใดใช้ได้ และกลับโดยไม่พึ่งรถส่วนตัวอย่างไร",
+      "claimType": "verification_gap_synthesis",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "r3e-src-footpath-4136",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "project record"
+        },
+        {
+          "sourceId": "r3e-src-yannawa-sidewalk",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "district record"
+        },
+        {
+          "sourceId": "r3e-src-bma-brt-plan",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "station plan"
+        },
+        {
+          "sourceId": "r3e-src-bts-route",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "operator network"
+        },
+        {
+          "sourceId": "r3e-src-yannawa-portal",
+          "role": "synthesis",
+          "directness": "direct",
+          "locator": "district context"
+        }
+      ],
+      "independenceCount": 5,
+      "geographicGrain": "opened evidence set only",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "verification agenda; no anchor, route, duration or visit advice",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/5/text",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    }
+  ]
+}

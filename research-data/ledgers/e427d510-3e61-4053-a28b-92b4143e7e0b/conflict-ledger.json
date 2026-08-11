@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e427d510-3e61-4053-a28b-92b4143e7e0b",
+  "conflicts": [
+    {
+      "conflictId": "war-conflict-admission",
+      "topic": "current foreign admission",
+      "positions": [
+        {
+          "sourceIds": [
+            "war-src-gov-guide"
+          ],
+          "statement": "Government feature states 100 baht."
+        },
+        {
+          "sourceIds": [
+            "war-src-info-site"
+          ],
+          "statement": "Operator-adjacent site states 200 baht."
+        }
+      ],
+      "resolution": "Omit admission until the temple official channel confirms it.",
+      "status": "resolved_by_omission"
+    },
+    {
+      "conflictId": "war-conflict-ferry-fare",
+      "topic": "current ferry fare",
+      "positions": [
+        {
+          "sourceIds": [
+            "war-src-lemon8-a"
+          ],
+          "statement": "One 2026 user reports one fare."
+        },
+        {
+          "sourceIds": [
+            "war-src-lemon8-b"
+          ],
+          "statement": "A second 2026 user reports a different fare."
+        }
+      ],
+      "resolution": "Retain only the currentness signal and omit fare.",
+      "status": "resolved_by_omission"
+    },
+    {
+      "conflictId": "war-conflict-media-camera",
+      "topic": "new outer-view candidate versus selected in-area detail",
+      "positions": [
+        {
+          "sourceIds": [],
+          "statement": "The first 2025 outer-view camera coordinate tested 167.1 metres outside the reference area."
+        },
+        {
+          "sourceIds": [
+            "war-src-commons-portrait"
+          ],
+          "statement": "The selected 2025 prang image has exact in-area coordinates and serves the detail story."
+        }
+      ],
+      "resolution": "Reject the first candidate and select the exact in-area image after original-file review.",
+      "status": "resolved_with_replacement"
+    }
+  ]
+}

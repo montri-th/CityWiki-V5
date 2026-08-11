@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "e72716f7-5237-4aa7-aa09-c213fdae78fb",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass_with_documented_gap",
+      "evidence": "li-v1.1:e72716f7-5237-4aa7-aa09-c213fdae78fb; exact strict-boundary identity and topology pass; output type preserves unresolved issue"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "32 relational receipts; 7 result records; 7/7 source rows linked; counts recomputed from resultRecords"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok, YouTube have explicit relational attempt receipts; failures, no-results and discovery-only outcomes remain explicit. This records attempted coverage only and does not claim channel exhaustion."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "7 canonical source rows; snippets excluded from support"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "5 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass_with_documented_downgrade",
+      "evidence": "8 candidates across 8 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "0 selected; 0 invalid boundary relations"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "5 atomic publishable claims; all support rows exist and public pointers are built from the final projection"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "not_applicable",
+      "evidence": "0 distinct evidence-bound spines"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "not_applicable",
+      "evidence": "0 trials; 0 claim-linked details across 0 classes"
+    },
+    {
+      "checkId": "saturation",
+      "status": "pass",
+      "evidence": "Thirty-two executed attempts across official, academic, community, news, platform, social, map and media channels resolved the Bangkok canal but did not resolve the reader-facing entity or a safe public route; additional desktop search cannot replace a steward statement and field observation."
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no image is displayed without complete rights, location, crop, privacy and story review."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "No personal contacts, no private-home route, no patient/child/worker depiction, no long quotation and no UGC-based broad lived-pattern claim."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "publicGate fail; projection remains not_active, noindex and publicationAuthorized false."
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 32,
+    "executedQueryAttempts": 30,
+    "legacyAttemptRowsExcluded": 0,
+    "openedCanonicalSources": 7,
+    "independentOriginGroups": 5,
+    "candidates": 8,
+    "retainedSupportedCandidates": 7,
+    "baskets": 8,
+    "claims": 5,
+    "publishableClaims": 5,
+    "atomicClaimMappingRate": 1,
+    "storySpineCount": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "entity_resolution_pack",
+  "destinationReadinessAfterSignoff": "not_destination_ready_until_named_gap_is_resolved",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "entity_resolution_pack",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex"
+  },
+  "claimProjectionPolicy": "all_publishable_claims",
+  "failedGateCodes": [
+    "ENTITY_SEMANTICS_UNRESOLVED",
+    "PUBLIC_ACCESS_UNVERIFIED",
+    "CANAL_MEASUREMENT_GRAIN_CONFLICT"
+  ],
+  "reviewNotes": [
+    "Research gate authorizes an evidence-bound draft or work pack, never indexed publication.",
+    "Contextual intelligence was used only for queries, counter-hypotheses and polygon-guided search.",
+    "No generated persona, inferred daypart, search snippet or login-wall result supports a public fact.",
+    "Volatile operations remain same-day checks and physical access remains a field-check item.",
+    "No personal contact, private threshold or unconsented person is exposed."
+  ]
+}

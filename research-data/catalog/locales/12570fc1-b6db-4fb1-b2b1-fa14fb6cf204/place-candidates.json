@@ -1,0 +1,408 @@
+{
+  "locale": {
+    "localeId": "12570fc1-b6db-4fb1-b2b1-fa14fb6cf204",
+    "rank": 93,
+    "slug": "lam-pak-chi-north",
+    "name": {
+      "th": "ลำผักชี-เหนือ",
+      "en": "Lam Pak Chi-North"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "lam-pak-chi-north-primitive-01",
+      "name": "หลักฐานไล่จากหมู่ 6 ถึงหมู่ 10 แต่ไม่มีหน้าใดตั้งชื่อช่วงนั้นว่า “ลำผักชี-เหนือ”",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_missing_public_name",
+      "sourceIds": [
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-rdpb",
+        "lpn-src-mosque",
+        "lpn-src-tci-study"
+      ],
+      "claimIds": [
+        "lpn-claim-health-locations",
+        "lpn-claim-school-m10",
+        "lpn-claim-learning-m6",
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound missing_public_name editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-02",
+      "name": "หมู่ 7 กับหมู่ 9 อยู่ในหน้าเดียวกันในฐานะหน่วยบริการคนละตำแหน่ง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_service_grain",
+      "sourceIds": [
+        "lpn-src-bma-health"
+      ],
+      "claimIds": [
+        "lpn-claim-health-locations"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound service_grain editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-03",
+      "name": "ชื่อโรงเรียนลำผักชีที่หมู่ 10 ยืนยันโรงเรียน ไม่ได้ยืนยันครึ่งเหนือของแขวง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_school_scope",
+      "sourceIds": [
+        "lpn-src-bma-school"
+      ],
+      "claimIds": [
+        "lpn-claim-school-m10"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound school_scope editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-04",
+      "name": "วันที่จดทะเบียนมัสยิดบอกประวัติสถาบัน แต่ไม่ได้ให้สิทธิ์ผู้มาเยือนเหนือพิธีวันนี้",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_living_mosque_threshold",
+      "sourceIds": [
+        "lpn-src-mosque"
+      ],
+      "claimIds": [
+        "lpn-claim-mosque-m8"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound living_mosque_threshold editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-05",
+      "name": "เลข 15 ในบทคัดย่อคือจำนวนครอบครัวที่คัดเลือก ไม่ใช่ใบอนุญาตพูดแทนทั้งแขวง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_sample_boundary",
+      "sourceIds": [
+        "lpn-src-tci-study"
+      ],
+      "claimIds": [
+        "lpn-claim-study-scope"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound sample_boundary editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-06",
+      "name": "ปีจัดตั้ง 2558 ช่วยระบุระเบียนศูนย์เรียนรู้ ไม่ได้บอกว่ากิจกรรมวันนี้เป็นอย่างไร",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_record_currentness",
+      "sourceIds": [
+        "lpn-src-rdpb"
+      ],
+      "claimIds": [
+        "lpn-claim-learning-m6"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound record_currentness editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-07",
+      "name": "ชื่อเดียวไหลจากแขวงไปเป็นคลองที่สะพานข้าม แต่เหตุของคนไม่ควรถูกเอามาแต่งบรรยากาศ",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_feature_dignity",
+      "sourceIds": [
+        "lpn-src-fm91"
+      ],
+      "claimIds": [
+        "lpn-claim-canal-feature"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound feature_dignity editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-08",
+      "name": "สองส่วนที่ไม่ต่อกันบนแผนที่ต้องมีความสัมพันธ์ที่คนยืนยัน ไม่ใช่เพียงชื่อที่เราเติม",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "charm_disconnected_geometry",
+      "sourceIds": [
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-rdpb",
+        "lpn-src-tci-study"
+      ],
+      "claimIds": [
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Evidence-bound disconnected_geometry editorial possibility; not a place pin or itinerary stop.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-09",
+      "name": "เดินตามหลักฐานจากหมู่ 6 ถึงหมู่ 10 โดยไม่ทำให้เลขหมู่และสถาบันหลายศาสนากลายเป็น “เหนือ” เอง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_lpn-spine-grains",
+      "sourceIds": [
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-rdpb",
+        "lpn-src-tci-study"
+      ],
+      "claimIds": [
+        "lpn-claim-health-locations",
+        "lpn-claim-school-m10",
+        "lpn-claim-mosque-m8",
+        "lpn-claim-learning-m6",
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for lpn-spine-grains; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-10",
+      "name": "วางคำว่า 15 ครอบครัวไว้ข้างทุกข้อสรุปจากงานวิจัย เพื่อไม่ให้ตัวอย่างเล็กพูดแทนทั้งแขวง",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_lpn-spine-method",
+      "sourceIds": [
+        "lpn-src-tci-study",
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-rdpb"
+      ],
+      "claimIds": [
+        "lpn-claim-study-scope",
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for lpn-spine-method; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-11",
+      "name": "ตามชื่อลำผักชีจากแขวงไปคลองและจุดข้าม โดยเก็บเหตุการณ์ของคนออกจากการทำฉาก",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "resolution_lpn-spine-canal",
+      "sourceIds": [
+        "lpn-src-fm91",
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-rdpb",
+        "lpn-src-tci-study"
+      ],
+      "claimIds": [
+        "lpn-claim-canal-feature",
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Entity-resolution planning primitive for lpn-spine-canal; not a visitor place or route.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    },
+    {
+      "candidateId": "lam-pak-chi-north-primitive-12",
+      "name": "Unresolved owner-and-grain decision boundary",
+      "candidateClass": "evidence_planning_primitive_non_route",
+      "basket": "decision_boundary",
+      "sourceIds": [
+        "lpn-src-bma-health",
+        "lpn-src-bma-school",
+        "lpn-src-mosque",
+        "lpn-src-tci-study",
+        "lpn-src-rdpb",
+        "lpn-src-fm91"
+      ],
+      "claimIds": [
+        "lpn-claim-health-locations",
+        "lpn-claim-school-m10",
+        "lpn-claim-mosque-m8",
+        "lpn-claim-study-scope",
+        "lpn-claim-learning-m6",
+        "lpn-claim-canal-feature",
+        "lpn-claim-unresolved-north"
+      ],
+      "coordinates": null,
+      "selectedAnchor": false,
+      "experiencePrimitive": true,
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Records the editorial decision that blocks route, duration and access promises.",
+      "visitorUse": "Internal planning evidence only; do not render as a stop, path, place pin or visit instruction.",
+      "risks": [
+        "not_an_itinerary_anchor",
+        "non_spatial_primitive",
+        "current_access_unverified"
+      ],
+      "boundary": {
+        "relation": "not_applicable_non_spatial_planning_primitive",
+        "contained": null,
+        "containmentMethod": "not_applicable_no_coordinate"
+      }
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/12570fc1-b6db-4fb1-b2b1-fa14fb6cf204/candidate-ledger.json"
+  }
+}

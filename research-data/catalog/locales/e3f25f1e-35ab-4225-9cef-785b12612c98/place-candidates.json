@@ -1,0 +1,491 @@
+{
+  "locale": {
+    "localeId": "e3f25f1e-35ab-4225-9cef-785b12612c98",
+    "rank": 65,
+    "slug": "klong-ton-sai-south",
+    "name": {
+      "th": "คลองต้นไทรใต้",
+      "en": "Klong Ton Sai-South"
+    },
+    "outputType": "field_verification_pack"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "kts.cand.halt",
+      "name": "Khlong Ton Sai SRT halt",
+      "candidateClass": "gateway_anchor",
+      "basket": "orientation_mobility",
+      "charmClass": "human_scale_infrastructure",
+      "sourceIds": [
+        "kts.src.srt_legacy_2022",
+        "kts.src.srt_outbound_2026",
+        "kts.src.wikidata_halt"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.706944,
+        "lon": 100.469722,
+        "coordinateSourceId": "kts.src.wikidata_halt",
+        "containmentMethod": "boolean-point-in-MultiPolygon + nearest-ring distance",
+        "boundaryRelation": "inside_core",
+        "distanceToBoundaryM": 114
+      },
+      "boundary": {
+        "relation": "inside_core",
+        "method": "boolean-point-in-MultiPolygon plus local equirectangular nearest-ring distance",
+        "distanceToBoundaryM": 114,
+        "geometryStatus": "reference_only",
+        "note": "Map-coordinate seed recontained; SRT sources control identity/operations.",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Literal identity and small-scale rail scene.",
+      "visitorUse": "Arrival candidate only after live timetable and platform/approach field checks.",
+      "risks": [
+        "Coordinate source is secondary",
+        "Exact current stops not exposed in fresh dynamic open"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.live_matrix",
+      "name": "2026 SRT timetable shell",
+      "candidateClass": "volatile_decision_fact",
+      "basket": "time_and_return",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.srt_outbound_2026",
+        "kts.src.srt_inbound_2026"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "inherits contained halt point; no route geometry",
+        "distanceToBoundaryM": 114,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Explains why “there is a line” is not enough to plan a trip.",
+      "visitorUse": "Must check operator on travel day.",
+      "risks": [
+        "Exact times/stops unavailable in fresh research capture"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.ticketing_note",
+      "name": "Ticket purchase aboard at halts — cached operator note",
+      "candidateClass": "small_true_thing_candidate",
+      "basket": "time_and_return",
+      "charmClass": "human_scale_infrastructure",
+      "sourceIds": [
+        "kts.src.srt_outbound_2026"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "inside_core",
+        "method": "halt-point relation only",
+        "distanceToBoundaryM": 114,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Promising human-scale transit detail.",
+      "visitorUse": "Do not rely on it until operator/field reconfirmation.",
+      "risks": [
+        "Not visible in fresh dynamic shell"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.bts_wutthakat",
+      "name": "BTS Wutthakat S11",
+      "candidateClass": "gateway_spillover",
+      "basket": "orientation_mobility",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.bts_map",
+        "kts.src.bts_route"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "operator map + north-of-bbox screening; exact BTS point not selected",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "note": "Network context only; not a verified interchange path.",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Shows the nearby elevated-network layer without claiming a seamless transfer.",
+      "visitorUse": "Gateway name only; field-check the final mile.",
+      "risks": [
+        "No exact transfer path"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.bts_lift",
+      "name": "Wutthakat lift contact procedure",
+      "candidateClass": "accessibility_detail",
+      "basket": "access_friction",
+      "charmClass": "care_and_access",
+      "sourceIds": [
+        "kts.src.bts_lift"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "inherits gateway spillover; not a locale accessibility rating",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Specific detail that prevents vague “accessible” language.",
+      "visitorUse": "Passengers may need to contact BTS staff using the indicated button; verify current operation.",
+      "risks": [
+        "Not a full accessibility audit"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.rail_walkway",
+      "name": "Railside asphalt path between Wutthakat and Khlong Ton Sai",
+      "candidateClass": "critical_route_conflict",
+      "basket": "access_friction",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.dailynews_rail_walkway_2025",
+        "kts.src.mgr_rail_walkway_2025"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "named rail segment; exact path geometry not available",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Honest reason not to invent a walkable transfer story.",
+      "visitorUse": "Do not route readers along it.",
+      "risks": [
+        "Safety/legal status unresolved",
+        "News sources share one origin"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.wat_ratcha",
+      "name": "Wat Ratcha Orasaram",
+      "candidateClass": "heritage_spillover_anchor",
+      "basket": "culture_memory",
+      "charmClass": "unexpected_heritage_detail",
+      "sourceIds": [
+        "kts.src.finearts_ratcha",
+        "kts.src.finearts_inscriptions",
+        "kts.src.commons_wat_ratcha"
+      ],
+      "selectedAnchor": false,
+      "coordinates": {
+        "lat": 13.702514,
+        "lon": 100.464875,
+        "coordinateSourceId": "kts.src.commons_wat_ratcha",
+        "containmentMethod": "boolean-point-in-MultiPolygon + nearest-ring distance",
+        "boundaryRelation": "controlled_spillover",
+        "distanceToBoundaryM": 61
+      },
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "Commons camera point boolean-point-in-MultiPolygon + nearest-ring distance",
+        "distanceToBoundaryM": 61,
+        "geometryStatus": "reference_only",
+        "note": "Camera point is just outside the west boundary; selected only as a research/field spillover, never as a contained locale venue.",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Links canal-side heritage and an unusually specific inscription detail.",
+      "visitorUse": "Field pack only; current access and respectful-visit conditions required.",
+      "risks": [
+        "Outside product polygon",
+        "Current access unknown"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.medicinal_inscriptions",
+      "name": "Medicinal-recipe inscriptions at Wat Ratcha Orasaram",
+      "candidateClass": "charm_atom",
+      "basket": "culture_memory",
+      "charmClass": "unexpected_heritage_detail",
+      "sourceIds": [
+        "kts.src.finearts_inscriptions"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "controlled_spillover",
+        "method": "inherits Wat Ratcha research anchor relation",
+        "distanceToBoundaryM": 61,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "A precise, non-generic reason to look more closely at the temple.",
+      "visitorUse": "Interpretive context only; verify what is physically accessible.",
+      "risks": [
+        "Do not give medical advice or imply display access"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.wat_sai",
+      "name": "Wat Sai / Khlong Dan heritage relation",
+      "candidateClass": "heritage_candidate",
+      "basket": "waterway_heritage",
+      "charmClass": "waterway_memory",
+      "sourceIds": [
+        "kts.src.finearts_wat_sai"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "official entity relation opened; exact point not selected",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "supported",
+      "publishable": false,
+      "storyUse": "Broadens the deeper system from railway-only to canal/temple relations.",
+      "visitorUse": "No route or visit recommendation yet.",
+      "risks": [
+        "Containment/current access unknown"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.health29_history",
+      "name": "Health Center 29 institutional memory",
+      "candidateClass": "ordinary_service_charm",
+      "basket": "ordinary_life_public_service",
+      "charmClass": "ordinary_institutional_memory",
+      "sourceIds": [
+        "kts.src.health29_history"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "unknown",
+        "method": "address-level official evidence; exact point not selected",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Shows ordinary care infrastructure through 1949/1960/2003 milestones.",
+      "visitorUse": "Not a clinic-hours recommendation.",
+      "risks": [
+        "Entity relation to cell not yet point-contained"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.health_outreach",
+      "name": "School-health and environmental-health outreach",
+      "candidateClass": "local_system",
+      "basket": "ordinary_life_public_service",
+      "charmClass": "care_and_access",
+      "sourceIds": [
+        "kts.src.health29_school"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "service-network grain, not point containment",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Counters a tourism-only lens with routine care work.",
+      "visitorUse": "No direct visitor action.",
+      "risks": [
+        "Do not infer that every activity occurs inside cell"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.communities",
+      "name": "Bang Kho community inventory",
+      "candidateClass": "administrative_context",
+      "basket": "community_agency",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.bma_community_list"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "khwaeng/district grain only",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Names real community organizations without converting them into the product boundary.",
+      "visitorUse": "Respectful context only.",
+      "risks": [
+        "Administrative/community list cannot define locale"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.canal_project",
+      "name": "Khlong Bang Kho dredging project snapshot",
+      "candidateClass": "dated_urban_system",
+      "basket": "waterway_infrastructure",
+      "charmClass": "working_landscape",
+      "sourceIds": [
+        "kts.src.bma_canal_dredging"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "named canal segment; exact overlap not yet digitized",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Makes canal infrastructure a living municipal system rather than scenery.",
+      "visitorUse": "No current condition inference.",
+      "risks": [
+        "Progress snapshot volatile"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.youth_story",
+      "name": "2025 youth canal-route storytelling activity",
+      "candidateClass": "local_agency_charm",
+      "basket": "community_agency",
+      "charmClass": "local_agency",
+      "sourceIds": [
+        "kts.src.bma_youth_story"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "programme/route grain; no product-cell membership inference",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Specific evidence of young people learning to interpret local canals, temples, communities and shops.",
+      "visitorUse": "Context only; not an enduring persona or tour product.",
+      "risks": [
+        "One dated activity"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.corridor_study",
+      "name": "Wongwian Yai–Mahachai corridor study",
+      "candidateClass": "academic_system_context",
+      "basket": "working_landscape",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.ajnu_corridor"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "study corridor broader than product cell",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Supports the coexistence of rail, canals and dispersed spaces as a corridor question.",
+      "visitorUse": "Not proof of present conditions.",
+      "risks": [
+        "2023 study grain/prevalence limits"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.same_name_khlongsan",
+      "name": "Khlong Ton Sai khwaeng, Khlong San",
+      "candidateClass": "rejected_same_name_entity",
+      "basket": "trust_entity_resolution",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.khlongsan_admin",
+        "kts.src.sac_khlongsan"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "outside_do_not_include",
+        "method": "official administrative geography and coordinate separation",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Negative resolution prevents importing Chao Phraya/Khlong San stories.",
+      "visitorUse": "Do not navigate to this same-name area.",
+      "risks": [
+        "High search collision"
+      ],
+      "experiencePrimitive": true
+    },
+    {
+      "candidateId": "kts.cand.tourism_boundary_caution",
+      "name": "BMA tourism study boundary-imprecision finding",
+      "candidateClass": "epistemic_caution",
+      "basket": "trust_entity_resolution",
+      "charmClass": null,
+      "sourceIds": [
+        "kts.src.bma_tourism_study"
+      ],
+      "selectedAnchor": false,
+      "boundary": {
+        "relation": "extension",
+        "method": "study-area statement, separate from product boundary",
+        "distanceToBoundaryM": null,
+        "geometryStatus": "reference_only",
+        "selectedForRoute": false
+      },
+      "evidenceStatus": "retained_context_only",
+      "publishable": false,
+      "storyUse": "Supports honest distinction between a tourism study area and a precise product cell.",
+      "visitorUse": "Clarifies what the boundary is not.",
+      "risks": [
+        "Do not substitute study area for product geometry"
+      ],
+      "experiencePrimitive": true
+    }
+  ],
+  "currentSpecCandidates": [],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/e3f25f1e-35ab-4225-9cef-785b12612c98/candidate-ledger.json"
+  }
+}

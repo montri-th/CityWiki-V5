@@ -1,0 +1,1741 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "strictReceiptRecovery": true,
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 28,
+    "attemptedCount": 28,
+    "openedAttemptCount": 21,
+    "zeroResultAttemptCount": 5,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 32,
+    "openedResultRecordCount": 32,
+    "linkedSourceCount": 20,
+    "sourceLedgerCount": 20,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 15,
+    "linkedClaimCount": 16,
+    "countReconciliationPassed": true
+  },
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "b03c1328-a456-495d-b627-b82b9a605228-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "chula-r1-01",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/about/contact/map-and-directions/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/about/contact/map-and-directions/",
+              "finalUrl": "https://www.chula.ac.th/about/contact/map-and-directions/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-map",
+              "candidateIds": [
+                "chula-cand-samyan",
+                "chula-cand-siam",
+                "chula-cand-national-stadium"
+              ],
+              "claimIds": [
+                "chula-claim-gateways"
+              ],
+              "title": "แผนที่และการเดินทาง",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "BTS Siam/National Stadium, MRT Sam Yan Exit 2 and campus map sections",
+              "independenceGroup": "chula_institution_map",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-01-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-map; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-02",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/services/757/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/services/757/",
+              "finalUrl": "https://www.chula.ac.th/services/757/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-natural-history",
+              "candidateIds": [
+                "chula-cand-natural-history"
+              ],
+              "claimIds": [
+                "chula-claim-natural-hours",
+                "chula-claim-family-fit",
+                "chula-claim-public-learning-not-prestige"
+              ],
+              "title": "พิพิธภัณฑสถานธรรมชาติวิทยา",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "service page: Mon–Fri 09:00–16:00, closed holidays, free, no reservation, Biology Building 1",
+              "independenceGroup": "chula_natural_history_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-02-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-natural-history; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 3,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 3
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-03",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/en/services/chula-museum/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/en/services/chula-museum/",
+              "finalUrl": "https://www.chula.ac.th/en/services/chula-museum/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-cu-museum",
+              "candidateIds": [
+                "chula-cand-cu-museum",
+                "chula-cand-art-culture"
+              ],
+              "claimIds": [
+                "chula-claim-cu-museum-hours",
+                "chula-claim-public-learning-not-prestige"
+              ],
+              "title": "Chula Museum",
+              "publisher": "Chulalongkorn University",
+              "evidenceLocator": "service page: Mon–Fri 09:00–16:30, free, no reservation, exhibition description",
+              "independenceGroup": "chula_museum_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-03-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-cu-museum; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-04",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/services/cu-centenary-park/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/services/cu-centenary-park/",
+              "finalUrl": "https://www.chula.ac.th/services/cu-centenary-park/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-park",
+              "candidateIds": [
+                "chula-cand-park"
+              ],
+              "claimIds": [
+                "chula-claim-park-hours"
+              ],
+              "title": "อุทยาน 100 ปี จุฬาฯ",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "service page: public/free, daily 05:00–22:00, address 332/6 Chula Soi 9",
+              "independenceGroup": "chula_park_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-04-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-park; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-05",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/news/213375/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/news/213375/",
+              "finalUrl": "https://www.chula.ac.th/news/213375/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-park-competition",
+              "candidateIds": [],
+              "claimIds": [
+                "chula-claim-park-proposal-not-built"
+              ],
+              "title": "เปิดผลประกวดแนวคิดปรับปรุงอุทยาน 100 ปี จุฬาฯ",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "news dated 23 Jan 2025 describing proposals",
+              "independenceGroup": "chula_park_project_news",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-05-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-park-competition; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-06",
+          "roundId": "R1",
+          "query": "https://www.inter.chula.ac.th/wp-content/uploads/2025/01/Visit-Request-Form-2025.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.inter.chula.ac.th/wp-content/uploads/2025/01/Visit-Request-Form-2025.pdf",
+              "finalUrl": "https://www.inter.chula.ac.th/wp-content/uploads/2025/01/Visit-Request-Form-2025.pdf",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-visit-policy",
+              "candidateIds": [
+                "chula-cand-campus-walk"
+              ],
+              "claimIds": [
+                "chula-claim-public-learning-not-prestige",
+                "chula-claim-exterior-architecture"
+              ],
+              "title": "Visit Request Form 2025",
+              "publisher": "Office of International Affairs, Chulalongkorn University",
+              "evidenceLocator": "form notes: open campus for walking/museums; non-Chula people may not enter buildings unless allowed by venue",
+              "independenceGroup": "chula_international_affairs_policy",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-06-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-visit-policy; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-07",
+          "roundId": "R1",
+          "query": "https://www.car.chula.ac.th/booking/en/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.car.chula.ac.th/booking/en/",
+              "finalUrl": "https://www.car.chula.ac.th/booking/en/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-library-booking",
+              "candidateIds": [
+                "chula-cand-central-library"
+              ],
+              "claimIds": [
+                "chula-claim-booking-path"
+              ],
+              "title": "Library Visit Reservation",
+              "publisher": "Office of Academic Resources, Chulalongkorn University",
+              "evidenceLocator": "current booking interface with August 2026 slots",
+              "independenceGroup": "chula_central_library_booking",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-07-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-library-booking; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-08",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/life-at-cu/libraries-and-creative-spaces/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/life-at-cu/libraries-and-creative-spaces/",
+              "finalUrl": "https://www.chula.ac.th/life-at-cu/libraries-and-creative-spaces/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-libraries",
+              "candidateIds": [
+                "chula-cand-central-library",
+                "chula-cand-ultimatex"
+              ],
+              "claimIds": [],
+              "title": "หอสมุดและพื้นที่สร้างสรรค์",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "venue-by-venue library and creative-space descriptions including UltimateX external-user procedure",
+              "independenceGroup": "chula_institution_spaces",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-08-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-libraries; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-09",
+          "roundId": "R1",
+          "query": "https://www.car.chula.ac.th/faq.php",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.car.chula.ac.th/faq.php",
+              "finalUrl": "https://www.car.chula.ac.th/faq.php",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-central-library-faq",
+              "candidateIds": [
+                "chula-cand-central-library"
+              ],
+              "claimIds": [
+                "chula-claim-open-campus-limited-buildings",
+                "chula-claim-venue-specific-libraries"
+              ],
+              "title": "Frequently Asked Questions",
+              "publisher": "Office of Academic Resources, Chulalongkorn University",
+              "evidenceLocator": "FAQ describing daily card/public access and borrowing membership",
+              "independenceGroup": "chula_central_library_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-09-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-central-library-faq; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-10",
+          "roundId": "R1",
+          "query": "https://library.md.chula.ac.th/FAQ_TH.html",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://library.md.chula.ac.th/FAQ_TH.html",
+              "finalUrl": "https://library.md.chula.ac.th/FAQ_TH.html",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-med-library-faq",
+              "candidateIds": [
+                "chula-cand-med-library"
+              ],
+              "claimIds": [
+                "chula-claim-open-campus-limited-buildings",
+                "chula-claim-venue-specific-libraries"
+              ],
+              "title": "คำถามที่พบบ่อย ห้องสมุดคณะแพทยศาสตร์",
+              "publisher": "ห้องสมุดคณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "FAQ states outside public are not admitted for seating",
+              "independenceGroup": "chula_medical_library_owner",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-10-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-med-library-faq; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-11",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/services/chula-thai-house/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/services/chula-thai-house/",
+              "finalUrl": "https://www.chula.ac.th/services/chula-thai-house/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-thai-house",
+              "candidateIds": [
+                "chula-cand-thai-house"
+              ],
+              "claimIds": [
+                "chula-claim-thai-house"
+              ],
+              "title": "เรือนไทย จุฬาลงกรณ์มหาวิทยาลัย",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "service page describing the central-Thai house group, cultural contents and visitor information",
+              "independenceGroup": "chulalongkorn_university",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-11-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-thai-house; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-12",
+          "roundId": "R1",
+          "query": "https://www.chula.ac.th/highlight/170475/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.chula.ac.th/highlight/170475/",
+              "finalUrl": "https://www.chula.ac.th/highlight/170475/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-highlight",
+              "candidateIds": [
+                "chula-cand-auditorium",
+                "chula-cand-two-kings",
+                "chula-cand-cu-museum",
+                "chula-cand-thai-house",
+                "chula-cand-memorial-hall",
+                "chula-cand-art-culture",
+                "chula-cand-campus-walk"
+              ],
+              "claimIds": [
+                "chula-claim-open-campus-limited-buildings",
+                "chula-claim-museum-constellation",
+                "chula-claim-natural-content",
+                "chula-claim-thai-house",
+                "chula-claim-memorial-hall",
+                "chula-claim-public-learning-not-prestige",
+                "chula-claim-exterior-architecture"
+              ],
+              "title": "จุฬาฯ น่าเที่ยว! เปิดพิกัดเที่ยวเพลินในจุฬาฯ",
+              "publisher": "จุฬาลงกรณ์มหาวิทยาลัย",
+              "evidenceLocator": "lines describing public walking, architecture, 16 museums, zones and year-round rotating exhibitions",
+              "independenceGroup": "chulalongkorn_university",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-12-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-highlight; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 7,
+          "newClaimCount": 7,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 7,
+              "newClaimCount": 7
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r1-13",
+          "roundId": "R1",
+          "query": "https://www.cuartculture.chula.ac.th/en/about/departments/chula-memorial-hall/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.cuartculture.chula.ac.th/en/about/departments/chula-memorial-hall/",
+              "finalUrl": "https://www.cuartculture.chula.ac.th/en/about/departments/chula-memorial-hall/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-memorial-hall",
+              "candidateIds": [
+                "chula-cand-memorial-hall"
+              ],
+              "claimIds": [
+                "chula-claim-memorial-hall"
+              ],
+              "title": "Chula Memorial Hall",
+              "publisher": "Office of Art and Culture, Chulalongkorn University",
+              "evidenceLocator": "department page for Chakrabongse Building exhibitions",
+              "independenceGroup": "chulalongkorn_university",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r1-13-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-memorial-hall; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph across maps, reviews and route sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "chula-r3-01",
+          "roundId": "R3",
+          "query": "https://www.wongnai.com/reviews/d6ffd2bbaa404bda8763d327a3880ba8",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/reviews/d6ffd2bbaa404bda8763d327a3880ba8",
+              "finalUrl": "https://www.wongnai.com/reviews/d6ffd2bbaa404bda8763d327a3880ba8",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-wongnai-park",
+              "candidateIds": [
+                "chula-cand-park"
+              ],
+              "claimIds": [
+                "chula-claim-park-heat"
+              ],
+              "title": "รีวิวอุทยาน 100 ปี: สวน 100 ปีตอนเที่ยงร้อนมาก",
+              "publisher": "Wongnai",
+              "evidenceLocator": "2025 review describing a hot midday visit",
+              "independenceGroup": "wongnai_individual_cu_park",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r3-01-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-wongnai-park; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-02",
+          "roundId": "R3",
+          "query": "https://www.wongnai.com/reviews/70dd3cfb484342919bac338ef823c562",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/reviews/70dd3cfb484342919bac338ef823c562",
+              "finalUrl": "https://www.wongnai.com/reviews/70dd3cfb484342919bac338ef823c562",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-wongnai-natural",
+              "candidateIds": [],
+              "claimIds": [
+                "chula-claim-family-fit"
+              ],
+              "title": "รีวิวพิพิธภัณฑ์ธรรมชาติวิทยา: พาเด็กเที่ยวแบบมีสาระ",
+              "publisher": "Wongnai",
+              "evidenceLocator": "opened review page about family learning experience",
+              "independenceGroup": "wongnai_individual_natural_museum",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r3-02-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-wongnai-natural; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-03",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Discovery only; no review, hour, entrance, route, identity or boundary statement was promoted.",
+          "platform": "Google Maps",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-04",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Review discovery did not govern present operation or whole-place meaning.",
+          "platform": "Wongnai",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-05",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Editorial discovery did not establish present operation, route or consensus.",
+          "platform": "Michelin",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-06",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic or login-limited material was not promoted without an opened canonical source.",
+          "platform": "Facebook",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-07",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Visual discovery was not factual support.",
+          "platform": "Instagram",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-08",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "outcome": "Dynamic video discovery was not factual support.",
+          "platform": "TikTok",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-09",
+          "roundId": "R3",
+          "query": "\"จุฬา Chula\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "outcome": "Video discovery did not replace an authority page or field observation.",
+          "platform": "YouTube",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r3-10",
+          "roundId": "R3",
+          "query": "\"จุฬา exact geometry ring POI discovery\" OpenStreetMap / Overpass",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-01",
+              "resultUrl": "https://www.openstreetmap.org/way/157522217",
+              "finalUrl": "https://www.openstreetmap.org/way/157522217",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "หอสมุดคณะแพทยศาสตร์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-02",
+              "resultUrl": "https://www.openstreetmap.org/relation/90337",
+              "finalUrl": "https://www.openstreetmap.org/relation/90337",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "จุฬาลงกรณ์มหาวิทยาลัย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-03",
+              "resultUrl": "https://www.openstreetmap.org/way/31974134",
+              "finalUrl": "https://www.openstreetmap.org/way/31974134",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงพยาบาลจุฬาลงกรณ์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-04",
+              "resultUrl": "https://www.openstreetmap.org/node/12618308150",
+              "finalUrl": "https://www.openstreetmap.org/node/12618308150",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สำนักงานจัดการทรัพย์สิน จุฬาลงกรณ์มหาวิทยาลัย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-05",
+              "resultUrl": "https://www.openstreetmap.org/node/13451990657",
+              "finalUrl": "https://www.openstreetmap.org/node/13451990657",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ห้องสมุดจุฬา อัลติเมท เอ็กซ์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-06",
+              "resultUrl": "https://www.openstreetmap.org/relation/20058967",
+              "finalUrl": "https://www.openstreetmap.org/relation/20058967",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "โรงเรียนสาธิตจุฬาลงกรณ์มหาวิทยาลัย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-07",
+              "resultUrl": "https://www.openstreetmap.org/node/11572220860",
+              "finalUrl": "https://www.openstreetmap.org/node/11572220860",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ห้องสมุดวิศวะกรรมศาสตร์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-08",
+              "resultUrl": "https://www.openstreetmap.org/relation/15559783",
+              "finalUrl": "https://www.openstreetmap.org/relation/15559783",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ศาลาพระเกี้ยว (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-09",
+              "resultUrl": "https://www.openstreetmap.org/way/261079975",
+              "finalUrl": "https://www.openstreetmap.org/way/261079975",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "สมาคมนิสิตเก่าจุฬาลงกรณ์มหาวิทยาลัย ในพระบรมราชูปถัมภ์ (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-10",
+              "resultUrl": "https://www.openstreetmap.org/way/200670984",
+              "finalUrl": "https://www.openstreetmap.org/way/200670984",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "พิพิธภัณฑ์มหาวิทยาลัย (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-11",
+              "resultUrl": "https://www.openstreetmap.org/node/10710938980",
+              "finalUrl": "https://www.openstreetmap.org/node/10710938980",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ศาลาพระเกี้ยว (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "b03c1328-a456-495d-b627-b82b9a605228-receipt-08-12",
+              "resultUrl": "https://www.openstreetmap.org/node/10710938981",
+              "finalUrl": "https://www.openstreetmap.org/node/10710938981",
+              "disposition": "rejected_unverifiable_claim",
+              "rejectionReason": "ศาลาพระเกี้ยว (inside_polygon) supplied search words only; map presence cannot establish identity, history, operation, access, boundary or consensus.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "geometry_ring_poi_discovery_2026-08-10",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "outcome": "Opened 12 geometry-ring POI records; names, categories, operators and addresses remain discovery leads only, with zero claim, source, route or boundary promotion.",
+          "platform": "OpenStreetMap / Overpass",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 12,
+          "openedCount": 12,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 12,
+              "openedCount": 12,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language local, academic and community evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "chula-r2-01",
+          "roundId": "R2",
+          "query": "https://www.amarinbabyandkids.com/school-visit/natural-history-museum-chula/",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.amarinbabyandkids.com/school-visit/natural-history-museum-chula/",
+              "finalUrl": "https://www.amarinbabyandkids.com/school-visit/natural-history-museum-chula/",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-amarin-natural",
+              "candidateIds": [
+                "chula-cand-natural-history"
+              ],
+              "claimIds": [
+                "chula-claim-natural-content",
+                "chula-claim-family-fit"
+              ],
+              "title": "พิพิธภัณฑสถานธรรมชาติวิทยา จุฬาฯ แหล่งเรียนเรื่องชีวิต",
+              "publisher": "Amarin Baby & Kids",
+              "evidenceLocator": "article describing learning affordances and specimen displays",
+              "independenceGroup": "amarin_family_editorial",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r2-01-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-amarin-natural; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r2-02",
+          "roundId": "R2",
+          "query": "https://travel.trueid.net/detail/8E0LqPYLmxoE",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://travel.trueid.net/detail/8E0LqPYLmxoE",
+              "finalUrl": "https://travel.trueid.net/detail/8E0LqPYLmxoE",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-trueid-natural",
+              "candidateIds": [],
+              "claimIds": [],
+              "title": "พาเที่ยวพิพิธภัณฑ์ธรรมชาติวิทยา คณะวิทยาศาสตร์ จุฬาฯ",
+              "publisher": "TrueID Travel",
+              "evidenceLocator": "opened article describing the museum and arrival",
+              "independenceGroup": "trueid_travel_editorial",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r2-02-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-trueid-natural; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "confirmatory",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test charm atoms and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "chula-r4_5-01",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_main_auditorium.jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_main_auditorium.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_main_auditorium.jpg",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-commons-auditorium",
+              "candidateIds": [
+                "chula-cand-auditorium",
+                "chula-cand-two-kings"
+              ],
+              "claimIds": [],
+              "title": "File:Chulalongkorn University main auditorium.jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and Licensing: Paul_012, own work, CC BY-SA 3.0",
+              "independenceGroup": "commons_paul012_auditorium",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r4_5-01-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-commons-auditorium; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r4_5-02",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_Museum_of_Natural_History_main_room.JPG",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_Museum_of_Natural_History_main_room.JPG",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:Chulalongkorn_University_Museum_of_Natural_History_main_room.JPG",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-commons-natural",
+              "candidateIds": [
+                "chula-cand-natural-history"
+              ],
+              "claimIds": [],
+              "title": "File:Chulalongkorn University Museum of Natural History main room.JPG",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and license: Paul_012, own work, CC BY-SA 3.0",
+              "independenceGroup": "commons_paul012_natural_museum",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r4_5-02-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-commons-natural; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "chula-r4_5-03",
+          "roundId": "R4.5",
+          "query": "https://commons.wikimedia.org/wiki/File:CU_Centenary_Park_(I).jpg",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://commons.wikimedia.org/wiki/File:CU_Centenary_Park_(I).jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File:CU_Centenary_Park_(I).jpg",
+              "disposition": "selected_source",
+              "sourceId": "chula-src-commons-park",
+              "candidateIds": [
+                "chula-cand-park"
+              ],
+              "claimIds": [],
+              "title": "File:CU Centenary Park (I).jpg",
+              "publisher": "Wikimedia Commons",
+              "evidenceLocator": "Summary and structured data: Supanut Arunoprayote, CC BY 4.0, coordinates 13°44′20.483″N 100°31′28.603″E",
+              "independenceGroup": "commons_supanut_park",
+              "receiptOrigin": "saved_canonical_opening_2026-08-09",
+              "verifiedAt": "2026-08-10",
+              "resultId": "chula-r4_5-03-result-01"
+            }
+          ],
+          "outcome": "Reopened chula-src-commons-park; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "localeId": "b03c1328-a456-495d-b627-b82b9a605228",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "retained current and dated official sources within authority scope"
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_unavailable",
+      "note": "direct post verification unavailable; no factual claims retained"
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "used for access and venue/market operations"
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "study findings kept at published grain and sample"
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened",
+      "note": "operations capped; owner sources preferred"
+    },
+    {
+      "channel": "news",
+      "status": "attempted_where_relevant",
+      "note": "dated events attributed and never treated as permanent pattern"
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_unavailable",
+      "note": "canonical Google Maps pages/short links could not be reliably opened; no map-platform claim retained"
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_opened",
+      "note": "UGC retained only as recent friction, fit or counter-signal"
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "institutional community records preferred over anonymous claims"
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "never used as sole high-risk proof"
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_unavailable",
+      "note": "video pages were not opened canonically; discovery only"
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "rights checked independently on file pages"
+    },
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "seeded searches and coordinates; no public citation or causal claim"
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 28,
+    "executedQueryAttempts": 28,
+    "legacyAttemptRowsExcluded": 1,
+    "openedCanonicalSources": 20,
+    "independentOriginGroups": 18,
+    "broadCandidateAttempts": 28,
+    "rawSearchResultObservations": 32,
+    "retainedSupportedCandidates": 15,
+    "candidateBaskets": 8,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 1,
+    "charmAttempts": 14,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "zero published route",
+      "zero duration",
+      "zero itinerary CTA",
+      "zero hero",
+      "geometry POIs retained as discovery-only search leads"
+    ],
+    "unresolvedGaps": [
+      "independent exact reader review"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "continue_or_hold_at_current_evidence_cap",
+    "reason": "Exact saved source openings and named-platform outcomes are represented at result level, but saturation is not claimed; current physical conditions, owner responses and field questions remain unresolved.",
+    "r5Triggered": false,
+    "r5Reason": "Strict result-level receipts are complete for retained sources, but unresolved owner and field questions prohibit a saturation claim."
+  }
+}

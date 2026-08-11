@@ -1,0 +1,2922 @@
+{
+  "locale": {
+    "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+    "rank": 58,
+    "slug": "surawong",
+    "name": {
+      "th": "สุรวงศ์",
+      "en": "Surawong"
+    },
+    "outputType": "entity_resolution_pack"
+  },
+  "completeness": {
+    "historicalLedger": "share_safe_derivative_of_exact_snapshot",
+    "currentReleaseSelection": "exact_current_public_release",
+    "currentSpec": "import_safe_committed_spec",
+    "currentFullLedgerRegeneration": false
+  },
+  "paths": {
+    "sourceLedger": "research-data/ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json",
+    "researchLog": "research-data/ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json",
+    "claimLedger": "research-data/ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/claim-ledger.json"
+  },
+  "currentPublicSources": [
+    {
+      "id": "sw-src-bma-road",
+      "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+      "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+      "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+      "sourceType": "grade_C__official_web__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าสำนักงานเขตบางรักแสดงรูปสะกดภาษาไทยหลายแบบ และอธิบายถนนสุรวงศ์ว่าอยู่ขนานกับสีลมและสี่พระยา",
+        "en": "municipal page displays multiple Thai spellings; road described parallel to Silom and Si Phraya"
+      }
+    },
+    {
+      "id": "sw-src-chula-thesis",
+      "publisher": "Chulalongkorn University Theses and Dissertations",
+      "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+      "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+      "sourceType": "grade_B__academic_archive__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "วิทยานิพนธ์ปี 2532 ใช้ “สีลม–สุรวงศ์” เป็นกรอบศึกษาหนึ่งกรอบในช่วงเวลานั้น",
+        "en": "Silom–Surawong used as one academic study frame in 1989"
+      }
+    },
+    {
+      "id": "sw-src-ihg",
+      "publisher": "IHG Hotels & Resorts",
+      "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+      "sourceType": "grade_B__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าผู้ประกอบการใช้ชื่อสุรวงศ์กับอาคารหนึ่งแห่งในปัจจุบัน",
+        "en": "current business use of Surawong name"
+      }
+    },
+    {
+      "id": "sw-src-bk-aiden",
+      "publisher": "BK Magazine x BWH Hotels",
+      "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+      "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+      "sourceType": "grade_C__reputable_editorial__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "บทความเปิดตัวโรงแรมระบุชื่อและที่อยู่รายอาคารบนถนนสุรวงศ์",
+        "en": "one current property uses Surawong Road/name"
+      }
+    },
+    {
+      "id": "sw-src-sai",
+      "publisher": "Baan Suriyasai",
+      "title": "BAAN SURIYASAI",
+      "url": "https://baansuriyasai.com/home",
+      "sourceType": "grade_B__operator_or_owner__opened_canonical",
+      "origin": "active_public_page",
+      "accessed": "2026-08-10",
+      "supports": {
+        "th": "หน้าสถานประกอบการแสดงชื่อถนนสุรวงศ์และแขวงสุริยวงศ์ในที่อยู่เต็มเดียวกัน",
+        "en": "one establishment uses Surawong Road and Suriyawong in its full address"
+      }
+    }
+  ],
+  "currentClaimSourceMap": [
+    {
+      "claimId": "sw-claim-road-name",
+      "claimText": "หน้าเขตบางรักแสดงชื่อเรื่องว่า “ถนนสุริวงศ์หรือสุริยวงศ์” แต่ในเนื้อหาใช้ “ถนนสุรวงศ์” และระบุชัดว่าอาศัยแหล่งรอง หน้านี้จึงช่วยเห็นรูปสะกดหลายแบบ แต่ไม่ได้กำหนดเขตย่านปัจจุบัน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "sw-src-bma-road"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "sw-claim-road-layer",
+      "claimText": "หน้าเดียวกันวางถนนสุรวงศ์ขนานกับสีลมและสี่พระยา ความสัมพันธ์นี้อธิบายแนวถนนได้ แต่ไม่ได้รวมถนนทั้งสามเป็นชุมชนเดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "sw-src-bma-road"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "sw-claim-study-frame",
+      "claimText": "วิทยานิพนธ์ปี 2532 ใช้คำว่า “บริเวณสีลม-สุรวงศ์” เป็นกรอบศึกษาเรื่องเอกลักษณ์สภาพแวดล้อม นี่คือกรอบวิชาการในเวลาหนึ่ง ไม่ใช่ขอบเขตย่านสำหรับใช้แทนพื้นที่วันนี้",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "sw-src-chula-thesis"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "sw-claim-current-address",
+      "claimText": "ในปี 2569 ผู้ประกอบการและบทความเกี่ยวกับโรงแรมยังใช้ชื่อสุรวงศ์กับอาคารบนถนนสายนี้ การใช้ชื่อกับที่อยู่ช่วยระบุอาคารแต่ละแห่ง แต่ไม่ได้บอกว่าทั้งพื้นที่มีขอบเขตหรือบุคลิกร่วมกัน",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "sw-src-ihg",
+        "sw-src-bk-aiden",
+        "sw-src-sai"
+      ],
+      "mappingBasis": "source_supports_statement"
+    },
+    {
+      "claimId": "sw-claim-unresolved",
+      "claimText": "“สุรวงศ์” อาจหมายถึงถนน ช่วงถนน กรอบสีลม–สุรวงศ์ หรือพื้นที่รอบอาคารที่ใช้ชื่อนี้ จุดนัดที่แม่นจึงควรมีชื่ออาคาร เลขที่ ถนน แขวง และเขตครบ โดยไม่สมมติว่าชื่อกว้างคำเดียวคือปลายทางเดียว",
+      "claimLanguage": "th",
+      "sourceIds": [
+        "sw-src-bma-road",
+        "sw-src-chula-thesis",
+        "sw-src-sai"
+      ],
+      "mappingBasis": "source_supports_statement"
+    }
+  ],
+  "sourceCandidates": [
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-bk-aiden",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-bk-aiden",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b1d3a414-359c-487c-9ff1-a383ce6e6d75\nsw-src-bk-aiden\nhttps://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+          "raw": {
+            "sourceId": "sw-src-bk-aiden",
+            "canonicalUrl": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+            "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+            "publisher": "BK Magazine x BWH Hotels",
+            "channel": "reputable_editorial",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated sponsored/editorial report for one property address and reuse story",
+            "evidenceLocator": "lines 24–45: dated 28 May 2026, places one hotel on Surawong Road and notes BK Magazine x BWH Hotels",
+            "geographicScope": "one property on Surawong Road",
+            "temporalScope": "dated 2026-05-28",
+            "independenceGroup": "bk_bwh_sponsored",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_property_address",
+              "advertorial_counter_signal"
+            ],
+            "supports": [
+              "one current property uses Surawong Road/name"
+            ],
+            "limitations": [
+              "sponsored origin; not independent proof of neighbourhood identity, revival or character"
+            ],
+            "publishedDate": "2026-05-28",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+          "raw": {
+            "sourceId": "sw-src-bk-aiden",
+            "canonicalUrl": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+            "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+            "publisher": "BK Magazine x BWH Hotels",
+            "channel": "reputable_editorial",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "dated sponsored/editorial report for one property address and reuse story",
+            "evidenceLocator": "lines 24–45: dated 28 May 2026, places one hotel on Surawong Road and notes BK Magazine x BWH Hotels",
+            "geographicScope": "one property on Surawong Road",
+            "temporalScope": "dated 2026-05-28",
+            "independenceGroup": "bk_bwh_sponsored",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_property_address",
+              "advertorial_counter_signal"
+            ],
+            "supports": [
+              "one current property uses Surawong Road/name"
+            ],
+            "limitations": [
+              "sponsored origin; not independent proof of neighbourhood identity, revival or character"
+            ],
+            "publishedDate": "2026-05-28",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b1d3a414-359c-487c-9ff1-a383ce6e6d75.json#/evidence/sources/3",
+          "exactCurrentMatch": true,
+          "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+          "raw": {
+            "id": "sw-src-bk-aiden",
+            "publisher": "BK Magazine x BWH Hotels",
+            "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+            "url": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+            "sourceType": "grade_C__reputable_editorial__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "บทความเปิดตัวโรงแรมระบุชื่อและที่อยู่รายอาคารบนถนนสุรวงศ์",
+              "en": "one current property uses Surawong Road/name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-bma-road",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-bma-road",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b1d3a414-359c-487c-9ff1-a383ce6e6d75\nsw-src-bma-road\nhttps://webportal.bangkok.go.th/bangrak/page/sub/2953"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+          "raw": {
+            "sourceId": "sw-src-bma-road",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+            "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+            "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal-hosted secondary road-name and road-relation summary",
+            "evidenceLocator": "lines 426–434: title variants; body uses ถนนสุรวงศ์, describes relation to Silom and Si Phraya, and credits Thai Wikipedia",
+            "geographicScope": "Surawong Road; not a present neighbourhood boundary",
+            "temporalScope": "page updated 23 August 2016 and reopened 2026-08-10",
+            "independenceGroup": "bma_bangrak_secondary",
+            "circularityRisk": "explicit_secondary_credit_to_wikipedia",
+            "claimCaps": [
+              "road_name_variants",
+              "road_relation_only"
+            ],
+            "supports": [
+              "municipal page displays multiple Thai spellings",
+              "road described parallel to Silom and Si Phraya"
+            ],
+            "limitations": [
+              "page credits Wikipedia; no current community identity, boundary, access or rhythm"
+            ],
+            "publishedDate": "2016-08-23",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+          "raw": {
+            "sourceId": "sw-src-bma-road",
+            "canonicalUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+            "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+            "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+            "channel": "official_web",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "municipal-hosted secondary road-name and road-relation summary",
+            "evidenceLocator": "lines 426–434: title variants; body uses ถนนสุรวงศ์, describes relation to Silom and Si Phraya, and credits Thai Wikipedia",
+            "geographicScope": "Surawong Road; not a present neighbourhood boundary",
+            "temporalScope": "page updated 23 August 2016 and reopened 2026-08-10",
+            "independenceGroup": "bma_bangrak_secondary",
+            "circularityRisk": "explicit_secondary_credit_to_wikipedia",
+            "claimCaps": [
+              "road_name_variants",
+              "road_relation_only"
+            ],
+            "supports": [
+              "municipal page displays multiple Thai spellings",
+              "road described parallel to Silom and Si Phraya"
+            ],
+            "limitations": [
+              "page credits Wikipedia; no current community identity, boundary, access or rhythm"
+            ],
+            "publishedDate": "2016-08-23",
+            "language": "th",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b1d3a414-359c-487c-9ff1-a383ce6e6d75.json#/evidence/sources/0",
+          "exactCurrentMatch": true,
+          "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+          "raw": {
+            "id": "sw-src-bma-road",
+            "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+            "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+            "url": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+            "sourceType": "grade_C__official_web__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าสำนักงานเขตบางรักแสดงรูปสะกดภาษาไทยหลายแบบ และอธิบายถนนสุรวงศ์ว่าอยู่ขนานกับสีลมและสี่พระยา",
+              "en": "municipal page displays multiple Thai spellings; road described parallel to Silom and Si Phraya"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-chula-thesis",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-chula-thesis",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b1d3a414-359c-487c-9ff1-a383ce6e6d75\nsw-src-chula-thesis\nhttps://digital.car.chula.ac.th/chulaetd/42141/"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+          "raw": {
+            "sourceId": "sw-src-chula-thesis",
+            "canonicalUrl": "https://digital.car.chula.ac.th/chulaetd/42141/",
+            "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+            "publisher": "Chulalongkorn University Theses and Dissertations",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "thesis metadata and historical study-frame title",
+            "evidenceLocator": "metadata lines 71 and 78–79: 1989 thesis title uses บริเวณสีลม-สุรวงศ์",
+            "geographicScope": "one historical study frame; not a current public boundary",
+            "temporalScope": "thesis dated 1989; record reopened 2026-08-10",
+            "independenceGroup": "chula_etd",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_title",
+              "study_date"
+            ],
+            "supports": [
+              "Silom–Surawong used as one academic study frame in 1989"
+            ],
+            "limitations": [
+              "metadata does not establish today’s entity, access or shared identity"
+            ],
+            "publishedDate": "1989",
+            "language": "th-en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+          "raw": {
+            "sourceId": "sw-src-chula-thesis",
+            "canonicalUrl": "https://digital.car.chula.ac.th/chulaetd/42141/",
+            "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+            "publisher": "Chulalongkorn University Theses and Dissertations",
+            "channel": "academic_archive",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "thesis metadata and historical study-frame title",
+            "evidenceLocator": "metadata lines 71 and 78–79: 1989 thesis title uses บริเวณสีลม-สุรวงศ์",
+            "geographicScope": "one historical study frame; not a current public boundary",
+            "temporalScope": "thesis dated 1989; record reopened 2026-08-10",
+            "independenceGroup": "chula_etd",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "study_title",
+              "study_date"
+            ],
+            "supports": [
+              "Silom–Surawong used as one academic study frame in 1989"
+            ],
+            "limitations": [
+              "metadata does not establish today’s entity, access or shared identity"
+            ],
+            "publishedDate": "1989",
+            "language": "th-en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b1d3a414-359c-487c-9ff1-a383ce6e6d75.json#/evidence/sources/1",
+          "exactCurrentMatch": true,
+          "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+          "raw": {
+            "id": "sw-src-chula-thesis",
+            "publisher": "Chulalongkorn University Theses and Dissertations",
+            "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+            "url": "https://digital.car.chula.ac.th/chulaetd/42141/",
+            "sourceType": "grade_B__academic_archive__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "วิทยานิพนธ์ปี 2532 ใช้ “สีลม–สุรวงศ์” เป็นกรอบศึกษาหนึ่งกรอบในช่วงเวลานั้น",
+              "en": "Silom–Surawong used as one academic study frame in 1989"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-commons",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-commons",
+      "currentReleaseUse": "not_used_in_current_release",
+      "currentPublicExactMatches": [],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+          "raw": {
+            "sourceId": "sw-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+            "title": "Category:Surawong Road",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only media category and displayed map point",
+            "evidenceLocator": "category contains eight files and a displayed road map point; individual files have separate rights and dates",
+            "geographicScope": "road-category discovery; file positions vary",
+            "temporalScope": "category last edited 15 June 2021 and reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_discovery_only"
+            ],
+            "supports": [
+              "road-name and media-search counter-signal"
+            ],
+            "limitations": [
+              "category does not clear a hero, currentness, entity fit or community boundary"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/5",
+          "exactCurrentMatch": false,
+          "url": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+          "raw": {
+            "sourceId": "sw-src-commons",
+            "canonicalUrl": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+            "title": "Category:Surawong Road",
+            "publisher": "Wikimedia Commons contributors",
+            "channel": "media_repository",
+            "grade": "C",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "discovery-only media category and displayed map point",
+            "evidenceLocator": "category contains eight files and a displayed road map point; individual files have separate rights and dates",
+            "geographicScope": "road-category discovery; file positions vary",
+            "temporalScope": "category last edited 15 June 2021 and reopened 2026-08-10",
+            "independenceGroup": "wikimedia_community",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "media_discovery_only"
+            ],
+            "supports": [
+              "road-name and media-search counter-signal"
+            ],
+            "limitations": [
+              "category does not clear a hero, currentness, entity fit or community boundary"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "retained_counter_signal",
+            "publicProjectionEligible": false
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-ihg",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-ihg",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b1d3a414-359c-487c-9ff1-a383ce6e6d75\nsw-src-ihg\nhttps://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+          "raw": {
+            "sourceId": "sw-src-ihg",
+            "canonicalUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+            "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+            "publisher": "IHG Hotels & Resorts",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "operator statement for one hotel name and opening date",
+            "evidenceLocator": "lines 223–250: release dated 2 January 2026 announces voco Bangkok Surawong",
+            "geographicScope": "one hotel using Surawong in its name/location",
+            "temporalScope": "dated 2026-01-02",
+            "independenceGroup": "ihg_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_business_name",
+              "dated_opening"
+            ],
+            "supports": [
+              "current business use of Surawong name"
+            ],
+            "limitations": [
+              "marketing copy cannot establish a neighbourhood, revival, resident voice or route"
+            ],
+            "publishedDate": "2026-01-02",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+          "raw": {
+            "sourceId": "sw-src-ihg",
+            "canonicalUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+            "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+            "publisher": "IHG Hotels & Resorts",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "operator statement for one hotel name and opening date",
+            "evidenceLocator": "lines 223–250: release dated 2 January 2026 announces voco Bangkok Surawong",
+            "geographicScope": "one hotel using Surawong in its name/location",
+            "temporalScope": "dated 2026-01-02",
+            "independenceGroup": "ihg_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_business_name",
+              "dated_opening"
+            ],
+            "supports": [
+              "current business use of Surawong name"
+            ],
+            "limitations": [
+              "marketing copy cannot establish a neighbourhood, revival, resident voice or route"
+            ],
+            "publishedDate": "2026-01-02",
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b1d3a414-359c-487c-9ff1-a383ce6e6d75.json#/evidence/sources/2",
+          "exactCurrentMatch": true,
+          "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+          "raw": {
+            "id": "sw-src-ihg",
+            "publisher": "IHG Hotels & Resorts",
+            "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+            "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+            "sourceType": "grade_B__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าผู้ประกอบการใช้ชื่อสุรวงศ์กับอาคารหนึ่งแห่งในปัจจุบัน",
+              "en": "current business use of Surawong name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "candidateKey": "b1d3a414-359c-487c-9ff1-a383ce6e6d75:id:sw-src-sai",
+      "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+      "sourceId": "sw-src-sai",
+      "currentReleaseUse": "used_in_current_release",
+      "currentPublicExactMatches": [
+        "b1d3a414-359c-487c-9ff1-a383ce6e6d75\nsw-src-sai\nhttps://baansuriyasai.com/home"
+      ],
+      "revisions": [
+        {
+          "origin": "legacy_working_ledger_snapshot",
+          "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/source-ledger.json#/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://baansuriyasai.com/home",
+          "raw": {
+            "sourceId": "sw-src-sai",
+            "canonicalUrl": "https://baansuriyasai.com/home",
+            "title": "BAAN SURIYASAI",
+            "publisher": "Baan Suriyasai",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "operator address wording for one establishment",
+            "evidenceLocator": "opened page displays 174 Surawong Road, Suriyawong, Bang Rak, Bangkok",
+            "geographicScope": "one address on Surawong Road",
+            "temporalScope": "active page reopened 2026-08-10",
+            "independenceGroup": "baan_suriyasai_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_address_only"
+            ],
+            "supports": [
+              "one establishment uses Surawong Road and Suriyawong in its full address"
+            ],
+            "limitations": [
+              "does not define a neighbourhood or current route"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_committed_spec",
+          "pointer": "scripts/wave-c11-specs.mjs#sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://baansuriyasai.com/home",
+          "raw": {
+            "sourceId": "sw-src-sai",
+            "canonicalUrl": "https://baansuriyasai.com/home",
+            "title": "BAAN SURIYASAI",
+            "publisher": "Baan Suriyasai",
+            "channel": "operator_or_owner",
+            "grade": "B",
+            "retrievedAt": "2026-08-10",
+            "accessStatus": "opened",
+            "canonicalPageOpened": true,
+            "authorityScope": "operator address wording for one establishment",
+            "evidenceLocator": "opened page displays 174 Surawong Road, Suriyawong, Bang Rak, Bangkok",
+            "geographicScope": "one address on Surawong Road",
+            "temporalScope": "active page reopened 2026-08-10",
+            "independenceGroup": "baan_suriyasai_operator",
+            "circularityRisk": "none",
+            "claimCaps": [
+              "one_address_only"
+            ],
+            "supports": [
+              "one establishment uses Surawong Road and Suriyawong in its full address"
+            ],
+            "limitations": [
+              "does not define a neighbourhood or current route"
+            ],
+            "publishedDate": null,
+            "language": "en",
+            "sourceCategory": "place_evidence",
+            "receiptOrigin": "live_direct_open",
+            "receiptDisposition": "selected_source",
+            "publicProjectionEligible": true
+          }
+        },
+        {
+          "origin": "current_public_release",
+          "pointer": "locales/b1d3a414-359c-487c-9ff1-a383ce6e6d75.json#/evidence/sources/4",
+          "exactCurrentMatch": true,
+          "url": "https://baansuriyasai.com/home",
+          "raw": {
+            "id": "sw-src-sai",
+            "publisher": "Baan Suriyasai",
+            "title": "BAAN SURIYASAI",
+            "url": "https://baansuriyasai.com/home",
+            "sourceType": "grade_B__operator_or_owner__opened_canonical",
+            "origin": "active_public_page",
+            "accessed": "2026-08-10",
+            "supports": {
+              "th": "หน้าสถานประกอบการแสดงชื่อถนนสุรวงศ์และแขวงสุริยวงศ์ในที่อยู่เต็มเดียวกัน",
+              "en": "one establishment uses Surawong Road and Suriyawong in its full address"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "attemptObservations": [
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/0/attempts/0",
+      "roundId": "R0",
+      "raw": {
+        "attemptId": "surawong-gate-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "CityMETER structured record Surawong Bangkok สุรวงศ์",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/0",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-source-01",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "official_web",
+        "query": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-01",
+            "resultUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+            "finalUrl": "https://webportal.bangkok.go.th/bangrak/page/sub/2953",
+            "disposition": "selected_source",
+            "sourceId": "sw-src-bma-road",
+            "candidateIds": [
+              "surawong-primitive-01",
+              "surawong-primitive-02",
+              "surawong-primitive-07",
+              "surawong-primitive-08",
+              "surawong-primitive-09",
+              "surawong-primitive-12"
+            ],
+            "claimIds": [
+              "sw-claim-road-name",
+              "sw-claim-road-layer",
+              "sw-claim-unresolved"
+            ],
+            "createdCandidateIds": [
+              "surawong-primitive-01",
+              "surawong-primitive-02",
+              "surawong-primitive-07",
+              "surawong-primitive-08",
+              "surawong-primitive-09",
+              "surawong-primitive-12"
+            ],
+            "createdClaimIds": [
+              "sw-claim-road-name",
+              "sw-claim-road-layer",
+              "sw-claim-unresolved"
+            ],
+            "title": "ถนนสุริวงศ์หรือสุริยวงศ์",
+            "publisher": "สำนักงานเขตบางรัก กรุงเทพมหานคร",
+            "evidenceLocator": "lines 426–434: title variants; body uses ถนนสุรวงศ์, describes relation to Silom and Si Phraya, and credits Thai Wikipedia",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 3 atomic claim row(s) and 6 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 6,
+        "newClaimCount": 3,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 6,
+            "newClaimCount": 3
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/1",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-source-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-03",
+            "resultUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+            "finalUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/voco-bangkok-surawong-opening-the-doors-to-somewhere-different",
+            "disposition": "selected_source",
+            "sourceId": "sw-src-ihg",
+            "candidateIds": [
+              "surawong-primitive-04",
+              "surawong-primitive-06",
+              "surawong-primitive-10"
+            ],
+            "claimIds": [
+              "sw-claim-current-address"
+            ],
+            "createdCandidateIds": [
+              "surawong-primitive-04",
+              "surawong-primitive-06",
+              "surawong-primitive-10"
+            ],
+            "createdClaimIds": [
+              "sw-claim-current-address"
+            ],
+            "title": "voco Bangkok Surawong: Opening the doors to somewhere different",
+            "publisher": "IHG Hotels & Resorts",
+            "evidenceLocator": "lines 223–250: release dated 2 January 2026 announces voco Bangkok Surawong",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/2",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-source-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "operator_or_owner",
+        "query": "https://baansuriyasai.com/home",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-05",
+            "resultUrl": "https://baansuriyasai.com/home",
+            "finalUrl": "https://baansuriyasai.com/home",
+            "disposition": "selected_source",
+            "sourceId": "sw-src-sai",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "BAAN SURIYASAI",
+            "publisher": "Baan Suriyasai",
+            "evidenceLocator": "opened page displays 174 Surawong Road, Suriyawong, Bang Rak, Bangkok",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page as confirmatory support; it created no new ledger object or claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/3",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/4",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-03",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/5",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/6",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-07",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/7",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-16",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/8",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-17",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/9",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-24",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "British Club Bangkok Neilson Hays Library official Surawong",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/10",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-25",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "British Club Bangkok Neilson Hays Library operator address",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/11",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-26",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "British Club Bangkok Neilson Hays Library Surawong news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/12",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-29",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok BMA current programme 2026 exact result",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "surawong-gate-result-29-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50040000&PSTATUS3=1&r=site%2Findexprojreportlist3",
+            "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50040000&PSTATUS3=1&r=site%2Findexprojreportlist3",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "Opened rows 220 and 424 record one 9 April 2026 Songkran programme at a named Surawong/Montien venue; a dated event point cannot define the Surawong entity, a permanent market, access or year-round rhythm.",
+            "title": "BMA MONITOR 2569 — Bang Rak programme rows",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "Opened rows 220 and 424 record one 9 April 2026 Songkran programme at a named Surawong/Montien venue; a dated event point cannot define the Surawong entity, a permanent market, access or year-round rhythm."
+          }
+        ],
+        "outcome": "Opened the live BMA monitor and retained the exact URL as a rejected point/date result; no public claim, anchor, route or entity change was created.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/1/attempts/13",
+      "roundId": "R1",
+      "raw": {
+        "attemptId": "surawong-gate-31",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/ืstudy/68/6.การศึกษาย่านหรือชุมชนเพื่อการท่องเที่ยว.pdf",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact BMA study PDF exceeded the research reader fetch limit. No title, page, clause, map legend or method was inferred from a snippet or the filename.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/0",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-source-02",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "academic_archive",
+        "query": "https://digital.car.chula.ac.th/chulaetd/42141/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-02",
+            "resultUrl": "https://digital.car.chula.ac.th/chulaetd/42141/",
+            "finalUrl": "https://digital.car.chula.ac.th/chulaetd/42141/",
+            "disposition": "selected_source",
+            "sourceId": "sw-src-chula-thesis",
+            "candidateIds": [
+              "surawong-primitive-03",
+              "surawong-primitive-05",
+              "surawong-primitive-11"
+            ],
+            "claimIds": [
+              "sw-claim-study-frame"
+            ],
+            "createdCandidateIds": [
+              "surawong-primitive-03",
+              "surawong-primitive-05",
+              "surawong-primitive-11"
+            ],
+            "createdClaimIds": [
+              "sw-claim-study-frame"
+            ],
+            "title": "การศึกษาเอกลักษณ์เพื่อเป็นแนวทางในการออกแบบสภาพแวดล้อมบริเวณสีลม-สุรวงศ์",
+            "publisher": "Chulalongkorn University Theses and Dissertations",
+            "evidenceLocator": "metadata lines 71 and 78–79: 1989 thesis title uses บริเวณสีลม-สุรวงศ์",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page and created 1 atomic claim row(s) and 3 non-route planning primitive(s) within the recorded authority and claim caps.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 3,
+        "newClaimCount": 1,
+        "informationGain": "material",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 3,
+            "newClaimCount": 1
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/1",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-source-04",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "reputable_editorial",
+        "query": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-04",
+            "resultUrl": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+            "finalUrl": "https://www.bkmagazine.com/city-living/chic-art-deco-hotel-aiden-surawong-bangkok-officially-opens/",
+            "disposition": "selected_source",
+            "sourceId": "sw-src-bk-aiden",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Chic art deco hotel Aiden Surawong Bangkok officially opens",
+            "publisher": "BK Magazine x BWH Hotels",
+            "evidenceLocator": "lines 24–45: dated 28 May 2026, places one hotel on Surawong Road and notes BK Magazine x BWH Hotels",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened the canonical page as confirmatory support; it created no new ledger object or claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 1,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "confirmatory",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 1,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/2",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-05",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/3",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/4",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-14",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/5",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-15",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/6",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-27",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "British Club Bangkok Neilson Hays Library academic history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/2/attempts/7",
+      "roundId": "R2",
+      "raw": {
+        "attemptId": "surawong-gate-30",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok independent current editorial 2026 exact result",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultId": "surawong-gate-result-30-01",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "verifiedAt": "2026-08-10",
+            "resultUrl": "https://cnalifestyle.channelnewsasia.com/travel/bangkok-voco-surawong-song-wat-khao-yai-582486",
+            "finalUrl": "https://cnalifestyle.channelnewsasia.com/travel/bangkok-voco-surawong-song-wat-khao-yai-582486",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "Opened lines 22–41 identify a dated author, one Surawong Road hotel and lifestyle framing; the hotel-led article cannot define a neighbourhood, resident voice, route or shared character.",
+            "title": "In Bangkok, I learnt chilling is not an option – from the coolest creative spots to an 'art forest' day trip",
+            "publisher": "CNA Lifestyle",
+            "evidenceLocator": "Opened lines 22–41 identify a dated author, one Surawong Road hotel and lifestyle framing; the hotel-led article cannot define a neighbourhood, resident voice, route or shared character."
+          }
+        ],
+        "outcome": "Opened the dated independent article and recorded its hotel/address use as a rejected wrong-grain result; it added no public claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/0",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-08",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/1",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-09",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/2",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-10",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/3",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-11",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/4",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-12",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/5",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-13",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/6",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-18",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/7",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-19",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/8",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-22",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/9",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-23",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/3/attempts/10",
+      "roundId": "R3",
+      "raw": {
+        "attemptId": "surawong-gate-28",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "British Club Bangkok Neilson Hays Library Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/4/attempts/0",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "surawong-source-06",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "channel": "media_repository",
+        "query": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+        "accessOutcome": "opened_results",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "resultRecords": [
+          {
+            "resultId": "surawong-source-result-06",
+            "resultUrl": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+            "finalUrl": "https://commons.wikimedia.org/wiki/Category:Surawong_Road",
+            "disposition": "retained_counter_signal",
+            "sourceId": "sw-src-commons",
+            "candidateIds": [],
+            "claimIds": [],
+            "createdCandidateIds": [],
+            "createdClaimIds": [],
+            "title": "Category:Surawong Road",
+            "publisher": "Wikimedia Commons contributors",
+            "evidenceLocator": "category contains eight files and a displayed road map point; individual files have separate rights and dates",
+            "receiptOrigin": "fresh_targeted_research_2026-08-10",
+            "verifiedAt": "2026-08-10"
+          }
+        ],
+        "outcome": "Opened and retained as a bounded research counter-signal; it created no public claim, anchor or route object.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 1,
+        "openedCount": 1,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 1,
+            "openedCount": 1,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/4/attempts/1",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "surawong-gate-20",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "legacy_working_ledger_snapshot",
+      "pointer": "ledgers/b1d3a414-359c-487c-9ff1-a383ce6e6d75/research-log.json#/rounds/4/attempts/2",
+      "roundId": "R4.5",
+      "raw": {
+        "attemptId": "surawong-gate-21",
+        "attemptedAt": "2026-08-10",
+        "executedAt": "2026-08-10",
+        "receiptOrigin": "fresh_targeted_research_2026-08-10",
+        "query": "Surawong Bangkok สุรวงศ์ reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero.",
+        "localeId": "b1d3a414-359c-487c-9ff1-a383ce6e6d75",
+        "resultCount": 0,
+        "openedCount": 0,
+        "selectedSourceCount": 0,
+        "newCandidateCount": 0,
+        "newClaimCount": 0,
+        "informationGain": "none",
+        "countReconciliation": {
+          "recorded": {
+            "resultCount": null,
+            "openedCount": null,
+            "selectedSourceCount": null,
+            "newCandidateCount": null,
+            "newClaimCount": null
+          },
+          "computed": {
+            "resultCount": 0,
+            "openedCount": 0,
+            "selectedSourceCount": 0,
+            "newCandidateCount": 0,
+            "newClaimCount": 0
+          },
+          "matchedBeforeNormalization": true,
+          "authoritativeBasis": "resultRecords"
+        }
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/0",
+      "roundId": null,
+      "raw": {
+        "query": "CityMETER structured record Surawong Bangkok สุรวงศ์",
+        "channel": "citymeter_structured",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The local structured record and its coordinate seeds were inspected only for contextual search terms and exact local containment checks; no civic, historical, behavioural, current-operation or route claim was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/1",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ site:go.th official exact area",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "The executed search produced no additional exact public entity page retained beyond the canonical official pages separately opened in this dossier."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/2",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ site:webportal.bangkok.go.th current",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional municipal result changed the intended-grain decision or verified a complete current visit path."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/3",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ operator owner current access",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No owner or operator statement was retained for the full label together with current entrance, crossing and return."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/4",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ site:ac.th urban history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No further scholarly page survived exact-entity, date and geographic-scope review beyond any academic source explicitly opened below."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/5",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ long-form local editorial history",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional attributable long-form origin added a claim at the intended place scale."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/6",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ current news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No additional dated report was retained as proof of a recurring area condition, route or shared place character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/7",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Google Maps",
+        "channel": "map_platform",
+        "platform": "Google Maps",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The dynamic map surface did not provide a stable opened canonical record; snippets, ratings, hours, pins and directions were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/8",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ OpenStreetMap",
+        "channel": "map_platform",
+        "platform": "OpenStreetMap",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No map object was promoted into identity, an official boundary, current operation, access or a route; local point checks are recorded separately as discovery only."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/9",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Apple Maps",
+        "channel": "map_platform",
+        "platform": "Apple Maps",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No stable record was retained for an entity, current operation, entrance or route claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/10",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Wongnai",
+        "channel": "review_platform",
+        "platform": "Wongnai",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact listing or review was retained as proof of area-wide quality, hours, access or community character."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/11",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Michelin Guide",
+        "channel": "review_platform",
+        "platform": "Michelin",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact guide result at the intended area grain was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/12",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Tripadvisor",
+        "channel": "review_platform",
+        "platform": "Tripadvisor",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No review result was retained for a shared area identity, current access or representative quality claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/13",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Reddit 2026",
+        "channel": "community_web",
+        "platform": "Reddit",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "Search was executed; any useful thread is separately opened as a counter-signal and no comment was made to speak for residents or workers."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/14",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Pantip",
+        "channel": "community_web",
+        "platform": "Pantip",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No dated first-person account with exact place scope and stable authorship was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/15",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Facebook official",
+        "channel": "official_social",
+        "platform": "Facebook",
+        "accessOutcome": "blocked_dynamic_or_login",
+        "resultRecords": [],
+        "outcome": "The social surface did not expose stable governance, date, full text and reusable media rights together; snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/16",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Instagram recent",
+        "channel": "official_social",
+        "platform": "Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed, dated post resolved the entity or verified current access; search-result snippets were excluded."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/17",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ TikTok recent",
+        "channel": "video_ugc",
+        "platform": "TikTok",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No canonical dated video with sufficient authorship and exact place scope was retained."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/18",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ YouTube recent",
+        "channel": "video_ugc",
+        "platform": "YouTube",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No video was accepted as proof of current pedestrian access, operation or area-wide rhythm."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/19",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Wikimedia Commons exact file",
+        "channel": "media_repository",
+        "platform": "Wikimedia Commons",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No exact file passed original-file, rights, capture-date, camera-coordinate, containment, privacy, crop, currentness and story-fit gates together."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/20",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ reusable official photo",
+        "channel": "media_repository",
+        "platform": "official web/social",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No governed exact original exposed sufficient rights, dimensions, capture point, date and entity-specific story fit for a hero."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/21",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ entrance crossing footpath return 2026",
+        "channel": "search_engine",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No direct current source verified entrance, crossing, surface and return together for the intended area."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/22",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok สุรวงศ์ Reddit Instagram public post",
+        "channel": "public_social_ugc",
+        "platform": "Reddit/Instagram",
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "No public post with exact place, date, authorship and consent context was retained as a factual or representative resident claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/23",
+      "roundId": null,
+      "raw": {
+        "query": "British Club Bangkok Neilson Hays Library official Surawong",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/24",
+      "roundId": null,
+      "raw": {
+        "query": "British Club Bangkok Neilson Hays Library operator address",
+        "channel": "operator_or_owner",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/25",
+      "roundId": null,
+      "raw": {
+        "query": "British Club Bangkok Neilson Hays Library Surawong news 2026",
+        "channel": "news",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/26",
+      "roundId": null,
+      "raw": {
+        "query": "British Club Bangkok Neilson Hays Library academic history",
+        "channel": "academic_archive",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/27",
+      "roundId": null,
+      "raw": {
+        "query": "British Club Bangkok Neilson Hays Library Reddit Instagram 2026",
+        "channel": "public_social_ugc",
+        "platform": null,
+        "accessOutcome": "no_results",
+        "resultRecords": [],
+        "outcome": "This geometry-assisted keyword search was executed after local ring-aware classification. It added no public claim, entity resolution, anchor or route; any canonical page already retained is recorded separately in the source ledger."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/28",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok BMA current programme 2026 exact result",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50040000&PSTATUS3=1&r=site%2Findexprojreportlist3",
+            "finalUrl": "https://policy.bangkok.go.th/monitor/frontend/web/index.php?DEP=50040000&PSTATUS3=1&r=site%2Findexprojreportlist3",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "Opened rows 220 and 424 record one 9 April 2026 Songkran programme at a named Surawong/Montien venue; a dated event point cannot define the Surawong entity, a permanent market, access or year-round rhythm.",
+            "title": "BMA MONITOR 2569 — Bang Rak programme rows",
+            "publisher": "กรุงเทพมหานคร",
+            "evidenceLocator": "Opened rows 220 and 424 record one 9 April 2026 Songkran programme at a named Surawong/Montien venue; a dated event point cannot define the Surawong entity, a permanent market, access or year-round rhythm."
+          }
+        ],
+        "outcome": "Opened the live BMA monitor and retained the exact URL as a rejected point/date result; no public claim, anchor, route or entity change was created."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/29",
+      "roundId": null,
+      "raw": {
+        "query": "Surawong Bangkok independent current editorial 2026 exact result",
+        "channel": "reputable_editorial",
+        "platform": null,
+        "accessOutcome": "opened_results",
+        "resultRecords": [
+          {
+            "resultUrl": "https://cnalifestyle.channelnewsasia.com/travel/bangkok-voco-surawong-song-wat-khao-yai-582486",
+            "finalUrl": "https://cnalifestyle.channelnewsasia.com/travel/bangkok-voco-surawong-song-wat-khao-yai-582486",
+            "disposition": "rejected_wrong_geographic_grain",
+            "rejectionReason": "Opened lines 22–41 identify a dated author, one Surawong Road hotel and lifestyle framing; the hotel-led article cannot define a neighbourhood, resident voice, route or shared character.",
+            "title": "In Bangkok, I learnt chilling is not an option – from the coolest creative spots to an 'art forest' day trip",
+            "publisher": "CNA Lifestyle",
+            "evidenceLocator": "Opened lines 22–41 identify a dated author, one Surawong Road hotel and lifestyle framing; the hotel-led article cannot define a neighbourhood, resident voice, route or shared character."
+          }
+        ],
+        "outcome": "Opened the dated independent article and recorded its hotel/address use as a rejected wrong-grain result; it added no public claim."
+      }
+    },
+    {
+      "origin": "current_committed_spec",
+      "pointer": "scripts/wave-c11-specs.mjs#attempts/30",
+      "roundId": null,
+      "raw": {
+        "query": "https://webportal.bangkok.go.th/public/user_files_editor/354/ืstudy/68/6.การศึกษาย่านหรือชุมชนเพื่อการท่องเที่ยว.pdf",
+        "channel": "official_web",
+        "platform": null,
+        "accessOutcome": "network_or_tool_failure",
+        "resultRecords": [],
+        "outcome": "The exact BMA study PDF exceeded the research reader fetch limit. No title, page, clause, map legend or method was inferred from a snippet or the filename."
+      }
+    }
+  ],
+  "aggregatePlatformReceipts": null
+}

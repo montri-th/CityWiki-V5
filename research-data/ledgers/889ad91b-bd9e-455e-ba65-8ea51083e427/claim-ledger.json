@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "889ad91b-bd9e-455e-ba65-8ea51083e427",
+  "claims": [
+    {
+      "claimId": "ctk-claim-practical",
+      "atomicClaim": "เวลาสวน ห้องน้ำ และสภาพทางเปลี่ยนได้",
+      "publicWording": "เวลาสวน ห้องน้ำ และสภาพทางเปลี่ยนได้",
+      "claimType": "operator_practical_fields",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "hours, admission and facility fields"
+        },
+        {
+          "sourceId": "ctk-src-hours-notice",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated extended-hours notice"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "chatuchak_park_operator_profile",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-listed fields with temporary-change caveat",
+      "jsonPointers": [
+        "/body/supportedModules/comfortRespectDraft/items/2/note",
+        "/evidence/claimSourceMap/0/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-ordinary-use",
+      "atomicClaim": "ผู้ดูแลระบุการเดิน วิ่ง พัก และถ่ายภาพธรรมชาติ",
+      "publicWording": "ผู้ดูแลระบุการเดิน วิ่ง พัก และถ่ายภาพธรรมชาติ",
+      "claimType": "operator_listed_ordinary_use",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "activity list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "park_operator_profile",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "listed uses, not universal lived rhythm",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/1/detail",
+        "/evidence/claimSourceMap/1/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-rules",
+      "atomicClaim": "กติกาเรื่องจักรยาน โดรน การซื้อขาย และการทำลายต้นไม้",
+      "publicWording": "กติกาเรื่องจักรยาน โดรน การซื้อขาย และการทำลายต้นไม้",
+      "claimType": "operator_rules",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "prohibition list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "chatuchak_park_rules",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-published rules; follow current signs",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/2/detail",
+        "/evidence/claimSourceMap/2/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-literary",
+      "atomicClaim": "ประดู่ อัญชัน และเล็บมือนางถูกผูกกับงานวรรณคดีสามเรื่องบนหน้าผู้ดูแล",
+      "publicWording": "ประดู่ อัญชัน และเล็บมือนางถูกผูกกับงานวรรณคดีสามเรื่องบนหน้าผู้ดูแล",
+      "claimType": "named_park_features",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "named feature list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "named_features_inside_chatuchak_park",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "operator-named features; seasonal/current condition not guaranteed",
+      "jsonPointers": [
+        "/body/supportedModules/noticingDraft/0/detail",
+        "/evidence/claimSourceMap/3/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-arrival",
+      "atomicClaim": "เลือก BTS หมอชิตหรือ MRT สวนจตุจักรหลังตรวจทางออกกับทางข้ามจริง",
+      "publicWording": "เลือก BTS หมอชิตหรือ MRT สวนจตุจักรหลังตรวจทางออกกับทางข้ามจริง",
+      "claimType": "arrival_access_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "owner page BTS/MRT arrival list"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "station_to_park_arrival_leads",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "arrival leads and points only; no exit/continuity claim",
+      "jsonPointers": [
+        "/body/supportedModules/routeDraft/arrival",
+        "/evidence/claimSourceMap/4/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-confusion",
+      "atomicClaim": "ในกระทู้ Reddit ปี 2569 ผู้ใช้แก้ภาพที่ถูกเรียกว่าสวนจตุจักรว่าแท้จริงเป็นสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ หรือสวนวชิรเบญจทัศ จึงต้องตรวจชื่อสวนกับจุดภาพทุกครั้ง",
+      "publicWording": "ในกระทู้ Reddit ปี 2569 ผู้ใช้แก้ภาพที่ถูกเรียกว่าสวนจตุจักรว่าแท้จริงเป็นสวนสมเด็จพระนางเจ้าสิริกิติ์ฯ หรือสวนวชิรเบญจทัศ จึงต้องตรวจชื่อสวนกับจุดภาพทุกครั้ง",
+      "claimType": "attributed_entity_media_confusion",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "ctk-src-reddit",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "2026 photo corrections"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_ugc_thread",
+      "freshnessStatus": "dated",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "attributed confusion counter-signal only",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    },
+    {
+      "claimId": "ctk-claim-shade",
+      "atomicClaim": "ร่มเงาเปลี่ยนตามจุดกับเวลา",
+      "publicWording": "ร่มเงาเปลี่ยนตามจุดกับเวลา",
+      "claimType": "attributed_ugc_variation",
+      "risk": "medium",
+      "support": [
+        {
+          "sourceId": "ctk-src-tripadvisor",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "contrasting 2025 shade accounts"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "two_individual_visitor_accounts",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "attributed variation only",
+      "jsonPointers": [
+        "/body/supportedModules/decision/mainFriction",
+        "/evidence/claimSourceMap/5/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-toilet",
+      "atomicClaim": "สภาพห้องน้ำต้องดูจากป้ายปัจจุบัน",
+      "publicWording": "สภาพห้องน้ำต้องดูจากป้ายปัจจุบัน",
+      "claimType": "facility_currentness_cap",
+      "risk": "high",
+      "support": [
+        {
+          "sourceId": "ctk-src-toilet-news",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated renovation lead"
+        },
+        {
+          "sourceId": "ctk-src-greener",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "toilet listed"
+        }
+      ],
+      "independenceCount": 2,
+      "geographicGrain": "park_toilet_service",
+      "freshnessStatus": "current",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "dated lead plus listed facility; current operation requires recheck",
+      "jsonPointers": [
+        "/body/supportedModules/decision/mainFriction",
+        "/evidence/claimSourceMap/6/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-image",
+      "atomicClaim": "ภาพปี 2566 บอกเพียงมุมหนึ่งในอดีต ไม่ได้บอกว่าดอกไม้ ร่มเงา หรือบรรยากาศวันนี้เหมือนเดิม",
+      "publicWording": "ภาพปี 2566 บอกเพียงมุมหนึ่งในอดีต ไม่ได้บอกว่าดอกไม้ ร่มเงา หรือบรรยากาศวันนี้เหมือนเดิม",
+      "claimType": "media_rights_and_date",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ctk-src-commons-park",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "creator, licence, date, dimensions and camera point"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2023_photo",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "rights and dated visual context only",
+      "jsonPointers": [
+        "/body/supportedModules/story/paragraphs/1",
+        "/evidence/claimSourceMap/7/claimText"
+      ],
+      "status": "publishable",
+      "publishable": true
+    },
+    {
+      "claimId": "ctk-claim-fountain",
+      "atomicClaim": "ภาพน้ำพุปี 2549 เป็นสาธารณสมบัติและมีจุดกล้อง 13.803889, 100.553056 จึงช่วยระบุตำแหน่งทางประวัติของวัตถุได้ แต่ไม่ยืนยันว่าปัจจุบันเปิดน้ำหรืออยู่ในสภาพเดิม",
+      "publicWording": "ภาพน้ำพุปี 2549 เป็นสาธารณสมบัติและมีจุดกล้อง 13.803889, 100.553056 จึงช่วยระบุตำแหน่งทางประวัติของวัตถุได้ แต่ไม่ยืนยันว่าปัจจุบันเปิดน้ำหรืออยู่ในสภาพเดิม",
+      "claimType": "historic_media_cap",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "ctk-src-commons-fountain",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "public-domain status, date and point"
+        }
+      ],
+      "independenceCount": 1,
+      "geographicGrain": "one_2006_photo",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "research_only_not_projected",
+      "claimCap": "historical point/visual only; no current operation",
+      "jsonPointers": [],
+      "status": "research_only_not_projected",
+      "publishable": false
+    }
+  ]
+}

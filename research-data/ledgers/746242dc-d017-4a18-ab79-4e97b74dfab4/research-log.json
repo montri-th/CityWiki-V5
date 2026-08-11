@@ -1,0 +1,1022 @@
+{
+  "schemaVersion": "citywiki-research-log-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+  "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+  "receiptIntegrity": {
+    "receiptContractVersion": "citywiki-research-attempt-receipt-contract-v1",
+    "attemptCount": 17,
+    "attemptedCount": 17,
+    "openedAttemptCount": 12,
+    "zeroResultAttemptCount": 3,
+    "blockedOrFailedAttemptCount": 2,
+    "resultRecordCount": 14,
+    "openedResultRecordCount": 14,
+    "linkedSourceCount": 8,
+    "sourceLedgerCount": 8,
+    "unlinkedSourceIds": [],
+    "linkedCandidateCount": 12,
+    "linkedClaimCount": 6,
+    "countReconciliationPassed": true
+  },
+  "strictReceiptRecovery": true,
+  "legacyAttemptNotes": [
+    {
+      "legacyAttemptId": "746242dc-d017-4a18-ab79-4e97b74dfab4-legacy-01",
+      "roundId": "R0",
+      "channel": "official_web",
+      "query": "Earlier aggregate discovery notes without retained per-result URLs",
+      "recordedAt": "2026-08-09",
+      "legacyAggregateCounts": {
+        "resultCount": 0,
+        "openedCount": 0,
+        "newCandidateCount": 0
+      },
+      "outcomeNote": "Disclosed for provenance only; excluded from attempt, result, source, candidate, claim, adequacy and saturation counts.",
+      "status": "legacy_unverifiable_excluded_from_strict_metrics",
+      "exclusionReason": "Contract v1 forbids reconstructing result URLs or counts that were not retained."
+    }
+  ],
+  "rounds": [
+    {
+      "roundId": "R1",
+      "objective": "open official, owner and operator sources",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-mali-r1-01",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514129/-%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%A5%E0%B8%B4",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-cpud-parking; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514129/-%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%A5%E0%B8%B4",
+              "finalUrl": "https://webportal.bangkok.go.th/cpud/page/sub/18974/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99/0/info/514129/-%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%9E.%E0%B8%A5%E0%B8%87%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%96%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%A5%E0%B8%B4",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-cpud-parking",
+              "candidateIds": [
+                "sum-cand-3",
+                "sum-cand-12"
+              ],
+              "claimIds": [
+                "sum-claim-parking-study",
+                "sum-claim-synthesis"
+              ],
+              "title": "ทีมผู้บริหาร สวพ. สำรวจอาคารจอดรถสวนมะลิ",
+              "publisher": "สำนักการวางผังและพัฒนาเมือง กรุงเทพมหานคร",
+              "evidenceLocator": "6 February 2026 activity text: condition, usage potential, development options and Public Works preparation",
+              "independenceGroup": "bma_cpud_parking_survey",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-02",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://bmc.go.th/prbmcnews-070169-06/",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-bmc-parking; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://bmc.go.th/prbmcnews-070169-06/",
+              "finalUrl": "https://bmc.go.th/prbmcnews-070169-06/",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-bmc-parking",
+              "candidateIds": [
+                "sum-cand-4"
+              ],
+              "claimIds": [
+                "sum-claim-parking-study"
+              ],
+              "title": "สภากรุงเทพมหานครหารือการลงทุนอาคารจอดรถ",
+              "publisher": "สภากรุงเทพมหานคร",
+              "evidenceLocator": "7 January 2026 discussion naming Bang Lamphu and Suan Mali and saying investment questions require study",
+              "independenceGroup": "bangkok_metropolitan_council",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-02-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-03",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://monitor.bangkok.go.th/mobile/myproject.php?pid=14000000-2755",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 0,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-monitor-parking; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://monitor.bangkok.go.th/mobile/myproject.php?pid=14000000-2755",
+              "finalUrl": "https://monitor.bangkok.go.th/mobile/myproject.php?pid=14000000-2755",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-monitor-parking",
+              "candidateIds": [
+                "sum-cand-5"
+              ],
+              "claimIds": [],
+              "title": "ประวัติโครงการบริหารอาคารจอดรถใกล้ตลาดสวนมะลิ",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "2023 project holds and progress history for private management near Suan Mali Market",
+              "independenceGroup": "bma_legacy_project_monitor",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-03-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-04",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://webportal.bangkok.go.th/public/user_files_editor/83/ITA/2568/O10_2.pdf",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-motorcycle-inventory; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/public/user_files_editor/83/ITA/2568/O10_2.pdf",
+              "finalUrl": "https://webportal.bangkok.go.th/public/user_files_editor/83/ITA/2568/O10_2.pdf",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-motorcycle-inventory",
+              "candidateIds": [
+                "sum-cand-6",
+                "sum-cand-7"
+              ],
+              "claimIds": [
+                "sum-claim-motorcycle-inventory",
+                "sum-claim-synthesis"
+              ],
+              "title": "บัญชีวินรถจักรยานยนต์รับจ้างกรุงเทพมหานคร",
+              "publisher": "กรุงเทพมหานคร",
+              "evidenceLocator": "rows naming Suan Mali Soi 1 behind Wat Disa and beside Klang Hospital",
+              "independenceGroup": "bma_motorcycle_stand_inventory",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-04-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-05",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://web.klanghospital.go.th/",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-klang-hospital; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://web.klanghospital.go.th/",
+              "finalUrl": "https://web.klanghospital.go.th/",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-klang-hospital",
+              "candidateIds": [
+                "sum-cand-1",
+                "sum-cand-12"
+              ],
+              "claimIds": [
+                "sum-claim-hospital",
+                "sum-claim-synthesis"
+              ],
+              "title": "โรงพยาบาลกลาง",
+              "publisher": "โรงพยาบาลกลาง สำนักการแพทย์ กรุงเทพมหานคร",
+              "evidenceLocator": "official home and patient-service navigation",
+              "independenceGroup": "klang_hospital_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-05-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-06",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://web.klanghospital.go.th/service/ipd.php",
+          "channel": "operator_or_owner",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 1,
+          "newClaimCount": 1,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-klang-ipd; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://web.klanghospital.go.th/service/ipd.php",
+              "finalUrl": "https://web.klanghospital.go.th/service/ipd.php",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-klang-ipd",
+              "candidateIds": [
+                "sum-cand-2"
+              ],
+              "claimIds": [
+                "sum-claim-hospital"
+              ],
+              "title": "บริการผู้ป่วยใน โรงพยาบาลกลาง",
+              "publisher": "โรงพยาบาลกลาง สำนักการแพทย์ กรุงเทพมหานคร",
+              "evidenceLocator": "ward and visitor-information page",
+              "independenceGroup": "klang_hospital_operator",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-06-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 1,
+              "newClaimCount": 1
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-07",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://webportal.bangkok.go.th/pomprapsattruphai/page/sub/2495/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 2,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-religious-directory; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://webportal.bangkok.go.th/pomprapsattruphai/page/sub/2495/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99",
+              "finalUrl": "https://webportal.bangkok.go.th/pomprapsattruphai/page/sub/2495/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-religious-directory",
+              "candidateIds": [
+                "sum-cand-8",
+                "sum-cand-9"
+              ],
+              "claimIds": [
+                "sum-claim-worship-context",
+                "sum-claim-synthesis"
+              ],
+              "title": "วัดและศาสนสถานในเขตป้อมปราบศัตรูพ่าย",
+              "publisher": "สำนักงานเขตป้อมปราบศัตรูพ่าย",
+              "evidenceLocator": "directory rows including Wat Thepsirin and Wat Disanukaram",
+              "independenceGroup": "pom_prap_district_directory",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r1-07-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 2,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-08",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" Facebook",
+          "channel": "official_social",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Direct governance and currentness could not be validated in the research environment; snippets were excluded.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r1-09",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"Suan Mali road procurement info 494254\" BMA district procurement",
+          "channel": "official_web",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Rejected at result level; search snippets did not become evidence.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-08-01",
+              "resultUrl": "https://webportal.bangkok.go.th/pomprapsattruphai/page/sub/18168/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87-e-bidding/0/info/494254",
+              "finalUrl": "https://webportal.bangkok.go.th/pomprapsattruphai/page/sub/18168/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87-e-bidding/0/info/494254",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Canonical recovery identified info/494254 but the exact page was unsafe to open; no road-condition claim retained.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R2",
+      "objective": "expand Thai-language academic, community and editorial evidence",
+      "language": "th",
+      "attempts": [
+        {
+          "attemptId": "suan-mali-r2-01",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "https://www.wongnai.com/news/kuaitiao-khuakai-suan-mali",
+          "channel": "reputable_editorial",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 1,
+          "newCandidateCount": 3,
+          "newClaimCount": 2,
+          "informationGain": "material",
+          "outcome": "Reopened sum-src-wongnai-editorial; retained only the exact place, authority, date and claim caps recorded in the source ledger.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultUrl": "https://www.wongnai.com/news/kuaitiao-khuakai-suan-mali",
+              "finalUrl": "https://www.wongnai.com/news/kuaitiao-khuakai-suan-mali",
+              "disposition": "selected_source",
+              "sourceId": "sum-src-wongnai-editorial",
+              "candidateIds": [
+                "sum-cand-10",
+                "sum-cand-11",
+                "sum-cand-12"
+              ],
+              "claimIds": [
+                "sum-claim-bowl",
+                "sum-claim-synthesis"
+              ],
+              "title": "ก๋วยเตี๋ยวคั่วไก่สวนมะลิ",
+              "publisher": "Wongnai",
+              "evidenceLocator": "12 April 2021 article describing charcoal heat, wok method, small shop and a queue at the reporting date",
+              "independenceGroup": "wongnai_editorial_2021",
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10",
+              "resultId": "suan-mali-r2-01-result-01"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 1,
+              "newCandidateCount": 3,
+              "newClaimCount": 2
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R3",
+      "objective": "build the anchor graph and execute every named platform gate",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-mali-r3-01",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" Google Maps",
+          "channel": "map_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No stable exact readable result was retained; no review, hour, route or coordinate claim is reconstructed.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r3-02",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" Wongnai",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Two exact restaurant pages were attempted and blocked; the separate 2021 editorial is the only retained food-detail source.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-02-01",
+              "resultUrl": "https://www.wongnai.com/restaurants/8342oX",
+              "finalUrl": "https://www.wongnai.com/restaurants/8342oX",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact entity page was unsafe/unreadable in the research environment; volatile hours were excluded.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-02-02",
+              "resultUrl": "https://www.wongnai.com/restaurants/12987kd",
+              "finalUrl": "https://www.wongnai.com/restaurants/12987kd",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact entity page was unsafe/unreadable; conflicting hour snippets were excluded.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r3-03",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" Michelin",
+          "channel": "review_platform",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No exact result suitable for a factual place or operation claim was retained.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r3-04",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" Instagram",
+          "channel": "public_social_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "No canonically readable exact result suitable for factual support was found.",
+          "accessOutcome": "no_results",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r3-05",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" TikTok",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 0,
+          "openedCount": 0,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Robots or dynamic access prevented an exact readable result; no snippet was promoted.",
+          "accessOutcome": "blocked_dynamic_or_login",
+          "resultRecords": [],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 0,
+              "openedCount": 0,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        },
+        {
+          "attemptId": "suan-mali-r3-06",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"สวนมะลิ Suan Mali\" YouTube",
+          "channel": "video_ugc",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 2,
+          "openedCount": 2,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Both handoff videos failed exact fetch and remain rejected.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-07-01",
+              "resultUrl": "https://www.youtube.com/watch?v=QfJuZFRZeIc",
+              "finalUrl": "https://www.youtube.com/watch?v=QfJuZFRZeIc",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact video fetch failed; no observation was reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            },
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-07-02",
+              "resultUrl": "https://www.youtube.com/watch?v=-Fiszd4kJGA",
+              "finalUrl": "https://www.youtube.com/watch?v=-Fiszd4kJGA",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Exact video fetch failed; no observation was reconstructed.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 2,
+              "openedCount": 2,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    },
+    {
+      "roundId": "R4.5",
+      "objective": "test small true things and media rights",
+      "language": "th-en",
+      "attempts": [
+        {
+          "attemptId": "suan-mali-r4_5-01",
+          "localeId": "746242dc-d017-4a18-ab79-4e97b74dfab4",
+          "query": "\"Luang Phlap Phla Chai Wat Thepsirin image\" Wikimedia Commons",
+          "channel": "media_repository",
+          "attemptedAt": "2026-08-10",
+          "executedAt": "2026-08-10",
+          "resultCount": 1,
+          "openedCount": 1,
+          "selectedSourceCount": 0,
+          "newCandidateCount": 0,
+          "newClaimCount": 0,
+          "informationGain": "none",
+          "outcome": "Exact page reopened; candidate withheld after story/currentness review.",
+          "accessOutcome": "opened_results",
+          "resultRecords": [
+            {
+              "resultId": "746242dc-d017-4a18-ab79-4e97b74dfab4-receipt-09-01",
+              "resultUrl": "https://commons.wikimedia.org/wiki/File%3ALuang_-Phlap_phla_Chai%2C_Wat_Thepsirin%2C_bangkok_-_panoramio.jpg",
+              "finalUrl": "https://commons.wikimedia.org/wiki/File%3ALuang_-Phlap_phla_Chai%2C_Wat_Thepsirin%2C_bangkok_-_panoramio.jpg",
+              "disposition": "rejected_other_documented_reason",
+              "rejectionReason": "Rights and coordinates were readable, but the 2013 streetscape failed currentness and selected-story fit; no hero.",
+              "candidateIds": [],
+              "claimIds": [],
+              "receiptOrigin": "live_direct_open",
+              "verifiedAt": "2026-08-10"
+            }
+          ],
+          "countReconciliation": {
+            "recorded": {
+              "resultCount": null,
+              "openedCount": null,
+              "selectedSourceCount": null,
+              "newCandidateCount": null,
+              "newClaimCount": null
+            },
+            "computed": {
+              "resultCount": 1,
+              "openedCount": 1,
+              "selectedSourceCount": 0,
+              "newCandidateCount": 0,
+              "newClaimCount": 0
+            },
+            "matchedBeforeNormalization": true,
+            "authoritativeBasis": "resultRecords"
+          }
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "channel": "citymeter_structured",
+      "status": "used_as_internal_context_only",
+      "note": "Structured signals seeded searches and coordinate checks; no generated rhythm, persona or causal claim was promoted."
+    },
+    {
+      "channel": "official_web",
+      "status": "attempted_opened",
+      "note": "Current and dated official pages retained only within stated authority, geography and time."
+    },
+    {
+      "channel": "official_social",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Named platform attempt recorded; login-wall and snippet text were not promoted."
+    },
+    {
+      "channel": "operator_or_owner",
+      "status": "attempted_opened",
+      "note": "Owner/operator pages used for institution or access claims with freshness caps."
+    },
+    {
+      "channel": "academic_archive",
+      "status": "attempted_opened",
+      "note": "Study findings retained at published geography, sample and date."
+    },
+    {
+      "channel": "reputable_editorial",
+      "status": "attempted_opened_or_no_exact_result",
+      "note": "Used for dated context/discovery; stronger sources govern plan-changing claims."
+    },
+    {
+      "channel": "news",
+      "status": "attempted_opened",
+      "note": "Dated reporting remains explicitly time-bounded."
+    },
+    {
+      "channel": "map_platform",
+      "status": "attempted_limited_or_unavailable",
+      "note": "Map results were discovery/coordinate counter-signals only; volatile fields excluded."
+    },
+    {
+      "channel": "review_platform",
+      "status": "attempted_no_exact_result_or_discovery_only",
+      "note": "Wongnai and Michelin attempts are explicit; no platform banner or review proves operating state."
+    },
+    {
+      "channel": "community_web",
+      "status": "attempted_opened",
+      "note": "Institutional community records preferred and never universalised."
+    },
+    {
+      "channel": "public_social_ugc",
+      "status": "attempted_partially_opened_or_blocked",
+      "note": "Facebook/Instagram/TikTok never solely support history, safety, hours or access."
+    },
+    {
+      "channel": "video_ugc",
+      "status": "attempted_search_result_only",
+      "note": "YouTube/TikTok results were discovery or dated counter-signals, not proof."
+    },
+    {
+      "channel": "media_repository",
+      "status": "attempted_opened",
+      "note": "Exact file/category pages checked for rights, location, dimensions, time, crop and privacy."
+    }
+  ],
+  "metrics": {
+    "executedRounds": 4,
+    "queryAttempts": 17,
+    "executedQueryAttempts": 17,
+    "legacyAttemptRowsExcluded": 1,
+    "broadCandidateAttempts": 17,
+    "openedCanonicalSources": 8,
+    "independentOriginGroups": 7,
+    "retainedSupportedCandidates": 12,
+    "candidateBaskets": 10,
+    "storySpineCount": 5,
+    "selectedStorySpines": 1,
+    "rejectedStorySpines": 2,
+    "charmAttempts": 12,
+    "publishableSupportedCharms": 6,
+    "charmClasses": 6,
+    "selectedAnchors": 0,
+    "publicAtomicClaimMappingCoverage": 1
+  },
+  "saturation": {
+    "reached": false,
+    "status": "not_claimed_after_strict_receipt_recovery",
+    "consecutiveTargetedAttempts": 0,
+    "finalAttemptIds": [],
+    "newUniqueCandidateCounts": [],
+    "allAccessibleChannelsExhausted": false,
+    "unavailableChannelsDocumented": true,
+    "documentedDowngrades": [
+      "zero route anchors",
+      "no duration",
+      "no visit CTA",
+      "no parking promise",
+      "no current hours",
+      "no hero"
+    ],
+    "unresolvedGaps": [
+      "current shop owner, hours and closing day",
+      "parking opening, price, entrance and pedestrian connection",
+      "current motorcycle service",
+      "crossings, shade, seating, toilets and return",
+      "worship access and photography rules"
+    ]
+  },
+  "researchLazinessFailure": false,
+  "stopDecision": {
+    "status": "stop_for_evidence_bound_drafting",
+    "reason": "17 strict relational receipt rows and 14 result records were verified; 1 legacy aggregate rows are disclosed but excluded from adequacy and saturation counts. Exact saved source openings are linked, while unresolved gaps remain explicit; this recovery does not establish channel exhaustion or research saturation.",
+    "r5Triggered": true,
+    "r5Reason": "Legacy aggregate searches cannot establish saturation. Exact source openings were recovered and linked; remaining gaps stay explicit and no channel-exhaustion claim is made."
+  }
+}

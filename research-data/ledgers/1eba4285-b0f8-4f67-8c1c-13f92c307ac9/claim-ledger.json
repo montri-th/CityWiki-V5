@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "citywiki-claim-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-10",
+  "localeId": "1eba4285-b0f8-4f67-8c1c-13f92c307ac9",
+  "claims": [
+    {
+      "claimId": "an-claim-two-nodes",
+      "atomicClaim": "MRTA แยกสถานีเพชรบุรี BL21 ที่แยกอโศก–เพชรบุรีออกจากสถานีสุขุมวิท BL22 ที่แยกอโศก–สุขุมวิทอย่างชัดเจน คำว่าอโศกจึงไม่ได้ชี้โหนดรถไฟเพียงจุดเดียว",
+      "publicWording": "MRTA แยกสถานีเพชรบุรี BL21 ที่แยกอโศก–เพชรบุรีออกจากสถานีสุขุมวิท BL22 ที่แยกอโศก–สุขุมวิทอย่างชัดเจน คำว่าอโศกจึงไม่ได้ชี้โหนดรถไฟเพียงจุดเดียว",
+      "claimType": "official_station_node_distinction",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "an-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL21 and BL22 station entries"
+        }
+      ],
+      "geographicGrain": "two rail station nodes",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "station/intersection identity only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/0/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "an-claim-exits",
+      "atomicClaim": "ทางออกของ BL21 ที่ MRTA ระบุพาไปยังสะพานเชื่อมแอร์พอร์ตเรลลิงก์มักกะสัน ท่าเรืออโศก และถนนอโศก–ดินแดง ชื่อเหล่านี้ช่วยแยกจุดหมาย แต่ไม่ได้บอกว่าทางระหว่างกันต่อเนื่องหรือไร้ขั้นในวันนี้",
+      "publicWording": "ทางออกของ BL21 ที่ MRTA ระบุพาไปยังสะพานเชื่อมแอร์พอร์ตเรลลิงก์มักกะสัน ท่าเรืออโศก และถนนอโศก–ดินแดง ชื่อเหล่านี้ช่วยแยกจุดหมาย แต่ไม่ได้บอกว่าทางระหว่างกันต่อเนื่องหรือไร้ขั้นในวันนี้",
+      "claimType": "official_named_exit_destinations",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "an-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "BL21 exit 1–3 descriptions"
+        }
+      ],
+      "geographicGrain": "station exits and named adjacent nodes",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "named destinations only; no route or accessibility assurance",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/1/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "an-claim-study",
+      "atomicClaim": "บทความปี 2566 ใช้ “พื้นที่โดยรอบสถานีอโศก” เป็นกรอบสำรวจและสัมภาษณ์สำหรับสถานีสายสีเขียว กรอบวิจัยนี้ไม่ได้ตั้งพื้นที่ชื่ออโศก-เหนือ",
+      "publicWording": "บทความปี 2566 ใช้ “พื้นที่โดยรอบสถานีอโศก” เป็นกรอบสำรวจและสัมภาษณ์สำหรับสถานีสายสีเขียว กรอบวิจัยนี้ไม่ได้ตั้งพื้นที่ชื่ออโศก-เหนือ",
+      "claimType": "academic_study_frame",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "an-src-tci",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "title, abstract and method"
+        }
+      ],
+      "geographicGrain": "one academic study area",
+      "freshnessStatus": "dated_historical",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "study frame and method only",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/2/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "an-claim-incident",
+      "atomicClaim": "ข่าววันที่ 17 พฤษภาคม 2569 ระบุเหตุหนึ่งครั้งที่ทางข้ามรถไฟอโศก–ดินแดงใกล้มักกะสัน ใช้ได้เพื่อระบุจุดและวันที่ของเหตุ แต่ไม่ควรขยายเป็นคำตัดสินว่าทั้งพื้นที่อันตรายเสมอ",
+      "publicWording": "ข่าววันที่ 17 พฤษภาคม 2569 ระบุเหตุหนึ่งครั้งที่ทางข้ามรถไฟอโศก–ดินแดงใกล้มักกะสัน ใช้ได้เพื่อระบุจุดและวันที่ของเหตุ แต่ไม่ควรขยายเป็นคำตัดสินว่าทั้งพื้นที่อันตรายเสมอ",
+      "claimType": "dated_location_event",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "an-src-nation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "dated incident and named crossing"
+        }
+      ],
+      "geographicGrain": "one crossing event",
+      "freshnessStatus": "current_dated",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "event and location only; no recurring-safety claim",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/3/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 1
+    },
+    {
+      "claimId": "an-claim-unresolved",
+      "atomicClaim": "“อโศก-เหนือ” อาจหมายถึงด้านเพชรบุรีของถนนอโศก ช่วงใกล้ BL21 ท่าเรืออโศก หรือแนวอโศก–ดินแดง แต่คำว่า “เหนือ” ยังไม่มีจุดเริ่มและจุดจบที่ใช้ร่วมกัน สำหรับจุดนัดจึงควรระบุแยก ถนน สถานี ทางออก และปลายทางเต็ม",
+      "publicWording": "“อโศก-เหนือ” อาจหมายถึงด้านเพชรบุรีของถนนอโศก ช่วงใกล้ BL21 ท่าเรืออโศก หรือแนวอโศก–ดินแดง แต่คำว่า “เหนือ” ยังไม่มีจุดเริ่มและจุดจบที่ใช้ร่วมกัน สำหรับจุดนัดจึงควรระบุแยก ถนน สถานี ทางออก และปลายทางเต็ม",
+      "claimType": "bounded_directional_synthesis",
+      "risk": "low",
+      "support": [
+        {
+          "sourceId": "an-src-mrta",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "multiple named nodes"
+        },
+        {
+          "sourceId": "an-src-tci",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "alternative study-area frame"
+        },
+        {
+          "sourceId": "an-src-nation",
+          "role": "direct",
+          "directness": "direct",
+          "locator": "Asok–Din Daeng named location"
+        }
+      ],
+      "geographicGrain": "cross-source directional ambiguity",
+      "freshnessStatus": "stable",
+      "storyEvidenceStatus": "supported_for_evidence_bound_public_wording",
+      "claimCap": "possible meanings and safe point naming; no boundary",
+      "jsonPointers": [
+        "/body/publicSeed/knownNowTh/4/text"
+      ],
+      "status": "publishable",
+      "publishable": true,
+      "independenceCount": 3
+    }
+  ]
+}

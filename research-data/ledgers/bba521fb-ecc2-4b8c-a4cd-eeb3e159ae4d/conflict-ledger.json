@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "citywiki-conflict-ledger-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "bba521fb-ecc2-4b8c-a4cd-eeb3e159ae4d",
+  "conflicts": [
+    {
+      "conflictId": "ratch-conflict-name-scope",
+      "topic": "station/intersection versus wider commercial district",
+      "positions": [
+        {
+          "sourceIds": [
+            "ratch-src-bts-history"
+          ],
+          "statement": "operator uses the name for a station"
+        },
+        {
+          "sourceIds": [
+            "ratch-src-major",
+            "ratch-src-wongnai"
+          ],
+          "statement": "commercial sources use it for a broader area/branch context"
+        }
+      ],
+      "resolution": "Use a corridor scope and state that it is not an administrative boundary.",
+      "status": "resolved_with_scope_note"
+    },
+    {
+      "conflictId": "ratch-conflict-currentness",
+      "topic": "stable anchors versus volatile operations",
+      "positions": [
+        {
+          "sourceIds": [
+            "ratch-src-elephant",
+            "ratch-src-bts-history"
+          ],
+          "statement": "building identity and opening chronology are stable"
+        },
+        {
+          "sourceIds": [
+            "ratch-src-major",
+            "ratch-src-bma-tunnel"
+          ],
+          "statement": "shows, facilities and closures can change"
+        }
+      ],
+      "resolution": "Place live-check caveats beside shows, exits, facilities and maintenance.",
+      "status": "resolved_with_freshness_caps"
+    },
+    {
+      "conflictId": "ratch-conflict-access",
+      "topic": "short map distance versus unverified pedestrian continuity",
+      "positions": [
+        {
+          "sourceIds": [
+            "ratch-src-youtube-walk"
+          ],
+          "statement": "dated video suggests public-street connections"
+        },
+        {
+          "sourceIds": [
+            "ratch-src-thaipbs-tunnel"
+          ],
+          "statement": "intersection is organised around substantial road infrastructure"
+        }
+      ],
+      "resolution": "Do not promise an easy or step-free route; field-check crossings and exits.",
+      "status": "unresolved_field_access"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "03125571-d073-4bb4-9ddf-96cfdc45937e",
+  "locale": {
+    "rank": 15,
+    "slug": "bang-kun-prom",
+    "preferredNameTh": "บางขุนพรหม",
+    "preferredNameEn": "Bang Kun Prom"
+  },
+  "entityResolution": {
+    "preferredNameTh": "บางขุนพรหม",
+    "preferredNameEn": "Bang Kun Prom",
+    "aliases": [
+      "บางขุนพรหม",
+      "Bang Khun Phrom",
+      "วังบางขุนพรหม",
+      "Bank of Thailand Learning Center"
+    ],
+    "semanticFeature": "institution-centred relationship among the public learning centre, reused first banknote-printing works and separately reservation-controlled palace",
+    "sameNameConfusions": [
+      "The Learning Center, BOT Museum, library, archives and palace are related but have separate service and access conditions.",
+      "A palace interior image must not imply walk-in access.",
+      "Points just north of the reference geometry are controlled edge/spillover, not grounds for redrawing it."
+    ],
+    "status": "resolved_institution_cluster_with_separate_access_zones",
+    "evidenceSourceIds": [
+      "bkp-src-bot-overview",
+      "bkp-src-botlc-news",
+      "bkp-src-bma-inventory",
+      "bkp-src-wd-palace"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:03125571-d073-4bb4-9ddf-96cfdc45937e",
+    "geometryPath": "../../boundaries/03125571-d073-4bb4-9ddf-96cfdc45937e.geojson",
+    "geometrySha256": "62c9d95ae2af332c09db25751950cb74304f08817fd1b160f27c1b8a72930e55",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.495607,
+      13.756492,
+      100.508077,
+      13.767549
+    ],
+    "bboxWSEN": [
+      100.495607,
+      13.756492,
+      100.508077,
+      13.767549
+    ],
+    "centroid": {
+      "lon": 100.501673,
+      "lat": 13.762992,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "Several institution points are controlled spillover just north of the versioned reference geometry; this is disclosed and does not alter or officialise the geometry.",
+    "Arrival must follow operator-published public access, never a straight map line or institutional shortcut."
+  ]
+}

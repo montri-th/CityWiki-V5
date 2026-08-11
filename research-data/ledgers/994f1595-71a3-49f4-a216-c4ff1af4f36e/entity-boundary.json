@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "citywiki-entity-boundary-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "994f1595-71a3-49f4-a216-c4ff1af4f36e",
+  "locale": {
+    "rank": 20,
+    "slug": "grand-palace",
+    "preferredNameTh": "แกรนด์พาเลซ",
+    "preferredNameEn": "Grand Palace"
+  },
+  "entityResolution": {
+    "preferredNameTh": "แกรนด์พาเลซ",
+    "preferredNameEn": "Grand Palace",
+    "aliases": [
+      "พระบรมมหาราชวัง",
+      "The Grand Palace",
+      "Temple of the Emerald Buddha"
+    ],
+    "semanticFeature": "working and revered royal, ceremonial and religious complex with purpose-specific visitor access",
+    "sameNameConfusions": [
+      "General admission, religious etiquette and mourning/ceremonial access are separate visitor purposes.",
+      "Visitor hours, ticket-sales cut-off and site closure are separate operational fields.",
+      "Temporary ceremony notices must not become evergreen rules."
+    ],
+    "status": "resolved_exact_complex_with_purpose_and_currentness_caps",
+    "evidenceSourceIds": [
+      "gp-src-history",
+      "gp-src-faq",
+      "gp-src-tourist-police",
+      "gp-src-wd-palace"
+    ]
+  },
+  "geometry": {
+    "geometryId": "li-v1.1:994f1595-71a3-49f4-a216-c4ff1af4f36e",
+    "geometryPath": "../../boundaries/994f1595-71a3-49f4-a216-c4ff1af4f36e.geojson",
+    "geometrySha256": "ed5fbf1ae4a1e6d07f3b22b1fa6af6acbc55970c196a21a58066563ed94026e5",
+    "geometryType": "MultiPolygon",
+    "bbox": [
+      100.489336,
+      13.746594,
+      100.494271,
+      13.752525
+    ],
+    "bboxWSEN": [
+      100.489336,
+      13.746594,
+      100.494271,
+      13.752525
+    ],
+    "centroid": {
+      "lon": 100.491807,
+      "lat": 13.749791,
+      "inside": true
+    },
+    "sourceReleaseId": "locale-insight-intelligence-layer-v1.1-2026-08-08",
+    "registryOperationalStatus": "READY_WITH_COSMETIC_QA_NOTE",
+    "topologyPassed": true,
+    "inventoryCopiedExactly": true
+  },
+  "boundaryPolicy": {
+    "allowedMeaning": "versioned reference boundary for story containment and point checks",
+    "excludedMeanings": [
+      "administrative boundary",
+      "cadastral boundary",
+      "legal boundary",
+      "community consensus"
+    ],
+    "publicationAuthorizedForGeometry": true,
+    "indexPolicy": "noindex",
+    "selectedAnchorPolicy": "inside_core, edge or explicitly controlled_spillover only"
+  },
+  "issues": [
+    "The versioned reference geometry contains the selected complex points but is only a story/containment aid, not an administrative, legal, cadastral or consensus palace boundary.",
+    "The Mani Noppharat Gate is named from official text but no unsourced gate coordinate is asserted."
+  ]
+}

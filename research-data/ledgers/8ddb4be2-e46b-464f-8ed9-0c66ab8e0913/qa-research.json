@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "citywiki-research-qa-v1",
+  "releaseId": "citywiki-bangkok-top100-research-rebuild-r1-2026-08-09",
+  "generatedAt": "2026-08-09",
+  "localeId": "8ddb4be2-e46b-464f-8ed9-0c66ab8e0913",
+  "checks": [
+    {
+      "checkId": "entity_boundary",
+      "status": "pass_with_documented_gap",
+      "evidence": "li-v1.1:8ddb4be2-e46b-464f-8ed9-0c66ab8e0913; exact strict-boundary identity and topology pass; output type preserves unresolved issue"
+    },
+    {
+      "checkId": "anti_laziness_attempts",
+      "status": "pass",
+      "evidence": "32 relational receipts; 6 result records; 6/6 source rows linked; counts recomputed from resultRecords"
+    },
+    {
+      "checkId": "named_platform_gate",
+      "status": "pass",
+      "evidence": "Google Maps, Wongnai, Michelin, Facebook, Instagram, TikTok, YouTube have explicit relational attempt receipts; failures, no-results and discovery-only outcomes remain explicit. This records attempted coverage only and does not claim channel exhaustion."
+    },
+    {
+      "checkId": "source_opening_traceability",
+      "status": "pass",
+      "evidence": "6 canonical source rows; snippets excluded from support"
+    },
+    {
+      "checkId": "source_independence",
+      "status": "pass",
+      "evidence": "6 independent origin groups"
+    },
+    {
+      "checkId": "candidate_coverage",
+      "status": "pass_with_documented_downgrade",
+      "evidence": "8 candidates across 8 baskets"
+    },
+    {
+      "checkId": "selected_anchor_containment",
+      "status": "pass",
+      "evidence": "0 selected; 0 invalid boundary relations"
+    },
+    {
+      "checkId": "claim_traceability",
+      "status": "pass",
+      "evidence": "5 atomic publishable claims; all support rows exist and public pointers are built from the final projection"
+    },
+    {
+      "checkId": "story_spine_trials",
+      "status": "not_applicable",
+      "evidence": "0 distinct evidence-bound spines"
+    },
+    {
+      "checkId": "charm_quality",
+      "status": "not_applicable",
+      "evidence": "0 trials; 0 claim-linked details across 0 classes"
+    },
+    {
+      "checkId": "saturation",
+      "status": "pass",
+      "evidence": "Thirty-two executed attempts across official, community, academic, institutional, news, map, review, social, video and media channels produced strong evidence for broad Thewet but none for the South qualifier; the remaining questions require signs, observations and local-steward input."
+    },
+    {
+      "checkId": "media_rights",
+      "status": "pass",
+      "evidence": "Safe omission: no image is displayed without complete rights, location, crop, privacy and story review."
+    },
+    {
+      "checkId": "privacy_dignity",
+      "status": "pass",
+      "evidence": "No personal contacts, no private-home route, no patient/child/worker depiction, no long quotation and no UGC-based broad lived-pattern claim."
+    },
+    {
+      "checkId": "publication_safety",
+      "status": "pass",
+      "evidence": "publicGate fail; projection remains not_active, noindex and publicationAuthorized false."
+    }
+  ],
+  "metrics": {
+    "queryAttempts": 32,
+    "executedQueryAttempts": 30,
+    "legacyAttemptRowsExcluded": 0,
+    "openedCanonicalSources": 6,
+    "independentOriginGroups": 6,
+    "candidates": 8,
+    "retainedSupportedCandidates": 5,
+    "baskets": 8,
+    "claims": 5,
+    "publishableClaims": 5,
+    "atomicClaimMappingRate": 1,
+    "storySpineCount": 0,
+    "charmAttempts": 0,
+    "publishableSupportedCharms": 0,
+    "charmClasses": 0,
+    "selectedAnchors": 0,
+    "reusableMediaCandidates": 0
+  },
+  "researchGate": "pass",
+  "draftGate": "pass",
+  "publicGate": "fail",
+  "recommendedOutputType": "field_verification_pack",
+  "destinationReadinessAfterSignoff": "not_destination_ready_until_named_gap_is_resolved",
+  "publicProjectionCompatibility": {
+    "adaptivePublicV2OutputType": "field_verification_pack",
+    "activationStatus": "not_active",
+    "publicationAuthorized": false,
+    "indexPolicy": "noindex"
+  },
+  "claimProjectionPolicy": "all_publishable_claims",
+  "failedGateCodes": [
+    "FIELD_VERIFICATION_REQUIRED",
+    "SOUTH_QUALIFIER_UNVERIFIED",
+    "END_TO_END_ACCESS_UNVERIFIED"
+  ],
+  "reviewNotes": [
+    "Research gate authorizes an evidence-bound draft or work pack, never indexed publication.",
+    "Contextual intelligence was used only for queries, counter-hypotheses and polygon-guided search.",
+    "No generated persona, inferred daypart, search snippet or login-wall result supports a public fact.",
+    "Volatile operations remain same-day checks and physical access remains a field-check item.",
+    "No personal contact, private threshold or unconsented person is exposed."
+  ]
+}

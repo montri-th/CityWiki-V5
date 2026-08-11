@@ -1,0 +1,648 @@
+{
+  "locale": {
+    "localeId": "ace339cf-74c1-430e-919e-480934a78c6f",
+    "rank": 10,
+    "slug": "wang-lang",
+    "name": {
+      "th": "วังหลัง",
+      "en": "Wang Lang"
+    },
+    "outputType": "source_limited_planning_draft"
+  },
+  "selectionAuthority": "historical ledger and current committed spec only; current public release does not expose planning candidates",
+  "legacyCandidates": [
+    {
+      "candidateId": "wang-cand-pier",
+      "name": "ขอบท่าวังหลัง",
+      "candidateClass": "public_arrival_edge",
+      "basket": "arrival",
+      "sourceIds": [
+        "wang-src-siriraj-directions",
+        "wang-src-mot-plan"
+      ],
+      "coordinates": {
+        "lat": 13.75562,
+        "lon": 100.48625,
+        "source": "institutional arrival page plus OSM point cross-check fetched 2026-08-09",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 59,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "start with circulation and live-check uncertainty",
+      "visitorUse": "arrive or orient without blocking passengers",
+      "risks": [
+        "same-day ferry and edge access unverified"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-market-gate",
+      "name": "ปากตลาดวังหลัง",
+      "candidateClass": "working_market_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "wang-src-siriraj-market",
+        "wang-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.75564,
+        "lon": 100.48515,
+        "source": "Siriraj route description plus OSM retail centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 177.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "pause before entering a shared working lane",
+      "visitorUse": "watch movement before choosing a lane",
+      "risks": [
+        "crowding and surface change by time and weather"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-market-lane",
+      "name": "แนววังหลัง 1",
+      "candidateClass": "shared_market_lane",
+      "basket": "market_route",
+      "sourceIds": [
+        "wang-src-siriraj-market",
+        "wang-src-wongnai"
+      ],
+      "coordinates": {
+        "lat": 13.75575,
+        "lon": 100.48455,
+        "source": "named Siriraj route with OSM market geometry cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 159.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "read the market as provisioning and circulation",
+      "visitorUse": "walk through only when movement permits",
+      "risks": [
+        "motorcycles, carts and wet surface reported by one user"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-pimuhk",
+      "name": "พิพิธภัณฑ์ศิริราชพิมุขสถาน",
+      "candidateClass": "institutional_learning",
+      "basket": "learning",
+      "sourceIds": [
+        "wang-src-siriraj-museum-contact",
+        "wang-src-siriraj-market"
+      ],
+      "coordinates": {
+        "lat": 13.75983,
+        "lon": 100.48688,
+        "source": "Siriraj owner address plus exact museum identity and OSM place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 82.8,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "offer one deliberate museum choice rather than a museum checklist",
+      "visitorUse": "choose only after checking opening, content fit, tickets and access",
+      "risks": [
+        "same-day opening, ticketing, content fit and accessibility require owner confirmation"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-wat-rakhang",
+      "name": "ขอบวัดระฆังโฆสิตาราม",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "wang-src-dasta-wat"
+      ],
+      "coordinates": {
+        "lat": 13.75231,
+        "lon": 100.48561,
+        "source": "DASTA exact-place page and OSM worship-site centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 106.7,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": true,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "end at an institution with its own time and purpose",
+      "visitorUse": "worship-first exterior orientation",
+      "risks": [
+        "ceremony and photography rules change"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-arun22",
+      "name": "จุดเชื่อมอรุณอมรินทร์ 22",
+      "candidateClass": "route_junction",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "wang-src-siriraj-market"
+      ],
+      "coordinates": {
+        "lat": 13.75615,
+        "lon": 100.48395,
+        "source": "named route junction; place-point cross-check",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 100.1,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain the second approach as a wayfinding question",
+      "visitorUse": "optional junction only",
+      "risks": []
+    },
+    {
+      "candidateId": "wang-cand-medical-museum",
+      "name": "พิพิธภัณฑ์การแพทย์ศิริราช",
+      "candidateClass": "specialist_learning",
+      "basket": "medical_learning",
+      "sourceIds": [
+        "wang-src-siriraj-museum-contact"
+      ],
+      "coordinates": {
+        "lat": 13.75871,
+        "lon": 100.4855,
+        "source": "Siriraj institutional context and OSM museum point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 196.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "preserve a specialist option without assuming content fit",
+      "visitorUse": "choose only after checking content and opening",
+      "risks": [
+        "medical content may be distressing; current access unverified"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-hospital-threshold",
+      "name": "แนวทางเข้าโรงพยาบาลศิริราช",
+      "candidateClass": "working_institution_edge",
+      "basket": "care",
+      "sourceIds": [
+        "wang-src-siriraj-directions"
+      ],
+      "coordinates": {
+        "lat": 13.75775,
+        "lon": 100.48538,
+        "source": "institutional directions and boundary-relative point",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 178,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "mark care circulation as a no-loiter threshold",
+      "visitorUse": "yield to patients, staff and emergency movement",
+      "risks": [
+        "not a visitor stop"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-wat-library",
+      "name": "ขอบหอพระไตรปิฎกวัดระฆัง",
+      "candidateClass": "heritage_question",
+      "basket": "heritage",
+      "sourceIds": [
+        "wang-src-dasta-wat"
+      ],
+      "coordinates": {
+        "lat": 13.75246,
+        "lon": 100.48552,
+        "source": "temple-site point only",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 116.5,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain as a question for an authorized temple visit",
+      "visitorUse": "do not assume interior entry",
+      "risks": []
+    },
+    {
+      "candidateId": "wang-cand-thaipbs-work",
+      "name": "จุดงานประจำวันจากรายการปี 2563",
+      "candidateClass": "dated_human_context",
+      "basket": "people_and_work",
+      "sourceIds": [
+        "wang-src-thaipbs"
+      ],
+      "coordinates": {
+        "lat": 13.7552,
+        "lon": 100.4849,
+        "source": "episode area context, not a person pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 189.9,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "keep workers in the story without locating individuals",
+      "visitorUse": "no person seeking or reenactment",
+      "risks": []
+    },
+    {
+      "candidateId": "wang-cand-current-station",
+      "name": "สถานีรถไฟธนบุรีปัจจุบัน",
+      "candidateClass": "controlled_spillover",
+      "basket": "transport_history",
+      "sourceIds": [
+        "wang-src-srt-video"
+      ],
+      "coordinates": {
+        "lat": 13.76059,
+        "lon": 100.47904,
+        "source": "SRT official video and OSM station centroid",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "controlled_spillover",
+        "contained": false,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 380.6,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "separate current station from former-station museum",
+      "visitorUse": "not part of the short walk",
+      "risks": [
+        "outside reference polygon; current operations unverified"
+      ]
+    },
+    {
+      "candidateId": "wang-cand-route-plan",
+      "name": "เส้นทางเรือในแผนคมนาคม",
+      "candidateClass": "dated_network_context",
+      "basket": "return_plan",
+      "sourceIds": [
+        "wang-src-mot-plan"
+      ],
+      "coordinates": {
+        "lat": 13.75572,
+        "lon": 100.48635,
+        "source": "pier context point; not a service pin",
+        "precision": "place_point_not_parcel",
+        "status": "checked_for_reference_boundary_containment"
+      },
+      "boundary": {
+        "geometryId": "li-v1.1:ace339cf-74c1-430e-919e-480934a78c6f",
+        "relation": "inside_core",
+        "contained": true,
+        "containmentMethod": "ray_cast_point_in_MultiPolygon_EPSG4326_plus_nearest_ring_distance",
+        "distanceToBoundaryM": 49.4,
+        "checkedAt": "2026-08-09",
+        "coordinateOrder": "longitude_latitude"
+      },
+      "selectedAnchor": false,
+      "evidenceStatus": "supported",
+      "publishable": true,
+      "storyUse": "retain an official planning trace without promising operation",
+      "visitorUse": "live-check only",
+      "risks": []
+    }
+  ],
+  "currentSpecCandidates": [
+    {
+      "id": "wang-cand-pier",
+      "name": "ขอบท่าวังหลัง",
+      "candidateClass": "public_arrival_edge",
+      "basket": "arrival",
+      "sourceIds": [
+        "wang-src-siriraj-directions",
+        "wang-src-mot-plan"
+      ],
+      "lat": 13.75562,
+      "lon": 100.48625,
+      "coordinateSource": "institutional arrival page plus OSM point cross-check fetched 2026-08-09",
+      "selected": true,
+      "storyUse": "start with circulation and live-check uncertainty",
+      "visitorUse": "arrive or orient without blocking passengers",
+      "risks": [
+        "same-day ferry and edge access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-market-gate",
+      "name": "ปากตลาดวังหลัง",
+      "candidateClass": "working_market_edge",
+      "basket": "ordinary_work",
+      "sourceIds": [
+        "wang-src-siriraj-market",
+        "wang-src-wongnai"
+      ],
+      "lat": 13.75564,
+      "lon": 100.48515,
+      "coordinateSource": "Siriraj route description plus OSM retail centroid",
+      "selected": true,
+      "storyUse": "pause before entering a shared working lane",
+      "visitorUse": "watch movement before choosing a lane",
+      "risks": [
+        "crowding and surface change by time and weather"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-market-lane",
+      "name": "แนววังหลัง 1",
+      "candidateClass": "shared_market_lane",
+      "basket": "market_route",
+      "sourceIds": [
+        "wang-src-siriraj-market",
+        "wang-src-wongnai"
+      ],
+      "lat": 13.75575,
+      "lon": 100.48455,
+      "coordinateSource": "named Siriraj route with OSM market geometry cross-check",
+      "selected": true,
+      "storyUse": "read the market as provisioning and circulation",
+      "visitorUse": "walk through only when movement permits",
+      "risks": [
+        "motorcycles, carts and wet surface reported by one user"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-pimuhk",
+      "name": "พิพิธภัณฑ์ศิริราชพิมุขสถาน",
+      "candidateClass": "institutional_learning",
+      "basket": "learning",
+      "sourceIds": [
+        "wang-src-siriraj-museum-contact",
+        "wang-src-siriraj-market"
+      ],
+      "lat": 13.75983,
+      "lon": 100.48688,
+      "coordinateSource": "Siriraj owner address plus exact museum identity and OSM place-point cross-check",
+      "selected": true,
+      "storyUse": "offer one deliberate museum choice rather than a museum checklist",
+      "visitorUse": "choose only after checking opening, content fit, tickets and access",
+      "risks": [
+        "same-day opening, ticketing, content fit and accessibility require owner confirmation"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-wat-rakhang",
+      "name": "ขอบวัดระฆังโฆสิตาราม",
+      "candidateClass": "worship_edge",
+      "basket": "belief",
+      "sourceIds": [
+        "wang-src-dasta-wat"
+      ],
+      "lat": 13.75231,
+      "lon": 100.48561,
+      "coordinateSource": "DASTA exact-place page and OSM worship-site centroid",
+      "selected": true,
+      "storyUse": "end at an institution with its own time and purpose",
+      "visitorUse": "worship-first exterior orientation",
+      "risks": [
+        "ceremony and photography rules change"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-arun22",
+      "name": "จุดเชื่อมอรุณอมรินทร์ 22",
+      "candidateClass": "route_junction",
+      "basket": "wayfinding",
+      "sourceIds": [
+        "wang-src-siriraj-market"
+      ],
+      "lat": 13.75615,
+      "lon": 100.48395,
+      "coordinateSource": "named route junction; place-point cross-check",
+      "selected": false,
+      "storyUse": "retain the second approach as a wayfinding question",
+      "visitorUse": "optional junction only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-medical-museum",
+      "name": "พิพิธภัณฑ์การแพทย์ศิริราช",
+      "candidateClass": "specialist_learning",
+      "basket": "medical_learning",
+      "sourceIds": [
+        "wang-src-siriraj-museum-contact"
+      ],
+      "lat": 13.75871,
+      "lon": 100.4855,
+      "coordinateSource": "Siriraj institutional context and OSM museum point",
+      "selected": false,
+      "storyUse": "preserve a specialist option without assuming content fit",
+      "visitorUse": "choose only after checking content and opening",
+      "risks": [
+        "medical content may be distressing; current access unverified"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-hospital-threshold",
+      "name": "แนวทางเข้าโรงพยาบาลศิริราช",
+      "candidateClass": "working_institution_edge",
+      "basket": "care",
+      "sourceIds": [
+        "wang-src-siriraj-directions"
+      ],
+      "lat": 13.75775,
+      "lon": 100.48538,
+      "coordinateSource": "institutional directions and boundary-relative point",
+      "selected": false,
+      "storyUse": "mark care circulation as a no-loiter threshold",
+      "visitorUse": "yield to patients, staff and emergency movement",
+      "risks": [
+        "not a visitor stop"
+      ],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-wat-library",
+      "name": "ขอบหอพระไตรปิฎกวัดระฆัง",
+      "candidateClass": "heritage_question",
+      "basket": "heritage",
+      "sourceIds": [
+        "wang-src-dasta-wat"
+      ],
+      "lat": 13.75246,
+      "lon": 100.48552,
+      "coordinateSource": "temple-site point only",
+      "selected": false,
+      "storyUse": "retain as a question for an authorized temple visit",
+      "visitorUse": "do not assume interior entry",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-thaipbs-work",
+      "name": "จุดงานประจำวันจากรายการปี 2563",
+      "candidateClass": "dated_human_context",
+      "basket": "people_and_work",
+      "sourceIds": [
+        "wang-src-thaipbs"
+      ],
+      "lat": 13.7552,
+      "lon": 100.4849,
+      "coordinateSource": "episode area context, not a person pin",
+      "selected": false,
+      "storyUse": "keep workers in the story without locating individuals",
+      "visitorUse": "no person seeking or reenactment",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-current-station",
+      "name": "สถานีรถไฟธนบุรีปัจจุบัน",
+      "candidateClass": "controlled_spillover",
+      "basket": "transport_history",
+      "sourceIds": [
+        "wang-src-srt-video"
+      ],
+      "lat": 13.76059,
+      "lon": 100.47904,
+      "coordinateSource": "SRT official video and OSM station centroid",
+      "selected": false,
+      "storyUse": "separate current station from former-station museum",
+      "visitorUse": "not part of the short walk",
+      "risks": [
+        "outside reference polygon; current operations unverified"
+      ],
+      "spilloverAllowed": true,
+      "experiencePrimitive": false
+    },
+    {
+      "id": "wang-cand-route-plan",
+      "name": "เส้นทางเรือในแผนคมนาคม",
+      "candidateClass": "dated_network_context",
+      "basket": "return_plan",
+      "sourceIds": [
+        "wang-src-mot-plan"
+      ],
+      "lat": 13.75572,
+      "lon": 100.48635,
+      "coordinateSource": "pier context point; not a service pin",
+      "selected": false,
+      "storyUse": "retain an official planning trace without promising operation",
+      "visitorUse": "live-check only",
+      "risks": [],
+      "spilloverAllowed": false,
+      "experiencePrimitive": false
+    }
+  ],
+  "paths": {
+    "candidateLedger": "research-data/ledgers/ace339cf-74c1-430e-919e-480934a78c6f/candidate-ledger.json"
+  }
+}
