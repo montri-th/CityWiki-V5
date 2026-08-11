@@ -1,3 +1,8 @@
+// How many sources the reader card shows before deferring to the full ledger.
+// Five is a reading decision, not the size of the evidence base — the page must
+// say so rather than let the card pass for the complete list.
+export const READER_CARD_SOURCE_LIMIT = 5;
+
 const labels = {
   th: {
     what: "ที่นี่คืออะไร",
@@ -110,9 +115,12 @@ function normalizeHero(document) {
 }
 
 function sourceRefsFromIds(sourceIds, sources) {
-  const sourceById = new Map(
-    values(sources).map((source) => [source.id, source]),
-  );
+  const ordered = values(sources);
+  const sourceById = new Map(ordered.map((source) => [source.id, source]));
+  // Ledger position, counted over the payload's own source order, so an
+  // in-body citation can point at a row on this page instead of repeating the
+  // outbound link. One Klong Toei source was rendered 21 times before this.
+  const ledgerIndexById = new Map(ordered.map((source, index) => [source.id, index + 1]));
   return uniqueValues(sourceIds)
     .map((sourceId) => sourceById.get(sourceId))
     .filter(Boolean)
@@ -121,6 +129,7 @@ function sourceRefsFromIds(sourceIds, sources) {
       title: source.title,
       publisher: source.publisher,
       url: source.url,
+      ledgerIndex: ledgerIndexById.get(source.id) || null,
     }));
 }
 
@@ -460,10 +469,10 @@ export function outputDocumentToStory({ document, entry, language = "th" }) {
   const sources = values(document.evidence?.sources);
   const sourceById = new Map(sources.map((source) => [source.id, source]));
   const hasReaderCardDeclaration = sources.some((source) => /__(?:reader_card|citation_only)$/u.test(source.sourceType || ""));
+  // Not truncated here: the limit belongs at the point of display, so the
+  // ledger can still report how many were left out.
   const declaredReaderCardSources = hasReaderCardDeclaration
-    ? sources
-        .filter((source) => /__reader_card$/u.test(source.sourceType || "") && hasReaderValue(source?.supports))
-        .slice(0, 5)
+    ? sources.filter((source) => /__reader_card$/u.test(source.sourceType || "") && hasReaderValue(source?.supports))
     : [];
   const claimMappings = localization?.claimTranslations || document.evidence?.claimSourceMap || [];
   const routeDraft = modules.routeDraft || null;
@@ -763,17 +772,27 @@ export function outputDocumentToStory({ document, entry, language = "th" }) {
   };
 
   const usedSourceIds = projectedSourceIds(projected);
-  const readerCardSources = hasReaderCardDeclaration
+  const boundSources = hasReaderCardDeclaration
     ? declaredReaderCardSources
-    : sources.filter((source) => usedSourceIds.has(source.id)).slice(0, 5);
-  projected.sources = readerCardSources.map((source) => ({
+    : sources.filter((source) => usedSourceIds.has(source.id));
+  const toReaderSource = (source) => ({
     id: source.id,
     title: source.title,
     publisher: source.publisher,
     note: source.supports,
     url: source.url,
     accessed: source.accessed || null,
-  }));
-  projected.sourceIntro = readerCardSources.length ? copy.sourceIntro : null;
+  });
+  const primarySources = boundSources.slice(0, READER_CARD_SOURCE_LIMIT);
+  projected.sources = primarySources.map(toReaderSource);
+  // The card showed five rows and read as the whole list. Carrying the rest
+  // means the page can say "5 of 13" and hand over the remainder on request.
+  projected.allSources = sources.map(toReaderSource);
+  projected.sourceLedger = {
+    shown: primarySources.length,
+    bound: boundSources.length,
+    total: sources.length,
+  };
+  projected.sourceIntro = primarySources.length ? copy.sourceIntro : null;
   return projected;
 }
