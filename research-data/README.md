@@ -76,4 +76,4 @@ Current release มี hero 5 ภาพ; prior-release seed มี 35 พื้�
 3. ถ้าจะนำ candidate ที่ไม่ใช้กลับมา ต้องเปิด URL ใหม่ ตรวจวันที่ grain และ source independence ใหม่
 4. ถ้าจะใช้ภาพ ต้องผ่าน media gates ใหม่ทั้งหมด; prior/working selection ไม่ใช่สิทธิ์ publish
 5. รักษา `publicationAuthorized: false`, `indexPolicy: noindex` จนกว่าจะมี review และ activation แยกต่างหาก
-6. หลังแก้ catalog ให้รัน `npm run research:build` และ `npm run research:verify`
+6. อย่าแก้ไฟล์ generated ใต้ `catalog/` โดยตรง ให้แก้ source ledgers, committed specs หรือ public projection ที่เป็นต้นทาง แล้วรัน `npm run research:build` และ `npm run research:verify`
