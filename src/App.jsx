@@ -27,6 +27,8 @@ import {
   isAreaReadable,
   isEvidenceOnlyVariant,
   localizedPrototypeStatus,
+  groupAreasForReader,
+  readerGroupForVariant,
   normalizeReleaseLocale,
 } from "./prototype-release";
 import {
@@ -42,6 +44,8 @@ import {
   THEME_PREFERENCE_STORAGE_KEY,
 } from "./theme-preference";
 import LocaleBoundary from "./locale-boundary";
+import ErrorBoundary from "./error-boundary.jsx";
+import { INTAKE_ACTIONS, buildIntakeUrl, intakeActionsForVariant } from "./review-intake";
 
 const sitePath = (value) => resolveSitePath(value, import.meta.env.BASE_URL);
 const isStandalone = () => Boolean(globalThis.__CITYWIKI_STANDALONE__);
@@ -246,6 +250,8 @@ function AreaDrawer({ open, areas, activeSlug, lang, theme, onTheme, onClose, on
     if (!normalized) return orderedAreas;
     return orderedAreas.filter((area) => `${area.nameTh} ${area.nameEn} ${area.rank}`.toLocaleLowerCase("th").includes(normalized));
   }, [orderedAreas, query]);
+  const groups = useMemo(() => groupAreasForReader(filtered), [filtered]);
+  const totals = useMemo(() => groupAreasForReader(orderedAreas), [orderedAreas]);
 
   return (
     <div className={`drawer-shell ${open ? "is-open" : ""}`} aria-hidden={!open} inert={open ? undefined : ""}>
@@ -268,36 +274,55 @@ function AreaDrawer({ open, areas, activeSlug, lang, theme, onTheme, onClose, on
           <span><strong>{areas.length}</strong> {copy.prototypeCount}</span>
           <span>{copy.reviewOnly}</span>
         </div>
+        <ul className="drawer-breakdown" aria-label={copy.groupBreakdown}>
+          {totals.map((entry) => (
+            <li key={entry.group.id} className={`is-${entry.group.id}`}>
+              <strong>{entry.areas.length}</strong> {entry.group[lang === "th" ? "th" : "en"].label}
+            </li>
+          ))}
+        </ul>
         <button className="drawer-theme-action" type="button" onClick={onTheme}>
           {theme === "dark" ? <IconSun size={17} stroke={1.8} /> : <IconMoon size={17} stroke={1.8} />}
           {theme === "dark" ? copy.mapLight : copy.mapDark}
         </button>
         <nav className="area-list" aria-label={copy.allAreas}>
-          {filtered.map((area) => {
-            const active = activeSlug === area.slug;
-            const status = localizedPrototypeStatus(area, lang);
-            return (
-              <a
-                className={`area-row ${active ? "is-active" : ""}`}
-                key={area.slug}
-                href={areaHref(area.slug, lang)}
-                onClick={(event) => {
-                  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                  event.preventDefault();
-                  onSelect(area.slug);
-                }}
-                aria-current={active ? "page" : undefined}
-              >
-                <span className="area-rank">{String(area.rank).padStart(2, "0")}</span>
-                <span className="area-names">
-                  <strong>{lang === "th" ? area.nameTh : area.nameEn}</strong>
-                  <small>{lang === "th" ? area.nameEn : area.nameTh}</small>
-                </span>
-                <span className={`area-status is-${area.rendererVariant}`}>{status.label}</span>
-                <IconChevronRight size={18} stroke={1.7} aria-hidden="true" />
-              </a>
-            );
-          })}
+          {groups.map((entry) => (
+            <section className={`area-group is-${entry.group.id}`} key={entry.group.id} aria-labelledby={`area-group-${entry.group.id}`}>
+              <header className="area-group-head">
+                <h3 id={`area-group-${entry.group.id}`}>
+                  {entry.group[lang === "th" ? "th" : "en"].label}
+                  <span className="area-group-count">{entry.areas.length}</span>
+                </h3>
+                <p>{entry.group[lang === "th" ? "th" : "en"].note}</p>
+              </header>
+              {entry.areas.map((area) => {
+                const active = activeSlug === area.slug;
+                const status = localizedPrototypeStatus(area, lang);
+                return (
+                  <a
+                    className={`area-row ${active ? "is-active" : ""}`}
+                    key={area.slug}
+                    href={areaHref(area.slug, lang)}
+                    onClick={(event) => {
+                      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                      event.preventDefault();
+                      onSelect(area.slug);
+                    }}
+                    aria-current={active ? "page" : undefined}
+                  >
+                    <span className="area-rank">{String(area.rank).padStart(2, "0")}</span>
+                    <span className="area-names">
+                      <strong>{lang === "th" ? area.nameTh : area.nameEn}</strong>
+                      <small>{lang === "th" ? area.nameEn : area.nameTh}</small>
+                    </span>
+                    <span className={`area-status is-${area.rendererVariant}`}>{status.label}</span>
+                    <IconChevronRight size={18} stroke={1.7} aria-hidden="true" />
+                  </a>
+                );
+              })}
+            </section>
+          ))}
+          {groups.length === 0 ? <p className="area-list-empty">{copy.noAreaMatch}</p> : null}
         </nav>
       </aside>
     </div>
@@ -374,6 +399,64 @@ function TextHero({ story, lang }) {
   );
 }
 
+// A pack is a review item, not a half-written article. It gets a working
+// header naming the blocking question, in place of the destination hero that
+// made an unresolved name look like somewhere you could go.
+function WorkbenchHeader({ story, area, lang }) {
+  const group = readerGroupForVariant(area.rendererVariant);
+  const groupCopy = group[lang === "th" ? "th" : "en"];
+  return (
+    <section className="workbench-header" aria-labelledby="page-title">
+      <div className="workbench-header-inner">
+        <p className="workbench-kicker">
+          <IconAlertCircle size={17} stroke={1.8} aria-hidden="true" />
+          <span>{groupCopy.label}</span>
+        </p>
+        <h1 id="page-title" tabIndex={-1}>{text(story.name, lang)}</h1>
+        {hasReaderValue(text(story.thesis, lang)) ? <p className="workbench-thesis">{text(story.thesis, lang)}</p> : null}
+        <p className="workbench-note">{groupCopy.note}</p>
+        <CitationLinks refs={story.heroSourceRefs} lang={lang} />
+      </div>
+    </section>
+  );
+}
+
+function ReviewActions({ area, lang }) {
+  const context = {
+    slug: area.slug,
+    nameTh: area.nameTh,
+    nameEn: area.nameEn,
+    releaseId: area.releaseId,
+    outputType: area.outputType,
+    pageUrl: typeof window === "undefined" ? "" : window.location.href,
+  };
+  const actions = intakeActionsForVariant(area.rendererVariant);
+  const title = lang === "th" ? "เจอสิ่งที่ไม่ตรง หรือรู้มากกว่านี้" : "Found something wrong, or know more";
+  const intro = lang === "th"
+    ? "หน้านี้เขียนเท่าที่หลักฐานรองรับ ถ้าคุณรู้จักพื้นที่นี้จริง สิ่งที่คุณส่งมาจะไปอยู่กับหน้านี้โดยตรง"
+    : "This page goes only as far as its evidence. If you know this place, what you send is attached to this page.";
+  return (
+    <section className="review-actions" aria-labelledby="review-actions-title">
+      <h2 id="review-actions-title">{title}</h2>
+      <p className="review-actions-intro">{intro}</p>
+      <ul>
+        {actions.map((actionId) => {
+          const action = INTAKE_ACTIONS[actionId];
+          const href = buildIntakeUrl(actionId, context);
+          return (
+            <li key={actionId}>
+              <a className="review-action" href={href} target="_blank" rel="noreferrer">
+                <span className="review-action-label">{action.label[lang === "th" ? "th" : "en"]}</span>
+                <span className="review-action-hint">{action.hint[lang === "th" ? "th" : "en"]}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 function QuickAnswer({ story, lang, showScope = false }) {
   const estimates = [
     { value: story.meta?.estimatedTime, label: lang === "th" ? "เวลาที่ประเมินจากเส้นทาง" : "Route-based time estimate" },
@@ -405,7 +488,7 @@ function QuickAnswer({ story, lang, showScope = false }) {
               <div>
                 <h2>{text(facet.title, lang)}</h2>
                 <p>{text(facet.body, lang)}</p>
-                <CitationLinks refs={facet.sourceRefs} lang={lang} />
+                <CitationLinks refs={facet.sourceRefs} lang={lang} variant="compact" />
               </div>
             </article>
           );
@@ -416,7 +499,7 @@ function QuickAnswer({ story, lang, showScope = false }) {
           {story.keyHighlights.map((item, index) => {
             const HighlightIcon = iconSet[item.icon] || IconCheck;
             return hasReaderValue(item.text) ? (
-              <li key={`${item.icon}-${item.text}-${index}`}><HighlightIcon size={17} stroke={1.7} aria-hidden="true" />{item.text}<CitationLinks refs={item.sourceRefs} lang={lang} /></li>
+              <li key={`${item.icon}-${item.text}-${index}`}><HighlightIcon size={17} stroke={1.7} aria-hidden="true" />{item.text}<CitationLinks refs={item.sourceRefs} lang={lang} variant="compact" /></li>
             ) : null;
           })}
         </ul>
@@ -511,7 +594,7 @@ function ReaderModules({ story, lang }) {
                 <ReaderImage src={item.image} alt={item.title} lang={lang} />
                 {hasReaderValue(item.title) ? <h2>{item.title}</h2> : null}
                 {hasReaderValue(item.detail) ? <p>{item.detail}</p> : null}
-                <CitationLinks refs={item.sourceRefs} lang={lang} />
+                <CitationLinks refs={item.sourceRefs} lang={lang} variant="compact" />
               </article>
             ))}
           </div>
@@ -606,36 +689,105 @@ function ReaderModules({ story, lang }) {
               <details key={item.q}>
                 <summary>{item.q}</summary>
                 <p>{item.a}</p>
-                <CitationLinks refs={item.sourceRefs} lang={lang} />
+                <CitationLinks refs={item.sourceRefs} lang={lang} variant="compact" />
               </details>
             ))}
           </div>
         </section>
       ) : null}
 
-      {story.aftertaste ? <div className="aftertaste-block"><p className="aftertaste">{story.aftertaste}</p><CitationLinks refs={story.aftertasteSourceRefs} lang={lang} /></div> : null}
+      {story.aftertaste ? <div className="aftertaste-block"><p className="aftertaste">{story.aftertaste}</p><CitationLinks refs={story.aftertasteSourceRefs} lang={lang} variant="compact" /></div> : null}
     </>
   );
 }
 
+// Turns the visible ledger into a file the reviewer can keep, so "check every
+// source" does not mean copying rows out of a web page by hand.
+function sourceLedgerCsv(sources, lang) {
+  const escape = (value) => `"${String(value ?? "").replace(/"/g, '""')}"`;
+  const header = ["id", "title", "publisher", "supports", "url", "accessed"];
+  const rows = sources.map((source) => [
+    source.id,
+    text(source.title, lang),
+    text(source.publisher, lang),
+    text(source.note, lang),
+    source.url,
+    source.accessed,
+  ]);
+  return [header, ...rows].map((row) => row.map(escape).join(",")).join("\r\n");
+}
+
 function SourceEvidence({ story, lang }) {
   const copy = ui[lang];
+  const [showAll, setShowAll] = useState(false);
+
+  // A compact citation can point at row 9 while the card is showing five.
+  // Expand first, then let the browser land on the row it was asked for.
+  useEffect(() => {
+    const openTargetedRow = () => {
+      const match = /^#source-(\d+)$/.exec(window.location.hash);
+      if (!match) return;
+      setShowAll(true);
+      window.requestAnimationFrame(() => {
+        document.getElementById(`source-${match[1]}`)?.scrollIntoView({ block: "center" });
+      });
+    };
+    openTargetedRow();
+    window.addEventListener("hashchange", openTargetedRow);
+    return () => window.removeEventListener("hashchange", openTargetedRow);
+  }, []);
+
   if (!hasReaderValue(story.sourceIntro) && !story.sources?.some(hasReaderValue)) return null;
+  const ledger = story.sourceLedger || { shown: story.sources?.length || 0, total: story.sources?.length || 0 };
+  const everySource = story.allSources?.length ? story.allSources : story.sources;
+  const visible = showAll ? everySource : story.sources;
+  const withheld = Math.max(0, ledger.total - ledger.shown);
+  const countLine = lang === "th"
+    ? `แหล่งหลัก ${ledger.shown} จาก ${ledger.total} รายการที่หน้านี้อ้างอิง`
+    : `Showing ${ledger.shown} main sources of ${ledger.total} on this page`;
+  const downloadLedger = () => {
+    const blob = new Blob(["﻿", sourceLedgerCsv(everySource, lang)], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = `citywiki-sources-${story.slug || "locale"}-${lang}.csv`;
+    anchor.click();
+    URL.revokeObjectURL(url);
+  };
   return (
     <section className="sources-section">
       <span className="eyebrow">{copy.sourceLabel}</span>
       <h2>{copy.sources}</h2>
       {hasReaderValue(story.sourceIntro) ? <p className="module-intro source-intro">{story.sourceIntro}</p> : null}
+      {withheld > 0 ? (
+        <div className="source-ledger-bar">
+          <p className="source-ledger-count">{countLine}</p>
+          <div className="source-ledger-actions">
+            <button type="button" onClick={() => setShowAll((current) => !current)} aria-expanded={showAll}>
+              {showAll
+                ? (lang === "th" ? "ย่อกลับเป็นแหล่งหลัก" : "Show main sources only")
+                : (lang === "th" ? `ดูทั้งหมด ${ledger.total} แหล่ง` : `See all ${ledger.total} sources`)}
+            </button>
+            <button type="button" className="is-quiet" onClick={downloadLedger}>
+              {lang === "th" ? "ดาวน์โหลดรายการแหล่ง (CSV)" : "Download the source ledger (CSV)"}
+            </button>
+          </div>
+        </div>
+      ) : null}
       <div className="source-list">
-        {story.sources.filter(hasReaderValue).map((source, index) => {
+        {visible.filter(hasReaderValue).map((source, index) => {
           const href = safeExternalUrl(source.url);
+          // Anchor target for the compact in-body citations. Numbered by the
+          // full ledger, not by what happens to be on screen.
+          const ledgerIndex = everySource.findIndex((entry) => entry.id === source.id) + 1;
+          const anchorId = ledgerIndex ? `source-${ledgerIndex}` : undefined;
           const detailLine = [
             hasReaderValue(text(source.publisher, lang)) ? text(source.publisher, lang) : null,
             hasReaderValue(text(source.note, lang)) ? text(source.note, lang) : null,
             hasReaderValue(source.accessed) ? `${copy.sourceChecked}: ${source.accessed}` : null,
           ].filter(Boolean).join(" · ");
           const content = <>
-            <span>{String(index + 1).padStart(2, "0")}</span>
+            <span>{String(ledgerIndex || index + 1).padStart(2, "0")}</span>
             <div>
               {hasReaderValue(text(source.title, lang)) ? <strong>{text(source.title, lang)}</strong> : null}
               {detailLine ? <small>{detailLine}</small> : null}
@@ -643,9 +795,9 @@ function SourceEvidence({ story, lang }) {
             {href ? <IconExternalLink size={17} stroke={1.7} /> : <span aria-hidden="true" />}
           </>;
           return href ? (
-            <a key={`${href}-${index}`} href={href} target="_blank" rel="noreferrer">{content}</a>
+            <a id={anchorId} key={`${href}-${index}`} href={href} target="_blank" rel="noreferrer">{content}</a>
           ) : (
-            <div className="source-row" key={`${text(source.title, lang)}-${index}`}>{content}</div>
+            <div className="source-row" id={anchorId} key={`${text(source.title, lang)}-${index}`}>{content}</div>
           );
         })}
       </div>
@@ -654,7 +806,12 @@ function SourceEvidence({ story, lang }) {
   );
 }
 
-function CitationLinks({ refs = [], lang }) {
+// variant="full" names the source inline and links out. Used where a claim is
+// first made and the reader is deciding whether to trust it.
+// variant="compact" prints the ledger number and jumps to the row at the foot
+// of the page. Used inside the body, where naming the same source on every
+// paragraph turned the prose into a bibliography.
+function CitationLinks({ refs = [], lang, variant = "full" }) {
   const seen = new Set();
   const linked = refs
     .map((source) => ({ ...source, href: safeExternalUrl(source.url) }))
@@ -664,8 +821,29 @@ function CitationLinks({ refs = [], lang }) {
       return true;
     });
   if (!linked.length) return null;
+  const label = lang === "th" ? "แหล่งอ้างอิงของข้อความนี้" : "Sources for this passage";
+
+  if (variant === "compact") {
+    const numbered = linked.filter((source) => source.ledgerIndex);
+    // Without a ledger number there is nothing to point at, so keep the link.
+    if (!numbered.length) return <CitationLinks refs={refs} lang={lang} variant="full" />;
+    return (
+      <span className="inline-citations is-compact" aria-label={label}>
+        {numbered.map((source) => (
+          <a
+            key={source.id || source.href}
+            href={`#source-${source.ledgerIndex}`}
+            title={text(source.title, lang) || text(source.publisher, lang) || source.id}
+          >
+            {source.ledgerIndex}
+          </a>
+        ))}
+      </span>
+    );
+  }
+
   return (
-    <span className="inline-citations" aria-label={lang === "th" ? "แหล่งอ้างอิงของข้อความนี้" : "Sources for this passage"}>
+    <span className="inline-citations" aria-label={label}>
       <span>{lang === "th" ? "ตรวจจาก" : "Sources"}</span>
       {linked.map((source) => (
         <a key={source.id || source.href} href={source.href} target="_blank" rel="noreferrer">
@@ -684,7 +862,7 @@ function EvidenceItemList({ items = [], lang }) {
       {items.map((item, index) => (
         <li key={`${item.text}-${index}`}>
           <p>{item.text}</p>
-          <CitationLinks refs={item.sourceRefs} lang={lang} />
+          <CitationLinks refs={item.sourceRefs} lang={lang} variant="compact" />
         </li>
       ))}
     </ul>
@@ -772,11 +950,11 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
       <div className={`opening-grid ${story.map ? "" : "has-no-map"}`}>
         <article className="opening-copy">
           <span className="eyebrow">{copy.story}</span>
-          {hasReaderValue(text(story.opening.heading, lang)) ? <><h2>{text(story.opening.heading, lang)}</h2><CitationLinks refs={story.opening.headingSourceRefs} lang={lang} /></> : null}
+          {hasReaderValue(text(story.opening.heading, lang)) ? <><h2>{text(story.opening.heading, lang)}</h2><CitationLinks refs={story.opening.headingSourceRefs} lang={lang} variant="compact" /></> : null}
           {(story.opening.paragraphs[lang] || []).map((paragraph, index) => (
             <div className="opening-paragraph" key={`${paragraph.text}-${index}`}>
               <p>{paragraph.text}</p>
-              <CitationLinks refs={paragraph.sourceRefs} lang={lang} />
+              <CitationLinks refs={paragraph.sourceRefs} lang={lang} variant="compact" />
             </div>
           ))}
           {hasReaderValue(story.opening.honestNote) ? <aside className="honest-note"><IconAlertCircle size={20} stroke={1.7} aria-hidden="true" /><p>{story.opening.honestNote}</p></aside> : null}
@@ -811,7 +989,7 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
                   {hasReaderValue(chapter.price) ? <div><dt>{lang === "th" ? "ราคา" : "Price"}</dt><dd>{chapter.price}{chapter.searchType === "price" ? <small>{lang === "th" ? "ตรวจราคาล่าสุดก่อนเดินทาง" : "Recheck the live price"}</small> : null}</dd></div> : null}
                 </dl>
               ) : null}
-              {chapter.sourceRefs?.length ? <div className="chapter-note"><strong>{lang === "th" ? "หลักฐานที่รองรับ" : "What supports this"}</strong><CitationLinks refs={chapter.sourceRefs} lang={lang} /></div> : null}
+              {chapter.sourceRefs?.length ? <div className="chapter-note"><strong>{lang === "th" ? "หลักฐานที่รองรับ" : "What supports this"}</strong><CitationLinks refs={chapter.sourceRefs} lang={lang} variant="compact" /></div> : null}
               {hasReaderValue(chapter.respectNote) ? <p className="chapter-note is-respect"><IconHeart size={17} stroke={1.7} aria-hidden="true" />{chapter.respectNote}</p> : null}
             </div>
           </article>
@@ -822,13 +1000,13 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
         <div className="practical-head">
           <span className="eyebrow">{lang === "th" ? "วางแผนแบบยืดหยุ่น" : "Plan with room to adapt"}</span>
           <h2>{lang === "th" ? "ลำดับที่ปรับตามสภาพจริงได้" : "A visit outline you can adapt on the day"}</h2>
-          {hasReaderValue(story.routeGuide?.intro) ? <p className="route-intro">{story.routeGuide.intro}<CitationLinks refs={story.routeGuide.introSourceRefs} lang={lang} /></p> : null}
+          {hasReaderValue(story.routeGuide?.intro) ? <p className="route-intro">{story.routeGuide.intro}<CitationLinks refs={story.routeGuide.introSourceRefs} lang={lang} variant="compact" /></p> : null}
           <p className="route-evidence-note">{copy.routeEvidenceNote}</p>
         </div>
         <div className="practical-body">
           {tripSteps.length ? <ol className="trip-steps">
             {tripSteps.map((step, index) => (
-              <li key={step.id || step.text || step}><span>{index + 1}</span><div className="trip-step-copy"><p>{typeof step === "string" ? step : step.text}</p><CitationLinks refs={step.sourceRefs} lang={lang} /></div></li>
+              <li key={step.id || step.text || step}><span>{index + 1}</span><div className="trip-step-copy"><p>{typeof step === "string" ? step : step.text}</p><CitationLinks refs={step.sourceRefs} lang={lang} variant="compact" /></div></li>
             ))}
           </ol> : null}
           {routeInfo.length ? <dl className="route-info-list">
@@ -841,13 +1019,13 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
               {hasReaderValue(option.kicker) ? <span>{option.kicker}</span> : null}
               {hasReaderValue(option.title) ? <h3>{option.title}</h3> : null}
               {hasReaderValue(option.note) ? <p>{option.note}</p> : null}
-              <CitationLinks refs={option.sourceRefs} lang={lang} />
+              <CitationLinks refs={option.sourceRefs} lang={lang} variant="compact" />
             </article>
           ))}
         </div> : null}
         {hasReaderValue(text(story.trip.friction, lang)) ? <div className="friction-note">
           <IconAlertCircle size={25} stroke={1.6} aria-hidden="true" />
-          <div><h3>{copy.friction}</h3><p>{text(story.trip.friction, lang)}</p><CitationLinks refs={story.trip.frictionSourceRefs} lang={lang} /></div>
+          <div><h3>{copy.friction}</h3><p>{text(story.trip.friction, lang)}</p><CitationLinks refs={story.trip.frictionSourceRefs} lang={lang} variant="compact" /></div>
         </div> : null}
       </section> : null}
 
@@ -860,7 +1038,7 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
               <IconHeart size={21} stroke={1.6} aria-hidden="true" />
               {hasReaderValue(text(item.title, lang)) ? <h3>{text(item.title, lang)}</h3> : null}
               {hasReaderValue(text(item.body, lang)) ? <p>{text(item.body, lang)}</p> : null}
-              <CitationLinks refs={item.sourceRefs} lang={lang} />
+              <CitationLinks refs={item.sourceRefs} lang={lang} variant="compact" />
             </article>
           ))}
         </div>
@@ -1215,7 +1393,11 @@ export default function App({ bootstrap = null }) {
   const languageUnavailable = Boolean(activeArea.documents?.th || activeArea.documents?.en)
     && !isAreaReadable(activeArea, lang);
   const localeBoundary = activeArea.boundaryPath
-    ? <LocaleBoundary key={activeArea.localeId} area={activeArea} lang={lang} theme={theme} resolvePath={sitePath} />
+    ? (
+      <ErrorBoundary key={`boundary-${activeArea.localeId}`} label="locale-boundary" variant="section" lang={lang}>
+        <LocaleBoundary key={activeArea.localeId} area={activeArea} lang={lang} theme={theme} resolvePath={sitePath} />
+      </ErrorBoundary>
+    )
     : null;
   const readerLayout = readerLayoutForStory(story);
 
@@ -1277,18 +1459,25 @@ export default function App({ bootstrap = null }) {
         </>
       ) : story ? (
         <>
-          <PrototypeStatusBanner area={activeArea} lang={lang} />
-          {story.hero ? <Hero story={story} lang={lang} /> : <TextHero story={story} lang={lang} />}
           {isEvidenceOnlyVariant(activeArea.rendererVariant) ? (
             <>
+              <WorkbenchHeader story={story} area={activeArea} lang={lang} />
               <EvidenceOnlyBody story={story} lang={lang} />
+              <ReviewActions area={activeArea} lang={lang} />
               {localeBoundary}
             </>
           ) : (
             <>
+              {/* The place comes first. The page-level caveat sits under the
+                  quick answer, next to the decision it actually qualifies,
+                  rather than between the reader and the story. The release
+                  banner above already says this is a review prototype. */}
+              {story.hero ? <Hero story={story} lang={lang} /> : <TextHero story={story} lang={lang} />}
               <QuickAnswer story={story} lang={lang} showScope={readerLayout.scopeBeforeQuickAnswer} />
+              <PrototypeStatusBanner area={activeArea} lang={lang} />
               <StoryBody story={story} lang={lang} theme={theme} scopePresentedEarly={readerLayout.scopeBeforeQuickAnswer} />
               {localeBoundary}
+              <ReviewActions area={activeArea} lang={lang} />
             </>
           )}
         </>

@@ -2964,3 +2964,301 @@ html[lang="en"] .draft-card h1 {
     padding: 20px 18px;
   }
 }
+
+/* Render-failure boundary — degrades a section or the page without a blank screen. */
+.citywiki-error-boundary {
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+.citywiki-error-boundary.is-page {
+  margin: 48px auto;
+  max-width: 560px;
+  padding: 32px 28px;
+  text-align: center;
+}
+
+.citywiki-error-boundary.is-section {
+  margin: 24px 0;
+  padding: 20px 22px;
+}
+
+.citywiki-error-boundary-title {
+  margin: 0 0 8px;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.citywiki-error-boundary-body {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.citywiki-error-boundary button {
+  margin-top: 18px;
+  padding: 10px 20px;
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--brand);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.citywiki-error-boundary button:hover {
+  background: var(--accent-soft);
+}
+
+/* Drawer grouping — a pack is a different object from an area story, so the
+   reader picks the kind before the name instead of scanning one flat list. */
+.drawer-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 4px;
+  padding: 0 4px;
+  list-style: none;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.drawer-breakdown strong {
+  color: var(--ink);
+}
+
+.area-group + .area-group {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--hairline);
+}
+
+.area-group-head {
+  padding: 0 4px 10px;
+}
+
+.area-group-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.area-group-count {
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.area-group-head p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+.area-list-empty {
+  padding: 24px 6px;
+  color: var(--ink-soft);
+}
+
+/* Workbench header — a review item names its blocking question instead of
+   posing as a destination you could visit today. */
+.workbench-header {
+  padding: 40px 0 26px;
+  border-bottom: 1px solid var(--hairline);
+  background: var(--surface);
+}
+
+.workbench-header-inner {
+  margin: 0 auto;
+  padding: 0 28px;
+  max-width: 900px;
+}
+
+.workbench-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 5px 14px 5px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.workbench-header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.9rem, 4vw, 2.7rem);
+  line-height: 1.2;
+}
+
+.workbench-thesis {
+  margin: 0 0 10px;
+  max-width: 60ch;
+  font-size: 1.06rem;
+  line-height: 1.65;
+}
+
+.workbench-note {
+  margin: 0 0 16px;
+  max-width: 60ch;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+/* Correction intake — the page states its limits, so it must also offer a way
+   to close them. */
+.review-actions {
+  margin: 44px auto;
+  padding: 30px 28px;
+  max-width: 900px;
+  border: 1px solid var(--hairline);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.review-actions h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.review-actions-intro {
+  margin: 0 0 20px;
+  max-width: 62ch;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.review-actions ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.review-action {
+  display: block;
+  height: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  background: var(--canvas);
+  color: inherit;
+  text-decoration: none;
+}
+
+.review-action:hover {
+  border-color: var(--brand);
+}
+
+.review-action-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.review-action-hint {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* Source ledger disclosure — five rows used to read as the whole list. */
+.source-ledger-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  background: var(--surface-soft);
+}
+
+.source-ledger-count {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.source-ledger-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.source-ledger-actions button {
+  padding: 8px 16px;
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--brand);
+  font: inherit;
+  font-size: 0.87rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.source-ledger-actions button.is-quiet {
+  border-color: var(--hairline);
+  color: var(--ink-soft);
+}
+
+.source-ledger-actions button:hover {
+  background: var(--accent-soft);
+}
+
+/* Compact in-body citation — the ledger number, not the source name again.
+   Klong Toei rendered 120 outbound links from 13 unique sources before this. */
+.inline-citations.is-compact {
+  display: inline;
+  margin-left: 4px;
+  white-space: nowrap;
+}
+
+.inline-citations.is-compact a {
+  display: inline-block;
+  min-width: 18px;
+  margin-left: 3px;
+  padding: 0 5px;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  background: var(--surface-soft);
+  color: var(--ink-soft);
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: super;
+}
+
+.inline-citations.is-compact a:hover,
+.inline-citations.is-compact a:focus-visible {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.source-list > [id^="source-"]:target {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}

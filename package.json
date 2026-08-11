@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/build-pages-fallback.mjs && node scripts/verify-built-site.mjs",
+    "build": "node scripts/verify-published-schema.mjs && node scripts/verify-media-rights.mjs && vite build && node scripts/build-pages-fallback.mjs && node scripts/verify-built-site.mjs",
     "preview": "vite preview",
-    "test": "node scripts/verify-public-release.mjs && node --test tests/adaptive-reader-contract.test.mjs tests/basemap-theme-contract.test.mjs tests/editorial-cross-review-builder.test.mjs tests/live-reader-link-policy.test.mjs tests/live-source-remediation-b2-c10-source.test.mjs tests/live-source-remediation-other-source.test.mjs tests/publication-pipeline-security.test.mjs",
+    "test": "node scripts/verify-public-release.mjs && node scripts/verify-published-schema.mjs && node scripts/verify-media-rights.mjs && node --test tests/adaptive-reader-contract.test.mjs tests/basemap-theme-contract.test.mjs tests/editorial-cross-review-builder.test.mjs tests/live-reader-link-policy.test.mjs tests/live-source-remediation-b2-c10-source.test.mjs tests/live-source-remediation-other-source.test.mjs tests/publication-pipeline-security.test.mjs tests/webgl-teardown-resilience.test.mjs tests/published-schema-contract.test.mjs tests/source-ledger-disclosure.test.mjs tests/media-rights-gate.test.mjs",
     "test:release": "npm test",
+    "verify:webgl": "npm run build && node scripts/repro-webgl-teardown.mjs",
     "test:research": "node scripts/verify-public-release.mjs && node --test tests/*.test.mjs"
   },
   "dependencies": {
@@ -22,5 +23,8 @@
     "react-dom": "19.2.0",
     "vite": "6.4.3"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
 }
