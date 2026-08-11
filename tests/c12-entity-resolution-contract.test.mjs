@@ -173,7 +173,10 @@ test('shared reader renders those citations at first mention and keeps the bound
 
   assert.match(appSource, /<CitationLinks refs=\{story\.heroSourceRefs\} lang=\{lang\} \/>/u)
   assert.match(appSource, /<CitationLinks refs=\{story\.quickAnswerSourceRefs\} lang=\{lang\} \/>/u)
-  assert.match(appSource, /<CitationLinks refs=\{facet\.sourceRefs\} lang=\{lang\} \/>/u)
+  // facet citations moved to the compact ledger-number form in the
+  // source-ledger round; the binding beside the facet is what matters here,
+  // not whether the source name is spelled out again in the body.
+  assert.match(appSource, /<CitationLinks refs=\{facet\.sourceRefs\} lang=\{lang\}/u)
   assert.match(appSource, /seen\.has\(source\.href\)/u)
 
   const evidenceBody = appSource.indexOf('<EvidenceOnlyBody')
