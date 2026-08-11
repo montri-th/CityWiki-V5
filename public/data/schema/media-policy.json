@@ -1,0 +1,13 @@
+{
+  "$comment": "Media policy for published heroes. Rights fields are a hard gate and currently pass on every hero. Alt text does not: all published heroes fall back to the locale name, which tells a screen-reader user the place name they already have and nothing about the picture. The backlog is declared as a count so it cannot grow silently — a new hero without alt fails the build, and writing alt for existing ones requires lowering this number in the same commit.",
+  "recordedOn": "2026-08-11",
+  "altBacklogBaseline": 40,
+  "altBacklogNote": "35 heroes in citywiki-bangkok-top100-adaptive-v2-2026-08-09 and 5 in citywiki-bangkok-top100-quality-max-v1-2026-08-11. Alt text must describe what is actually in each frame, so it has to be written by someone who has looked at the image; it cannot be generated from the filename or the locale name.",
+  "altBacklogOwner": "editorial",
+  "altBacklogReviewBy": "2026-09-30",
+
+  "heroCarryForwardLossBaseline": 30,
+  "heroCarryForwardNote": "The adaptive-v2 release carried 35 rights-cleared heroes. The quality-max release kept 5, so 30 locales that still exist lost a hero whose licence, credit and reuse status had already been confirmed — including sao-chingcha, kadi-chine and klongtoei-market. scripts/audit-media-carryforward.mjs expects inputs under working/, which is not committed, so the carry-forward step had no inputs and failed open. Run scripts/restore-hero-carryforward.mjs --dry-run to see exactly what would be restored. This is a restore of the project's own prior evidence, not new media, but it changes payloads, so it needs explicit sign-off before applying.",
+  "heroCarryForwardOwner": "release engineering",
+  "heroCarryForwardReviewBy": "2026-09-30"
+}
