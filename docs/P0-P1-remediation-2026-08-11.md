@@ -11,7 +11,7 @@ Branch: `fix/p0-renderer-hardening` · ฐาน: `8592b88`
 | รายการ | ก่อน | หลัง |
 |---|---|---|
 | Test suite (`npm test`) | 51 ผ่าน | 78 ผ่าน |
-| Payload ที่ผ่าน published schema | 0 / 100 | 92 / 100 + 8 exception ที่ประกาศไว้ |
+| Payload ที่ผ่าน published schema | 0 / 100 | 100 / 100 (รอบสองปิด exception ครบ) |
 | Verifier ที่เปิดไฟล์ schema จริง | ไม่มี | บล็อกทั้ง `build` และ `test` |
 | React tree เมื่อกด TH/EN บนเบราว์เซอร์ที่ไม่มี WebGL2 | หายทั้งหน้า | อยู่ครบ, 0 page error |
 | ลิงก์ภายนอกในหน้าตลาดคลองเตย | 120 จุด (13 แหล่ง, ซ้ำสุด 21 ครั้ง) | 21 จุด (ซ้ำสุด 3 ครั้ง) |
@@ -110,17 +110,21 @@ banner ระดับ release ด้านบนบอกอยู่แล้�
 |---|---|
 | Route stops 93 หน้า | payload มี stops จริงแค่ 7 หน้า เขียนเพิ่มคือแต่ง |
 | `recommendedDuration` ที่เหลือ | มีเนื้อหาจริง 7 หน้าเท่ากัน |
-| Alt text 40 ภาพ | ต้องมีคนดูภาพจริงถึงเขียนได้ เขียนจากชื่อไฟล์ไม่ได้ |
+| Alt text 70 ภาพ | ต้องมีคนดูภาพจริงถึงเขียนได้ เขียนจากชื่อไฟล์ไม่ได้ |
 | ชื่อทางการแทน BMA 2 | ต้อง verify จากแหล่งราชการ แล้วให้พี่ยืนยันก่อนเขียนลง payload |
 | ตรวจเวลาเปิด / เวลาเดินทาง ตาม May benchmark | ต้องค้นรายหน้า ต้องกำหนดจำนวนหน้าก่อน |
 | Pre-render / SSG, hreflang, JSON-LD, sitemap | routing เป็น query param `?area=` ล้วน ต้องเปลี่ยนเป็น path-based ก่อน เป็นงานคนละก้อน |
-| Self-host ภาพ | sandbox นี้ต่อ upload.wikimedia.org ไม่ได้ ต้องรันบนเครื่องที่ออกเน็ตได้ |
+| Self-host ภาพ | ยัง hotlink Commons อยู่ ต้องรันบนเครื่องที่ออกเน็ตได้ |
 
-## สามเรื่องที่รอพี่ตัดสิน
+## รอบสอง — สามเรื่องที่อนุมัติแล้วและทำเสร็จ
 
-1. **กู้ hero 30 ภาพกลับมาไหม** — `node scripts/restore-hero-carryforward.mjs --dry-run` ดูรายการก่อนได้ ถ้าเอา ต้องลด baseline สองตัวใน `media-policy.json` ใน commit เดียวกัน
-2. **CTA แจ้งแก้ไขให้ไปที่ไหน** — ตอนนี้ตั้งเป็น GitHub issue พร้อมกรอก locale, release, page type ให้แล้ว เปลี่ยนปลายทางแก้ที่ `buildIntakeUrl` จุดเดียว
-3. **แปดหน้าที่ติด exception** — เจ็ดหน้าต้องเติม `riskTh`, bang-kun-prom ต้องฉาย gap ที่มีอยู่ออกมาเป็น `limitationsTh` ทั้งคู่เป็นงานเขียนของ editorial ไม่ใช่งานโค้ด
+อนุมัติ 11 ส.ค. 2026 · branch `fix/p1-media-and-evidence-gaps` · test 79 ผ่าน
+
+1. **กู้ hero 30 ภาพ** — `restore-hero-carryforward.mjs --apply` เอา hero ที่เคลียร์สิทธิ์แล้วกลับมาครบ coverage จาก 5/100 เป็น 35/100 รวม sao-chingcha, kadi-chine, klongtoei-market สามหน้าที่ audit บอกว่าไม่มีภาพ · loss baseline ลงเป็น 0 ทิ้ง hero อีกไม่ได้แล้ว build จะแดง · แลกกับ alt backlog โตจาก 40 เป็น 70 บันทึกเหตุผลไว้ใน `media-policy.json` · `release-manifest.json` ต้องอัปตามด้วย ซึ่ง `verify-public-release.mjs` ของเดิมจับได้เอง
+2. **CTA แจ้งแก้ไข** — ยืนยันปลายทางเป็น GitHub issue และเพิ่ม issue form สี่แบบใน `.github/ISSUE_TEMPLATE/` ให้ label ตรงกับที่ `review-intake.js` ส่ง คนที่เข้ามาทาง New issue โดยไม่ผ่าน CTA ก็ยังกรอกได้ถูกรูป · ต้องสร้าง label สี่ตัวใน repo หนึ่งครั้ง: `reader-correction`, `reader-source`, `entity-resolution`, `field-verification`
+3. **แปดหน้าที่ติด exception** — ปิดครบ ไม่เหลือ exception เลย เจ็ดหน้าเติม `riskTh` โดยอนุมานจาก `descriptionTh` และ `neededEvidenceTh` ของ gap นั้นเอง ไม่เพิ่มข้อเท็จจริงจากภายนอก · bang-kun-prom ฉาย gap สามข้อที่มีอยู่ออกมาเป็น `limitationsTh` และ limitations ฝั่ง EN
+
+แปดบรรทัดในข้อ 3 เป็นการอนุมานเชิงบรรณาธิการ ควรให้คนอ่านตรวจก่อน promote release
 
 ## คำสั่งที่ใช้ตรวจ
 

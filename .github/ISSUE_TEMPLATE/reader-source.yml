@@ -1,0 +1,23 @@
+name: เพิ่มแหล่งข้อมูล / Add a source
+description: ส่งลิงก์ที่ยืนยันข้อความในหน้า
+labels: ["reader-source"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: พื้นที่ / Locale
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: ลิงก์ / URL
+      description: ต้องกดเข้าได้จริง
+    validations:
+      required: true
+  - type: textarea
+    id: supports
+    attributes:
+      label: ลิงก์นี้ยืนยันข้อความไหน / Which claim this supports
+    validations:
+      required: true

@@ -35,13 +35,28 @@ test("the alt backlog is declared and cannot grow", async () => {
   assert.equal(result.baselineTooHigh, false, "alt was written for some heroes — lower the baseline in the same commit");
 });
 
-test("dropped rights-cleared heroes are counted, not forgotten", async () => {
+test("no rights-cleared hero is dropped between releases", async () => {
   const result = await auditMedia();
   assert.equal(result.lossesOverBaseline, false, "more cleared heroes were dropped than declared");
   assert.equal(result.lossBaselineTooHigh, false, "heroes were carried forward — lower the loss baseline in the same commit");
-  const lost = new Set(result.carryForwardLosses.map((entry) => entry.slug));
+});
+
+test("the three audited pages that showed a flat colour now carry their restored hero", async () => {
+  // These lost a rights-cleared hero between adaptive-v2 and quality-max and
+  // were the concrete evidence for the audit's "no documentary media" finding.
+  // Restored 2026-08-11; this test is what stops them being dropped again.
+  const { readdir } = await import("node:fs/promises");
+  const localesDir = join(projectRoot, "public/data/releases/citywiki-bangkok-top100-quality-max-v1-2026-08-11/locales");
+  const found = new Map();
+  for (const file of (await readdir(localesDir)).filter((name) => name.endsWith(".json"))) {
+    const document = JSON.parse(await readFile(join(localesDir, file), "utf8"));
+    found.set(document.locale.slug, heroOf(document));
+  }
   for (const slug of ["sao-chingcha", "kadi-chine", "klongtoei-market"]) {
-    assert.ok(lost.has(slug), `${slug} was audited as having no photograph; it should still be tracked as a carry-forward loss until restored`);
+    const hero = found.get(slug);
+    assert.ok(hero, `${slug} must carry a hero`);
+    assert.equal(hero.usageRightsStatus, "confirmed_reusable", `${slug}: a restored hero must keep its cleared rights status`);
+    assert.ok(hero.credit && hero.licenseUrl, `${slug}: a restored hero must keep its credit and licence`);
   }
 });
 

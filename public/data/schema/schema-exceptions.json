@@ -2,70 +2,7 @@
   "$comment": "Declared, dated debt against citywiki-adaptive-public-locale-v2. Every entry is a payload that fails the published schema for a known reason. Each is pinned to the exact rule paths it breaks: if an excepted locale starts failing a different rule, the gate still blocks. Removing the underlying problem makes the exception stale, which also blocks — so this list can only shrink. Do not add an entry to make a build pass; add one only when the fix is scheduled and owned.",
   "recordedOn": "2026-08-11",
   "recordedBy": "P0 remediation round — verify-published-schema.mjs introduced",
-  "exceptions": [
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "bang-kun-prom",
-      "rules": ["/body/limitationsTh minItems"],
-      "reason": "limitationsTh is empty while quality.gaps records three open gaps, two of them high severity (palace_live_status, facility_access). The reader is shown no limitation at all. Needs an editorial projection of the recorded gaps, not a schema change.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "sao-chingcha",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "gap continuous_reader_path records the missing evidence but not what the reader risks by acting on the page without it. 322 of 329 gaps in this release carry riskTh; these are omissions, not a different gap shape.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "kadi-chine",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "bma-2",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "talat-phlu-north",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "chula",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "pak-klong-talat",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    },
-    {
-      "release": "citywiki-bangkok-top100-quality-max-v1-2026-08-11",
-      "slug": "krung-thep-aphiwat-central-terminal",
-      "rules": ["/quality/gaps/* required:riskTh"],
-      "reason": "Same omission as sao-chingcha: a recorded gap with no stated reader risk.",
-      "owner": "editorial",
-      "reviewBy": "2026-09-30"
-    }
-  ]
+  "clearedOn": "2026-08-11",
+  "clearedNote": "All eight original entries were closed the same day rather than carried. Seven locales (sao-chingcha, kadi-chine, bma-2, talat-phlu-north, chula, pak-klong-talat, krung-thep-aphiwat-central-terminal) had a quality gap recorded without riskTh; each now states what the reader risks by acting on the page before that evidence exists, derived from that gap's own descriptionTh and neededEvidenceTh with no new external facts. bang-kun-prom showed the reader no limitations at all while carrying three open gaps, two of them high severity; its limitationsTh and English limitations now project those three gaps. All eight lines are editorial derivations and should be read by a human editor before the release is promoted.",
+  "exceptions": []
 }
