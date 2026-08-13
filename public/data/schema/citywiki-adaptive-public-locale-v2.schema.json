@@ -53,6 +53,14 @@
         },
         "name": {
           "$ref": "#/$defs/bilingualText"
+        },
+        "availableLanguages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/languageCode"
+          }
         }
       }
     },
@@ -80,7 +88,13 @@
           "$ref": "#/$defs/rendererVariant"
         },
         "editorialReadiness": {
-          "$ref": "#/$defs/rendererVariant"
+          "enum": [
+            "source_limited",
+            "entity_resolution",
+            "field_verification",
+            "resolution_only"
+          ],
+          "$comment": "readiness is not the renderer variant; a pack can be resolution_only regardless of which renderer draws it"
         },
         "sourcePageReady": {
           "type": "boolean"
@@ -221,17 +235,67 @@
       }
     },
     "body": {
-      "oneOf": [
-        {
-          "$ref": "#/$defs/sourceLimitedBody"
-        },
-        {
-          "$ref": "#/$defs/entityResolutionBody"
-        },
-        {
-          "$ref": "#/$defs/fieldVerificationBody"
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "source_limited_planning_draft",
+            "entity_resolution_pack",
+            "field_verification_pack"
+          ]
         }
-      ]
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "source_limited_planning_draft"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/sourceLimitedBody"
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "entity_resolution_pack"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/entityResolutionBody"
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "field_verification_pack"
+              }
+            }
+          },
+          "then": {
+            "$ref": "#/$defs/fieldVerificationBody"
+          }
+        }
+      ],
+      "$comment": "discriminated on kind: exactly one branch applies, so errors name the real rule instead of three branches' worth of noise"
     },
     "evidence": {
       "type": "object",
@@ -278,6 +342,13 @@
       "properties": {
         "hero": {
           "$ref": "#/$defs/heroMedia"
+        },
+        "figures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/figureMedia"
+          }
         }
       }
     },
@@ -294,10 +365,12 @@
       ],
       "properties": {
         "assessment": {
-          "const": "needs_editorial_and_evidence_review"
+          "$ref": "#/$defs/nonEmptyString",
+          "$comment": "was const; shipped payloads carry per-locale editorial assessments"
         },
         "confidence": {
           "enum": [
+            "medium_high",
             "medium",
             "low"
           ]
@@ -430,46 +503,7 @@
           "const": "source_limited_planning_draft"
         },
         "supportedModules": {
-          "type": "object",
-          "minProperties": 1,
-          "additionalProperties": false,
-          "properties": {
-            "scopeNote": {
-              "$ref": "#/$defs/nonEmptyString"
-            },
-            "identity": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "decision": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "story": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "routeDraft": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "noticingDraft": {
-              "type": "array",
-              "minItems": 1
-            },
-            "localSupportDraft": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "comfortRespectDraft": {
-              "type": "object",
-              "minProperties": 1
-            },
-            "faqDrafts": {
-              "type": "array",
-              "minItems": 1
-            }
-          }
+          "$ref": "#/$defs/supportedModules"
         },
         "limitationsTh": {
           "type": "array",
@@ -477,6 +511,9 @@
           "items": {
             "$ref": "#/$defs/nonEmptyString"
           }
+        },
+        "localizedContent": {
+          "$ref": "#/$defs/localizedContent"
         }
       }
     },
@@ -521,6 +558,9 @@
               "$ref": "#/$defs/readerEvidenceValue"
             }
           }
+        },
+        "localizedContent": {
+          "$ref": "#/$defs/localizedContent"
         }
       }
     },
@@ -562,6 +602,9 @@
               "$ref": "#/$defs/readerEvidenceValue"
             }
           }
+        },
+        "localizedContent": {
+          "$ref": "#/$defs/localizedContent"
         }
       }
     },
@@ -712,7 +755,11 @@
           ]
         },
         "status": {
-          "const": "open"
+          "enum": [
+            "open",
+            "controlled"
+          ],
+          "$comment": "controlled = risk acknowledged and mitigated (e.g. route withheld); it is not the same as resolved"
         },
         "descriptionTh": {
           "$ref": "#/$defs/nonEmptyString"
@@ -724,6 +771,212 @@
           "$ref": "#/$defs/nonEmptyString"
         }
       }
+    },
+    "languageCode": {
+      "enum": [
+        "th",
+        "en"
+      ]
+    },
+    "moduleRefMap": {
+      "$comment": "module name -> claim or source ids that bind it",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "moduleStatusMap": {
+      "$comment": "module name -> evidence status for that module",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/nonEmptyString"
+      }
+    },
+    "claimTranslation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimId",
+        "text"
+      ],
+      "properties": {
+        "claimId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "text": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      }
+    },
+    "supportedModules": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "scopeNote": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "identity": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "decision": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "story": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "routeDraft": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "noticingDraft": {
+          "type": "array",
+          "minItems": 1
+        },
+        "localSupportDraft": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "comfortRespectDraft": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "faqDrafts": {
+          "type": "array",
+          "minItems": 1
+        },
+        "evidenceBindingContractVersion": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "claimRefs": {
+          "$ref": "#/$defs/moduleRefMap"
+        },
+        "sourceRefs": {
+          "$ref": "#/$defs/moduleRefMap"
+        },
+        "evidenceStatus": {
+          "$ref": "#/$defs/moduleStatusMap"
+        },
+        "evidenceNotes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      }
+    },
+    "localizedDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "language",
+        "claimTranslations"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "citywiki-reader-localization-v1"
+        },
+        "language": {
+          "$ref": "#/$defs/languageCode"
+        },
+        "claimTranslations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/claimTranslation"
+          }
+        },
+        "supportedModules": {
+          "$ref": "#/$defs/supportedModules"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "publicSeed": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "reviewDisclosure": {
+          "type": "object",
+          "minProperties": 1
+        }
+      }
+    },
+    "localizedContent": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "th": {
+          "$ref": "#/$defs/localizedDocument"
+        },
+        "en": {
+          "$ref": "#/$defs/localizedDocument"
+        }
+      }
+    },
+    "figureMedia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sourceUrl",
+        "credit",
+        "licenseUrl",
+        "usageRightsStatus",
+        "alt"
+      ],
+      "$comment": "In-body documentary figure. Unlike the hero's declared alt backlog, alt is REQUIRED here: every figure added from 2026-08-11 onward was viewed in a browser before shipping, so a missing description has no excuse.",
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "credit": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "alt": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "caption": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "usageRightsStatus": {
+          "const": "confirmed_reusable"
+        },
+        "afterChapterId": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
     }
-  }
+  },
+  "$comment": "Revision 2026-08-11: extended to describe the quality-max release shape that already shipped (locale.availableLanguages, body.localizedContent, module-level evidence bindings, quality.confidence=medium_high, free-form quality.assessment). The contract name is unchanged; every field added here was already present in published payloads and was previously unvalidated because no verifier loaded this file."
 }

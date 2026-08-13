@@ -1,0 +1,24 @@
+name: แจ้งแก้ไข / Suggest a correction
+description: บอกว่าอะไรในหน้าไม่ตรง และรู้ได้จากไหน
+labels: ["reader-correction"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: พื้นที่ / Locale
+      description: ชื่อพื้นที่หรือ slug เช่น sao-chingcha
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: อะไรไม่ตรง / What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: ตรวจได้จากไหน / Where this can be checked
+      description: ลิงก์ที่กดเข้าได้จริง หรือถ้ารู้จากการไปเอง บอกวันที่และสิ่งที่เห็น
+    validations:
+      required: true

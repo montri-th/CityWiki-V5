@@ -6,6 +6,7 @@ import {
   projectLocaleBoundary,
   validateLocaleBoundaryPayload,
 } from "./locale-boundary-client";
+import { supportsWebGL2 } from "./webgl-support";
 import "./locale-boundary.css";
 
 export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
@@ -52,7 +53,7 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
 
   const basemap = basemapForTheme(theme);
   const name = lang === "th" ? area?.nameTh : area?.nameEn;
-  const copy = lang === "th"
+  const copy = useMemo(() => (lang === "th"
     ? {
         badge: "ขอบเขตที่ใช้เล่าเรื่อง",
         title: "พื้นที่ที่หน้านี้กำลังพูดถึง",
@@ -61,6 +62,7 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
         error: "ยังแสดงแผนที่ขอบเขตไม่ได้",
         mapLoading: `กำลังโหลดแผนที่พื้นหลัง ${basemap.label}…`,
         mapError: "โหลดแผนที่พื้นหลังไม่ได้ จึงแสดงเฉพาะเส้นขอบเขต",
+        mapUnsupported: "เบราว์เซอร์นี้ยังแสดงแผนที่แบบเลื่อนซูมไม่ได้ จึงแสดงเป็นเส้นขอบเขตแทน ซึ่งใช้อ่านพื้นที่ได้เหมือนกัน",
         alt: `ขอบเขตพื้นที่ที่หน้านี้ใช้สำหรับ ${name || "สถานที่นี้"}`,
         figureNote: "เส้นนี้ช่วยอ่านพื้นที่โดยรวม ไม่ใช่เส้นทางเดินหรือแผนที่นำทาง",
         basemap: "แผนที่พื้นหลัง",
@@ -76,19 +78,34 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
         error: "The boundary map is not available right now.",
         mapLoading: `Loading the ${basemap.label} basemap…`,
         mapError: "The basemap could not be loaded, so only the boundary line is shown.",
+        mapUnsupported: "This browser cannot display the pan-and-zoom map, so the boundary outline is shown instead. It reads the same area.",
         alt: `Boundary used by this page for ${name || "this place"}`,
         figureNote: "This line helps explain the page's overall area; it is not a walking route or navigation map.",
         basemap: "Basemap",
         styleSource: "Map style source",
         disclaimer: "This boundary frames the CityWiki story. It is not an administrative, land, ownership or legal line, and people who know the place may understand its extent differently.",
         caution: "Use this line only to understand the area broadly. Do not use it to decide whether a point is inside or as a substitute for current on-site information.",
-      };
+      }), [lang, name, basemap.label]);
   const boundaryNeedsCaution = state.payload?.properties?.registry_operational_status === "REGENERATE_REQUIRED";
   const titleId = `locale-boundary-title-${localeId}`;
+
+  // Held in a ref so changing the accessible label never tears the map down.
+  const altRef = useRef(copy.alt);
+  altRef.current = copy.alt;
+  const mapRef = useRef(null);
 
   useEffect(() => {
     if (state.status !== "ready" || !projected || !mapContainerRef.current) {
       setMapStatus(state.status === "error" ? "error" : "idle");
+      return undefined;
+    }
+
+    // Preflight before any MapLibre code runs. Without WebGL2 the Map
+    // constructor yields an instance with no painter, and its teardown throws
+    // during React cleanup, which unmounts the whole tree on the next language
+    // or theme change. The static outline below is the supported path instead.
+    if (!supportsWebGL2()) {
+      setMapStatus("unsupported");
       return undefined;
     }
 
@@ -117,6 +134,7 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
         renderWorldCopies: false,
         attributionControl: true,
       });
+      mapRef.current = map;
       map.addControl(new NavigationControl({ showCompass: false }), "top-right");
       map.on("error", () => {
         if (!disposed && !styleReady) setMapStatus("error");
@@ -129,7 +147,7 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
             [[projected.bounds[0], projected.bounds[1]], [projected.bounds[2], projected.bounds[3]]],
             { padding: 48, maxZoom: 16, duration: 0 },
           );
-          map.getCanvas().setAttribute("aria-label", copy.alt);
+          map.getCanvas().setAttribute("aria-label", altRef.current);
           styleReady = true;
           setMapStatus("ready");
         } catch {
@@ -143,9 +161,26 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
 
     return () => {
       disposed = true;
-      map?.remove();
+      mapRef.current = null;
+      // Teardown must never throw: a throw here happens inside React's cleanup
+      // phase and takes the entire tree down with it.
+      try {
+        map?.remove();
+      } catch (error) {
+        console.error("[citywiki:locale-boundary] map teardown failed", error);
+      }
     };
-  }, [basemap.styleUrl, copy.alt, projected, state.payload, state.status, theme]);
+  }, [basemap.styleUrl, projected, state.payload, state.status, theme]);
+
+  // Keep the canvas label in the reader's language without recreating the map.
+  useEffect(() => {
+    if (mapStatus !== "ready") return;
+    try {
+      mapRef.current?.getCanvas()?.setAttribute("aria-label", copy.alt);
+    } catch {
+      /* label refresh is cosmetic; never let it break the render */
+    }
+  }, [copy.alt, mapStatus]);
 
   return (
     <section className={`locale-boundary ${boundaryNeedsCaution ? "is-regenerate-required" : ""}`} aria-labelledby={titleId} data-locale-boundary="story-boundary">
@@ -178,7 +213,11 @@ export default function LocaleBoundary({ area, lang, theme, resolvePath }) {
                       <path d={projected.path} fillRule="evenodd" clipRule="evenodd" />
                     </svg>
                     <p className={mapStatus === "error" ? "locale-boundary-error" : ""} role={mapStatus === "error" ? "alert" : "status"}>
-                      {mapStatus === "error" ? copy.mapError : copy.mapLoading}
+                      {mapStatus === "error"
+                        ? copy.mapError
+                        : mapStatus === "unsupported"
+                          ? copy.mapUnsupported
+                          : copy.mapLoading}
                     </p>
                   </div>
                 ) : null}

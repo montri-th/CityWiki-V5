@@ -1,0 +1,23 @@
+name: ระบุสถานที่ให้ชัด / Resolve the place
+description: สำหรับหน้าที่ชื่อยังชี้ได้หลายที่
+labels: ["entity-resolution"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: พื้นที่ / Locale
+    validations:
+      required: true
+  - type: textarea
+    id: which
+    attributes:
+      label: ชื่อนี้หมายถึงที่ไหน / Which place is meant
+      description: อาคาร ชั้น ห้อง หน่วยงาน หรือทางเข้า ให้ชัดที่สุดเท่าที่รู้
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: รู้ได้จากไหน / How you know
+    validations:
+      required: true

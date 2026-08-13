@@ -1,0 +1,12 @@
+{
+  "$comment": "Media policy for published heroes. Rights fields are a hard gate and currently pass on every hero. Alt text does not: all published heroes fall back to the locale name, which tells a screen-reader user the place name they already have and nothing about the picture. The backlog is declared as a count so it cannot grow silently — a new hero without alt fails the build, and writing alt for existing ones requires lowering this number in the same commit.",
+  "recordedOn": "2026-08-11",
+  "altBacklogBaseline": 65,
+  "altBacklogNote": "65 heroes across the two published releases still carry no alt text. The 2026-08-11 editorial round wrote alt for the five calibration pages (sao-chingcha, kadi-chine, klongtoei-market, wang-lang, suan-chatuchak) from images actually viewed in a browser, lowering the backlog from 70. Every remaining alt must likewise be written from the real frame; it cannot be generated from the filename or the locale name. In-body figures are stricter: alt is required by schema and a figure without it does not render at all.",
+  "altBacklogOwner": "editorial",
+  "altBacklogReviewBy": "2026-09-30",
+  "heroCarryForwardLossBaseline": 0,
+  "heroCarryForwardNote": "Resolved 2026-08-11: scripts/restore-hero-carryforward.mjs restored all 30 rights-cleared heroes that adaptive-v2 carried and quality-max had dropped, including sao-chingcha, kadi-chine and klongtoei-market. The baseline is now 0, so any future release that drops a cleared hero fails the build. The underlying cause remains: scripts/audit-media-carryforward.mjs reads inputs from working/, which is not committed, so it fails open — prefer the restore script, which reads the published releases themselves.",
+  "heroCarryForwardOwner": "release engineering",
+  "heroCarryForwardReviewBy": "2026-09-30"
+}

@@ -1,0 +1,24 @@
+name: ส่งผลตรวจหน้างาน / Report a field check
+description: สำหรับพื้นที่ที่ต้องไปดูจริงก่อนจึงเขียนได้
+labels: ["field-verification"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: พื้นที่ / Locale
+    validations:
+      required: true
+  - type: input
+    id: visited
+    attributes:
+      label: ไปเมื่อวันที่ / Date visited
+      description: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: เห็นอะไร / What you saw
+      description: ทางเข้า จุดข้าม พื้นผิว จุดพัก ทางกลับ และสิ่งที่ต่างจากที่หน้าเขียนไว้
+    validations:
+      required: true

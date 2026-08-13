@@ -435,7 +435,10 @@ test('production evidence-only UI renders safe-item sourceRefs immediately besid
   assert.ok(itemListStart >= 0 && evidenceBodyStart > itemListStart && storyBodyStart > evidenceBodyStart)
   const itemListSource = appSource.slice(itemListStart, evidenceBodyStart)
   const evidenceBodySource = appSource.slice(evidenceBodyStart, storyBodyStart)
-  assert.ok(itemListSource.includes('<CitationLinks refs={item.sourceRefs} lang={lang} />'))
+  // The citation still sits beside each clause; since the source-ledger round
+  // it renders as the ledger number rather than repeating the outbound link,
+  // so match the refs binding instead of the whole element.
+  assert.match(itemListSource, /<CitationLinks refs=\{item\.sourceRefs\} lang=\{lang\}/)
   assert.ok(evidenceBodySource.includes('<EvidenceItemList items={pack.safeItems} lang={lang} />'))
 })
 
