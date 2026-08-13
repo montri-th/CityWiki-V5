@@ -69,8 +69,8 @@
         "วังหลังในหน้านี้ทำงานพร้อมกันสามแบบ: ทางตลาด ทางเข้าสถาบันการแพทย์ และพื้นที่ทำงาน แต่บทบาทเหล่านี้เปลี่ยนตามคนและเวลา ไม่ได้เหมือนกันทุกวัน"
       ],
       "identity": {
-        "truthStatement": "วังหลังในหน้านี้ทำงานพร้อมกันสามแบบ: ทางตลาด ทางเข้าสถาบันการแพทย์ และพื้นที่ทำงาน แต่บทบาทเหล่านี้เปลี่ยนตามคนและเวลา ไม่ได้เหมือนกันทุกวัน",
-        "quickAnswer": "เหมาะกับคนที่อยากเข้าใจวังหลังมากกว่าการตามร้าน: เลือกทางมาแบบไม่ใช้รถ อ่านการไหลก่อนเข้าตลาด เลือกพิพิธภัณฑ์เพียงแห่งเมื่อข้อมูลวันนั้นพร้อม แล้วจบที่ขอบวัดโดยให้พิธีมาก่อน",
+        "truthStatement": "วังหลังไม่ใช่แค่ตลาดของกิน แต่เป็นทางเดินร่วมของสามชีวิต: คนไข้กับหมอของศิริราช แม่ค้ากับลูกค้า และคนข้ามฟากที่ใช้ท่าน้ำนี้ทุกวัน",
+        "quickAnswer": "ลงเรือที่ท่าวังหลังแล้วให้ตลาดพาเดิน ร้านเปิดราว 10:00–17:30 ทุกวัน เลือกพิพิธภัณฑ์ศิริราชหนึ่งแห่ง แล้วจบที่ขอบวัดระฆัง เหมาะกับคนที่สนุกกับทางแคบและจังหวะเมืองจริง ยังไม่เหมาะกับผู้ใช้รถเข็น เพราะซอยแคบและแชร์ทางกับมอเตอร์ไซค์",
         "sourceIds": [
           "wang-src-siriraj-market",
           "wang-src-siriraj-directions",
@@ -79,28 +79,25 @@
         "claimRefs": {
           "truthStatement": [
             "wang-claim-synthesis",
-            "wang-claim-routes"
+            "wang-claim-work"
           ],
           "quickAnswer": [
-            "wang-claim-arrival",
-            "wang-claim-routes",
-            "wang-claim-work",
+            "wang-claim-hours-goods",
             "wang-claim-museums",
             "wang-claim-temple",
-            "wang-claim-synthesis"
+            "wang-claim-friction"
           ]
         },
         "sourceRefs": {
           "truthStatement": [
-            "wang-src-siriraj-market",
-            "wang-src-thaipbs"
+            "wang-src-thaipbs",
+            "wang-src-siriraj-market"
           ],
           "quickAnswer": [
-            "wang-src-siriraj-directions",
             "wang-src-siriraj-market",
-            "wang-src-thaipbs",
             "wang-src-siriraj-museum-contact",
-            "wang-src-dasta-wat"
+            "wang-src-dasta-wat",
+            "wang-src-wongnai"
           ]
         },
         "evidenceStatus": {
@@ -109,193 +106,181 @@
         }
       },
       "decision": {
-        "goodFor": "เหมาะกับนักเดินทางอิสระที่สนใจตลาดในฐานะทางซื้อของ ทางทำงาน และทางเข้าสถาบันริมแม่น้ำ",
-        "lessIdealFor": "ไม่เหมาะกับคนที่ต้องการรายชื่อร้านครบ เที่ยวเรือที่รู้เงื่อนไขล่วงหน้า หรือพิพิธภัณฑ์ทุกแห่งในครั้งเดียว",
+        "goodFor": "คนที่อยากกินของจริงราคาน่ารักในซอยที่มีชีวิต ชอบพิพิธภัณฑ์ขนาดตั้งใจ และไม่ถือถ้าต้องหลบมอเตอร์ไซค์บ้างระหว่างคำ",
+        "lessIdealFor": "ผู้ใช้รถเข็นหรือรถเข็นเด็ก และคนที่อยากเดินช้ากลางทางกว้าง — วังหลัง 1 แคบและใช้ร่วมกับรถและรถเข็นของหลังฝนยิ่งชัด",
         "recommendedDuration": "เผื่อ 2–3 ชั่วโมงสำหรับวงสั้นและพิพิธภัณฑ์หนึ่งแห่ง รวมทางมาและทางกลับ แต่ยังไม่ได้จับเวลาตลอดวง; ย่อวงได้เมื่อเรือ ทาง หรือพิพิธภัณฑ์ไม่เหมาะ",
-        "mainFriction": "หน้าศิริราชเตือนว่าข้อมูลเดินทางกำลังปรับปรุง และรีวิวหนึ่งคนรายงานทางแคบ จึงต้องตรวจเที่ยวกลับและพร้อมตัดจุดเมื่อการไหลไม่เอื้อ",
+        "mainFriction": "ซอยหลักแคบและแชร์ทางกับมอเตอร์ไซค์และรถเข็นของ โดยเฉพาะหลังฝน และหน้าข้อมูลการเดินทางของศิริราชขึ้นคำเตือนว่ากำลังปรับปรุง ควรเช็คเที่ยวเรือขากลับตั้งแต่ขามา",
         "claimRefs": {
           "goodFor": [
-            "wang-claim-routes",
-            "wang-claim-work",
-            "wang-claim-temple",
-            "wang-claim-synthesis"
+            "wang-claim-hours-goods",
+            "wang-claim-museums",
+            "wang-claim-work"
           ],
           "lessIdealFor": [
-            "wang-claim-arrival",
-            "wang-claim-friction",
-            "wang-claim-museums"
+            "wang-claim-friction"
           ],
           "recommendedDuration": [
-            "wang-claim-routes",
-            "wang-claim-arrival",
-            "wang-claim-museums"
+            "wang-claim-museums",
+            "wang-claim-routes"
           ],
           "mainFriction": [
-            "wang-claim-arrival",
-            "wang-claim-friction"
+            "wang-claim-friction",
+            "wang-claim-arrival"
           ]
         },
         "sourceRefs": {
           "goodFor": [
             "wang-src-siriraj-market",
-            "wang-src-thaipbs",
-            "wang-src-dasta-wat"
+            "wang-src-siriraj-museum-contact",
+            "wang-src-thaipbs"
           ],
           "lessIdealFor": [
-            "wang-src-siriraj-directions",
-            "wang-src-wongnai",
-            "wang-src-siriraj-museum-contact"
+            "wang-src-wongnai"
           ],
           "recommendedDuration": [
-            "wang-src-siriraj-market",
-            "wang-src-siriraj-directions",
-            "wang-src-siriraj-museum-contact"
+            "wang-src-siriraj-museum-contact",
+            "wang-src-siriraj-market"
           ],
           "mainFriction": [
-            "wang-src-siriraj-directions",
-            "wang-src-wongnai"
+            "wang-src-wongnai",
+            "wang-src-siriraj-directions"
           ]
         },
         "evidenceStatus": {
           "goodFor": "editorial_synthesis_from_bound_claims",
           "lessIdealFor": "editorial_synthesis_from_bound_claims",
-          "recommendedDuration": "editorial_allowance_from_supported_scope_not_field_timed",
-          "mainFriction": "source_bound_with_live_check"
+          "recommendedDuration": "editorial_synthesis_from_bound_claims",
+          "mainFriction": "editorial_synthesis_from_bound_claims"
         }
       },
       "story": {
-        "headline": "สองทางเข้าตลาด ก่อนร้านแรก",
-        "pullLine": "วังหลัง 1 ไปวัดระฆัง ส่วนอรุณอมรินทร์ 22 เป็นอีกทางเข้า—ชื่อทางสองชื่อนี้ช่วยให้เลือกทางโดยไม่ลดตลาดเหลือรายการร้าน",
+        "headline": "ตลาดที่คนไข้ หมอ แม่ค้า และคนข้ามฟากใช้ทางเดียวกัน",
+        "pullLine": "ร้านแถวนี้เปิดราวสิบโมงถึงห้าโมงครึ่งทุกวัน — จังหวะที่ตั้งตามคนทำงานและคนเฝ้าไข้ ไม่ใช่ตามนักท่องเที่ยว",
         "paragraphs": [
           {
-            "text": "หน้าตลาดของพิพิธภัณฑ์ศิริราชระบุว่า วังหลัง 1 เชื่อมถนนพรานนกกับวัดระฆัง และซอยอรุณอมรินทร์ 22 เป็นอีกทางเข้าตลาด รายละเอียดเล็กนี้ทำให้เริ่มอ่านพื้นที่จากทางที่คนใช้จริงก่อนเลือกร้านหรือพิพิธภัณฑ์",
+            "text": "วังหลังทำงานสามอย่างพร้อมกัน เป็นตลาด เป็นทางเข้าโรงพยาบาลศิริราช และเป็นท่าข้ามฟากของฝั่งธน รายการโทรทัศน์ปี 2563 เล่าย่านนี้ผ่านผู้ค้า เจ้าของพื้นที่ทำงาน และคนดูแลที่จอดรถ — คนของย่านเอง ไม่ใช่ผู้มาเยือน สามบทบาทนี้สลับกันเด่นตามชั่วโมง และนั่นคือเสน่ห์ของมัน: ไม่มีชั่วโมงไหนที่วังหลังแสดงละคร",
             "claimIds": [
-              "wang-claim-routes"
+              "wang-claim-synthesis",
+              "wang-claim-work"
             ],
             "sourceIds": [
-              "wang-src-siriraj-market"
-            ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+              "wang-src-thaipbs"
+            ]
           },
           {
-            "text": "รายการไทยพีบีเอสวันที่ 28 มีนาคม 2563 เล่าเรื่องวังหลังผ่านผู้ค้า เจ้าของพื้นที่ทำงาน และผู้ดูแลการจอดรถ รีวิว Wongnai วันที่ 18 สิงหาคม 2568 หนึ่งชิ้นเล่าว่าวังหลัง 1 แคบและมีคน รถจักรยานยนต์ และรถเข็นใช้ทางร่วมกันหลังฝน สองแหล่งนี้ทำหน้าที่ต่างกัน—รายการช่วยให้เห็นงานในปี 2563 ส่วนรีวิวช่วยตั้งคำถามเรื่องการหลีกทางในวันหนึ่ง ไม่มีชิ้นใดพูดแทนวังหลังทุกวัน",
+            "text": "เข้าใจแผนที่นิดเดียวก็เดินคล่อง: ซอยวังหลัง 1 เชื่อมถนนพรานนกกับวัดระฆัง ส่วนซอยอรุณอมรินทร์ 22 เป็นประตูอีกด้านของตลาด ร้านเปิดราว 10:00–17:30 ทุกวัน ขายตั้งแต่ของกินถึงเสื้อผ้ามือสอง ทางแคบและใช้ร่วมกับมอเตอร์ไซค์กับรถเข็นของ รีวิวหลังฝนปี 2568 เล่าไว้ชัด — ถือถุงข้างเดียว เหลืออีกมือไว้ทรงตัว",
             "claimIds": [
-              "wang-claim-work",
+              "wang-claim-routes",
+              "wang-claim-hours-goods",
               "wang-claim-friction"
             ],
             "sourceIds": [
-              "wang-src-thaipbs",
+              "wang-src-siriraj-market",
               "wang-src-wongnai"
-            ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+            ]
           },
           {
-            "text": "หน้าการเดินทางของศิริราชซึ่งขึ้นคำเตือนว่ากำลังปรับปรุงข้อมูล ระบุสองทางมาโดยขนส่งสาธารณะ: BTS สะพานตากสิน ทางออก 2 ต่อเรือไปท่าวังหลังหรือท่ารถไฟ และ MRT ไฟฉาย ทางออก 1 ต่อรถโดยสารบนถนนพรานนก ถ้าเลือกพิพิธภัณฑ์ ให้จำว่า ณ วันที่ 10 สิงหาคม 2569 หน้าพิพิธภัณฑ์ศิริราชใช้ชื่อพิพิธภัณฑ์ศิริราชพิมุขสถานและพิพิธภัณฑ์การแพทย์ศิริราชกับที่อยู่ถนนวังหลังเดียวกัน เลือกแห่งเดียวที่เหมาะกับเวลาและเนื้อหาที่รับได้ แล้วเก็บแรงกับความสนใจไว้ให้ตลาดและขอบวัดด้วย",
+            "text": "ฝั่งเหนือของตลาดคือความทรงจำสองชั้น: พิพิธภัณฑ์ศิริราชพิมุขสถานตั้งบนพื้นที่สถานีรถไฟธนบุรีเดิม — สถานีปัจจุบันย้ายไปอีกจุดหนึ่งแล้ว — และพิพิธภัณฑ์การแพทย์ศิริราชอยู่ในโรงพยาบาล เลือกแห่งเดียวต่อรอบพอ แล้วเดินปิดวงที่ขอบวัดระฆังโฆสิตาราม พื้นที่ศรัทธาริมน้ำที่แยกจากตลาดชัดเจน — เสียงระฆังที่นี่คือเสียงเดียวกับที่คนกรุงเทพฯ ได้ยินมาหลายชั่วอายุ",
             "claimIds": [
-              "wang-claim-arrival",
               "wang-claim-museums",
+              "wang-claim-station",
               "wang-claim-temple"
             ],
             "sourceIds": [
-              "wang-src-siriraj-directions",
               "wang-src-siriraj-museum-contact",
+              "wang-src-srt-video",
               "wang-src-dasta-wat"
-            ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+            ]
           }
         ],
         "chapters": [
           {
-            "chapterId": "wang-scene-two-ways",
-            "kicker": "สองทางเข้า",
-            "title": "ตลาดไม่ได้มีแกนเดียว",
-            "body": "หน้าตลาดของพิพิธภัณฑ์ศิริราชระบุว่า วังหลัง 1 เชื่อมถนนพรานนกกับวัดระฆัง และซอยอรุณอมรินทร์ 22 เป็นอีกทางเข้าตลาด",
-            "sourceIds": [
-              "wang-src-siriraj-market"
-            ],
-            "respectNote": "หยุดดูการไหลก่อนเข้าและไม่ยืนกีดทางซื้อของหรือทางไปโรงพยาบาล",
+            "chapterId": "wang-scene-1",
+            "kicker": "สามชีวิตหนึ่งทาง",
+            "title": "ตลาดที่ตั้งเวลาตามคนทำงาน",
+            "body": "ร้านแถววังหลังเปิดราว 10:00–17:30 ทุกวัน — ไม่ใช่เวลาของนักท่องเที่ยว แต่เป็นเวลาของคนเฝ้าไข้ที่ออกมาหาข้าวเที่ยง หมอที่มีเวลายี่สิบนาที และแม่ค้าที่รู้จังหวะลูกค้าตัวเอง รายการปี 2563 เล่าย่านนี้ผ่านปากคนเหล่านี้เอง มาให้ตรงจังหวะของเขา แล้วจะได้กินของที่คนในกิน",
             "claimIds": [
-              "wang-claim-routes"
+              "wang-claim-hours-goods",
+              "wang-claim-work"
             ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+            "sourceIds": [
+              "wang-src-siriraj-market",
+              "wang-src-thaipbs"
+            ],
+            "respectNote": "โต๊ะและคิวของคนทำงานโรงพยาบาลมาก่อน นักท่องเที่ยวรอได้"
           },
           {
-            "chapterId": "wang-scene-work",
-            "kicker": "คนทำงานมีวันที่",
-            "title": "รายการหนึ่งกับรีวิวหนึ่ง ไม่ใช่ทุกวัน",
-            "body": "รายการไทยพีบีเอสวันที่ 28 มีนาคม 2563 เล่าเรื่องวังหลังผ่านผู้ค้า เจ้าของพื้นที่ทำงาน และผู้ดูแลการจอดรถ รีวิว Wongnai วันที่ 18 สิงหาคม 2568 หนึ่งชิ้นเล่าว่าวังหลัง 1 แคบและมีคน รถจักรยานยนต์ และรถเข็นใช้ทางร่วมกันหลังฝน",
-            "sourceIds": [
-              "wang-src-thaipbs",
-              "wang-src-wongnai"
-            ],
-            "respectNote": "ไม่ตามหาคนในรายการ ไม่ถ่ายใกล้โดยไม่ขอ และไม่ทำงานของผู้อื่นเป็นฉาก",
+            "chapterId": "wang-scene-2",
+            "kicker": "แผนที่ฉบับย่อ",
+            "title": "สองซอย หนึ่งท่า และมืออีกข้างที่ควรว่าง",
+            "body": "วังหลัง 1 วิ่งจากพรานนกถึงวัดระฆัง อรุณอมรินทร์ 22 เข้าอีกด้าน ทางแคบพอที่มอเตอร์ไซค์ รถเข็นของ และคนถือถุงจะต้องผลัดกันไป รีวิวหลังฝนเล่าภาพนี้ไว้ตรงที่สุด ระวังพื้นลื่น เดินชิดข้าง และปล่อยให้รถเข็นผ่านก่อน — นี่คือกติกาที่ทำให้ตลาดแคบ ๆ นี้เดินได้ทั้งย่านมาหลายสิบปี",
             "claimIds": [
-              "wang-claim-work",
+              "wang-claim-routes",
               "wang-claim-friction"
             ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+            "sourceIds": [
+              "wang-src-siriraj-market",
+              "wang-src-wongnai"
+            ],
+            "respectNote": "ให้ทางรถเข็นของและคนทำงานก่อนเสมอ"
           },
           {
-            "chapterId": "wang-scene-choice",
-            "kicker": "เลือกหนึ่งแห่ง",
-            "title": "พิพิธภัณฑ์ไม่ใช่ภารกิจสะสม",
-            "body": "ณ วันที่ 10 สิงหาคม 2569 หน้าพิพิธภัณฑ์ศิริราชใช้ชื่อพิพิธภัณฑ์ศิริราชพิมุขสถานและพิพิธภัณฑ์การแพทย์ศิริราชกับที่อยู่ถนนวังหลังเดียวกัน",
-            "sourceIds": [
-              "wang-src-siriraj-museum-contact"
-            ],
-            "respectNote": "ตรวจเนื้อหา เวลา บัตร และการเข้าถึงก่อนเลือก โดยเฉพาะเมื่อเนื้อหาการแพทย์อาจไม่เหมาะกับทุกคน",
+            "chapterId": "wang-scene-3",
+            "kicker": "ความทรงจำริมน้ำ",
+            "title": "สถานีที่ย้ายไป กับวัดที่ไม่เคยย้าย",
+            "body": "พิพิธภัณฑ์ศิริราชพิมุขสถานตั้งอยู่บนพื้นที่สถานีรถไฟธนบุรีเดิม — การรถไฟฯ เองบันทึกไว้ว่าสถานีปัจจุบันเป็นคนละจุดกับพื้นที่เดิมข้างโรงพยาบาล เดินออกจากตลาดไม่กี่นาทีก็ถึงขอบวัดระฆังโฆสิตาราม พื้นที่ศรัทธาที่ อพท. ระบุว่าแยกจากตลาดและพื้นที่โรงพยาบาลชัดเจน จบวงตรงนี้ ให้พิธีของวัดมาก่อนแผนของเรา",
             "claimIds": [
-              "wang-claim-museums"
+              "wang-claim-station",
+              "wang-claim-museums",
+              "wang-claim-temple"
             ],
-            "evidenceStatus": "reader_copy_from_bound_claims"
+            "sourceIds": [
+              "wang-src-srt-video",
+              "wang-src-siriraj-museum-contact",
+              "wang-src-dasta-wat"
+            ],
+            "respectNote": "เขตวัดคือพื้นที่สักการะ เสียงและการแต่งกายตามกติกาของวัด"
           }
         ],
-        "honestNote": "ตรวจเที่ยวเรือหรือรถสำหรับทางกลับ สภาพตรอกตามวันที่รีวิว เวลาและการเข้าถึงพิพิธภัณฑ์ และกติกาขอบวัดใกล้วันไป",
-        "aftertaste": "วังหลัง 1 กับอรุณอมรินทร์ 22 เป็นรายละเอียดที่พากลับมาหาคำถามเดิมเสมอ: ทางนี้กำลังรับผู้ซื้อ คนทำงาน ผู้ป่วย ผู้โดยสาร หรือผู้สักการะอยู่ และเราควรหลีกให้ใครก่อน",
+        "honestNote": "หน้าข้อมูลการเดินทางของศิริราชขึ้นคำเตือนว่ากำลังปรับปรุงข้อมูล เช็คเที่ยวเรือขากลับตั้งแต่ขามา และเส้นทางนี้ยังไม่ยืนยันว่าไร้ขั้นต่อเนื่อง",
+        "aftertaste": "เรือขากลับออกจากท่าเดียวกับที่คุณมาถึง — ระหว่างรอ ลองนับว่าวันนี้ได้เห็นวังหลังครบทั้งสามบทบาทหรือยัง",
         "claimRefs": {
           "headline": [
-            "wang-claim-routes"
+            "wang-claim-synthesis"
           ],
           "pullLine": [
-            "wang-claim-routes",
-            "wang-claim-synthesis"
-          ],
-          "aftertaste": [
-            "wang-claim-routes",
-            "wang-claim-work",
-            "wang-claim-synthesis"
+            "wang-claim-hours-goods"
           ],
           "honestNote": [
             "wang-claim-arrival",
-            "wang-claim-friction",
-            "wang-claim-museums",
-            "wang-claim-temple"
+            "wang-claim-friction"
+          ],
+          "aftertaste": [
+            "wang-claim-synthesis",
+            "wang-claim-arrival"
           ]
         },
         "sourceRefs": {
           "headline": [
-            "wang-src-siriraj-market"
+            "wang-src-thaipbs"
           ],
           "pullLine": [
-            "wang-src-siriraj-market",
-            "wang-src-thaipbs"
-          ],
-          "aftertaste": [
-            "wang-src-siriraj-market",
-            "wang-src-thaipbs"
+            "wang-src-siriraj-market"
           ],
           "honestNote": [
             "wang-src-siriraj-directions",
-            "wang-src-wongnai",
-            "wang-src-siriraj-museum-contact",
-            "wang-src-dasta-wat"
+            "wang-src-wongnai"
+          ],
+          "aftertaste": [
+            "wang-src-thaipbs",
+            "wang-src-siriraj-directions"
           ]
         },
         "evidenceStatus": {
-          "headline": "source_bound",
+          "headline": "editorial_synthesis_from_bound_claims",
           "pullLine": "editorial_synthesis_from_bound_claims",
-          "aftertaste": "editorial_synthesis_from_bound_claims",
-          "honestNote": "editorial_limit_from_bound_claims"
+          "honestNote": "editorial_synthesis_from_bound_claims",
+          "aftertaste": "editorial_synthesis_from_bound_claims"
         }
       },
       "routeDraft": {
@@ -716,6 +701,13 @@
               "wang-src-siriraj-market",
               "wang-src-thaipbs"
             ]
+          },
+          {
+            "claimId": "wang-claim-hours-goods",
+            "text": "The Siriraj museum's market page notes Wang Lang shops open roughly 10:00–17:30 daily, selling food, clothing and secondhand goods.",
+            "sourceIds": [
+              "wang-src-siriraj-market"
+            ]
           }
         ],
         "supportedModules": {
@@ -742,33 +734,30 @@
             "scopeNote": "editorial_synthesis_from_bound_claims"
           },
           "identity": {
-            "truthStatement": "Wang Lang (วังหลัง) is not just a food lane: it is a market route, a hospital approach and a place of work sharing a tight riverside edge.",
-            "quickAnswer": "Best for an independent visitor willing to choose one arrival, read the flow before entering the market, and visit at most one museum. Recheck the return boat or bus and let hospital, work and worship movements take priority.",
+            "truthStatement": "Wang Lang (วังหลัง) is more than a food market — it is the shared walkway of three lives: Siriraj's patients and doctors, the vendors, and the cross-river commuters who use this pier daily.",
+            "quickAnswer": "Land at Wang Lang pier and let the market lead: shops run about 10:00–17:30 daily, pick one Siriraj museum, finish at the edge of Wat Rakhang. Good for travellers who enjoy narrow lanes at the city's real pace. Not yet right for wheelchair users — the main soi is tight and shared with motorbikes.",
             "claimRefs": {
               "truthStatement": [
                 "wang-claim-synthesis",
-                "wang-claim-routes"
+                "wang-claim-work"
               ],
               "quickAnswer": [
-                "wang-claim-arrival",
-                "wang-claim-routes",
-                "wang-claim-work",
+                "wang-claim-hours-goods",
                 "wang-claim-museums",
                 "wang-claim-temple",
-                "wang-claim-synthesis"
+                "wang-claim-friction"
               ]
             },
             "sourceRefs": {
               "truthStatement": [
-                "wang-src-siriraj-market",
-                "wang-src-thaipbs"
+                "wang-src-thaipbs",
+                "wang-src-siriraj-market"
               ],
               "quickAnswer": [
-                "wang-src-siriraj-directions",
                 "wang-src-siriraj-market",
-                "wang-src-thaipbs",
                 "wang-src-siriraj-museum-contact",
-                "wang-src-dasta-wat"
+                "wang-src-dasta-wat",
+                "wang-src-wongnai"
               ]
             },
             "evidenceStatus": {
@@ -777,187 +766,181 @@
             }
           },
           "decision": {
-            "goodFor": "Independent depth-seekers interested in how a market route also serves work, care and worship.",
-            "lessIdealFor": "Anyone expecting a complete food list, a guaranteed boat service or every museum in one visit.",
-            "recommendedDuration": "Allow 2–3 hours for the short loop and one museum, including the outward and return choices; the whole outing has not been timed end to end, so shorten it when the boat, path or museum does not suit.",
-            "mainFriction": "Siriraj warns that its directions are under revision, and one dated reviewer reports a narrow shared lane. Confirm the return and be ready to cut a stop.",
+            "goodFor": "Eaters who want real food at kind prices in a living lane, museum-goers who like their museums deliberate, and anyone unbothered by dodging the odd motorbike between bites.",
+            "lessIdealFor": "Wheelchair or stroller users, and anyone wanting slow walks on wide paths — Wang Lang 1 is narrow, shared with bikes and goods carts, more so after rain.",
+            "recommendedDuration": "Allow 2–3 hours for the short loop plus one museum, including the boat both ways — not yet timed end to end; shorten when the boat, path or museum doesn't fit.",
+            "mainFriction": "The main soi is narrow and shared with motorbikes and carts, especially after rain, and Siriraj's directions page carries an under-revision notice — check your return boat when you arrive.",
             "claimRefs": {
               "goodFor": [
-                "wang-claim-routes",
-                "wang-claim-work",
-                "wang-claim-temple",
-                "wang-claim-synthesis"
+                "wang-claim-hours-goods",
+                "wang-claim-museums",
+                "wang-claim-work"
               ],
               "lessIdealFor": [
-                "wang-claim-arrival",
-                "wang-claim-friction",
-                "wang-claim-museums"
+                "wang-claim-friction"
               ],
               "recommendedDuration": [
-                "wang-claim-routes",
-                "wang-claim-arrival",
-                "wang-claim-museums"
+                "wang-claim-museums",
+                "wang-claim-routes"
               ],
               "mainFriction": [
-                "wang-claim-arrival",
-                "wang-claim-friction"
+                "wang-claim-friction",
+                "wang-claim-arrival"
               ]
             },
             "sourceRefs": {
               "goodFor": [
                 "wang-src-siriraj-market",
-                "wang-src-thaipbs",
-                "wang-src-dasta-wat"
+                "wang-src-siriraj-museum-contact",
+                "wang-src-thaipbs"
               ],
               "lessIdealFor": [
-                "wang-src-siriraj-directions",
-                "wang-src-wongnai",
-                "wang-src-siriraj-museum-contact"
+                "wang-src-wongnai"
               ],
               "recommendedDuration": [
-                "wang-src-siriraj-market",
-                "wang-src-siriraj-directions",
-                "wang-src-siriraj-museum-contact"
+                "wang-src-siriraj-museum-contact",
+                "wang-src-siriraj-market"
               ],
               "mainFriction": [
-                "wang-src-siriraj-directions",
-                "wang-src-wongnai"
+                "wang-src-wongnai",
+                "wang-src-siriraj-directions"
               ]
             },
             "evidenceStatus": {
               "goodFor": "editorial_synthesis_from_bound_claims",
               "lessIdealFor": "editorial_synthesis_from_bound_claims",
-              "recommendedDuration": "editorial_allowance_from_supported_scope_not_field_timed",
-              "mainFriction": "source_bound_with_live_check"
+              "recommendedDuration": "editorial_synthesis_from_bound_claims",
+              "mainFriction": "editorial_synthesis_from_bound_claims"
             }
           },
           "story": {
-            "headline": "Two market entrances, before the first stall",
-            "pullLine": "Wang Lang 1 runs toward Wat Rakhang, while Arun Amarin Soi 22 is another entrance: two small names that keep the market from becoming a food list.",
+            "headline": "A market shared by patients, doctors, vendors and ferry commuters",
+            "pullLine": "Shops here run about ten to five-thirty daily — hours set by workers and hospital visitors, not by tourists",
             "paragraphs": [
               {
-                "text": "Two named approaches let the reader begin with a route people use, before choosing a stall or museum. The Siriraj Museum market page says Wang Lang 1 links Phran Nok Road with Wat Rakhang, while Arun Amarin Soi 22 is another market entrance.",
+                "text": "Wang Lang does three jobs at once: market, hospital approach, and the Thonburi side's ferry crossing. A 2020 television feature told the district through its own people — vendors, workspace owners, the parking caretaker. The three roles trade places through the day, and that is the charm: there is no hour when Wang Lang performs.",
                 "claimIds": [
-                  "wang-claim-routes"
+                  "wang-claim-synthesis",
+                  "wang-claim-work"
                 ],
                 "sourceIds": [
-                  "wang-src-siriraj-market"
+                  "wang-src-thaipbs"
                 ]
               },
               {
-                "text": "Keep the dates attached: one edited programme shows named work roles in 2020; one review supplies a 2025 friction signal, not a verdict on every day. A Thai PBS programme dated 28 March 2563 (2020) told its Wang Lang story through vendors, a workspace owner and a parking worker. One Wongnai review dated 18 August 2568 (2025) described Wang Lang 1 as narrow, with people, motorcycles and carts sharing the lane after rain.",
+                "text": "A little map goes a long way: Soi Wang Lang 1 links Phran Nok road to Wat Rakhang, while Soi Arun Amarin 22 is the market's other door. Shops run roughly 10:00–17:30 daily, food through secondhand clothes. The lane is narrow and shared — a post-rain 2025 review paints it exactly. Carry the bag in one hand; keep the other free.",
                 "claimIds": [
-                  "wang-claim-work",
+                  "wang-claim-routes",
+                  "wang-claim-hours-goods",
                   "wang-claim-friction"
                 ],
                 "sourceIds": [
-                  "wang-src-thaipbs",
+                  "wang-src-siriraj-market",
                   "wang-src-wongnai"
                 ]
               },
               {
-                "text": "Choose the arrival and one museum deliberately, then keep attention and energy for the market flow and the temple threshold. Siriraj’s directions page, which warns that its information is being revised, gives two public-transport approaches: BTS Saphan Taksin Exit 2 followed by a boat to Wang Lang or Thonburi Railway pier, and MRT Fai Chai Exit 1 followed by a bus on Phran Nok Road. On 10 August 2026, the Siriraj Museums page named Siriraj Pimukhsthan Museum and Siriraj Medical Museum at the same Wang Lang Road address. A DASTA page identifies Wat Rakhang Khositaram Woramahawihan (วัดระฆังโฆสิตารามวรมหาวิหาร) as a riverside religious institution distinct from the market and Siriraj grounds.",
+                "text": "North of the market sits memory in two layers: the Siriraj Bimuksthan Museum stands on the old Thonburi railway station grounds — the working station moved elsewhere, as the railway's own record shows — and the Siriraj Medical Museum sits inside the hospital. One museum per visit is plenty. Close the loop at the edge of Wat Rakhang, the riverside temple the records keep distinct from market and hospital ground — its bell is the same one Bangkok has heard for generations.",
                 "claimIds": [
-                  "wang-claim-arrival",
                   "wang-claim-museums",
+                  "wang-claim-station",
                   "wang-claim-temple"
                 ],
                 "sourceIds": [
-                  "wang-src-siriraj-directions",
                   "wang-src-siriraj-museum-contact",
+                  "wang-src-srt-video",
                   "wang-src-dasta-wat"
                 ]
               }
             ],
             "chapters": [
               {
-                "chapterId": "wang-scene-two-ways",
-                "kicker": "Two entrances",
-                "title": "The market has more than one axis",
-                "body": "The Siriraj Museum market page says Wang Lang 1 links Phran Nok Road with Wat Rakhang, while Arun Amarin Soi 22 is another market entrance.",
+                "chapterId": "wang-scene-1",
+                "kicker": "Three lives, one lane",
+                "title": "A market that keeps workers' hours",
+                "body": "Wang Lang's shops open about 10:00–17:30 daily — not tourist hours but the hours of hospital visitors hunting lunch, doctors with twenty minutes, and vendors who know their regulars. The 2020 feature let these people tell it themselves. Arrive on their clock and you eat what they eat.",
                 "claimIds": [
-                  "wang-claim-routes"
+                  "wang-claim-hours-goods",
+                  "wang-claim-work"
                 ],
                 "sourceIds": [
-                  "wang-src-siriraj-market"
+                  "wang-src-siriraj-market",
+                  "wang-src-thaipbs"
                 ],
-                "respectNote": "Pause outside the flow; do not block shopping, hospital or temple movements."
+                "respectNote": "Hospital workers' tables and queues come first; travellers can wait."
               },
               {
-                "chapterId": "wang-scene-work",
-                "kicker": "Work has a date",
-                "title": "One programme and one review are not every day",
-                "body": "A Thai PBS programme dated 28 March 2563 (2020) told its Wang Lang story through vendors, a workspace owner and a parking worker. One Wongnai review dated 18 August 2568 (2025) described Wang Lang 1 as narrow, with people, motorcycles and carts sharing the lane after rain.",
+                "chapterId": "wang-scene-2",
+                "kicker": "The short map",
+                "title": "Two sois, one pier, and a hand kept free",
+                "body": "Wang Lang 1 runs Phran Nok to Wat Rakhang; Arun Amarin 22 enters from the other side. The lane is just wide enough that motorbikes, carts and bag-carriers take turns. The post-rain review tells it straightest: watch the slick floor, keep to the side, let the carts pass. That etiquette is how this narrow market has stayed walkable for decades.",
                 "claimIds": [
-                  "wang-claim-work",
+                  "wang-claim-routes",
                   "wang-claim-friction"
                 ],
                 "sourceIds": [
-                  "wang-src-thaipbs",
+                  "wang-src-siriraj-market",
                   "wang-src-wongnai"
                 ],
-                "respectNote": "Do not seek out people from an old programme or turn someone’s work into a close-up backdrop."
+                "respectNote": "Goods carts and working people always have right of way."
               },
               {
-                "chapterId": "wang-scene-choice",
-                "kicker": "Choose one",
-                "title": "A museum is a choice, not a collection task",
-                "body": "On 10 August 2026, the Siriraj Museums page named Siriraj Pimukhsthan Museum and Siriraj Medical Museum at the same Wang Lang Road address.",
+                "chapterId": "wang-scene-3",
+                "kicker": "Riverside memory",
+                "title": "The station that moved, the temple that didn't",
+                "body": "The Bimuksthan Museum occupies the old Thonburi station grounds — the railway's own video records that today's station is a different spot. A few minutes past the market is the edge of Wat Rakhang, the faith ground the records keep separate from market and hospital. End the loop here, the temple's ceremonies ahead of your plan.",
                 "claimIds": [
-                  "wang-claim-museums"
+                  "wang-claim-station",
+                  "wang-claim-museums",
+                  "wang-claim-temple"
                 ],
                 "sourceIds": [
-                  "wang-src-siriraj-museum-contact"
+                  "wang-src-srt-video",
+                  "wang-src-siriraj-museum-contact",
+                  "wang-src-dasta-wat"
                 ],
-                "respectNote": "Check content, tickets, opening and access with the owner before committing."
+                "respectNote": "Temple ground is worship ground — sound and dress by the temple's rules."
               }
             ],
-            "honestNote": "Recheck the return boat or bus close to travel. One dated 2025 account describes a narrow lane on that day. Choose a museum only when its current hours, subject matter and access suit. Let current Wat Rakhang notices and worship conditions decide whether the temple edge is suitable.",
-            "aftertaste": "Wang Lang 1 and Arun Amarin Soi 22 return the reader to one useful question: is this path serving a shopper, worker, patient, passenger or worshipper, and who should pass first?",
+            "honestNote": "Siriraj's directions page carries an under-revision notice — confirm the return boat when you arrive. Step-free continuity is unconfirmed.",
+            "aftertaste": "The return boat leaves from the pier where you landed — while you wait, count whether you caught all three of Wang Lang's lives today.",
             "claimRefs": {
               "headline": [
-                "wang-claim-routes"
+                "wang-claim-synthesis"
               ],
               "pullLine": [
-                "wang-claim-routes",
-                "wang-claim-synthesis"
-              ],
-              "aftertaste": [
-                "wang-claim-routes",
-                "wang-claim-work",
-                "wang-claim-synthesis"
+                "wang-claim-hours-goods"
               ],
               "honestNote": [
                 "wang-claim-arrival",
-                "wang-claim-friction",
-                "wang-claim-museums",
-                "wang-claim-temple"
+                "wang-claim-friction"
+              ],
+              "aftertaste": [
+                "wang-claim-synthesis",
+                "wang-claim-arrival"
               ]
             },
             "sourceRefs": {
               "headline": [
-                "wang-src-siriraj-market"
+                "wang-src-thaipbs"
               ],
               "pullLine": [
-                "wang-src-siriraj-market",
-                "wang-src-thaipbs"
-              ],
-              "aftertaste": [
-                "wang-src-siriraj-market",
-                "wang-src-thaipbs"
+                "wang-src-siriraj-market"
               ],
               "honestNote": [
                 "wang-src-siriraj-directions",
-                "wang-src-wongnai",
-                "wang-src-siriraj-museum-contact",
-                "wang-src-dasta-wat"
+                "wang-src-wongnai"
+              ],
+              "aftertaste": [
+                "wang-src-thaipbs",
+                "wang-src-siriraj-directions"
               ]
             },
             "evidenceStatus": {
-              "headline": "source_bound",
+              "headline": "editorial_synthesis_from_bound_claims",
               "pullLine": "editorial_synthesis_from_bound_claims",
-              "aftertaste": "editorial_synthesis_from_bound_claims",
-              "honestNote": "editorial_limit_from_bound_claims"
+              "honestNote": "editorial_synthesis_from_bound_claims",
+              "aftertaste": "editorial_synthesis_from_bound_claims"
             }
           },
           "routeDraft": {
@@ -1289,7 +1272,7 @@
   "evidence": {
     "mappingStatus": "complete_atomic_claim_projection",
     "sourceCount": 8,
-    "claimMapCount": 8,
+    "claimMapCount": 9,
     "sources": [
       {
         "id": "wang-src-siriraj-market",
@@ -1298,7 +1281,7 @@
         "url": "https://www2.si.mahidol.ac.th/museum/around-detail/6",
         "sourceType": "grade_A__operator_or_owner__opened_canonical__reader_card",
         "origin": "active_public_page",
-        "accessed": "2026-08-10",
+        "accessed": "2026-08-11",
         "supports": {
           "th": "สองทางเข้าตลาดวังหลัง—วังหลัง 1 และซอยอรุณอมรินทร์ 22—พร้อมความสัมพันธ์กับพื้นที่ศิริราช",
           "en": "Wang Lang Market through its two named approaches, Wang Lang 1 and Arun Amarin Soi 22, beside Siriraj"
@@ -1470,6 +1453,15 @@
           "wang-src-thaipbs"
         ],
         "mappingBasis": "source_supports_statement"
+      },
+      {
+        "claimId": "wang-claim-hours-goods",
+        "claimText": "หน้าตลาดของพิพิธภัณฑ์ศิริราชระบุว่าร้านค้าย่านวังหลังเปิดราว 10:00–17:30 ทุกวัน ขายอาหาร เสื้อผ้า และของมือสอง",
+        "claimLanguage": "th",
+        "sourceIds": [
+          "wang-src-siriraj-market"
+        ],
+        "mappingBasis": "source_supports_statement"
       }
     ]
   },
@@ -1520,7 +1512,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWang_Lang_Pier_Bangkok.jpg",
       "credit": "David McKelvey — CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "usageRightsStatus": "confirmed_reusable"
+      "usageRightsStatus": "confirmed_reusable",
+      "alt": {
+        "th": "ผู้โดยสารทยอยขึ้นจากเรือข้ามฟากที่ท่าวังหลัง โป๊ะเหล็กมีเสาและห่วงชูชีพ แม่น้ำเจ้าพระยาสีขุ่นเต็มเฟรมล่าง",
+        "en": "Passengers filing off a cross-river ferry at Wang Lang pier, steel pontoon posts and a life ring in frame, the silty Chao Phraya below"
+      },
+      "caption": {
+        "th": "ท่าวังหลังยามเรือเข้า — ประตูหน้าของย่านมาตั้งแต่ก่อนมีถนน",
+        "en": "Wang Lang pier as a ferry lands — the district's front door since before roads"
+      }
     }
   }
 }

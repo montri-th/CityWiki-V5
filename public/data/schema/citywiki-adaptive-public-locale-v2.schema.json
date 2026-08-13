@@ -342,6 +342,13 @@
       "properties": {
         "hero": {
           "$ref": "#/$defs/heroMedia"
+        },
+        "figures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/figureMedia"
+          }
         }
       }
     },
@@ -925,6 +932,48 @@
         },
         "en": {
           "$ref": "#/$defs/localizedDocument"
+        }
+      }
+    },
+    "figureMedia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sourceUrl",
+        "credit",
+        "licenseUrl",
+        "usageRightsStatus",
+        "alt"
+      ],
+      "$comment": "In-body documentary figure. Unlike the hero's declared alt backlog, alt is REQUIRED here: every figure added from 2026-08-11 onward was viewed in a browser before shipping, so a missing description has no excuse.",
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "credit": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "alt": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "caption": {
+          "$ref": "#/$defs/bilingualText"
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "usageRightsStatus": {
+          "const": "confirmed_reusable"
+        },
+        "afterChapterId": {
+          "$ref": "#/$defs/nonEmptyString"
         }
       }
     }

@@ -137,3 +137,18 @@ node scripts/verify-media-rights.mjs
 node scripts/restore-hero-carryforward.mjs --dry-run
 node scripts/capture-review-shots.mjs review-shots
 ```
+
+## รอบสาม — เนื้อหา 5 พื้นที่ calibration (11 ส.ค. 2026)
+
+เขียนใหม่ทั้งเรื่อง: เสาชิงช้า กะดีจีน ตลาดคลองเตย วังหลัง สวนจตุจักร — ไทยและอังกฤษ
+
+**หลักที่ใช้:** เสียงตาม May benchmark (อบอุ่น เฉพาะเจาะจง ไม่เล่า methodology ใส่ผู้อ่าน) ทุก claim ผูก source เดิมใน ledger — จุด evidence ใหม่ทั้งหมดมาจากการเปิดอ่าน source ที่มีอยู่แล้วให้ลึกขึ้นวันที่ 11 ส.ค. (ไม้สักเลียวโนเวนส์ 2463, พิธีตรียัมปวาย, ซ่อมใหญ่ 4 ครั้ง, ตลาดตรอกหม้อเก่าแก่ที่สุดบนเกาะฯ, เส้น 5 ศรัทธาของ ททท., ขนมฝรั่งสูตร 200 ปี, "สวนกระรอก" เปิด 04:30) ไม่มี source ใหม่ ไม่มีตัวเลขแต่ง
+
+**Route:** เสาชิงช้า 5 จุด กะดีจีน 6 จุด (ตามเส้น ททท.) พร้อมป้าย "ยังไม่ยืนยัน step-free ต่อเนื่อง" และ recommendedDuration แบบประเมิน-พร้อม-บอกว่ายังไม่จับเวลา (ตามแบบ wang-lang เดิม) คลองเตยยังคง route withheld อย่างซื่อสัตย์ แต่ arrival บอกได้แล้ว: MRT สองทางออกมีลิฟต์ทั้งคู่ แต่ไม่มีป้ายชี้ตลาด
+
+**Media workaround ที่ใช้ได้จริง:** sandbox ต่อ Wikimedia ไม่ได้ จึงใช้ Chrome ของผู้ใช้ผ่าน Claude in Chrome เปิดหน้าไฟล์ Commons จริง — ได้ทั้ง license/ผู้ถ่ายจากหน้าไฟล์ และเห็นภาพจริงเพื่อเขียน alt ตรงเฟรม hero ทั้ง 5 ได้ alt/caption ไทย-อังกฤษ และเพิ่ม in-body figure 2 ภาพ (วัดสุทัศน์ — Marcin Konsek CC BY-SA 4.0, ขนมฝรั่ง — แอนเดอร์สัน CC BY-SA 4.0) renderer มี StoryFigure ใหม่พร้อม credit+license+alt, schema บังคับ alt สำหรับ figure (ไม่มี backlog — ไม่มี alt คือไม่แสดง), media gate ตรวจ figure ด้วย, alt backlog ลด 70→65
+
+**ตรวจแล้ว:** 79 test ผ่าน, schema gate 100/100, media gate ผ่าน, DOM probe 7 หน้า (TH 5 + EN 2) chapters/figures/trip steps ครบ, WebGL regression ยังเขียว หมายเหตุ: screenshot จาก sandbox ภาพ Commons ขึ้นเป็นข้อความ alt เพราะ container ต่อ Wikimedia ไม่ได้ — บนเบราว์เซอร์จริงโหลดปกติ
+
+**ควรให้คนอ่านก่อน promote:** เนื้อไทย-อังกฤษทั้งห้าหน้าเป็นงานเรียบเรียงรอบเดียว ควรผ่าน editorial signoff ตามกติกา two-signoff ของ brief
+

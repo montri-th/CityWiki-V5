@@ -1,8 +1,8 @@
 {
   "$comment": "Media policy for published heroes. Rights fields are a hard gate and currently pass on every hero. Alt text does not: all published heroes fall back to the locale name, which tells a screen-reader user the place name they already have and nothing about the picture. The backlog is declared as a count so it cannot grow silently — a new hero without alt fails the build, and writing alt for existing ones requires lowering this number in the same commit.",
   "recordedOn": "2026-08-11",
-  "altBacklogBaseline": 70,
-  "altBacklogNote": "70 heroes across the two published releases carry no alt text: 35 in adaptive-v2 and 35 in quality-max after the carry-forward restore of 2026-08-11. Restoring the 30 dropped heroes deliberately grew this backlog from 40 to 70 — the trade was 30 locales gaining a rights-cleared photograph instead of a flat colour. Alt text must describe what is actually in each frame, so it has to be written by someone who has looked at the image; it cannot be generated from the filename or the locale name.",
+  "altBacklogBaseline": 65,
+  "altBacklogNote": "65 heroes across the two published releases still carry no alt text. The 2026-08-11 editorial round wrote alt for the five calibration pages (sao-chingcha, kadi-chine, klongtoei-market, wang-lang, suan-chatuchak) from images actually viewed in a browser, lowering the backlog from 70. Every remaining alt must likewise be written from the real frame; it cannot be generated from the filename or the locale name. In-body figures are stricter: alt is required by schema and a figure without it does not render at all.",
   "altBacklogOwner": "editorial",
   "altBacklogReviewBy": "2026-09-30",
   "heroCarryForwardLossBaseline": 0,

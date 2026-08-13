@@ -3262,3 +3262,47 @@ html[lang="en"] .draft-card h1 {
   outline: 2px solid var(--brand);
   outline-offset: 3px;
 }
+
+/* In-body documentary figure — the place itself, with its provenance attached. */
+.story-figure {
+  margin: 28px 0;
+}
+
+.story-figure img {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--hairline);
+}
+
+.story-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.story-figure-caption {
+  flex: 1 1 60%;
+  line-height: 1.5;
+}
+
+.story-figure-credit {
+  display: inline-flex;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.story-figure-credit a {
+  color: var(--ink-faint);
+  text-decoration: none;
+}
+
+.story-figure-credit a:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}

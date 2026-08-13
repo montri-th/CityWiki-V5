@@ -114,6 +114,39 @@ function normalizeHero(document) {
   };
 }
 
+// In-body documentary figures. Same rights bar as the hero, plus alt is
+// mandatory: a figure without alt is not "backlogged", it does not render.
+// The 2026-08-11 media round views every figure in a real browser before it
+// ships, so alt always describes the actual frame.
+function normalizeFigures(document) {
+  const figures = values(document.media?.figures);
+  return figures
+    .filter((figure) =>
+      figure?.usageRightsStatus === "confirmed_reusable"
+      && hasReaderValue(figure.url)
+      && hasReaderValue(figure.sourceUrl)
+      && hasReaderValue(figure.credit)
+      && hasReaderValue(figure.alt))
+    .map((figure) => {
+      const widths = [720, 1200];
+      const thumbnails = widths
+        .map((width) => ({ width, url: commonsThumbnailUrl(figure.sourceUrl, width) }))
+        .filter((item) => item.url);
+      return {
+        src: thumbnails.find((item) => item.width === 1200)?.url || figure.url,
+        srcSet: thumbnails.length === widths.length
+          ? thumbnails.map((item) => `${item.url} ${item.width}w`).join(", ")
+          : null,
+        alt: figure.alt,
+        caption: readerValue(figure.caption),
+        credit: figure.credit,
+        pageUrl: figure.sourceUrl,
+        licenseUrl: figure.licenseUrl || null,
+        afterChapterId: figure.afterChapterId || null,
+      };
+    });
+}
+
 function sourceRefsFromIds(sourceIds, sources) {
   const ordered = values(sources);
   const sourceById = new Map(ordered.map((source) => [source.id, source]));
@@ -243,6 +276,7 @@ function normalizeStoryChapters(story, routeDraft, sources, claimMappings, langu
       sourceIds: chapter.sourceIds,
     }, claimMappings, sources);
     return {
+      chapterId: chapter.chapterId || null,
       kicker: readerValue(chapter.kicker),
       title: readerValue(chapter.title, String(index + 1)),
       headline: readerValue(chapter.headline),
@@ -512,6 +546,7 @@ export function outputDocumentToStory({ document, entry, language = "th" }) {
       : values(modules.respectDraft).map((note, index) => ({ title: `${index + 1}`, note }));
   const evidencePack = sourceLimited ? null : normalizeEvidencePack(document, { language, sources });
   const hero = sourceLimited ? normalizeHero(document) : null;
+  const figures = sourceLimited ? normalizeFigures(document) : [];
   const durationField = sourceLimited
     ? normalizeBoundModuleField(decision, "recommendedDuration", claimMappings, sources)
     : null;
@@ -688,6 +723,7 @@ export function outputDocumentToStory({ document, entry, language = "th" }) {
         }).filter(Boolean)
       : [],
     hero,
+    figures,
     featureImage: null,
     map: null,
     sources: [],

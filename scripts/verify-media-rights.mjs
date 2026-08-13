@@ -28,6 +28,11 @@ export function heroOf(document) {
   return document?.media?.hero || document?.body?.supportedModules?.media?.hero || null;
 }
 
+export function figuresOf(document) {
+  const figures = document?.media?.figures;
+  return Array.isArray(figures) ? figures : [];
+}
+
 function hasText(value) {
   if (!value) return false;
   if (typeof value === "string") return value.trim().length > 0;
@@ -79,6 +84,21 @@ export async function auditMedia({ root = projectRoot } = {}) {
         rightsFailures.push({ release, slug, problem: `usageRightsStatus is ${hero.usageRightsStatus || "unset"}, not confirmed_reusable` });
       }
       if (!hasText(hero.alt)) missingAlt.push({ release, slug });
+    }
+    // In-body figures: same rights bar, but alt is a hard requirement — a
+    // figure ships only if someone described the actual frame.
+    for (const file of files) {
+      const document = JSON.parse(await readFile(join(localesDir, file), "utf8"));
+      for (const [index, figure] of figuresOf(document).entries()) {
+        const slug = document?.locale?.slug || file;
+        const label = `${slug} figure[${index}]`;
+        const missing = REQUIRED_FIELDS.filter((field) => !hasText(figure[field]));
+        if (missing.length) rightsFailures.push({ release, slug: label, problem: `missing ${missing.join(", ")}` });
+        if (figure.usageRightsStatus !== "confirmed_reusable") {
+          rightsFailures.push({ release, slug: label, problem: `usageRightsStatus is ${figure.usageRightsStatus || "unset"}` });
+        }
+        if (!hasText(figure.alt)) rightsFailures.push({ release, slug: label, problem: "figure without alt — figures have no alt backlog, they simply may not ship" });
+      }
     }
     coverage.push({ release, locales: files.length, heroes });
   }

@@ -399,6 +399,32 @@ function TextHero({ story, lang }) {
   );
 }
 
+// Documentary in-body figure: image, what it shows, who made it, under what
+// licence. Renders only when all of those exist — a figure with missing alt or
+// rights never reaches this component (normalizeFigures drops it).
+function StoryFigure({ figure, lang }) {
+  return (
+    <figure className="story-figure">
+      <img
+        src={figure.src}
+        srcSet={figure.srcSet || undefined}
+        sizes={figure.srcSet ? "(min-width: 900px) 720px, 100vw" : undefined}
+        alt={text(figure.alt, lang)}
+        loading="lazy"
+      />
+      <figcaption>
+        {hasReaderValue(text(figure.caption, lang)) ? <span className="story-figure-caption">{text(figure.caption, lang)}</span> : null}
+        <span className="story-figure-credit">
+          <a href={figure.pageUrl} target="_blank" rel="noreferrer">
+            {figure.credit} <IconExternalLink size={11} stroke={1.8} />
+          </a>
+          {figure.licenseUrl ? <a href={figure.licenseUrl} target="_blank" rel="noreferrer">{lang === "th" ? "สิทธิ์ภาพ" : "Licence"}</a> : null}
+        </span>
+      </figcaption>
+    </figure>
+  );
+}
+
 // A pack is a review item, not a half-written article. It gets a working
 // header naming the blocking question, in place of the destination hero that
 // made an unresolved name look like somewhere you could go.
@@ -981,6 +1007,9 @@ export function StoryBody({ story, lang, theme, scopePresentedEarly = false }) {
               {chapter.kicker ? <span className="chapter-kicker">{chapter.kicker}</span> : null}
               <h2>{text(chapter.title, lang)}</h2>
               <ReaderImage src={chapter.image} alt={text(chapter.title, lang)} lang={lang} className="chapter-image" />
+              {(story.figures || []).filter((figure) => figure.afterChapterId === chapter.chapterId).map((figure) => (
+                <StoryFigure figure={figure} lang={lang} key={figure.pageUrl} />
+              ))}
               {hasReaderValue(chapter.headline) ? <p className="chapter-headline">{text(chapter.headline, lang)}</p> : null}
               {hasReaderValue(chapter.body) ? <p>{text(chapter.body, lang)}</p> : null}
               {hasReaderValue([chapter.duration, chapter.price]) ? (
